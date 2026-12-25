@@ -1633,6 +1633,238 @@
           }
         ]
       }
+    },
+    {
+      "id": "sg-offen",
+      "skill": "straddle-grip",
+      "name": "Hinten rutschen Karten heraus",
+      "geprueft": false,
+      "start": {
+        "frage": "Wo liegt dein kleiner Finger?",
+        "antworten": [
+          {
+            "text": "Unter dem Deck",
+            "ursache": "straddle-klein"
+          },
+          {
+            "text": "An der hinteren Kante, aber nur bei den oberen Karten",
+            "ursache": "griff-zu-locker"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sg-krampf",
+      "skill": "straddle-grip",
+      "name": "Die Hand verkrampft",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie viel Platz ist zwischen Deck und Handfläche?",
+        "antworten": [
+          {
+            "text": "Keiner, das Deck liegt ganz tief",
+            "ursache": "deck-zu-tief"
+          },
+          {
+            "text": "Etwas Platz, aber ich drücke fest",
+            "ursache": "griff-zu-fest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg-kippt",
+      "skill": "fingerspitzengriff",
+      "name": "Das Deck kippt aus den Fingern",
+      "geprueft": false,
+      "start": {
+        "frage": "Schau von vorne: Wo liegen Daumen und Mittelfinger?",
+        "antworten": [
+          {
+            "text": "Versetzt zueinander",
+            "ursache": "finger-gegenueber"
+          },
+          {
+            "text": "Genau gegenüber, aber nur an den oberen Karten",
+            "ursache": "griff-zu-locker"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg-tief",
+      "skill": "fingerspitzengriff",
+      "name": "Das Deck rutscht zurück in die Hand",
+      "geprueft": false,
+      "start": {
+        "frage": "Mit wie vielen Karten übst du?",
+        "antworten": [
+          {
+            "text": "Mit dem ganzen Deck",
+            "ursache": "zu-viele-karten"
+          },
+          {
+            "text": "Mit weniger, es rutscht trotzdem",
+            "ursache": "deck-zu-tief"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zg-ungleich",
+      "skill": "z-grip",
+      "name": "Das mittlere Päckchen geht verloren",
+      "geprueft": false,
+      "start": {
+        "frage": "Lege die drei Päckchen nebeneinander. Sind sie gleich dick?",
+        "antworten": [
+          {
+            "text": "Nein, eins ist viel dünner",
+            "ursache": "z-drittel"
+          },
+          {
+            "text": "Ja, ungefähr",
+            "ursache": "drehpunkt-loest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zg-rutscht",
+      "skill": "z-grip",
+      "name": "Die Päckchen verrutschen beim Drehen",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie sah das Deck vor dem Start aus?",
+        "antworten": [
+          {
+            "text": "Einzelne Karten standen über",
+            "ursache": "kanten-schief"
+          },
+          {
+            "text": "Es war glatt, aber der Drehpunkt ist verrutscht",
+            "ursache": "drehpunkt-loest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pb-sichtbar",
+      "skill": "pinky-break",
+      "name": "Man sieht den Spalt",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie viel vom kleinen Finger steckt im Deck?",
+        "antworten": [
+          {
+            "text": "Fast das ganze vordere Glied",
+            "ursache": "break-gross"
+          },
+          {
+            "text": "Nur die Haut, das Deck wölbt sich aber von allein",
+            "ursache": "deck-verbogen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pb-weg",
+      "skill": "pinky-break",
+      "name": "Der Spalt geht verloren",
+      "geprueft": false,
+      "start": {
+        "frage": "Wann passiert es?",
+        "antworten": [
+          {
+            "text": "Wenn ich andere Finger bewege",
+            "ursache": "break-verloren"
+          },
+          {
+            "text": "Schon beim Ablegen der Karten",
+            "ursache": "zu-schnell"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sq-stehen",
+      "skill": "squaring",
+      "name": "Einzelne Karten stehen weiter über",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie schiebst du?",
+        "antworten": [
+          {
+            "text": "Erst eine Seite, dann die andere",
+            "ursache": "ausrichten-eine-seite"
+          },
+          {
+            "text": "Von beiden Seiten, aber die Karten bewegen sich nicht",
+            "ursache": "griff-zu-fest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sq-biegt",
+      "skill": "squaring",
+      "name": "Das Deck biegt sich beim Zusammenschieben",
+      "geprueft": false,
+      "start": {
+        "frage": "Lege das Deck auf den Tisch. Liegt es flach?",
+        "antworten": [
+          {
+            "text": "Ja, es biegt sich nur in der Hand",
+            "ursache": "griff-zu-fest"
+          },
+          {
+            "text": "Nein, es ist gewölbt",
+            "ursache": "deck-verbogen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ro-block",
+      "skill": "rosetta-shuffle",
+      "name": "Es entsteht keine runde Blüte",
+      "geprueft": false,
+      "start": {
+        "frage": "Was machen die Karten beim Drehen?",
+        "antworten": [
+          {
+            "text": "Die ganze Hälfte dreht sich als Block",
+            "ursache": "rosette-druck"
+          },
+          {
+            "text": "Sie verdrehen sich, aber nur ein wenig",
+            "ursache": "rosette-klein"
+          },
+          {
+            "text": "Alles rutscht über den Tisch",
+            "ursache": "unterlage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ro-mischt",
+      "skill": "rosetta-shuffle",
+      "name": "Die Hälften schieben sich weg",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie weit überlappen die Blüten?",
+        "antworten": [
+          {
+            "text": "Nur an den Ecken",
+            "ursache": "rosette-rand"
+          },
+          {
+            "text": "Weit, aber sie blockieren sich",
+            "ursache": "rosette-klein"
+          }
+        ]
+      }
     }
   ],
   "ursachen": [
@@ -3441,6 +3673,150 @@
           "Steigere das Tempo, nicht den Druck."
         ],
         "ziel": "Drei volle Drehungen."
+      }
+    },
+    {
+      "id": "straddle-klein",
+      "name": "Der kleine Finger liegt falsch",
+      "geprueft": false,
+      "erklaerung": "Liegt der kleine Finger unter dem Deck, hebt er es an und die hintere Kante bleibt offen.",
+      "uebung": {
+        "titel": "Kleiner Finger an die Kante",
+        "schritte": [
+          "Halte das Deck ohne den kleinen Finger.",
+          "Setze nur seine Kuppe an die hintere kurze Kante.",
+          "Kippe die Hand leicht nach hinten und prüfe, ob das Deck hält.",
+          "Löse den Finger und setze ihn neu an."
+        ],
+        "ziel": "Zehnmal ansetzen, ohne hinzusehen."
+      }
+    },
+    {
+      "id": "finger-gegenueber",
+      "name": "Daumen und Finger liegen nicht gegenüber",
+      "geprueft": false,
+      "erklaerung": "Drücken Daumen und Finger an versetzten Stellen, dreht sich das Deck und kippt weg.",
+      "uebung": {
+        "titel": "Gegenüber greifen",
+        "schritte": [
+          "Halte ein halbes Deck nur mit Daumen und Mittelfinger.",
+          "Verschiebe beide, bis das Deck waagerecht bleibt.",
+          "Nimm die übrigen Finger als leichte Stütze dazu.",
+          "Wiederhole es mit dem ganzen Deck."
+        ],
+        "ziel": "Zehn Sekunden ruhig halten, fünfmal."
+      }
+    },
+    {
+      "id": "z-drittel",
+      "name": "Die Drittel sind ungleich",
+      "geprueft": false,
+      "erklaerung": "Bleibt für das mittlere Päckchen zu wenig übrig, kannst du es kaum festhalten.",
+      "uebung": {
+        "titel": "Drittel schätzen",
+        "schritte": [
+          "Lege das Deck auf den Tisch und hebe etwa ein Drittel ab.",
+          "Lege es daneben und teile den Rest in zwei Hälften.",
+          "Vergleiche die Höhe der drei Päckchen.",
+          "Wiederhole es, bis du die Dicke fühlst."
+        ],
+        "ziel": "Dreimal hintereinander fast gleich hohe Päckchen."
+      }
+    },
+    {
+      "id": "break-gross",
+      "name": "Zu viel Finger im Spalt",
+      "geprueft": false,
+      "erklaerung": "Steckt das ganze Fingerglied im Deck, klafft es sichtbar auf.",
+      "uebung": {
+        "titel": "Nur die Haut",
+        "schritte": [
+          "Halte den Spalt so groß wie gewohnt.",
+          "Ziehe den kleinen Finger langsam zurück, bis nur noch die Haut der Kuppe dazwischen liegt.",
+          "Drücke mit dem Daumen leicht von oben.",
+          "Schau im Spiegel von vorne auf das Deck."
+        ],
+        "ziel": "Der Spalt ist im Spiegel nicht zu sehen."
+      }
+    },
+    {
+      "id": "break-verloren",
+      "name": "Der kleine Finger bewegt sich mit",
+      "geprueft": false,
+      "erklaerung": "Bewegst du die anderen Finger, zieht der kleine Finger leicht mit und der Spalt schließt sich.",
+      "uebung": {
+        "titel": "Ruhiger kleiner Finger",
+        "schritte": [
+          "Halte den Spalt und zähle bis zehn.",
+          "Tippe mit dem Zeigefinger auf das Deck, ohne den Spalt zu verlieren.",
+          "Tippe danach mit dem Mittelfinger.",
+          "Hebe das Deck genau am Spalt ab und prüfe, ob es passt."
+        ],
+        "ziel": "Fünfmal genau an der gleichen Stelle abheben."
+      }
+    },
+    {
+      "id": "ausrichten-eine-seite",
+      "name": "Du schiebst nur an einer Seite",
+      "geprueft": false,
+      "erklaerung": "Drückst du nur auf eine Kante, wandern die Karten auf der anderen Seite wieder heraus.",
+      "uebung": {
+        "titel": "Immer zwei Seiten",
+        "schritte": [
+          "Verschiebe die Karten absichtlich ein wenig.",
+          "Drücke beide kurzen Kanten gleichzeitig sanft zusammen.",
+          "Drücke danach beide langen Kanten gleichzeitig zusammen.",
+          "Wiederhole beides einmal."
+        ],
+        "ziel": "Fünfmal in unter drei Sekunden ein glattes Deck."
+      }
+    },
+    {
+      "id": "rosette-druck",
+      "name": "Du drückst beim Drehen zu fest",
+      "geprueft": false,
+      "erklaerung": "Unter viel Druck haften die Karten aneinander. Dann dreht sich die Hälfte als Block.",
+      "uebung": {
+        "titel": "Leichte Blüte",
+        "schritte": [
+          "Nimm nur zehn Karten.",
+          "Lege die Fingerspitzen fast ohne Gewicht auf.",
+          "Drehe die Hand langsam auf der Stelle.",
+          "Nimm nach jeder guten Blüte ein paar Karten dazu."
+        ],
+        "ziel": "Drei runde Blüten mit einem halben Deck."
+      }
+    },
+    {
+      "id": "rosette-klein",
+      "name": "Die Drehung ist zu klein",
+      "geprueft": false,
+      "erklaerung": "Dreht sich die Hand nur wenig, stehen kaum Ecken heraus und die Hälften finden keinen Halt.",
+      "uebung": {
+        "titel": "In zwei Zügen drehen",
+        "schritte": [
+          "Drehe die Hand so weit, wie es bequem geht.",
+          "Hebe sie kurz an und setze sie zurück.",
+          "Drehe noch einmal in dieselbe Richtung.",
+          "Schau, ob rundherum Ecken zu sehen sind."
+        ],
+        "ziel": "Die Blüte ist auf allen Seiten gleich breit."
+      }
+    },
+    {
+      "id": "rosette-rand",
+      "name": "Die Blüten überlappen zu wenig",
+      "geprueft": false,
+      "erklaerung": "Berühren sich nur die äußersten Ecken, schieben sich die Hälften weg, statt sich zu mischen.",
+      "uebung": {
+        "titel": "Langsam ineinander",
+        "schritte": [
+          "Lege beide Blüten so, dass sich die Ecken berühren.",
+          "Halte beide Hände flach auf den Karten.",
+          "Schiebe langsam, bis sie sich bis zur Hälfte überlappen.",
+          "Schiebe erst dann von allen Seiten zusammen."
+        ],
+        "ziel": "Drei Durchgänge, bei denen keine Blüte wegrutscht."
       }
     }
   ],

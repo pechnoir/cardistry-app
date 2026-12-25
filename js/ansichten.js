@@ -48,8 +48,14 @@ export function skillListe({ skills, kategorien }) {
   }
   const gewaehlt = gewaehlteKategorie(kategorien);
   const liste = reihe(skills.filter((s) => (gewaehlt === 'alle' || s.kategorie === gewaehlt) && (!zustand.lohnt || lohntSich(s)) && (!zustand.nurFavoriten || zustand.favoriten.includes(s.id))));
+  // "Lohnt sich" endet nie leer: Passt hier nichts, kommen die Vorschläge der anderen Kategorien.
+  if (!liste.length && zustand.lohnt && !zustand.nurFavoriten) {
+    const { name } = kategorien.find((k) => k.id === gewaehlt) ?? { name: 'Alle' };
+    return `<p class="neben unter">${gewaehlt === 'fundamentals' ? 'Griffe und Grundlagen sind die Basis für alles andere, sehen für sich aber unauffällig aus.' : `In „${sicher(name)}“ ist gerade nichts leicht und zugleich eindrucksvoll.`} Das lohnt sich in den anderen Kategorien:</p>
+      <ul class="karten">${reihe(skills.filter(lohntSich)).map((s) => skillKarte(s, kategorien)).join('')}</ul>`;
+  }
   return `<ul class="karten">${liste.map((s) => skillKarte(s, kategorien)).join('')
-      || `<li class="leer">${zustand.nurFavoriten ? 'Hier ist noch kein Favorit. Öffne einen Skill und tippe auf das Herz.' : zustand.lohnt ? 'In dieser Kategorie ist gerade nichts leicht und zugleich eindrucksvoll. Wähle „Alle“ oder schalte „Lohnt sich“ aus.' : 'In dieser Kategorie gibt es noch keine Skills.'}</li>`}</ul>`;
+      || `<li class="leer">${zustand.nurFavoriten ? 'Hier ist noch kein Favorit. Öffne einen Skill und tippe auf das Herz.' : 'In dieser Kategorie gibt es noch keine Skills.'}</li>`}</ul>`;
 }
 
 const gewaehlteKategorie = (kategorien) => (kategorien.some((k) => k.id === zustand.kategorie) ? zustand.kategorie : 'alle');

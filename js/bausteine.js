@@ -15,7 +15,7 @@ const eintraege = new Map();
 const wortformen = new Map();
 let suchmuster;
 export function setzeEintraege(skills, lexikon) {
-  for (const s of skills) eintraege.set(s.id, { name: s.name, pfad: `skill/${s.id}`, formen: [s.name] });
+  for (const s of skills) eintraege.set(s.id, { name: s.name, pfad: `skill/${s.id}`, formen: [s.name, ...(s.formen ?? [])] });
   for (const e of lexikon) eintraege.set(e.id, { name: e.name, pfad: `lexikon/${e.id}`, formen: [e.name, ...(e.formen ?? [])] });
   for (const [id, e] of eintraege) for (const form of e.formen) wortformen.set(sicher(form), id);
   // Längere Wörter zuerst, damit "Swing Cut" vor "Cut" gefunden wird.

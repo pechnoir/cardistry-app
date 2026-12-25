@@ -65,7 +65,7 @@ for (const s of skills) {
 }
 
 if (alleIds.size !== skills.length + lexikon.length) probleme.push('Eine id kommt im Lexikon doppelt oder schon bei den Skills vor.');
-const formen = new Map(skills.map((s) => [s.name, s.id]));
+const formen = new Map(skills.flatMap((s) => [s.name, ...(s.formen ?? [])].map((f) => [f, s.id])));
 for (const e of lexikon) {
   if (!/^[a-z0-9-]+$/.test(e.id)) melde(e, 'id nur aus Kleinbuchstaben, Zahlen und Bindestrichen');
   if (!['griff', 'begriff'].includes(e.art)) melde(e, 'art muss "griff" oder "begriff" sein');

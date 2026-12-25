@@ -976,5 +976,197 @@
       }
     ],
     "achtung": "Schließe zuerst die schwächere Hand. Danach hilft dir die andere."
+  },
+  {
+    "id": "mechanics-grip-zu-straddle-grip",
+    "von": "mechanics-grip",
+    "nach": "straddle-grip",
+    "geprueft": false,
+    "kurz": "Nur der kleine Finger wechselt seinen Platz.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Ist frei.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Sichere das Deck kurz von oben.",
+        "linke": "Bleibt locker.",
+        "rechte": "Hält leicht die kurzen Kanten.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Versetze den kleinen Finger.",
+        "linke": "Der kleine Finger wandert von der langen an die hintere kurze Kante.",
+        "rechte": "Gibt Halt, bis der Finger sitzt.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Lass oben los. Du bist im [[straddle-grip]].",
+        "linke": "Hält das Deck an allen vier Seiten.",
+        "rechte": "Geht weg.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Setze nur die Fingerkuppe an, sonst drückst du das Deck nach oben."
+  },
+  {
+    "id": "straddle-grip-zu-mechanics-grip",
+    "von": "straddle-grip",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Der kleine Finger geht zurück an die lange Kante.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[straddle-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Ist frei.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Löse den kleinen Finger und lege ihn neben den Ringfinger.",
+        "linke": "Der kleine Finger wechselt an die lange Kante.",
+        "rechte": "Kann von oben kurz mithalten.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Du bist im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Ist frei.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Halte den Zeigefinger vorne, damit keine Karten herausrutschen."
+  },
+  {
+    "id": "mechanics-grip-zu-fingerspitzengriff",
+    "von": "mechanics-grip",
+    "nach": "fingerspitzengriff",
+    "geprueft": false,
+    "kurz": "Das Deck wandert nach oben, weg von der Handfläche.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[mechanics-grip]].",
+        "linke": "Hält das Deck locker.",
+        "rechte": "Greift die kurzen Kanten von oben.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Hebe das Deck ein Stück an.",
+        "linke": "Öffnet sich leicht.",
+        "rechte": "Hebt das Deck, bis ein Finger darunter passt.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Greife neu an den langen Kanten.",
+        "linke": "Daumen an eine, Mittel- und Ringfinger an die andere lange Kante.",
+        "rechte": "Hält weiter.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Lass oben los. Du bist im [[fingerspitzengriff]].",
+        "linke": "Hält das Deck nur mit den Fingerkuppen.",
+        "rechte": "Geht weg.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Lass oben erst los, wenn Daumen und Finger fest gegenüberliegen."
+  },
+  {
+    "id": "fingerspitzengriff-zu-mechanics-grip",
+    "von": "fingerspitzengriff",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das Deck sinkt zurück in die Hand.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[fingerspitzengriff]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Ist frei.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Lockere die Finger ein wenig und lass das Deck in die Handfläche gleiten.",
+        "linke": "Führt das Deck mit Daumen und Fingern.",
+        "rechte": "Kann von oben bremsen.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Du bist im [[mechanics-grip]].",
+        "linke": "Drei Finger an der langen Kante, Zeigefinger vorne.",
+        "rechte": "Ist frei.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Lass das Deck gleiten und nicht fallen, sonst verrutschen die Karten."
+  },
+  {
+    "id": "z-grip-zu-mechanics-grip",
+    "von": "z-grip",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die drei Päckchen drehen sich zurück zu einem Deck.",
+    "schritte": [
+      {
+        "text": "Halte die drei Päckchen im [[z-grip]].",
+        "linke": "Hält das untere Päckchen.",
+        "rechte": "Hält die oberen Päckchen.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Drehe zuerst das mittlere Päckchen über das untere zurück.",
+        "linke": "Bleibt ruhig und offen.",
+        "rechte": "Führt das mittlere Päckchen.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Drehe danach das obere Päckchen zurück.",
+        "linke": "Nimmt die Kanten auf.",
+        "rechte": "Führt das obere Päckchen.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Richte die Kanten aus. Du bist im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Schiebt die kurzen Kanten zusammen und geht weg.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Bewege immer nur ein Päckchen auf einmal."
+  },
+  {
+    "id": "rosetta-shuffle-zu-mechanics-grip",
+    "von": "rosetta-shuffle",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Vom Tisch zurück in die Hand.",
+    "schritte": [
+      {
+        "text": "Schiebe die Karten auf dem Tisch von allen Seiten zusammen.",
+        "linke": "Schiebt von einer Seite.",
+        "rechte": "Schiebt von der anderen Seite.",
+        "halt": "Der Tisch"
+      },
+      {
+        "text": "Richte die Kanten aus.",
+        "linke": "Drückt sanft gegen eine kurze Kante.",
+        "rechte": "Drückt sanft gegen die andere kurze Kante.",
+        "halt": "Der Tisch"
+      },
+      {
+        "text": "Hebe das Deck an den kurzen Kanten hoch.",
+        "linke": "Kommt offen von unten.",
+        "rechte": "Hält Daumen hinten, Finger vorne.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege es ab. Du bist im [[mechanics-grip]].",
+        "linke": "Umfasst das Deck.",
+        "rechte": "Lässt los.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Hebe erst an, wenn keine Karte mehr quer liegt."
   }
 ]

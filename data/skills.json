@@ -114,6 +114,337 @@
     ]
   },
   {
+    "id": "squaring",
+    "name": "Squaring",
+    "auch": [
+      "Deck ausrichten",
+      "Squaring Up",
+      "Bündig machen"
+    ],
+    "kategorie": "fundamentals",
+    "schwierigkeit": 1,
+    "effekt": 1,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Alle Karten wieder genau übereinander bringen.",
+    "erklaerung": "Fast jeder Trick klappt besser mit einem sauberen Deck. Mach das vor jedem Versuch, bis es von allein passiert. Du startest im [[mechanics-grip]].",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand locker im [[mechanics-grip]].",
+      "Lege die {rechte} Hand von oben an die kurzen Kanten: Daumen hinten, Finger vorne.",
+      "Drücke die kurzen Kanten sanft zusammen und streiche mit Daumen und Fingern einmal nach außen und zurück.",
+      "Drücke mit der {linken} Hand die langen Kanten sanft zusammen.",
+      "Schau von der Seite: Steht keine Karte mehr über, bist du fertig."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Einzelne Karten stehen weiter über.",
+        "tipp": "Lockere den Griff kurz. Fest gehaltene Karten lassen sich nicht verschieben."
+      },
+      {
+        "fehler": "Das Deck biegt sich.",
+        "tipp": "Drücke nur mit den Fingerspitzen und viel sanfter."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Karten ausrichten: Grundlagen",
+        "url": "https://www.youtube.com/watch?v=2jTGlLhic6g"
+      },
+      {
+        "titel": "Deck ausrichten: zwei leichte Wege",
+        "url": "https://www.youtube.com/watch?v=Zbmqf4FF27E"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/squaring.svg",
+        "dateiLinkshaender": "media/skizzen/squaring-links.svg",
+        "beschreibung": "Alle vier Kanten werden sanft zusammengeschoben.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "straddle-grip",
+    "name": "Straddle Grip",
+    "auch": [
+      "Straddle-Griff"
+    ],
+    "kategorie": "fundamentals",
+    "schwierigkeit": 1,
+    "effekt": 1,
+    "start": "straddle-grip",
+    "ende": "straddle-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein sicherer Haltegriff mit Fingern an allen vier Seiten.",
+    "erklaerung": "Er ist eng mit dem [[mechanics-grip]] verwandt. Der Unterschied: Der kleine Finger wandert an die hintere kurze Kante. So kann nichts nach hinten herausrutschen. Viele einhändige Cuts starten hier.",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand im [[mechanics-grip]].",
+      "Lass den Zeigefinger an der vorderen kurzen Kante.",
+      "Setze den kleinen Finger an die hintere kurze Kante, also an die Seite, die zu dir zeigt.",
+      "Mittel- und Ringfinger bleiben an der langen Kante.",
+      "Lege den Daumen an die andere lange Kante.",
+      "Kippe die Hand vorsichtig nach vorne und hinten. Das Deck bleibt geschlossen."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Der kleine Finger rutscht unter das Deck.",
+        "tipp": "Setze nur die Fingerkuppe an die Kante, nicht das ganze Fingerglied."
+      },
+      {
+        "fehler": "Die Hand verkrampft.",
+        "tipp": "Lass das Deck etwas höher an die Finger kommen und halte es nur so fest wie nötig."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Straddle Grip lernen",
+        "url": "https://www.youtube.com/watch?v=mnO-vI7ZkwU"
+      },
+      {
+        "titel": "Straddle Grip Tutorial",
+        "url": "https://www.youtube.com/watch?v=Lndz4lkne5w"
+      },
+      {
+        "titel": "Mechanic's Grip und Straddle Grip: The Essentials",
+        "url": "https://www.youtube.com/watch?v=rmIGDJw4aSM"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/straddle-grip.svg",
+        "dateiLinkshaender": "media/skizzen/straddle-grip-links.svg",
+        "beschreibung": "Zeigefinger vorne, kleiner Finger hinten, Daumen und zwei Finger an den langen Kanten.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "fingerspitzengriff",
+    "name": "Fingerspitzengriff",
+    "auch": [
+      "Fingertip Grip",
+      "Elevated Dealer's Grip"
+    ],
+    "kategorie": "fundamentals",
+    "schwierigkeit": 1,
+    "effekt": 1,
+    "start": "fingerspitzengriff",
+    "ende": "fingerspitzengriff",
+    "formen": [
+      "an die Fingerspitzen",
+      "an den Fingerspitzen"
+    ],
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Das Deck liegt hoch an den Fingern, darunter ist Platz.",
+    "erklaerung": "Du kommst direkt aus dem [[mechanics-grip]] dorthin. In den freien Raum unter dem Deck kann ein Päckchen fallen. Das brauchst du für fast jeden einhändigen Cut.",
+    "schritte": [
+      "Beginne mit der {linken} Hand im [[mechanics-grip]].",
+      "Schiebe das Deck mit der {rechten} Hand langsam nach oben, weg von der Handfläche.",
+      "Halte eine lange Kante mit dem Daumen und die andere mit Mittel- und Ringfinger.",
+      "Stütze die kurzen Kanten leicht mit Zeigefinger und kleinem Finger.",
+      "Prüfe den Platz: Zwischen Deck und Handfläche sollte mindestens ein Finger passen."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Das Deck kippt aus der Hand.",
+        "tipp": "Setze Daumen und Mittelfinger genau gegenüber an."
+      },
+      {
+        "fehler": "Das Deck rutscht immer wieder in die Handfläche.",
+        "tipp": "Halte es nur mit den Fingerkuppen und übe zuerst mit einem halben Deck."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Griffe höher ansetzen: Elevated Dealer's Grip",
+        "url": "https://www.youtube.com/watch?v=rmIGDJw4aSM"
+      },
+      {
+        "titel": "Alle wichtigen Griffe im Überblick",
+        "url": "https://www.youtube.com/watch?v=x9AdMMBYYZg"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/fingerspitzengriff.svg",
+        "dateiLinkshaender": "media/skizzen/fingerspitzengriff-links.svg",
+        "beschreibung": "Von vorne: Daumen und Finger halten die Kanten, darunter bleibt Platz.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "z-grip",
+    "name": "Z-Grip",
+    "auch": [
+      "Z-Griff"
+    ],
+    "kategorie": "fundamentals",
+    "schwierigkeit": 2,
+    "effekt": 2,
+    "start": "mechanics-grip",
+    "ende": "z-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Drei Päckchen liegen im Zickzack, wie ein Z.",
+    "erklaerung": "Aus diesem Griff beginnen viele zweihändige Cuts. Du brauchst dafür den [[mechanics-grip]] in der einen und den [[biddle-grip]] in der anderen Hand.",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand im [[mechanics-grip]] und greife mit der {rechten} von oben in den [[biddle-grip]].",
+      "Hebe mit dem {rechten} Mittelfinger vorne etwa ein Drittel der Karten an. Der Daumen bleibt hinten und ist der Drehpunkt.",
+      "Drehe dieses Päckchen ein Stück zur Seite.",
+      "Hebe jetzt mit dem {rechten} Daumen hinten das nächste Drittel an. Diesmal ist der Zeigefinger vorne der Drehpunkt.",
+      "Drehe auch dieses Päckchen, bis alle drei im Zickzack liegen.",
+      "Halte kurz still und schau, ob alle drei Päckchen etwa gleich dick sind."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip",
+      "biddle-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Ein Päckchen ist viel dicker als die anderen.",
+        "tipp": "Hebe langsamer ab und ziele jedes Mal auf ein Drittel."
+      },
+      {
+        "fehler": "Die Päckchen rutschen auseinander.",
+        "tipp": "Lass den Finger, um den sich das Päckchen dreht, fest an seiner Ecke."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Z-Grip: The Essentials",
+        "url": "https://www.youtube.com/watch?v=z_HqD3QKJTo"
+      },
+      {
+        "titel": "Z-Grip und Z-Cut für Anfänger",
+        "url": "https://www.youtube.com/watch?v=uK2uA5nASJs"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/z-grip.svg",
+        "dateiLinkshaender": "media/skizzen/z-grip-links.svg",
+        "beschreibung": "Drei Päckchen im Zickzack, gehalten an den Drehpunkten.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "pinky-break",
+    "name": "Pinky Break",
+    "auch": [
+      "Break",
+      "Kleiner-Finger-Spalt"
+    ],
+    "kategorie": "fundamentals",
+    "schwierigkeit": 2,
+    "effekt": 1,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Der kleine Finger hält heimlich eine Stelle im Deck offen.",
+    "erklaerung": "Mit dem winzigen Spalt findest du dieselbe Stelle jederzeit wieder. So teilst du das Deck sauber, ohne hinzusehen. Du startest im [[mechanics-grip]] und hilfst mit dem [[biddle-grip]].",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand im [[mechanics-grip]].",
+      "Greife mit der {rechten} Hand von oben in den [[biddle-grip]].",
+      "Hebe mit dem {rechten} Daumen hinten etwa die Hälfte der Karten ein kleines Stück an.",
+      "Lege die Kuppe des {linken} kleinen Fingers an der langen Kante in den Spalt.",
+      "Lass die Karten wieder ab. Nur die weiche Haut der Fingerkuppe bleibt dazwischen.",
+      "Nimm die {rechte} Hand weg. Von vorne sieht das Deck geschlossen aus."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip",
+      "biddle-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Der Spalt ist von vorne sichtbar.",
+        "tipp": "Nimm weniger Finger in den Spalt und drücke oben leicht mit dem Daumen."
+      },
+      {
+        "fehler": "Der Spalt geht verloren.",
+        "tipp": "Halte den kleinen Finger ruhig und bewege nur die anderen Finger."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Pinky Break: verschiedene Varianten (Deutsch)",
+        "url": "https://www.youtube.com/watch?v=nLeF1sCF_Uo"
+      },
+      {
+        "titel": "Pinky Break greifen und halten",
+        "url": "https://www.youtube.com/watch?v=7VmfpvTy2NQ"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/pinky-break.svg",
+        "dateiLinkshaender": "media/skizzen/pinky-break-links.svg",
+        "beschreibung": "Von hinten: Die Fingerkuppe hält einen schmalen Spalt offen.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "corner-grip",
+    "name": "Corner Grip",
+    "auch": [
+      "Corner Spin Grip"
+    ],
+    "kategorie": "fundamentals",
+    "schwierigkeit": 2,
+    "effekt": 2,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchen an der Ecke halten, damit es sich drehen kann.",
+    "erklaerung": "Dieser Griff ist die Vorbereitung für Cuts, bei denen sich Päckchen drehen. Der [[biddle-grip]] sollte vorher sitzen.",
+    "schritte": [],
+    "voraussetzungen": [
+      "biddle-grip"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Corner Spin Grip für Anfänger",
+        "url": "https://www.youtube.com/watch?v=KpRSNCWtz3o"
+      }
+    ],
+    "medien": []
+  },
+  {
     "id": "swing-cut",
     "name": "Swing Cut",
     "kategorie": "cuts",
@@ -223,6 +554,10 @@
       {
         "titel": "Charlier Cut mit Tipps für kleine Hände",
         "url": "https://www.youtube.com/watch?v=M4coyiaMcag"
+      },
+      {
+        "titel": "Drei Flourishes für Anfänger (Deutsch)",
+        "url": "https://www.youtube.com/watch?v=VuvXLrZlnjo"
       }
     ],
     "medien": [
@@ -771,6 +1106,10 @@
       {
         "titel": "Cardistry Bootcamp: Dribble",
         "url": "https://www.youtube.com/watch?v=TpJhxz-z17g"
+      },
+      {
+        "titel": "Drei Flourishes für Anfänger (Deutsch)",
+        "url": "https://www.youtube.com/watch?v=VuvXLrZlnjo"
       }
     ],
     "medien": [
@@ -2264,7 +2603,8 @@
     "erklaerung": "Er beginnt meist im [[straddle-grip]] und ist ein guter nächster Schritt nach dem [[charlier-cut]].",
     "schritte": [],
     "voraussetzungen": [
-      "charlier-cut"
+      "charlier-cut",
+      "straddle-grip"
     ],
     "fehler": [],
     "tutorials": [
@@ -2409,7 +2749,8 @@
     "erklaerung": "Dan und Dave Buck veröffentlichten ihn 2004. Er beginnt im [[z-grip]] und gilt als gute Übung dafür. Der [[swing-cut]] sollte vorher sitzen.",
     "schritte": [],
     "voraussetzungen": [
-      "swing-cut"
+      "swing-cut",
+      "z-grip"
     ],
     "fehler": [],
     "tutorials": [
@@ -3237,6 +3578,221 @@
       {
         "titel": "Snake Charmer von Kevin Ho",
         "url": "https://www.youtube.com/watch?v=-sQFQEIuiTA"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "false-cut",
+    "name": "False Cut",
+    "auch": [
+      "Falsches Abheben"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Sieht nach wildem Abheben aus, aber keine Karte wechselt ihren Platz.",
+    "erklaerung": "Du legst mehrere Päckchen so um, dass am Ende alles wieder in der alten Reihenfolge liegt. Übe zuerst den [[swing-cut]], denn du brauchst dieselbe leichte Hand beim Abheben.",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "False Cut für Anfänger",
+        "url": "https://www.youtube.com/watch?v=9WmUbSZnpMI"
+      },
+      {
+        "titel": "Drei False Cuts für Anfänger",
+        "url": "https://www.youtube.com/watch?v=a_zbkF71sxg"
+      },
+      {
+        "titel": "Einfacher, schicker False Cut",
+        "url": "https://www.youtube.com/watch?v=bvTcX_ASPgM"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "square-display",
+    "name": "Square Display",
+    "auch": [
+      "Easy Square"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Päckchen bilden zwischen deinen Händen ein Viereck.",
+    "erklaerung": "Ein Cut mit einer Figur zum Herzeigen. Halte kurz still, wenn sie steht, das macht die Wirkung aus. Der [[swing-cut]] hilft beim Aufteilen.",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Easy Square Display für Anfänger",
+        "url": "https://www.youtube.com/watch?v=Y--mKMSKSoM"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "endless-cut",
+    "name": "Endless Cut",
+    "auch": [
+      "Endlos-Cut"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein zweihändiger Cut, den du ohne Pause wiederholen kannst.",
+    "erklaerung": "Das Ende ist wieder der Anfang. Dadurch wirkt schon eine einzige gelernte Bewegung wie eine lange Folge. Lerne vorher den [[swing-cut]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Einfacher endloser Cut",
+        "url": "https://www.youtube.com/watch?v=oWTeLmXuS_U"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "false-shuffle",
+    "name": "False Shuffle",
+    "auch": [
+      "Falsches Mischen"
+    ],
+    "kategorie": "shuffles",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Sieht aus wie Mischen, doch die Reihenfolge bleibt gleich.",
+    "erklaerung": "Es gibt viele Arten davon. Beginne mit einer leichten und übe sie, bis sie genauso aussieht wie dein [[overhand-shuffle]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "overhand-shuffle"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Leichter, auffälliger False Shuffle",
+        "url": "https://www.youtube.com/watch?v=BoGSZAPqEHA"
+      },
+      {
+        "titel": "Sehr einfacher False Shuffle",
+        "url": "https://www.youtube.com/watch?v=gZVQ0rv2Dcg"
+      },
+      {
+        "titel": "Der einfachste False Shuffle",
+        "url": "https://www.youtube.com/watch?v=tiB-NCSfyb0"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "rosetta-shuffle",
+    "name": "Rosetta Shuffle",
+    "auch": [
+      "Rosetten-Mischen",
+      "Rosette"
+    ],
+    "kategorie": "shuffles",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "startHinweis": "Lege das Deck auf eine weiche Unterlage und teile es dort in zwei Hälften.",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Zwei Hälften werden zu Blüten gedreht und ineinandergeschoben.",
+    "erklaerung": "Die runden Formen sehen aufwendig aus, brauchen aber nur eine einfache Drehung. Der Shuffle wird Lennart Green zugeschrieben. Am besten geht er auf einer weichen Unterlage. Zum Schluss brauchst du das [[squaring]].",
+    "schritte": [
+      "Teile das Deck und lege beide Hälften mit etwas Abstand nebeneinander auf eine weiche Unterlage.",
+      "Setze die Fingerspitzen einer Hand von oben im Kreis auf eine Hälfte.",
+      "Drehe die Hand auf der Stelle und drücke dabei nur leicht. Die Karten verdrehen sich zu einer runden Blüte.",
+      "Mach dasselbe mit der anderen Hälfte.",
+      "Schiebe beide Blüten flach ineinander, bis sie sich gut überlappen.",
+      "Schiebe die Karten von allen Seiten zusammen und richte das Deck mit [[squaring|Squaring]] aus."
+    ],
+    "voraussetzungen": [
+      "squaring"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Hälfte dreht sich als ganzer Block.",
+        "tipp": "Drücke leichter, dann gleiten die Karten übereinander."
+      },
+      {
+        "fehler": "Die Blüten schieben sich nur gegenseitig weg.",
+        "tipp": "Halte beide Hände flach und schiebe langsam."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Rosetta und Triumph Shuffle",
+        "url": "https://www.youtube.com/watch?v=6oKaxFPa90I"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/rosetta-shuffle.svg",
+        "dateiLinkshaender": "media/skizzen/rosetta-shuffle-links.svg",
+        "beschreibung": "Zwei Blüten aus Karten werden ineinandergeschoben.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "card-spin",
+    "name": "Card Spin",
+    "auch": [
+      "Karte auf dem Deck drehen"
+    ],
+    "kategorie": "einzelkarten",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine Karte dreht sich flach oben auf dem Deck.",
+    "erklaerung": "Du brauchst nur eine Hand und einen kleinen Schubs. Das Deck hältst du dabei ruhig im [[mechanics-grip]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Karte auf dem Deck drehen",
+        "url": "https://www.youtube.com/watch?v=7xAKDzZ1TM4"
       }
     ],
     "medien": []

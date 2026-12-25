@@ -45,7 +45,7 @@ Jeder Begriff wird pro Seite nur einmal verlinkt.
 
 ### „Lohnt sich“
 
-Der Filter zeigt Skills mit Schwierigkeit bis 2 und Effekt ab 4. Er richtet sich also nach deinen Wertungen.
+Der Filter zeigt Skills mit Schwierigkeit bis 2 und Effekt ab 4. Er richtet sich also nach deinen Wertungen. Passt in einer Kategorie nichts, zeigt er die Vorschläge der anderen Kategorien.
 
 ### Übergänge
 

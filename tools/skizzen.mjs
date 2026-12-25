@@ -394,6 +394,37 @@ const extra = {
     for (const [x, t] of [[100, '3'], [240, '2'], [380, '1']]) { for (let i = 0; i < 6; i++) z.karte(x, 190 - i * 9, 104, 6, 0, i % 2 ? '#AEAEB2' : undefined); z.text(x, 238, t); }
     z.bogen(30, 200, 240, 200, 450, 200, '#636366', 4); z.pfeil(376, 122, 310, 76, 250, 122); z.pfeil(230, 122, 164, 76, 106, 122); z.text(240, 50, 'von Seite zu Seite stapeln'); z.text(240, 276, 'in dieser Reihenfolge ablegen');
   },
+  'squaring'(z) {
+    for (const [x, y, w] of [[-7, 4, -3], [6, -4, 3], [0, 0, 0]]) z.karte(240 + x, 146 + y, 122, 160, w);
+    z.pfeil(240, 28, 240, 38, 240, 50); z.pfeil(240, 264, 240, 254, 240, 242); z.pfeil(128, 146, 140, 146, 160, 146); z.pfeil(352, 146, 340, 146, 320, 146);
+    z.text(110, 152, 'sanft', 'end'); z.text(370, 152, 'sanft', 'start'); z.text(240, 288, 'von allen vier Seiten');
+  },
+  'straddle-grip'(z) {
+    z.karte(244, 156, 122, 160); z.karte(240, 152, 122, 160);
+    z.finger(240, 70); z.text(240, 44, 'Zeigefinger'); z.finger(178, 130); z.text(158, 136, 'Daumen', 'end');
+    for (const y of [120, 160]) z.finger(304, y); z.text(326, 146, 'zwei Finger', 'start');
+    z.finger(262, 236); z.text(262, 274, 'kleiner Finger');
+  },
+  'fingerspitzengriff'(z) {
+    z.karte(240, 96, 170, 34); z.finger(148, 96); z.finger(332, 96); z.text(126, 102, 'Daumen', 'end'); z.text(354, 102, 'Finger', 'start');
+    z.bogen(148, 112, 130, 246, 240, 240, '#8E8E93', 10); z.bogen(332, 112, 350, 246, 240, 240, '#8E8E93', 10);
+    z.text(240, 182, 'hier ist Platz'); z.text(240, 282, 'Handfläche'); z.text(240, 54, 'Deck von vorne');
+  },
+  'z-grip'(z) {
+    z.karte(292, 196, 170, 62, 0, '#8E8E93'); z.karte(240, 150, 170, 62, -38, '#AEAEB2'); z.karte(188, 98, 170, 62);
+    z.finger(292, 104); z.finger(188, 196); z.text(188, 46, 'oberes Drittel'); z.text(330, 262, 'unteres Drittel'); z.text(316, 110, 'Drehpunkt', 'start'); z.text(164, 202, 'Drehpunkt', 'end');
+  },
+  'pinky-break'(z) {
+    for (let i = 0; i < 5; i++) z.karte(240, 84 + i * 9, 220, 6, 0, i % 2 ? '#D1D1D6' : undefined);
+    for (let i = 0; i < 5; i++) z.karte(240, 146 + i * 9, 220, 6, 0, i % 2 ? '#8E8E93' : '#AEAEB2');
+    z.finger(348, 133, 11); z.text(372, 139, 'kleiner', 'start'); z.text(372, 162, 'Finger', 'start');
+    z.text(240, 50, 'obere Karten'); z.text(240, 222, 'untere Karten'); z.text(240, 272, 'Spalt hier größer gezeichnet');
+  },
+  'rosetta-shuffle'(z) {
+    for (const [x, f] of [[138, undefined], [342, '#AEAEB2']]) { for (let i = 0; i < 9; i++) z.karte(x, 142, 70, 104, i * 20, f); z.finger(x, 142); }
+    z.pfeil(96, 58, 138, 34, 184, 58); z.pfeil(300, 58, 342, 34, 388, 58);
+    z.pfeil(120, 232, 160, 232, 206, 232); z.pfeil(360, 232, 320, 232, 274, 232); z.text(240, 274, 'drehen, dann ineinanderschieben');
+  },
   'ue-faro-1'(z) { verzahnt(z, 240, 140, 170, 56); for (const x of [190, 290]) { z.finger(x, 90); z.finger(x, 192); } z.text(240, 254, 'ein Drittel überlappt'); },
   'ue-faro-2'(z) {
     verzahnt(z, 240, 140, 170, 56); z.pfeil(60, 150, 50, 120, 60, 88); z.pfeil(420, 150, 430, 120, 420, 88);

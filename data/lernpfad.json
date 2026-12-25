@@ -20,7 +20,8 @@
         "skills": [
           "dribble",
           "running-cut",
-          "charlier-cut"
+          "charlier-cut",
+          "false-cut"
         ],
         "kombo": "warm-werden"
       },
@@ -47,13 +48,16 @@
         "skills": [
           "riffle-tisch",
           "riffle-bridge",
-          "cascade"
+          "cascade",
+          "squaring",
+          "rosetta-shuffle"
         ],
         "kombo": "wasserfall"
       },
       {
         "name": "Mit einer Hand",
         "skills": [
+          "fingerspitzengriff",
           "one-hand-fan",
           "one-hand-close",
           "revolution-cut"
@@ -182,6 +186,7 @@
       {
         "name": "Mit einer Hand",
         "skills": [
+          "straddle-grip",
           "charlier-cut",
           "revolution-cut",
           "scissor-cut"
@@ -191,6 +196,7 @@
       {
         "name": "Mehr Schwung",
         "skills": [
+          "z-grip",
           "kalush-cut",
           "werm",
           "tornado-cut"
@@ -236,6 +242,7 @@
         "name": "Erste Würfe",
         "skills": [
           "mechanics-grip",
+          "squaring",
           "boomerang",
           "deck-flip",
           "card-throw"

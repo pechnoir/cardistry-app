@@ -1,16 +1,5 @@
 [
   {
-    "id": "straddle-grip",
-    "name": "Straddle Grip",
-    "art": "griff",
-    "geprueft": false,
-    "kurz": "Ein sicherer Haltegriff mit Fingern an allen vier Seiten.",
-    "text": "Das Deck liegt ähnlich wie im [[mechanics-grip]]. Der Zeigefinger sichert die vordere, der kleine Finger die hintere kurze Kante. Daumen, Mittel- und Ringfinger halten die langen Kanten.",
-    "siehe": [
-      "mechanics-grip"
-    ]
-  },
-  {
     "id": "end-grip",
     "name": "End Grip",
     "art": "griff",
@@ -19,24 +8,6 @@
     "text": "Der Daumen liegt an der einen kurzen Kante, die Finger an der anderen. Der [[biddle-grip]] ist sehr ähnlich, viele benutzen beide Namen für denselben Griff.",
     "siehe": [
       "biddle-grip"
-    ]
-  },
-  {
-    "id": "fingerspitzengriff",
-    "name": "Fingerspitzengriff",
-    "auch": [
-      "Fingertip Grip"
-    ],
-    "formen": [
-      "an die Fingerspitzen",
-      "an den Fingerspitzen"
-    ],
-    "art": "griff",
-    "geprueft": false,
-    "kurz": "Das Deck liegt hoch an den Fingerspitzen, darunter ist Platz.",
-    "text": "Daumen und Finger halten nur die langen Kanten. In den freien Raum darunter kann ein Päckchen fallen. Das ist der Start für den [[charlier-cut]].",
-    "siehe": [
-      "charlier-cut"
     ]
   },
   {
@@ -52,18 +23,6 @@
     "siehe": [
       "thumb-fan",
       "drehpunkt"
-    ]
-  },
-  {
-    "id": "z-grip",
-    "name": "Z-Grip",
-    "art": "griff",
-    "geprueft": false,
-    "kurz": "Drei Päckchen bilden von der Seite ein Z.",
-    "text": "Beide Hände halten zusammen drei Päckchen, die zueinander versetzt liegen. Viele zweihändige Cuts beginnen so.",
-    "siehe": [
-      "paeckchen",
-      "zweihaendiger-cut"
     ]
   },
   {
