@@ -25,6 +25,16 @@ Halte das Deck in der {linken} Hand und drehe nach {rechts}.
 
 Ist der Schalter „Linkshänder“ an, tauscht die App diese Wörter. Auch `{im Uhrzeigersinn}` und `{gegen den Uhrzeigersinn}` funktionieren.
 
+### Auf andere Skills verlinken
+
+Schreibe die `id` in doppelte eckige Klammern: `[[biddle-grip]]`. Mit eigenem Wort: `[[riffle-bridge|Riffle in der Hand]]`. In der App wird daraus ein Link, und „Zurück“ führt wieder zum Trick, von dem man kam.
+
+Jede Voraussetzung muss auch im Text verlinkt sein. Das Prüfprogramm meldet sich sonst.
+
+### Übergänge
+
+Sie stehen in `data/uebergaenge.json`. `von` und `nach` sind die beiden Skills. Jeder Schritt sagt, was die linke und die rechte Hand machen (`linke`, `rechte`) und was die Karten gerade hält (`halt`). Schreibe auch hier für Rechtshänder, die App tauscht die Hände.
+
 ### Tutorial eintragen
 
 ```json
@@ -50,8 +60,8 @@ Lade die Datei in `media/eigene/` hoch und ergänze sie bei `medien`:
 
 Sie steht in `data/fehlerhilfe.json` und hat drei Teile:
 
-- `symptome`: das Problem und die Rückfragen. Jede Antwort führt mit `weiter` zur nächsten Frage oder mit `ursache` zum Ergebnis.
-- `ursachen`: Erklärung, Bilder für richtig und falsch und die Korrekturübung. Die Bilder kannst du durch eigene Fotos ersetzen.
+- `symptome`: das Problem und die Rückfragen. Mit `skill` gehört es zu einem Trick, ohne `skill` gilt es für alle. Jede Antwort führt mit `weiter` zur nächsten Frage oder mit `ursache` zum Ergebnis.
+- `ursachen`: Erklärung, Bilder für richtig und falsch und die Korrekturübung. Die Bilder kannst du durch eigene Fotos ersetzen. Mit `bilderFuer` erscheinen sie nur bei passenden Tricks.
 - `deckcheck`: die drei Fragen zum Zustand des Decks.
 
 Auch hier gilt: `"geprueft": true` entfernt die Entwurf-Markierung.

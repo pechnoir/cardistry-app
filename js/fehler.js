@@ -3,9 +3,9 @@ import { zustand, merke } from './speicher.js';
 
 const jetzt = () => new Date().toISOString();
 
-export function merkeFehler(id) {
+export function merkeFehler(id, skill) {
   const anzahl = (zustand.fehler[id]?.anzahl ?? 0) + 1;
-  merke({ fehler: { ...zustand.fehler, [id]: { anzahl, zuletzt: jetzt() } } });
+  merke({ fehler: { ...zustand.fehler, [id]: { anzahl, zuletzt: jetzt(), skill: skill || undefined } } });
 }
 
 export function vergissFehler(id) {

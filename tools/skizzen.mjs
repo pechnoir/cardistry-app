@@ -112,6 +112,56 @@ for (const [id, male] of Object.entries(skizzen)) {
 // Bildpaare der Fehlerhilfe (240 x 200, ohne Schrift). f = falsche Fassung.
 const reihe = (z, xs) => xs.forEach((x, i) => z.karte(x, 100, 44, 100, 0, i % 2 ? '#D1D1D6' : '#E5E5EA'));
 const paare = {
+  'deck-zu-tief'(z, f) {
+    z.bogen(56, 60, 120, 260, 184, 60, ORANGE, 10); z.karte(120, f ? 128 : 66, f ? 84 : 118, 26);
+  },
+  'kanten-schief'(z, f) {
+    for (let i = 0; i < 9; i++) z.karte(120 + (f ? [0, 14, -10, 4, 20, -16, 0, 12, -6][i] : 0), 60 + i * 10, 124, 6, 0, i % 2 ? '#AEAEB2' : undefined);
+  },
+  'drehpunkt-loest'(z, f) {
+    z.karte(150, 100, 74, 108, 0, '#AEAEB2'); z.karte(f ? 66 : 97, f ? 84 : 104, 74, 108, f ? -30 : -44); z.finger(144, 154);
+  },
+  'zeigefinger-mitte'(z, f) { z.karte(120, 112, 88, 124); z.finger(f ? 120 : 88, 50); z.finger(120, 174, 9); },
+  'kein-spalt'(z, f) {
+    z.karte(120, 64, 136, 20); z.karte(120, f ? 86 : 132, 136, 20, f ? 0 : 14, '#AEAEB2'); z.finger(42, 64); z.finger(198, 64);
+  },
+  'auffang-fehlt'(z, f) {
+    for (let i = 0; i < 6; i++) z.karte((f ? 88 : 100) + i * 9, 92 + (f ? (5 - i) * 3 : 0), 5, 96, f ? -24 + i * 3 : 0);
+    if (f) z.bogen(40, 164, 120, 176, 200, 164, ORANGE, 10); else z.bogen(80, 96, 72, 176, 190, 158, ORANGE, 10);
+  },
+  'riffle-bloecke'(z, f) {
+    for (let i = 0; i < 12; i++) {
+      const linkeSeite = f ? Math.floor(i / 3) % 2 === 0 : i % 2 === 0;
+      z.karte(linkeSeite ? 92 : 148, 156 - i * 10, 116, 6, 0, linkeSeite ? undefined : '#AEAEB2');
+    }
+  },
+  'daumen-nicht-mitte'(z, f) {
+    for (let i = 0; i < 5; i++) z.bogen(36, 164 - i * 7, 120, 70 - i * 7, 204, 164 - i * 7, i % 2 ? '#AEAEB2' : HELL, 4);
+    for (const x of f ? [62, 178] : [108, 132]) z.finger(x, f ? 100 : 78);
+  },
+  'zu-tief'(z, f) {
+    for (let i = 0; i < 8; i++) z.karte(120 + (i % 2 ? 1 : -1) * (f ? 8 : 42), 134 - i * 9, 112, 6, 0, i % 2 ? '#AEAEB2' : undefined);
+  },
+  'kein-schraeg'(z, f) { for (let i = 0; i < 9; i++) z.karte(120 + (f ? 0 : (i - 4) * 7), 140 - i * 9, 104, 6, 0, i % 2 ? '#AEAEB2' : undefined); },
+  'tempo-ungleich'(z, f) { reihe(z, f ? [36, 41, 46, 88, 130, 135, 140, 197] : [36, 59, 82, 105, 128, 151, 174, 197]); },
+  'druck-am-anfang'(z, f) {
+    for (const w of f ? [-60, -36, -12, 12, 34, 50, 53, 56, 59] : [-60, -45, -30, -15, 0, 15, 30, 45, 60]) z.faecher(120, 160, 50, 104, w);
+    z.finger(120, 152, 9);
+  },
+  'daumen-zu-mittig'(z, f) { z.karte(120, 100, 92, 134); z.finger(f ? 120 : 82, f ? 94 : 44); },
+  'drehpunkt-wandert'(z, f) {
+    [-60, -45, -30, -15, 0, 15, 30, 45, 60].forEach((w, i) => z.faecher(120 + (f ? [-26, 12, -14, 20, -8, 24, 0, 28, 8][i] : 0), 160 + (f ? [0, 16, 4, 18, -4, 14, 6, 12, 0][i] : 0), 50, 100, w));
+    z.finger(120, 152, 9);
+  },
+  'fanghand-flach'(z, f) {
+    if (f) z.bogen(30, 156, 80, 162, 130, 156, ORANGE, 10); else z.bogen(42, 40, 30, 160, 116, 152, ORANGE, 10);
+    (f ? [[70, 128, -40], [104, 96, 30], [44, 88, -70], [150, 90, 12], [186, 90, -8]] : [[66, 98, 0], [76, 98, 0], [86, 98, 0], [150, 90, 10], [190, 90, -8]]).forEach(([x, y, w]) => z.karte(x, y, 5, 78, w));
+  },
+  'faro-ecke'(z, f) { z.karte(f ? 62 : 64, 100, 104, 88, f ? 0 : -9); z.karte(f ? 178 : 176, 100, 104, 88, f ? 0 : 9, '#AEAEB2'); z.finger(120, f ? 100 : 152, 9); },
+  'bogen-zu-flach'(z, f) {
+    for (let i = 0; i < 5; i++) z.bogen(f ? 30 : 62, 164 - i * 7, 120, (f ? 130 : -10) - i * 7, f ? 210 : 178, 164 - i * 7, i % 2 ? '#AEAEB2' : HELL, 4);
+    for (const x of [108, 132]) z.finger(x, f ? 112 : 44);
+  },
   'zu-viel-druck'(z, f) {
     for (const w of f ? [-62, -58, -54, -20, -16, -12, 30, 34, 60] : [-60, -45, -30, -15, 0, 15, 30, 45, 60]) z.faecher(120, 160, 50, 104, w);
     z.finger(120, 152, f ? 20 : 9);
@@ -192,5 +242,56 @@ for (const [id, male] of Object.entries(paare)) {
       male(z.api, falsch);
       fs.writeFileSync(new URL(`../media/skizzen/u-${id}-${falsch ? 'falsch' : 'richtig'}${links ? '-links' : ''}.svg`, import.meta.url), z.svg());
     }
+  }
+}
+
+// Zusätzliche Skizzen: Faro, Cascade und die Schritte des Übergangs dazwischen.
+const verzahnt = (z, x, y, laenge, dicht, winkel = 0) => {
+  for (let i = 0; i < 8; i++) z.karte(i % 2 ? x + laenge / 2 - dicht / 2 : x - laenge / 2 + dicht / 2, y - 28 + i * 8, laenge, 5, winkel, i % 2 ? '#AEAEB2' : undefined);
+};
+const extra = {
+  'faro-shuffle'(z) {
+    verzahnt(z, 240, 150, 170, 50);
+    z.finger(180, 98); z.finger(300, 98); z.finger(180, 200); z.finger(300, 200);
+    z.pfeil(50, 236, 90, 236, 130, 236); z.pfeil(430, 236, 390, 236, 350, 236);
+    z.text(240, 62, 'Finger halten beide Hälften'); z.text(240, 272, 'sanft zusammendrücken');
+  },
+  'cascade'(z) {
+    for (let i = 0; i < 4; i++) z.bogen(110, 190 - i * 7, 240, 4 - i * 7, 370, 190 - i * 7, i % 2 ? '#AEAEB2' : HELL, 4);
+    for (let i = 0; i < 4; i++) z.bogen(120, 214 + i * 4, 240, 110 + i * 34, 360, 214 + i * 4, i % 2 ? '#AEAEB2' : HELL, 3);
+    z.finger(224, 74); z.finger(256, 74); z.finger(96, 212); z.finger(384, 212);
+    z.pfeil(240, 128, 240, 150, 240, 176);
+    z.text(240, 44, 'Daumen halten die Mitte'); z.text(240, 276, 'Finger öffnen sich langsam');
+  },
+  'ue-faro-1'(z) { verzahnt(z, 240, 140, 170, 56); for (const x of [190, 290]) { z.finger(x, 90); z.finger(x, 192); } z.text(240, 254, 'ein Drittel überlappt'); },
+  'ue-faro-2'(z) {
+    verzahnt(z, 240, 140, 170, 56); z.pfeil(60, 150, 50, 120, 60, 88); z.pfeil(420, 150, 430, 120, 420, 88);
+    for (const x of [190, 290]) { z.finger(x, 90); z.finger(x, 192); } z.text(240, 254, 'leicht auf und ab lockern');
+  },
+  'ue-faro-3'(z) {
+    z.karte(168, 150, 170, 104); z.karte(312, 150, 170, 104, 0, '#AEAEB2');
+    z.pfeil(80, 76, 240, 22, 400, 76); z.finger(222, 150); z.finger(258, 150); z.text(240, 254, 'gemeinsam drehen, Rückseiten nach oben');
+  },
+  'ue-faro-4'(z) {
+    z.karte(168, 140, 170, 104); z.karte(312, 140, 170, 104, 0, '#AEAEB2');
+    z.finger(226, 140); z.finger(254, 140); z.pfeil(300, 216, 360, 230, 404, 186); z.finger(400, 140);
+    z.text(210, 62, 'diese Hand hält'); z.text(330, 262, 'diese greift um');
+  },
+  'ue-faro-5'(z) {
+    z.karte(168, 140, 170, 104); z.karte(312, 140, 170, 104, 0, '#AEAEB2');
+    z.finger(226, 140); z.finger(254, 140); z.pfeil(180, 216, 120, 230, 76, 186); z.finger(80, 140); z.finger(400, 140);
+    z.text(272, 62, 'diese Hand hält'); z.text(150, 262, 'diese greift um');
+  },
+  'ue-faro-6'(z) {
+    for (let i = 0; i < 6; i++) z.bogen(100, 206 - i * 7, 240, 20 - i * 7, 380, 206 - i * 7, i % 2 ? '#AEAEB2' : HELL, 4);
+    z.finger(224, 82); z.finger(256, 82); z.finger(90, 200); z.finger(390, 200);
+    z.pfeil(56, 150, 48, 190, 62, 226); z.pfeil(424, 150, 432, 190, 418, 226); z.text(240, 264, 'Bogen für den Cascade');
+  },
+};
+for (const [id, male] of Object.entries(extra)) {
+  for (const links of [false, true]) {
+    const z = zeichnung(links);
+    male(z.api);
+    fs.writeFileSync(new URL(`../media/skizzen/${id}${links ? '-links' : ''}.svg`, import.meta.url), z.svg());
   }
 }

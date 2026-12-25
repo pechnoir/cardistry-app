@@ -1,179 +1,315 @@
 {
   "symptome": [
     {
-      "id": "ungleichmaessig",
-      "name": "Fächer oder Band wird ungleichmäßig",
+      "id": "mg-daumen",
+      "skill": "mechanics-grip",
+      "name": "Der Daumen kommt nicht bequem nach oben",
       "geprueft": false,
-      "skills": [
-        "thumb-fan",
-        "ribbon-spread"
-      ],
       "start": {
-        "frage": "Was siehst du?",
+        "frage": "Wie liegt das Deck?",
         "antworten": [
           {
-            "text": "Klumpen oder Lücken",
+            "text": "Tief in der Handfläche",
+            "ursache": "deck-zu-tief"
+          },
+          {
+            "text": "Weiter vorne, aber meine Hand ist angespannt",
+            "ursache": "griff-zu-fest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mg-abschieben",
+      "skill": "mechanics-grip",
+      "name": "Ich kann keine einzelne Karte abschieben",
+      "geprueft": false,
+      "start": {
+        "frage": "Was passiert, wenn der Daumen schiebt?",
+        "antworten": [
+          {
+            "text": "Mehrere Karten kommen mit",
             "weiter": {
-              "frage": "Mach es noch einmal mit weniger Druck. Was passiert?",
+              "frage": "Schiebe noch einmal mit weniger Druck. Was passiert?",
               "antworten": [
                 {
-                  "text": "Es wird gleichmäßiger",
+                  "text": "Es kommt nur eine Karte",
                   "ursache": "zu-viel-druck"
                 },
                 {
-                  "text": "Dieselben Karten hängen wieder zusammen",
+                  "text": "Dieselben Karten bleiben zusammen",
                   "ursache": "deck-klebrig"
-                },
-                {
-                  "text": "Es ist an anderen Stellen ungleichmäßig",
-                  "ursache": "zu-schnell"
                 }
               ]
             }
           },
           {
-            "text": "Es öffnet sich nur ein Stück",
+            "text": "Es bewegt sich gar nichts",
+            "ursache": "griff-zu-fest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mg-schief",
+      "skill": "mechanics-grip",
+      "name": "Das Deck sitzt schief oder wackelt",
+      "geprueft": false,
+      "start": {
+        "frage": "Wo liegt dein Zeigefinger?",
+        "antworten": [
+          {
+            "text": "Nicht an der vorderen Kante",
+            "ursache": "zeigefinger-fehlt"
+          },
+          {
+            "text": "Vorne, aber einzelne Karten stehen über",
+            "ursache": "kanten-schief"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bg-woelbt",
+      "skill": "biddle-grip",
+      "name": "Das Deck wölbt sich beim Greifen",
+      "geprueft": false,
+      "start": {
+        "frage": "Lege das Deck auf den Tisch. Liegt es flach?",
+        "antworten": [
+          {
+            "text": "Ja, es wölbt sich nur in der Hand",
             "ursache": "griff-zu-fest"
           },
           {
-            "text": "Die Linie wird krumm",
-            "ursache": "handgelenk"
+            "text": "Nein",
+            "ursache": "deck-verbogen"
           }
         ]
       }
     },
     {
-      "id": "karten-fallen",
-      "name": "Karten fallen mir aus der Hand",
+      "id": "bg-unten",
+      "skill": "biddle-grip",
+      "name": "Beim Anheben bleiben untere Karten zurück",
       "geprueft": false,
-      "skills": [
-        "mechanics-grip",
-        "biddle-grip",
-        "swing-cut",
-        "charlier-cut",
-        "overhand-shuffle"
-      ],
       "start": {
-        "frage": "Wann fallen sie?",
+        "frage": "Schau von der Seite auf deine Fingerspitzen.",
         "antworten": [
           {
-            "text": "Schon beim ruhigen Halten",
-            "weiter": {
-              "frage": "Wo rutschen sie heraus?",
-              "antworten": [
-                {
-                  "text": "Vorne",
-                  "ursache": "zeigefinger-fehlt"
-                },
-                {
-                  "text": "Unten",
-                  "ursache": "griff-zu-locker"
-                }
-              ]
-            }
+            "text": "Sie berühren nur die oberen Karten",
+            "ursache": "griff-zu-locker"
           },
           {
-            "text": "Während der Bewegung",
-            "weiter": {
-              "frage": "Mach die Bewegung ganz langsam. Fallen sie immer noch?",
-              "antworten": [
-                {
-                  "text": "Nein, langsam klappt es",
-                  "ursache": "zu-schnell"
-                },
-                {
-                  "text": "Ja, einzelne Karten lösen sich",
-                  "ursache": "unsauber-geteilt"
-                },
-                {
-                  "text": "Ja, untere Karten fallen heraus",
-                  "ursache": "griff-zu-locker"
-                }
-              ]
-            }
+            "text": "Sie reichen bis unten, aber die Kanten sind ungleich",
+            "ursache": "kanten-schief"
           }
         ]
       }
     },
     {
-      "id": "haelften-haengen",
-      "name": "Die Hälften bleiben aneinander hängen",
+      "id": "bg-uebergabe",
+      "skill": "biddle-grip",
+      "name": "Das Übernehmen aus der anderen Hand hakt",
       "geprueft": false,
-      "skills": [
-        "swing-cut",
-        "charlier-cut"
-      ],
       "start": {
-        "frage": "Welche Hälfte macht Probleme?",
+        "frage": "Was stört?",
         "antworten": [
           {
-            "text": "Die untere kommt nicht hoch",
-            "hinweis": "Beim Charlier Cut",
-            "ursache": "weg-zu-kurz"
+            "text": "Die Finger der unteren Hand sind im Weg",
+            "ursache": "uebergabe-platz"
           },
           {
-            "text": "Die obere fällt nicht herunter",
-            "weiter": {
-              "frage": "Wie weit ist die untere Hälfte hochgeschoben?",
-              "antworten": [
-                {
-                  "text": "Nicht ganz bis zum Daumen",
-                  "ursache": "weg-zu-kurz"
-                },
-                {
-                  "text": "Ganz hoch, die obere klemmt trotzdem",
-                  "ursache": "griff-zu-fest"
-                }
-              ]
-            }
+            "text": "Ich verschiebe die Karten beim Zugreifen",
+            "ursache": "griff-zu-fest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sc-schwingt",
+      "skill": "swing-cut",
+      "name": "Das Päckchen schwingt nicht sauber auf",
+      "geprueft": false,
+      "start": {
+        "frage": "Was passiert?",
+        "antworten": [
+          {
+            "text": "Der Zeigefinger rutscht ab",
+            "ursache": "zeigefinger-mitte"
+          },
+          {
+            "text": "Das Päckchen löst sich hinten vom Daumen",
+            "ursache": "drehpunkt-loest"
           },
           {
             "text": "Einzelne Karten hängen dazwischen",
+            "ursache": "kanten-schief"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sc-aufnehmen",
+      "skill": "swing-cut",
+      "name": "Die andere Hand bekommt das Päckchen nicht",
+      "geprueft": false,
+      "start": {
+        "frage": "Was passiert kurz vor der Übergabe?",
+        "antworten": [
+          {
+            "text": "Es kippt auf dem Weg",
+            "ursache": "hand-zu-weit"
+          },
+          {
+            "text": "Es stößt an meine Finger",
+            "ursache": "hand-nicht-offen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sc-ungleich",
+      "skill": "swing-cut",
+      "name": "Die Päckchen sind sehr ungleich",
+      "geprueft": false,
+      "start": {
+        "frage": "Wann entsteht der Unterschied?",
+        "antworten": [
+          {
+            "text": "Schon beim Anheben",
+            "ursache": "unsauber-geteilt"
+          },
+          {
+            "text": "Beim Schwingen fallen Karten ab",
+            "ursache": "drehpunkt-loest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cc-klemmt",
+      "skill": "charlier-cut",
+      "name": "Die untere Hälfte kommt nicht vorbei",
+      "geprueft": false,
+      "start": {
+        "frage": "Was siehst du, wenn es klemmt?",
+        "antworten": [
+          {
+            "text": "Zwischen den Hälften ist kaum ein Spalt",
+            "ursache": "kein-spalt"
+          },
+          {
+            "text": "Das Deck liegt tief in der Hand",
+            "ursache": "deck-zu-tief"
+          },
+          {
+            "text": "Es ist Platz, aber mein Finger kommt nicht weiter",
+            "ursache": "schub-falsche-stelle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cc-abfallen",
+      "skill": "charlier-cut",
+      "name": "Es fällt zu viel oder zu wenig ab",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie löst du den Daumen?",
+        "antworten": [
+          {
+            "text": "Schnell",
+            "ursache": "zu-schnell"
+          },
+          {
+            "text": "Langsam, aber ich treffe die Mitte nicht",
             "ursache": "unsauber-geteilt"
           }
         ]
       }
     },
     {
-      "id": "bloecke",
-      "name": "Karten fallen in dicken Blöcken",
+      "id": "cc-schliessen",
+      "skill": "charlier-cut",
+      "name": "Das Deck schließt nicht sauber",
       "geprueft": false,
-      "skills": [
-        "overhand-shuffle",
-        "riffle-tisch",
-        "riffle-bridge"
-      ],
       "start": {
-        "frage": "Bei welchem Mischen?",
+        "frage": "Was passiert am Ende?",
         "antworten": [
           {
-            "text": "Overhand Shuffle",
+            "text": "Die obere Hälfte fällt zu früh",
+            "ursache": "weg-zu-kurz"
+          },
+          {
+            "text": "Mein Zeigefinger steckt noch dazwischen",
+            "ursache": "finger-im-weg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "os-bloecke",
+      "skill": "overhand-shuffle",
+      "name": "Es kommen zu große Blöcke",
+      "geprueft": false,
+      "start": {
+        "frage": "Zieh noch einmal mit ganz leichtem Daumen. Was passiert?",
+        "antworten": [
+          {
+            "text": "Die Päckchen werden kleiner",
             "ursache": "zu-viel-druck"
           },
           {
-            "text": "Riffle Shuffle",
+            "text": "Es rutscht weiter viel mit",
+            "ursache": "rest-nicht-gehalten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "os-stapel",
+      "skill": "overhand-shuffle",
+      "name": "Der neue Stapel wird unordentlich",
+      "geprueft": false,
+      "start": {
+        "frage": "Was siehst du?",
+        "antworten": [
+          {
+            "text": "Karten kippen weg",
+            "ursache": "auffang-fehlt"
+          },
+          {
+            "text": "Karten stehen an den Seiten über",
+            "ursache": "kanten-schief"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rt-bloecke",
+      "skill": "riffle-tisch",
+      "name": "Die Karten fallen in Blöcken",
+      "geprueft": false,
+      "start": {
+        "frage": "Was beobachtest du?",
+        "antworten": [
+          {
+            "text": "Eine Seite ist früher fertig",
+            "ursache": "daumen-ungleich"
+          },
+          {
+            "text": "Beide Seiten fallen in Blöcken",
             "weiter": {
-              "frage": "Was beobachtest du?",
+              "frage": "Wie stark biegst du die Karten?",
               "antworten": [
                 {
-                  "text": "Eine Seite ist früher fertig",
-                  "ursache": "daumen-ungleich"
+                  "text": "Deutlich sichtbar",
+                  "ursache": "zu-viel-spannung"
                 },
                 {
-                  "text": "Beide Seiten fallen in Blöcken",
-                  "weiter": {
-                    "frage": "Wie stark biegst du die Karten?",
-                    "antworten": [
-                      {
-                        "text": "Deutlich sichtbar",
-                        "ursache": "zu-viel-spannung"
-                      },
-                      {
-                        "text": "Nur ganz leicht",
-                        "ursache": "zu-schnell"
-                      }
-                    ]
-                  }
+                  "text": "Nur ganz leicht",
+                  "ursache": "riffle-bloecke"
                 }
               ]
             }
@@ -182,63 +318,404 @@
       }
     },
     {
-      "id": "bridge",
-      "name": "Die Bridge klappt nicht",
+      "id": "rt-schieben",
+      "skill": "riffle-tisch",
+      "name": "Die Hälften lassen sich nicht zusammenschieben",
       "geprueft": false,
-      "skills": [
-        "riffle-bridge"
-      ],
+      "start": {
+        "frage": "Was siehst du?",
+        "antworten": [
+          {
+            "text": "Die Hälften liegen noch schräg oder ungleich",
+            "ursache": "kanten-schief"
+          },
+          {
+            "text": "Sie liegen gerade, aber die Karten wölben sich beim Schieben",
+            "ursache": "zu-viel-druck"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-bloecke",
+      "skill": "riffle-bridge",
+      "name": "Die Karten fallen in Blöcken",
+      "geprueft": false,
+      "start": {
+        "frage": "Was beobachtest du?",
+        "antworten": [
+          {
+            "text": "Eine Seite ist früher fertig",
+            "ursache": "daumen-ungleich"
+          },
+          {
+            "text": "Beide Seiten fallen in Blöcken",
+            "weiter": {
+              "frage": "Wie stark biegst du die Karten?",
+              "antworten": [
+                {
+                  "text": "Deutlich sichtbar",
+                  "ursache": "zu-viel-spannung"
+                },
+                {
+                  "text": "Nur ganz leicht",
+                  "ursache": "riffle-bloecke"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-bricht",
+      "skill": "riffle-bridge",
+      "name": "Der Bogen bricht auseinander",
+      "geprueft": false,
+      "start": {
+        "frage": "Schau auf die Mitte.",
+        "antworten": [
+          {
+            "text": "Nur die Ränder überlappen",
+            "ursache": "wenig-ueberlappung"
+          },
+          {
+            "text": "Es überlappt genug, aber die Mitte öffnet sich",
+            "ursache": "daumen-nicht-mitte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-rauscht",
+      "skill": "riffle-bridge",
+      "name": "Die Karten rauschen nicht schön herunter",
+      "geprueft": false,
+      "start": {
+        "frage": "Was passiert beim Loslassen?",
+        "antworten": [
+          {
+            "text": "Sie bleiben stecken",
+            "ursache": "zu-tief"
+          },
+          {
+            "text": "Alle fallen auf einmal",
+            "ursache": "zu-schnell"
+          },
+          {
+            "text": "Sie springen weg",
+            "ursache": "zu-viel-spannung"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-luecken",
+      "skill": "ribbon-spread",
+      "name": "Das Band hat Lücken oder Klumpen",
+      "geprueft": false,
+      "start": {
+        "frage": "Wo entstehen sie?",
+        "antworten": [
+          {
+            "text": "Am Anfang liegt ein Klumpen",
+            "ursache": "kein-schraeg"
+          },
+          {
+            "text": "An wechselnden Stellen",
+            "ursache": "tempo-ungleich"
+          },
+          {
+            "text": "Das ganze Deck rutscht weg",
+            "ursache": "unterlage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-krumm",
+      "skill": "ribbon-spread",
+      "name": "Das Band wird krumm",
+      "geprueft": false,
+      "start": {
+        "frage": "Was siehst du?",
+        "antworten": [
+          {
+            "text": "Das ganze Band macht einen Bogen",
+            "ursache": "handgelenk"
+          },
+          {
+            "text": "Einzelne Karten stehen heraus",
+            "ursache": "kanten-schief"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf-klumpen",
+      "skill": "thumb-fan",
+      "name": "Der Fächer hat Klumpen oder Lücken",
+      "geprueft": false,
+      "start": {
+        "frage": "Wo siehst du sie?",
+        "antworten": [
+          {
+            "text": "Am Ende bleibt ein Klumpen",
+            "ursache": "druck-am-anfang"
+          },
+          {
+            "text": "Überall verteilt",
+            "weiter": {
+              "frage": "Fächere noch einmal mit weniger Druck. Was passiert?",
+              "antworten": [
+                {
+                  "text": "Es wird gleichmäßiger",
+                  "ursache": "zu-viel-druck"
+                },
+                {
+                  "text": "Dieselben Karten hängen zusammen",
+                  "ursache": "deck-klebrig"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf-klein",
+      "skill": "thumb-fan",
+      "name": "Der Fächer öffnet nur ein Stück",
+      "geprueft": false,
+      "start": {
+        "frage": "Wo beginnt dein Daumen?",
+        "antworten": [
+          {
+            "text": "Eher in der Mitte der Karte",
+            "ursache": "daumen-zu-mittig"
+          },
+          {
+            "text": "An der Ecke, aber die Karten bewegen sich schwer",
+            "ursache": "griff-zu-fest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf-zerfaellt",
+      "skill": "thumb-fan",
+      "name": "Der Fächer fällt auseinander",
+      "geprueft": false,
       "start": {
         "frage": "Was passiert?",
         "antworten": [
           {
-            "text": "Sie fällt beim Biegen auseinander",
-            "ursache": "wenig-ueberlappung"
+            "text": "Unten verrutschen die Karten",
+            "ursache": "drehpunkt-wandert"
           },
           {
-            "text": "Die Karten springen weg",
-            "ursache": "zu-viel-spannung"
+            "text": "Die Karten kippen nach hinten weg",
+            "ursache": "finger-hinten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cs-auf-einmal",
+      "skill": "card-spring",
+      "name": "Alle Karten springen auf einmal",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie fühlt sich dein Deck an?",
+        "antworten": [
+          {
+            "text": "Neu und steif",
+            "ursache": "deck-steif"
           },
           {
-            "text": "Die Karten fallen auf einmal statt nacheinander",
+            "text": "Weich und eingespielt",
             "ursache": "zu-schnell"
           }
         ]
       }
     },
     {
-      "id": "spring",
-      "name": "Der Spring ist unkontrolliert",
+      "id": "cs-fangen",
+      "skill": "card-spring",
+      "name": "Ich fange die Karten nicht",
       "geprueft": false,
-      "skills": [
-        "card-spring"
-      ],
       "start": {
-        "frage": "Was passiert mit den Karten?",
+        "frage": "Was passiert?",
         "antworten": [
           {
-            "text": "Alle springen auf einmal",
-            "ursache": "zu-schnell"
-          },
-          {
-            "text": "Sie fliegen zur Seite",
+            "text": "Sie fliegen an der Hand vorbei",
             "ursache": "haende-versetzt"
           },
           {
-            "text": "Einige bleiben in der Hand",
+            "text": "Sie prallen von der Hand ab",
+            "ursache": "fanghand-flach"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cs-rest",
+      "skill": "card-spring",
+      "name": "Einige Karten bleiben in der Hand",
+      "geprueft": false,
+      "start": {
+        "frage": "Lege das Deck auf den Tisch. Liegt es flach?",
+        "antworten": [
+          {
+            "text": "Ja",
+            "ursache": "druck-laesst-nach"
+          },
+          {
+            "text": "Nein, es wölbt sich",
+            "ursache": "deck-verbogen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fa-greift",
+      "skill": "faro-shuffle",
+      "name": "Die Karten greifen gar nicht ineinander",
+      "geprueft": false,
+      "start": {
+        "frage": "Prüfe zuerst die kurzen Kanten.",
+        "antworten": [
+          {
+            "text": "Sie sind nicht bündig",
+            "ursache": "kanten-schief"
+          },
+          {
+            "text": "Sie sind bündig",
             "weiter": {
-              "frage": "Lege das Deck auf den Tisch. Liegt es flach?",
+              "frage": "Wie setzt du die Hälften an?",
               "antworten": [
                 {
-                  "text": "Ja",
-                  "ursache": "druck-laesst-nach"
+                  "text": "Die ganze Kante auf einmal",
+                  "ursache": "faro-ecke"
                 },
                 {
-                  "text": "Nein, es wölbt sich",
-                  "ursache": "deck-verbogen"
+                  "text": "An einer Ecke, aber mit Kraft",
+                  "ursache": "faro-druck"
                 }
               ]
             }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fa-teilweise",
+      "skill": "faro-shuffle",
+      "name": "Nur ein Teil der Karten verzahnt sich",
+      "geprueft": false,
+      "start": {
+        "frage": "Was siehst du?",
+        "antworten": [
+          {
+            "text": "Eine Hälfte ist dicker",
+            "ursache": "unsauber-geteilt"
+          },
+          {
+            "text": "Beide sind gleich dick, aber Karten bleiben zu zweit",
+            "ursache": "deck-kanten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-umgreifen",
+      "skill": "cascade",
+      "name": "Beim Umgreifen fällt alles auseinander",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie weit überlappen die Hälften?",
+        "antworten": [
+          {
+            "text": "Nur an den Rändern",
+            "ursache": "wenig-ueberlappung"
+          },
+          {
+            "text": "Deutlich, aber ich lasse kurz los",
+            "ursache": "umgreifen-ohne-halt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-stecken",
+      "skill": "cascade",
+      "name": "Die Karten lösen sich nicht",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie hast du die Hälften verzahnt?",
+        "antworten": [
+          {
+            "text": "Mit einem Faro",
+            "ursache": "nicht-gelockert"
+          },
+          {
+            "text": "Mit einem Riffle, sehr weit ineinander",
+            "ursache": "zu-tief"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-block",
+      "skill": "cascade",
+      "name": "Die Karten fallen als Block",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie sieht dein Bogen aus?",
+        "antworten": [
+          {
+            "text": "Eher flach",
+            "ursache": "bogen-zu-flach"
+          },
+          {
+            "text": "Hoch, aber alles löst sich gleichzeitig",
+            "ursache": "zu-schnell"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tempo",
+      "name": "Langsam klappt es, schnell nicht",
+      "geprueft": false,
+      "start": {
+        "frage": "Wo geht es schief?",
+        "antworten": [
+          {
+            "text": "Immer an derselben Stelle",
+            "ursache": "eine-stelle"
+          },
+          {
+            "text": "Jedes Mal woanders",
+            "ursache": "tempo-zu-frueh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unbestaendig",
+      "name": "Mal klappt es, mal nicht",
+      "geprueft": false,
+      "start": {
+        "frage": "Wann klappt es schlechter?",
+        "antworten": [
+          {
+            "text": "Nach längerem Üben",
+            "ursache": "muede"
+          },
+          {
+            "text": "Von Anfang an unterschiedlich",
+            "ursache": "start-ungleich"
           }
         ]
       }
@@ -247,7 +724,6 @@
       "id": "hand",
       "name": "Meine Hand verkrampft oder schmerzt",
       "geprueft": false,
-      "skills": "alle",
       "start": {
         "frage": "Was spürst du?",
         "antworten": [
@@ -266,7 +742,6 @@
       "id": "gleiten",
       "name": "Die Karten gleiten schlecht",
       "geprueft": false,
-      "skills": "alle",
       "start": {
         "frage": "Lege das Deck auf den Tisch. Was fällt dir auf?",
         "antworten": [
@@ -313,7 +788,10 @@
           "Wiederhole die Bewegung zehnmal mit genau diesem Druck."
         ],
         "ziel": "Fünf saubere Versuche hintereinander."
-      }
+      },
+      "bilderFuer": [
+        "thumb-fan"
+      ]
     },
     {
       "id": "griff-zu-fest",
@@ -342,7 +820,10 @@
           "Schüttle die Hand nach jedem fünften Versuch aus."
         ],
         "ziel": "Zehn langsame Versuche ohne angespannte Hand."
-      }
+      },
+      "bilderFuer": [
+        "mechanics-grip"
+      ]
     },
     {
       "id": "handgelenk",
@@ -392,13 +873,16 @@
       "uebung": {
         "titel": "Kipp-Test",
         "schritte": [
-          "Halte das Deck im Mechanic’s Grip.",
+          "Halte das Deck im [[mechanics-grip]].",
           "Lege den Zeigefinger bewusst an die vordere kurze Kante.",
           "Kippe die Hand langsam nach vorne und wieder zurück.",
           "Wiederhole das zehnmal, ohne fester zu drücken."
         ],
         "ziel": "Zehnmal kippen, ohne dass eine Karte rutscht."
-      }
+      },
+      "bilderFuer": [
+        "mechanics-grip"
+      ]
     },
     {
       "id": "griff-zu-locker",
@@ -422,7 +906,7 @@
         "schritte": [
           "Klopfe das Deck auf dem Tisch gerade.",
           "Setze die Fingerspitzen so an, dass sie auch die unterste Karte berühren.",
-          "Hebe das Deck über einem Bett oder Tisch an.",
+          "Hebe das Deck im [[biddle-grip]] über einem Bett oder Tisch an.",
           "Halte es fünf Sekunden und setze es wieder ab."
         ],
         "ziel": "Zehnmal anheben, ohne eine Karte zu verlieren."
@@ -454,7 +938,11 @@
           "Werde erst schneller, wenn der Klang gleichmäßig ist."
         ],
         "ziel": "Fünfmal ein gleichmäßiges Geräusch ohne Blöcke."
-      }
+      },
+      "bilderFuer": [
+        "ribbon-spread",
+        "card-spring"
+      ]
     },
     {
       "id": "weg-zu-kurz",
@@ -478,7 +966,7 @@
         "schritte": [
           "Nimm ein halbes Deck, das ist leichter.",
           "Lass die untere Hälfte in die Handfläche fallen.",
-          "Schiebe sie mit dem Zeigefinger ganz zum Daumen hoch.",
+          "Schiebe sie mit dem Zeigefinger so weit hoch, bis die obere Hälfte frei liegt.",
           "Halte dort zwei Sekunden an.",
           "Lass erst dann die obere Hälfte fallen."
         ],
@@ -567,7 +1055,12 @@
           "Wiederhole den kleinsten Bogen, der funktioniert."
         ],
         "ziel": "Fünfmal mit möglichst wenig Biegung."
-      }
+      },
+      "bilderFuer": [
+        "riffle-tisch",
+        "riffle-bridge",
+        "cascade"
+      ]
     },
     {
       "id": "wenig-ueberlappung",
@@ -725,6 +1218,759 @@
           "Bleibt der Schmerz oder kommt er wieder, sprich mit einer Ärztin oder einem Arzt."
         ],
         "ziel": "Schmerzfrei weiterüben."
+      }
+    },
+    {
+      "id": "deck-zu-tief",
+      "name": "Das Deck liegt zu tief in der Hand",
+      "geprueft": false,
+      "erklaerung": "Liegt das Deck tief in der Handfläche, fehlt den Fingern Platz zum Arbeiten.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-deck-zu-tief-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-deck-zu-tief-richtig-links.svg",
+          "beschreibung": "Das Deck liegt an den Fingerspitzen, darunter ist Platz."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-deck-zu-tief-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-deck-zu-tief-falsch-links.svg",
+          "beschreibung": "Das Deck liegt tief in der Handfläche."
+        }
+      },
+      "bilderFuer": [
+        "charlier-cut"
+      ],
+      "uebung": {
+        "titel": "Hochschieben",
+        "schritte": [
+          "Halte das Deck im [[mechanics-grip]].",
+          "Schiebe es mit den Fingern langsam nach oben zu den Fingerspitzen.",
+          "Halte es dort zwei Sekunden.",
+          "Lass es kontrolliert wieder zurücksinken."
+        ],
+        "ziel": "Zehnmal hoch und zurück, ohne dass das Deck kippt."
+      }
+    },
+    {
+      "id": "kanten-schief",
+      "name": "Die Kanten liegen nicht bündig",
+      "geprueft": false,
+      "erklaerung": "Stehen Karten über, haken sie an ihren Nachbarn fest oder verrutschen.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-kanten-schief-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-kanten-schief-richtig-links.svg",
+          "beschreibung": "Alle Kanten liegen bündig."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-kanten-schief-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-kanten-schief-falsch-links.svg",
+          "beschreibung": "Einzelne Karten stehen über."
+        }
+      },
+      "uebung": {
+        "titel": "Gerade klopfen",
+        "schritte": [
+          "Stelle das Deck mit einer langen Kante auf den Tisch und klopfe es leicht gerade.",
+          "Drehe es auf die kurze Kante und klopfe noch einmal.",
+          "Fahre mit dem Finger über alle vier Seiten.",
+          "Beginne den Trick erst, wenn nichts mehr übersteht."
+        ],
+        "ziel": "Vor jedem Versuch ein Deck ohne überstehende Karten."
+      }
+    },
+    {
+      "id": "uebergabe-platz",
+      "name": "Die untere Hand macht keinen Platz",
+      "geprueft": false,
+      "erklaerung": "Hält die untere Hand die kurzen Kanten bedeckt, können die Finger von oben nicht zugreifen.",
+      "uebung": {
+        "titel": "Platz machen",
+        "schritte": [
+          "Halte das Deck im [[mechanics-grip]].",
+          "Nimm den {linken} Zeigefinger von der vorderen Kante.",
+          "Greife von oben in den [[biddle-grip]].",
+          "Hebe das Deck erst an, wenn du beide kurzen Kanten sicher spürst."
+        ],
+        "ziel": "Zehn Übergaben ohne Nachgreifen."
+      }
+    },
+    {
+      "id": "drehpunkt-loest",
+      "name": "Der Daumen verliert den Drehpunkt",
+      "geprueft": false,
+      "erklaerung": "Das Päckchen kann nur schwingen, wenn der Daumen hinten als Scharnier liegen bleibt.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-drehpunkt-loest-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-drehpunkt-loest-richtig-links.svg",
+          "beschreibung": "Der Daumen bleibt hinten liegen."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-drehpunkt-loest-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-drehpunkt-loest-falsch-links.svg",
+          "beschreibung": "Das Päckchen löst sich vom Daumen."
+        }
+      },
+      "uebung": {
+        "titel": "Tür auf, Tür zu",
+        "schritte": [
+          "Halte das Deck im [[biddle-grip]].",
+          "Hebe die obere Hälfte mit dem Zeigefinger leicht an.",
+          "Schwinge sie nur ein kleines Stück auf und wieder zu.",
+          "Spüre dabei, wie der Daumen hinten liegen bleibt."
+        ],
+        "ziel": "Zehnmal öffnen und schließen, ohne dass der Daumen verrutscht."
+      }
+    },
+    {
+      "id": "zeigefinger-mitte",
+      "name": "Der Zeigefinger greift zu weit in der Mitte",
+      "geprueft": false,
+      "erklaerung": "An der Ecke hat der Zeigefinger mehr Hebel. In der Mitte rutscht er leichter ab.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-zeigefinger-mitte-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-zeigefinger-mitte-richtig-links.svg",
+          "beschreibung": "Der Finger liegt nahe der Ecke."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-zeigefinger-mitte-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-zeigefinger-mitte-falsch-links.svg",
+          "beschreibung": "Der Finger liegt in der Mitte."
+        }
+      },
+      "uebung": {
+        "titel": "Ecke suchen",
+        "schritte": [
+          "Halte das Deck im [[biddle-grip]].",
+          "Lege den Zeigefinger vorne nahe an die {linke} Ecke.",
+          "Hebe die obere Hälfte an und setze sie wieder ab.",
+          "Schwinge erst, wenn das Anheben sicher klappt."
+        ],
+        "ziel": "Zehnmal sauber anheben."
+      }
+    },
+    {
+      "id": "hand-zu-weit",
+      "name": "Die aufnehmende Hand ist zu weit weg",
+      "geprueft": false,
+      "erklaerung": "Ist der Abstand groß, kippt oder fällt das Päckchen auf dem Weg.",
+      "uebung": {
+        "titel": "Kurzer Weg",
+        "schritte": [
+          "Halte beide Hände direkt nebeneinander.",
+          "Schwinge das Päckchen auf, bis es den {linken} Daumenansatz berührt.",
+          "Greife es dort zwischen Daumen und Zeigefinger.",
+          "Nimm die {rechte} Hand erst danach weg."
+        ],
+        "ziel": "Zehn Übergaben ohne Verrutschen."
+      }
+    },
+    {
+      "id": "hand-nicht-offen",
+      "name": "Die aufnehmende Hand ist nicht offen",
+      "geprueft": false,
+      "erklaerung": "Sind die Finger schon gekrümmt, stößt das Päckchen dagegen.",
+      "uebung": {
+        "titel": "Offene Hand",
+        "schritte": [
+          "Öffne die {linke} Hand, die Handfläche zeigt nach oben.",
+          "Spreize den Daumen etwas ab.",
+          "Lass das Päckchen in die Lücke zwischen Daumen und Zeigefinger schwingen.",
+          "Schließe die Finger erst jetzt."
+        ],
+        "ziel": "Zehnmal aufnehmen, ohne anzustoßen."
+      }
+    },
+    {
+      "id": "schub-falsche-stelle",
+      "name": "Der Zeigefinger schiebt an der falschen Stelle",
+      "geprueft": false,
+      "erklaerung": "Je näher an der Handfläche du schiebst, desto steiler richtet sich die untere Hälfte auf. Dann entsteht mehr Platz.",
+      "uebung": {
+        "titel": "Näher an der Handfläche",
+        "schritte": [
+          "Nimm ein halbes Deck.",
+          "Lass die untere Hälfte in die Hand fallen.",
+          "Krümme den Zeigefinger und setze ihn nah an der Handfläche an.",
+          "Schiebe nur so weit, wie es bequem geht.",
+          "Lockere den Daumen, damit die obere Hälfte über die Kante kippen kann."
+        ],
+        "ziel": "Zehnmal genug Platz, ohne zu pressen."
+      }
+    },
+    {
+      "id": "kein-spalt",
+      "name": "Zwischen den Hälften ist kein Spalt",
+      "geprueft": false,
+      "erklaerung": "Kleben die Hälften noch aneinander, kann sich die untere nicht drehen.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-kein-spalt-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-kein-spalt-richtig-links.svg",
+          "beschreibung": "Die untere Hälfte ist ganz abgefallen."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-kein-spalt-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-kein-spalt-falsch-links.svg",
+          "beschreibung": "Die Hälften liegen noch aneinander."
+        }
+      },
+      "uebung": {
+        "titel": "Erst fallen lassen",
+        "schritte": [
+          "Halte das Deck an den Fingerspitzen.",
+          "Lockere den Daumen, bis die untere Hälfte ganz in der Hand liegt.",
+          "Prüfe, ob du einen deutlichen Spalt siehst.",
+          "Schiebe erst dann mit dem Zeigefinger."
+        ],
+        "ziel": "Zehnmal ein deutlicher Spalt."
+      }
+    },
+    {
+      "id": "finger-im-weg",
+      "name": "Der Zeigefinger bleibt zu lange",
+      "geprueft": false,
+      "erklaerung": "Liegt der Finger beim Schließen noch unter den Karten, bleibt das Deck offen.",
+      "uebung": {
+        "titel": "Finger raus",
+        "schritte": [
+          "Führe den Cut langsam aus, bis die obere Hälfte gefallen ist.",
+          "Strecke den Zeigefinger zur kurzen Kante hin heraus.",
+          "Schließe die Hand erst danach.",
+          "Klopfe die Kanten mit den Fingern gerade."
+        ],
+        "ziel": "Zehnmal sauber geschlossen."
+      }
+    },
+    {
+      "id": "rest-nicht-gehalten",
+      "name": "Der Rest des Decks wird zu locker gehalten",
+      "geprueft": false,
+      "erklaerung": "Hält die obere Hand das Deck kaum fest, rutschen ganze Blöcke mit.",
+      "uebung": {
+        "titel": "Haltedruck finden",
+        "schritte": [
+          "Halte das Deck an den kurzen Kanten.",
+          "Ziehe mit dem Daumen nur eine einzelne Karte ab.",
+          "Halte etwas fester, wenn mehrere mitkommen.",
+          "Ziehe dann Päckchen von wenigen Karten ab."
+        ],
+        "ziel": "Zehn kleine Päckchen hintereinander."
+      }
+    },
+    {
+      "id": "auffang-fehlt",
+      "name": "Die Finger fangen den Stapel nicht auf",
+      "geprueft": false,
+      "erklaerung": "Ohne gekrümmte Finger hat der neue Stapel keine Wand und kippt weg.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-auffang-fehlt-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-auffang-fehlt-richtig-links.svg",
+          "beschreibung": "Die Finger stützen den Stapel."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-auffang-fehlt-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-auffang-fehlt-falsch-links.svg",
+          "beschreibung": "Der Stapel kippt weg."
+        }
+      },
+      "uebung": {
+        "titel": "Wand aus Fingern",
+        "schritte": [
+          "Krümme die Finger der {linken} Hand leicht.",
+          "Stelle ein paar Karten auf ihrer langen Kante in die Hand.",
+          "Lehne sie an die Finger.",
+          "Ziehe die nächsten Päckchen dagegen."
+        ],
+        "ziel": "Ein kompletter Durchgang ohne kippende Karten."
+      }
+    },
+    {
+      "id": "riffle-bloecke",
+      "name": "Die Daumen lösen zu schnell",
+      "geprueft": false,
+      "erklaerung": "Geben die Daumen zu schnell nach, fallen auf beiden Seiten mehrere Karten zusammen.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-riffle-bloecke-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-riffle-bloecke-richtig-links.svg",
+          "beschreibung": "Die Karten fallen einzeln im Wechsel."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-riffle-bloecke-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-riffle-bloecke-falsch-links.svg",
+          "beschreibung": "Es fallen Blöcke von beiden Seiten."
+        }
+      },
+      "uebung": {
+        "titel": "Zeitlupen-Riffle",
+        "schritte": [
+          "Nimm nur ein halbes Deck.",
+          "Riffle zuerst eine Seite allein und höre auf das Geräusch.",
+          "Lass dann beide Daumen so langsam wie möglich los.",
+          "Werde erst schneller, wenn keine Blöcke mehr fallen."
+        ],
+        "ziel": "Fünf Riffles mit gleichmäßigem Geräusch."
+      }
+    },
+    {
+      "id": "daumen-nicht-mitte",
+      "name": "Die Daumen liegen nicht auf der Verzahnung",
+      "geprueft": false,
+      "erklaerung": "Die Daumen halten den Bogen zusammen. Liegen sie daneben, öffnet sich die Mitte.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-daumen-nicht-mitte-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-daumen-nicht-mitte-richtig-links.svg",
+          "beschreibung": "Beide Daumen liegen auf der Mitte."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-daumen-nicht-mitte-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-daumen-nicht-mitte-falsch-links.svg",
+          "beschreibung": "Die Daumen liegen zu weit außen."
+        }
+      },
+      "uebung": {
+        "titel": "Daumen auf die Naht",
+        "schritte": [
+          "Verzahne die Hälften und lege sie auf den Tisch.",
+          "Lege beide Daumen genau auf die überlappende Stelle.",
+          "Hebe die Karten an und biege die Enden nur leicht.",
+          "Prüfe, ob die Mitte geschlossen bleibt."
+        ],
+        "ziel": "Fünf Bögen, die geschlossen bleiben."
+      }
+    },
+    {
+      "id": "zu-tief",
+      "name": "Die Hälften stecken zu tief ineinander",
+      "geprueft": false,
+      "erklaerung": "Die Karten brauchen Platz zum Gleiten. Stecken sie tief ineinander, blockieren sie sich.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-zu-tief-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-zu-tief-richtig-links.svg",
+          "beschreibung": "Etwa ein Viertel bis ein Drittel überlappt."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-zu-tief-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-zu-tief-falsch-links.svg",
+          "beschreibung": "Die Hälften stecken fast ganz ineinander."
+        }
+      },
+      "uebung": {
+        "titel": "Weniger verzahnen",
+        "schritte": [
+          "Verzahne die Hälften wie gewohnt.",
+          "Ziehe sie auseinander, bis nur noch etwa ein Viertel bis ein Drittel überlappt.",
+          "Biege leicht und lass die Karten fallen.",
+          "Ändere die Überlappung in kleinen Schritten, bis es gleichmäßig rauscht."
+        ],
+        "ziel": "Fünfmal gleiten alle Karten frei."
+      }
+    },
+    {
+      "id": "unterlage",
+      "name": "Die Unterlage ist zu glatt oder zu hart",
+      "geprueft": false,
+      "erklaerung": "Auf einer glatten Tischplatte rutscht das ganze Deck, statt sich aufzufächern.",
+      "uebung": {
+        "titel": "Weich legen",
+        "schritte": [
+          "Lege ein Handtuch, eine Kartenmatte oder ein Mauspad auf den Tisch.",
+          "Streiche es glatt.",
+          "Mach den Spread dort fünfmal.",
+          "Vergleiche mit der Tischplatte."
+        ],
+        "ziel": "Du merkst den Unterschied zwischen beiden Unterlagen."
+      }
+    },
+    {
+      "id": "kein-schraeg",
+      "name": "Das Deck startet ohne Schräge",
+      "geprueft": false,
+      "erklaerung": "Eine kleine Schräge trennt die Karten schon vor der Bewegung. Ohne sie bleibt der Anfang als Klumpen liegen.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-kein-schraeg-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-kein-schraeg-richtig-links.svg",
+          "beschreibung": "Die Seite bildet eine kleine Treppe."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-kein-schraeg-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-kein-schraeg-falsch-links.svg",
+          "beschreibung": "Das Deck steht ganz gerade."
+        }
+      },
+      "uebung": {
+        "titel": "Treppe bauen",
+        "schritte": [
+          "Lege das Deck gerade auf die Matte.",
+          "Schiebe es so an, dass die Seite eine kleine Treppe bildet.",
+          "Lege den Zeigefinger an die {linke} lange Kante.",
+          "Beginne erst dann zu ziehen."
+        ],
+        "ziel": "Fünf Bänder ohne Klumpen am Anfang."
+      }
+    },
+    {
+      "id": "tempo-ungleich",
+      "name": "Das Tempo wechselt unterwegs",
+      "geprueft": false,
+      "erklaerung": "Wirst du schneller, entstehen Lücken. Wirst du langsamer, entstehen Klumpen.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-tempo-ungleich-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-tempo-ungleich-richtig-links.svg",
+          "beschreibung": "Gleiches Tempo: gleiche Abstände."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-tempo-ungleich-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-tempo-ungleich-falsch-links.svg",
+          "beschreibung": "Wechselndes Tempo: Lücken und Klumpen."
+        }
+      },
+      "uebung": {
+        "titel": "Gleichmäßig zählen",
+        "schritte": [
+          "Zähle beim Ziehen laut bis drei.",
+          "Komm genau bei drei am Ende an.",
+          "Wiederhole das fünfmal mit gleichem Tempo.",
+          "Halte dabei auch den Druck gleich."
+        ],
+        "ziel": "Drei Bänder mit gleichen Abständen."
+      }
+    },
+    {
+      "id": "druck-am-anfang",
+      "name": "Am Anfang ist zu viel Druck",
+      "geprueft": false,
+      "erklaerung": "Ein Klumpen am Ende entsteht oft schon am Anfang: Der Daumen nimmt zu früh zu viele Karten mit.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-druck-am-anfang-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-druck-am-anfang-richtig-links.svg",
+          "beschreibung": "Die Karten verteilen sich bis zum Ende."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-druck-am-anfang-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-druck-am-anfang-falsch-links.svg",
+          "beschreibung": "Am Ende bleibt ein Klumpen."
+        }
+      },
+      "uebung": {
+        "titel": "Leicht beginnen",
+        "schritte": [
+          "Beginne mit sehr wenig Druck.",
+          "Erhöhe ihn langsam, während der Daumen den Bogen macht.",
+          "Achte nur auf die letzten Karten.",
+          "Passe den Druck am Anfang an, nicht am Ende."
+        ],
+        "ziel": "Fünf Fächer ohne Klumpen am Ende."
+      }
+    },
+    {
+      "id": "daumen-zu-mittig",
+      "name": "Der Daumen liegt zu weit in der Kartenmitte",
+      "geprueft": false,
+      "erklaerung": "In der Mitte hat der Daumen nur einen kurzen Weg. An der Ecke kann er alle Karten mitnehmen.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-daumen-zu-mittig-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-daumen-zu-mittig-richtig-links.svg",
+          "beschreibung": "Der Daumen liegt an der Ecke."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-daumen-zu-mittig-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-daumen-zu-mittig-falsch-links.svg",
+          "beschreibung": "Der Daumen liegt in der Kartenmitte."
+        }
+      },
+      "uebung": {
+        "titel": "Daumen an die Ecke",
+        "schritte": [
+          "Lege den {rechten} Daumen an die obere {linke} Ecke.",
+          "Bewege ihn ohne Druck einmal im ganzen Bogen.",
+          "Wiederhole die Bahn mit leichtem Druck.",
+          "Verschiebe den Daumen in kleinen Schritten, bis der Fächer weit aufgeht."
+        ],
+        "ziel": "Fünf Fächer, die weiter öffnen als vorher."
+      }
+    },
+    {
+      "id": "drehpunkt-wandert",
+      "name": "Der Drehpunkt wandert",
+      "geprueft": false,
+      "erklaerung": "Alle Karten müssen sich um dieselbe Stelle drehen. Wandert sie, wird der Fächer unten unruhig.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-drehpunkt-wandert-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-drehpunkt-wandert-richtig-links.svg",
+          "beschreibung": "Alle Karten drehen sich um einen Punkt."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-drehpunkt-wandert-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-drehpunkt-wandert-falsch-links.svg",
+          "beschreibung": "Die Karten drehen sich um verschiedene Punkte."
+        }
+      },
+      "uebung": {
+        "titel": "Fester Punkt",
+        "schritte": [
+          "Halte das Deck am unteren Ende.",
+          "Lege den {linken} Daumen auf eine feste Stelle.",
+          "Öffne den Fächer nur zur Hälfte.",
+          "Prüfe, ob der Daumen noch an derselben Stelle liegt."
+        ],
+        "ziel": "Fünf Fächer mit ruhigem unteren Ende."
+      }
+    },
+    {
+      "id": "finger-hinten",
+      "name": "Die Finger stützen hinten nicht",
+      "geprueft": false,
+      "erklaerung": "Der Daumen drückt von vorne. Ohne Gegendruck von hinten kippen die Karten weg.",
+      "uebung": {
+        "titel": "Gegendruck",
+        "schritte": [
+          "Halte das Deck am unteren Ende.",
+          "Lege die Finger der {linken} Hand flach an die Rückseite.",
+          "Öffne den Fächer langsam.",
+          "Halte ihn und spüre, wie Daumen und Finger zusammenarbeiten."
+        ],
+        "ziel": "Fünf Fächer fünf Sekunden ruhig halten."
+      }
+    },
+    {
+      "id": "deck-steif",
+      "name": "Das Deck ist noch sehr steif",
+      "geprueft": false,
+      "erklaerung": "Neue, steife Karten springen kräftig und lassen sich anfangs schwer kontrollieren.",
+      "uebung": {
+        "titel": "Weicher starten",
+        "schritte": [
+          "Übe mit einem schon benutzten Deck, wenn du eines hast.",
+          "Mische ein neues Deck zuerst eine Weile.",
+          "Biege es sanft in beide Richtungen.",
+          "Versuche den Spring wieder mit sehr kleinem Abstand."
+        ],
+        "ziel": "Der Strom wird ruhiger."
+      }
+    },
+    {
+      "id": "fanghand-flach",
+      "name": "Die Fanghand bremst nicht",
+      "geprueft": false,
+      "erklaerung": "Auf einer flachen Hand prallen die Karten ab. Gestreckte Finger wirken wie eine Wand.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-fanghand-flach-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-fanghand-flach-richtig-links.svg",
+          "beschreibung": "Die Finger bilden eine Wand."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-fanghand-flach-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-fanghand-flach-falsch-links.svg",
+          "beschreibung": "Die Hand ist flach, die Karten prallen ab."
+        }
+      },
+      "uebung": {
+        "titel": "Fangkorb",
+        "schritte": [
+          "Öffne die {linke} Hand wie eine flache Schale.",
+          "Strecke den Mittelfinger als Anschlag nach oben.",
+          "Lass ein halbes Deck aus kurzer Entfernung springen.",
+          "Schließe die Finger erst, wenn die letzten Karten ankommen."
+        ],
+        "ziel": "Fünfmal bleiben alle Karten in der Fanghand."
+      }
+    },
+    {
+      "id": "faro-druck",
+      "name": "Du drückst zu fest zusammen",
+      "geprueft": false,
+      "erklaerung": "Fester Druck presst die Karten aufeinander. Dann findet keine Karte ihre Lücke.",
+      "uebung": {
+        "titel": "Atmen lassen",
+        "schritte": [
+          "Setze die Hälften bündig aneinander.",
+          "Drücke ganz leicht an einer Ecke.",
+          "Gib den Druck sofort wieder etwas nach.",
+          "Wiederhole dieses sanfte Pulsieren, bis die ersten Karten greifen."
+        ],
+        "ziel": "Fünfmal greifen die ersten Karten ohne Kraft."
+      }
+    },
+    {
+      "id": "faro-ecke",
+      "name": "Du setzt die ganze Kante auf einmal an",
+      "geprueft": false,
+      "erklaerung": "Greift erst eine Ecke, folgen die übrigen Karten viel leichter.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-faro-ecke-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-faro-ecke-richtig-links.svg",
+          "beschreibung": "Eine Ecke greift zuerst."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-faro-ecke-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-faro-ecke-falsch-links.svg",
+          "beschreibung": "Die ganze Kante stößt aneinander."
+        }
+      },
+      "uebung": {
+        "titel": "Nur die Ecke",
+        "schritte": [
+          "Halte beide Hälften bündig.",
+          "Neige sie minimal, sodass sich nur eine Ecke berührt.",
+          "Verzahne dort die ersten Karten.",
+          "Richte die Hälften langsam gerade aus und lass die übrigen folgen."
+        ],
+        "ziel": "Fünfmal greift die Ecke zuerst."
+      }
+    },
+    {
+      "id": "deck-kanten",
+      "name": "Die Kartenkanten passen nicht",
+      "geprueft": false,
+      "erklaerung": "Sehr neue oder ausgefranste Kanten greifen schlechter. Bei vielen Decks klappt es in einer Richtung besser.",
+      "deck": true,
+      "uebung": {
+        "titel": "Richtung testen",
+        "schritte": [
+          "Versuche den Faro mit den Rückseiten nach oben.",
+          "Drehe das ganze Deck um und versuche es noch einmal.",
+          "Merke dir die leichtere Richtung.",
+          "Prüfe die Kanten mit dem Deck-Check."
+        ],
+        "ziel": "Du weißt, welche Richtung bei deinem Deck besser klappt."
+      }
+    },
+    {
+      "id": "umgreifen-ohne-halt",
+      "name": "Beim Umgreifen hält niemand die Mitte",
+      "geprueft": false,
+      "erklaerung": "Lösen beide Hände gleichzeitig, fehlt der verzahnten Stelle der Halt.",
+      "uebung": {
+        "titel": "Eine Hand nach der anderen",
+        "schritte": [
+          "Verzahne die Hälften und halte sie ruhig.",
+          "Stütze die Mitte mit der {linken} Hand.",
+          "Greife nur mit der {rechten} Hand um.",
+          "Halte nun mit der {rechten} Hand die Mitte und greife mit der {linken} um."
+        ],
+        "ziel": "Fünfmal umgreifen, ohne dass sich etwas löst."
+      }
+    },
+    {
+      "id": "nicht-gelockert",
+      "name": "Die Verzahnung ist noch verkeilt",
+      "geprueft": false,
+      "erklaerung": "Nach einem Faro sitzen die Karten sehr dicht. Ohne Lockern gleiten sie nicht.",
+      "uebung": {
+        "titel": "Sanft lockern",
+        "schritte": [
+          "Halte die verzahnten Hälften an den langen Kanten.",
+          "Biege sie ganz leicht nach oben und nach unten.",
+          "Ziehe sie um etwa eine Fingerbreite auseinander.",
+          "Prüfe, ob sich die Karten einzeln bewegen."
+        ],
+        "ziel": "Fünfmal lösen sich alle Karten."
+      }
+    },
+    {
+      "id": "bogen-zu-flach",
+      "name": "Der Bogen ist zu flach",
+      "geprueft": false,
+      "erklaerung": "Aus einem flachen Bogen fallen die Karten nur ein kurzes Stück und wirken wie ein Block.",
+      "bilder": {
+        "richtig": {
+          "datei": "media/skizzen/u-bogen-zu-flach-richtig.svg",
+          "dateiLinkshaender": "media/skizzen/u-bogen-zu-flach-richtig-links.svg",
+          "beschreibung": "Ein hoher Bogen gibt Platz zum Fallen."
+        },
+        "falsch": {
+          "datei": "media/skizzen/u-bogen-zu-flach-falsch.svg",
+          "dateiLinkshaender": "media/skizzen/u-bogen-zu-flach-falsch-links.svg",
+          "beschreibung": "Ein flacher Bogen lässt kaum Platz."
+        }
+      },
+      "uebung": {
+        "titel": "Höher bauen",
+        "schritte": [
+          "Beginne mit einem flachen Bogen.",
+          "Bringe die äußeren Enden etwas näher zusammen.",
+          "Halte die Mitte mit den Daumen.",
+          "Öffne die Finger langsam und steigere die Höhe nach und nach."
+        ],
+        "ziel": "Fünf Cascades mit sichtbarem Fall."
+      }
+    },
+    {
+      "id": "tempo-zu-frueh",
+      "name": "Du wirst zu früh schnell",
+      "geprueft": false,
+      "erklaerung": "Tempo macht kleine Ungenauigkeiten größer.",
+      "uebung": {
+        "titel": "Drei saubere",
+        "schritte": [
+          "Finde das Tempo, bei dem alles klappt.",
+          "Mach drei saubere Versuche hintereinander.",
+          "Werde nur ein kleines bisschen schneller.",
+          "Geht etwas schief, geh eine Stufe zurück."
+        ],
+        "ziel": "Drei saubere Versuche im neuen Tempo."
+      }
+    },
+    {
+      "id": "eine-stelle",
+      "name": "Eine einzelne Stelle bremst dich",
+      "geprueft": false,
+      "erklaerung": "Übst du immer den ganzen Trick, bekommt die schwierige Stelle zu wenig Zeit.",
+      "uebung": {
+        "titel": "Nur die Stelle",
+        "schritte": [
+          "Halte genau vor der schwierigen Stelle an.",
+          "Übe nur diese eine Bewegung zehnmal.",
+          "Nimm den Schritt davor dazu.",
+          "Nimm den Schritt danach dazu."
+        ],
+        "ziel": "Zehnmal klappt die Stelle, danach dreimal der ganze Trick."
+      }
+    },
+    {
+      "id": "start-ungleich",
+      "name": "Du beginnst jedes Mal anders",
+      "geprueft": false,
+      "erklaerung": "Schon ein leicht anderer Griff verändert alles, was danach kommt.",
+      "uebung": {
+        "titel": "Gleicher Start",
+        "schritte": [
+          "Klopfe das Deck gerade.",
+          "Nimm den Startgriff ein und schau dir jeden Finger an.",
+          "Lege das Deck ab und wiederhole das fünfmal.",
+          "Beginne den Trick erst aus dem geprüften Griff."
+        ],
+        "ziel": "Zehn gleiche Startgriffe."
+      }
+    },
+    {
+      "id": "muede",
+      "name": "Du übst schon zu lange am Stück",
+      "geprueft": false,
+      "erklaerung": "Müde Finger werden ungenau. Kurze Einheiten bringen oft mehr.",
+      "uebung": {
+        "titel": "Kurz und oft",
+        "schritte": [
+          "Leg die Karten für heute weg oder mach eine längere Pause.",
+          "Übe beim nächsten Mal nur etwa zehn Minuten.",
+          "Beginne mit etwas, das du schon kannst.",
+          "Höre nach einem guten Versuch auf."
+        ],
+        "ziel": "Du hörst auf, bevor es schlechter wird."
       }
     }
   ],

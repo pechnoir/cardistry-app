@@ -1,9 +1,9 @@
 // Offline-Nutzung: zuerst das Netz (damit Änderungen sofort ankommen),
 // bei fehlendem oder langsamem Netz die gespeicherte Fassung.
-const CACHE = 'cardistry-2';
-const GRUNDLAGE = ['./', 'css/app.css', 'js/app.js', 'js/ansichten.js', 'js/bausteine.js', 'js/hilfe.js', 'js/lernen.js', 'js/fehler.js',
+const CACHE = 'cardistry-3';
+const GRUNDLAGE = ['./', 'css/app.css', 'js/app.js', 'js/ansichten.js', 'js/bausteine.js', 'js/hilfe.js', 'js/uebergang.js', 'js/lernen.js', 'js/fehler.js',
   'js/text.js', 'js/speicher.js',
-  'data/skills.json', 'data/kategorien.json', 'data/lernstufen.json', 'data/fehlerhilfe.json', 'manifest.webmanifest',
+  'data/skills.json', 'data/kategorien.json', 'data/lernstufen.json', 'data/fehlerhilfe.json', 'data/uebergaenge.json', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -13,7 +13,9 @@ self.addEventListener('install', (e) => {
     // Bilder und Infografiken aus den Inhalten mitspeichern. Clips sind zu groß dafür.
     const skills = await (await cache.match('data/skills.json')).json();
     const { ursachen } = await (await cache.match('data/fehlerhilfe.json')).json();
-    const bilder = [...skills.flatMap((s) => s.medien ?? []), ...ursachen.flatMap((u) => Object.values(u.bilder ?? {}))]
+    const uebergaenge = await (await cache.match('data/uebergaenge.json')).json();
+    const bilder = [...uebergaenge.flatMap((u) => u.schritte.map((s) => s.bild).filter(Boolean)),
+      ...skills.flatMap((s) => s.medien ?? []), ...ursachen.flatMap((u) => Object.values(u.bilder ?? {}))]
       .filter((m) => m.typ !== 'clip')
       .flatMap((m) => [m.datei, m.dateiLinkshaender]).filter(Boolean);
     await Promise.allSettled(bilder.map((b) => cache.add(b)));

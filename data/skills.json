@@ -25,8 +25,8 @@
         "tipp": "Drücke nur so fest, dass nichts rutscht. Schüttle die Hand zwischendurch aus."
       },
       {
-        "fehler": "Die Karten rutschen nach vorne heraus.",
-        "tipp": "Prüfe, ob der Zeigefinger wirklich an der vorderen Kante liegt."
+        "fehler": "Der Daumen kommt nicht bequem nach oben.",
+        "tipp": "Das Deck liegt zu tief. Schiebe es etwas weiter zu den Fingern."
       }
     ],
     "tutorials": [],
@@ -53,7 +53,7 @@
     "kurz": "Das Deck von oben an den kurzen Kanten halten.",
     "erklaerung": "Die {rechte} Hand greift das Deck von oben. Nur die Fingerspitzen berühren die kurzen Kanten. Viele Cuts starten aus diesem Griff.",
     "schritte": [
-      "Halte das Deck zuerst mit der {linken} Hand.",
+      "Halte das Deck zuerst mit der {linken} Hand im [[mechanics-grip]].",
       "Komm mit der {rechten} Hand von oben.",
       "Lege den Daumen an die kurze Kante, die zu dir zeigt.",
       "Lege Mittel- und Ringfinger an die gegenüberliegende kurze Kante.",
@@ -95,13 +95,13 @@
       "erklaerung": false
     },
     "kurz": "Die obere Hälfte schwingt zur Seite in die andere Hand.",
-    "erklaerung": "Das Deck liegt im Biddle Grip. Der Zeigefinger dreht die obere Hälfte wie eine Tür auf. Der Daumen ist dabei das Scharnier.",
+    "erklaerung": "Das Deck liegt im [[biddle-grip]]. Der Zeigefinger dreht die obere Hälfte wie eine Tür auf. Der Daumen ist dabei das Scharnier.",
     "schritte": [
-      "Halte das Deck mit der {rechten} Hand im Biddle Grip.",
+      "Halte das Deck mit der {rechten} Hand im [[biddle-grip]].",
       "Setze den {rechten} Zeigefinger an die vordere kurze Kante, nahe der {linken} Ecke.",
       "Hebe dort etwa die Hälfte der Karten leicht an.",
       "Schwinge dieses Päckchen nach {links}. Der Daumen bleibt als Drehpunkt liegen.",
-      "Nimm das Päckchen zwischen {linken} Daumen und Zeigefinger auf und lege es in die Hand.",
+      "Nimm das Päckchen zwischen {linken} Daumen und Zeigefinger auf und lass es in den [[mechanics-grip]] sinken.",
       "Lege die restlichen Karten aus der {rechten} Hand obendrauf."
     ],
     "voraussetzungen": [
@@ -142,10 +142,10 @@
     "kurz": "Ein Klassiker: abheben mit nur einer Hand.",
     "erklaerung": "Du teilst das Deck mit einer Hand und tauschst beide Hälften. Hier ist er für die {linke} Hand beschrieben, er klappt aber mit beiden Händen gleich.",
     "schritte": [
-      "Halte das Deck hoch an den Fingerspitzen der {linken} Hand: Daumen an einer langen Kante, Mittel- und Ringfinger an der anderen.",
+      "Beginne mit der {linken} Hand im [[mechanics-grip]] und schiebe das Deck hoch an die Fingerspitzen: Daumen an einer langen Kante, Mittel- und Ringfinger an der anderen.",
       "Stütze die kurzen Kanten leicht mit Zeigefinger und kleinem Finger.",
       "Lockere den Daumen, bis die untere Hälfte in die Handfläche fällt.",
-      "Schiebe die untere Hälfte mit dem Zeigefinger von unten hoch in Richtung Daumen.",
+      "Schiebe die untere Hälfte mit dem Zeigefinger von unten hoch in Richtung Daumen. Setze ihn dafür möglichst nah an der Handfläche an.",
       "Schiebe weiter, bis die obere Hälfte an ihr vorbei nach unten fällt.",
       "Nimm den Zeigefinger weg und schließe beide Hälften."
     ],
@@ -154,8 +154,8 @@
     ],
     "fehler": [
       {
-        "fehler": "Die Hälften bleiben aneinander hängen.",
-        "tipp": "Schiebe die untere Hälfte weiter zum Daumen, bis die obere frei ist."
+        "fehler": "Die untere Hälfte kommt nicht vorbei.",
+        "tipp": "Halte das Deck höher an den Fingerspitzen und schiebe näher an der Handfläche."
       },
       {
         "fehler": "Das Deck fällt aus der Hand.",
@@ -273,7 +273,7 @@
       "erklaerung": false
     },
     "kurz": "Riffeln ohne Tisch, mit rauschendem Bogen am Ende.",
-    "erklaerung": "Du blätterst zwei Hälften in der Luft ineinander. Danach biegst du sie zu einer Brücke, aus der die Karten nach unten rauschen.",
+    "erklaerung": "Du blätterst zwei Hälften in der Luft ineinander. Das abwechselnde Fallenlassen kennst du vom [[riffle-tisch]]. Danach biegst du die Karten zu einer Brücke, aus der sie nach unten rauschen.",
     "schritte": [
       "Halte in jeder Hand eine Hälfte: Daumen an der einen kurzen Kante, Mittel- und Ringfinger an der anderen.",
       "Stütze die Rückseite jeder Hälfte mit dem gekrümmten Zeigefinger.",
@@ -325,7 +325,8 @@
     "erklaerung": "Mit einer fließenden Bewegung verteilst du das Deck auf einer weichen Unterlage. Entscheidend sind gleichmäßiger Druck und gleichmäßiges Tempo.",
     "schritte": [
       "Lege das Deck auf eine weiche Unterlage, zum Beispiel eine Kartenmatte. Eine kurze Kante zeigt zu dir.",
-      "Greife das Deck mit der {rechten} Hand von oben an beiden kurzen Kanten.",
+      "Greife das Deck mit der {rechten} Hand von oben im [[biddle-grip]].",
+      "Schiebe das Deck unten etwas schräg, sodass die Kanten eine kleine Treppe bilden.",
       "Lege den Zeigefinger an die {linke} lange Kante.",
       "Drücke leicht nach unten und bewege die Hand gerade nach {rechts}.",
       "Lass die Karten dabei nacheinander unter dem Zeigefinger herausgleiten."
@@ -371,7 +372,7 @@
     "kurz": "Ein Daumenstrich öffnet das Deck zum Fächer.",
     "erklaerung": "Die {linke} Hand hält das Deck unten fest. Der {rechte} Daumen schiebt die Karten in einem Bogen auf.",
     "schritte": [
-      "Halte das Deck mit der {linken} Hand am unteren Ende: Daumen auf der einen Seite, Finger auf der anderen.",
+      "Beginne mit der {linken} Hand im [[mechanics-grip]]. Schiebe das Deck dann hoch, bis du es nur noch am unteren Ende hältst: Daumen auf der einen Seite, Finger auf der anderen.",
       "Richte die Karten so aus, dass sie leicht aneinander vorbeigleiten können.",
       "Lege den {rechten} Daumen an die obere {linke} Ecke.",
       "Schiebe den Daumen in einem weiten Bogen nach {rechts} und dann nach unten.",
@@ -389,7 +390,7 @@
       },
       {
         "fehler": "Der Fächer öffnet nur ein Stück.",
-        "tipp": "Halte das Deck weiter unten und lockere den Griff ein wenig."
+        "tipp": "Lege den Daumen an die Ecke statt in die Kartenmitte und lockere den Griff ein wenig."
       },
       {
         "fehler": "Die Karten kleben aneinander.",
@@ -418,9 +419,9 @@
       "erklaerung": false
     },
     "kurz": "Die Karten springen durch die Luft von Hand zu Hand.",
-    "erklaerung": "Du spannst das Deck zwischen Daumen und Fingern. Dann lässt du die Karten einzeln von den Fingern in die andere Hand springen.",
+    "erklaerung": "Du spannst das Deck zwischen Daumen und Fingern. Dann lässt du die Karten einzeln von den Fingern in die andere Hand springen. Das Biegen und langsame Lösen kennst du schon vom [[riffle-bridge]].",
     "schritte": [
-      "Halte das Deck mit der {rechten} Hand an den kurzen Kanten: Daumen an der einen, Mittel- und Ringfinger an der anderen.",
+      "Halte das Deck mit der {rechten} Hand ähnlich wie im [[biddle-grip]]: Daumen an der einen kurzen Kante, Mittel- und Ringfinger an der anderen.",
       "Drücke die Enden zusammen, sodass sich die Mitte zu deiner Handfläche wölbt.",
       "Halte die {linke} Hand geöffnet etwa eine Handbreit davor.",
       "Erhöhe den Druck langsam, bis sich die Karten nacheinander von den Fingern lösen.",
@@ -428,6 +429,7 @@
       "Vergrößere den Abstand erst, wenn der Strom gleichmäßig ist."
     ],
     "voraussetzungen": [
+      "biddle-grip",
       "riffle-bridge"
     ],
     "fehler": [
@@ -451,6 +453,100 @@
         "datei": "media/skizzen/card-spring.svg",
         "dateiLinkshaender": "media/skizzen/card-spring-links.svg",
         "beschreibung": "Die Karten springen von der {rechten} in die {linke} Hand.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "faro-shuffle",
+    "name": "Faro Shuffle",
+    "kategorie": "shuffles",
+    "schwierigkeit": 4,
+    "effekt": 3,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Zwei Hälften greifen Karte für Karte ineinander.",
+    "erklaerung": "Beim Faro, auch Pharaoh Shuffle genannt, drückst du zwei bündige Hälften an den kurzen Kanten zusammen. Im Idealfall liegt danach immer eine Karte der einen Hälfte zwischen zwei Karten der anderen. Es braucht viel Gefühl und wenig Kraft.",
+    "schritte": [
+      "Halte das Deck im [[mechanics-grip]] und klopfe alle Kanten gerade.",
+      "Teile es möglichst genau in der Mitte.",
+      "Halte in jeder Hand eine Hälfte an den langen Kanten: Daumen auf der einen Seite, Mittel- und Ringfinger auf der anderen.",
+      "Setze die kurzen Kanten bündig aneinander. Die Zeigefinger stützen die Verbindung von außen.",
+      "Drücke nur an einer Ecke leicht zusammen, bis die ersten Karten ineinandergreifen.",
+      "Gib dort etwas Druck nach. Die Verzahnung läuft dann zur anderen Ecke weiter.",
+      "Schiebe die Hälften nur ein Stück ineinander und halte sie dort."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karten greifen gar nicht ineinander.",
+        "tipp": "Klopfe beide Hälften gerade und drücke leichter."
+      },
+      {
+        "fehler": "Einige Karten bleiben zu zweit.",
+        "tipp": "Prüfe, ob beide Hälften gleich dick und die Kartenkanten sauber sind."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/faro-shuffle.svg",
+        "dateiLinkshaender": "media/skizzen/faro-shuffle-links.svg",
+        "beschreibung": "Die kurzen Kanten beider Hälften greifen abwechselnd ineinander.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "cascade",
+    "name": "Cascade",
+    "kategorie": "shuffles",
+    "schwierigkeit": 3,
+    "effekt": 5,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Verzahnte Karten rauschen aus einem hohen Bogen herab.",
+    "erklaerung": "Der Cascade ist ein Abschluss nach dem Mischen. Du spannst die verzahnten Hälften zu einem hohen Bogen und lässt die Karten nacheinander in die Hände fallen. Du kennst das Prinzip vom [[riffle-bridge]], hier ist der Bogen höher und der Fall länger.",
+    "schritte": [
+      "Verzahne zwei Hälften, zum Beispiel mit dem [[riffle-bridge|Riffle in der Hand]] oder dem [[faro-shuffle]].",
+      "Lege beide Daumen oben auf die verzahnte Stelle.",
+      "Schiebe die Finger unter die äußeren kurzen Enden.",
+      "Biege die Enden nach unten, bis ein deutlicher Bogen entsteht.",
+      "Halte die Mitte mit den Daumen und öffne die Finger langsam.",
+      "Lass die Karten von unten nach oben nacheinander in die Finger fallen.",
+      "Schiebe die Hälften zusammen und klopfe das Deck gerade."
+    ],
+    "voraussetzungen": [
+      "riffle-bridge"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Hälften fallen auseinander.",
+        "tipp": "Schiebe sie etwas weiter ineinander, bevor du biegst."
+      },
+      {
+        "fehler": "Die Karten bleiben stecken.",
+        "tipp": "Die Hälften sitzen zu tief ineinander. Ziehe sie ein kleines Stück auseinander."
+      },
+      {
+        "fehler": "Alles fällt auf einmal.",
+        "tipp": "Öffne die Finger langsamer und halte die Daumen ruhig."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/cascade.svg",
+        "dateiLinkshaender": "media/skizzen/cascade-links.svg",
+        "beschreibung": "Aus dem Bogen fallen die Karten nacheinander nach unten.",
         "geprueft": false
       }
     ]

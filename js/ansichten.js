@@ -1,6 +1,7 @@
 import { sicher } from './text.js';
 import { zustand } from './speicher.js';
-import { text, symbol, PFEIL, ZAHNRAD, wertungen, entwurf, istEntwurf, leer, zurueck, bildFassung } from './bausteine.js';
+import { text, textMitLinks, ziel, herkunft, symbol, PFEIL, ZAHNRAD, wertungen, entwurf, istEntwurf, leer, zurueck, bildFassung } from './bausteine.js';
+import { uebergangsListe } from './uebergang.js';
 import { standKurz, standBereich } from './lernen.js';
 
 export const TABS = [
@@ -67,27 +68,28 @@ function medium(m) {
 const klappe = (titel, inhalt) =>
   `<details class="klappe" data-klappe="${titel}"><summary>${titel}${PFEIL}</summary><div class="klappe-inhalt">${inhalt}</div></details>`;
 
-export function detail(skill, { skills, kategorien, stufen }) {
+export function detail(skill, { skills, kategorien, stufen, uebergaenge }) {
   const medien = skill.medien ?? [];
   const zeige = (typ) => medien.filter((m) => m.typ === typ).map(medium).join('');
   const vor = (skill.voraussetzungen ?? []).map((id) => skills.find((s) => s.id === id)).filter(Boolean);
   const links = (skill.tutorials ?? []).filter((t) => /^https?:\/\//.test(t.url));
   return `<article class="detail">
-    ${zurueck('#/skills', 'Skills')}
+    ${herkunft() ?? zurueck('#/skills', 'Skills')}
     <h1 tabindex="-1">${sicher(skill.name)}</h1>
     <p class="neben">${kategorieName(skill, kategorien)}</p>
-    <p class="vorspann">${text(skill.kurz)}</p>
+    <p class="vorspann">${textMitLinks(skill.kurz)}</p>
+    ${vor.length ? `<section class="braucht"><h2>Das brauchst du dafür</h2><div>${vor.map((s) => `<a class="chip" href="${sicher(ziel(`skill/${s.id}`))}">${sicher(s.name)}${PFEIL}</a>`).join('')}</div></section>` : ''}
     <section class="flaeche">${wertungen(skill)}${skill.geprueft?.wertung ? '' : entwurf('Wertung: Entwurf, bitte prüfen')}</section>
     ${standBereich(skill.id, stufen)}
     ${zeige('infografik')}
     <section class="flaeche">${handSchalter('hand-detail')}</section>
     ${skill.linkshaenderHinweis && zustand.linkshaender ? `<p class="hinweis">${text(skill.linkshaenderHinweis)}${skill.geprueft?.erklaerung ? '' : ` ${entwurf()}`}</p>` : ''}
     <section><h2>So funktioniert’s</h2>${skill.geprueft?.erklaerung ? '' : entwurf('Alle Texte: Entwurf, bitte prüfen')}
-      <p>${text(skill.erklaerung)}</p></section>
-    <section><h2>Schritte</h2><ol class="schritte">${skill.schritte.map((s) => `<li>${text(s)}</li>`).join('')}</ol></section>
+      <p>${textMitLinks(skill.erklaerung)}</p></section>
+    <section><h2>Schritte</h2><ol class="schritte">${skill.schritte.map((s) => `<li>${textMitLinks(s)}</li>`).join('')}</ol></section>
+    ${uebergangsListe(skill, uebergaenge)}
     <section class="klappen">
-      ${klappe('Voraussetzungen', vor.length ? vor.map((s) => `<a class="zeile" href="#/skill/${sicher(s.id)}">${sicher(s.name)}${PFEIL}</a>`).join('') : leer('Keine. Du kannst direkt loslegen.'))}
-      ${klappe('Typische Fehler', (skill.fehler ?? []).map((f) => `<div class="fehler"><b>${text(f.fehler)}</b><p>${text(f.tipp)}</p></div>`).join('') || leer('Noch keine Fehler eingetragen.'))}
+      ${klappe('Typische Fehler', (skill.fehler ?? []).map((f) => `<div class="fehler"><b>${text(f.fehler)}</b><p>${textMitLinks(f.tipp)}</p></div>`).join('') || leer('Noch keine Fehler eingetragen.'))}
       ${klappe('Tutorials', links.map((t) => `<a class="zeile" href="${sicher(t.url)}" target="_blank" rel="noopener noreferrer">${sicher(t.titel)}${PFEIL}</a>`).join('') || leer('Noch kein Tutorial eingetragen.'))}
       ${klappe('Eigene Bilder und Clips', zeige('bild') + zeige('clip') || leer('Hier ist Platz für deine Bilder und Clips.'))}
     </section>

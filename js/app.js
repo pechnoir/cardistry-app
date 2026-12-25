@@ -1,4 +1,6 @@
 import { zustand, merke } from './speicher.js';
+import { setzeOrt } from './bausteine.js';
+import { uebergangsSeite } from './uebergang.js';
 import { hilfe, deckBefunde } from './hilfe.js';
 import { ueben, setzeStatus, setzeStufe, heuteGeuebt } from './lernen.js';
 import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
@@ -24,9 +26,17 @@ async function ladeJson(datei) {
 }
 
 function zeichne() {
-  const [, bereich = 'skills', id, ...rest] = location.hash.split('/');
+  const [weg, von] = location.hash.replace(/^#\/?/, '').split('/von/');
+  const [bereich = 'skills', id, ...rest] = (weg || 'skills').split('/');
+  let kette = [];
+  try {
+    kette = von ? von.split('+').map(decodeURIComponent) : [];
+  } catch {
+    // Beschädigte Adresse: Dann gibt es eben keinen Rückweg.
+  }
+  setzeOrt({ pfad: weg || 'skills', kette });
   const skill = bereich === 'skill' && daten?.skills.find((s) => s.id === id);
-  const tab = TABS.find((t) => t.id === (bereich === 'skill' ? 'skills' : bereich));
+  const tab = TABS.find((t) => t.id === (['skill', 'uebergang'].includes(bereich) ? 'skills' : bereich));
   let titel = tab?.name ?? 'Nicht gefunden';
 
   if (tab?.bald) inhalt.innerHTML = bald(tab);
@@ -34,6 +44,10 @@ function zeichne() {
   else if (skill) {
     inhalt.innerHTML = detail(skill, daten);
     titel = skill.name;
+  } else if (bereich === 'uebergang' && daten.uebergaenge.some((u) => u.id === id)) {
+    const seite = uebergangsSeite(daten.uebergaenge.find((u) => u.id === id));
+    inhalt.innerHTML = seite.html;
+    titel = seite.titel;
   } else if (bereich === 'hilfe') {
     const seite = hilfe([id, ...rest].filter(Boolean), daten, gemerktHier);
     inhalt.innerHTML = seite?.html ?? meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
@@ -50,16 +64,30 @@ function zeichne() {
 function wechsle() {
   if (vorherige !== undefined) positionen.set(vorherige, letzteHoehe);
   const start = vorherige === undefined;
-  const zurUebersicht = /^(#\/skills)?$/.test(location.hash) && vorherige?.startsWith('#/skill/');
+  // Bei "Zurück" (im Browser oder in der App) an die alte Stelle springen.
+  const zurueck = history.state?.besucht || zurueckGetippt;
+  zurueckGetippt = false;
+  if (!history.state?.besucht) history.replaceState({ besucht: true }, '');
   vorherige = location.hash;
   gemerktHier = false;
   zeichne();
   inhalt.classList.remove('auftritt');
   void inhalt.offsetWidth; // startet die Animation neu
   inhalt.classList.add('auftritt');
-  window.scrollTo(0, zurUebersicht ? positionen.get(vorherige) ?? 0 : 0);
+  const hoehe = zurueck ? positionen.get(vorherige) ?? 0 : 0;
+  window.scrollTo(0, hoehe);
+  if (hoehe) haltePosition(hoehe);
   letzteHoehe = window.scrollY;
   if (!start) inhalt.querySelector('h1')?.focus({ preventScroll: true });
+}
+
+// Bilder laden erst nach dem Zeichnen und verschieben die Seite. Danach noch
+// einmal an die alte Stelle springen, außer man hat schon selbst gescrollt.
+async function haltePosition(hoehe) {
+  const seite = vorherige;
+  selbstGescrollt = false;
+  await Promise.all([...inhalt.querySelectorAll('img')].map((b) => b.decode().catch(() => {})));
+  if (seite === vorherige && !selbstGescrollt) window.scrollTo(0, hoehe);
 }
 
 // Neu zeichnen, ohne Position, offene Klappen oder Fokus zu verlieren.
@@ -75,6 +103,11 @@ function aktualisiere(fokus) {
 }
 
 let letzteHoehe = 0;
+let zurueckGetippt = false;
+let selbstGescrollt = false;
+for (const art of ['wheel', 'touchstart', 'keydown', 'pointerdown']) {
+  addEventListener(art, () => { selbstGescrollt = true; }, { passive: true });
+}
 addEventListener('scroll', () => {
   if (location.hash === vorherige) letzteHoehe = window.scrollY;
 }, { passive: true });
@@ -85,6 +118,7 @@ document.addEventListener('click', (e) => {
     if (e.target === blatt) blatt.close();
     return;
   }
+  if ('zurueck' in ziel.dataset && !e.ctrlKey && !e.metaKey && !e.shiftKey) zurueckGetippt = true;
   const { kategorie, sortierung } = ziel.dataset;
   if (kategorie) {
     merke({ kategorie });
@@ -106,7 +140,7 @@ document.addEventListener('click', (e) => {
     heuteGeuebt(ziel.dataset.geuebt);
     aktualisiere(`[data-geuebt="${CSS.escape(ziel.dataset.geuebt)}"]`);
   } else if (ziel.dataset.merken) {
-    merkeFehler(ziel.dataset.merken);
+    merkeFehler(ziel.dataset.merken, ziel.dataset.skill);
     gemerktHier = true;
     aktualisiere('[data-vergessen]');
   } else if (ziel.dataset.vergessen) {
@@ -132,9 +166,10 @@ document.addEventListener('change', (e) => {
 
 try {
   history.scrollRestoration = 'manual';
-  const [skills, kategorien, stufen, fehlerhilfe] = await Promise.all(
-    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe'].map((name) => ladeJson(`data/${name}.json`)));
-  daten = { skills, kategorien, stufen, ...fehlerhilfe };
+  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge] = await Promise.all(
+    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge'].map((name) => ladeJson(`data/${name}.json`)));
+  daten = { skills, kategorien, stufen, uebergaenge, ...fehlerhilfe };
+  setzeOrt({ skills });
 } catch (fehler) {
   ladefehler = fehler.message;
 }

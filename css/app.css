@@ -158,3 +158,20 @@ summary svg, .zeile svg { width: 18px; height: 18px; color: var(--neben); transi
 .merker .knopf, .merker .leise { margin-top: 14px; }
 .text-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--orange); }
 .detail > p > .text-link { margin-top: 16px; }
+
+/* Verweise, Voraussetzungen, Übergänge */
+.verweis { color: var(--orange); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.schritte .verweis, .phasen .verweis { padding: 8px 0; }
+.braucht div { display: flex; flex-wrap: wrap; gap: 8px; }
+.braucht .chip { display: inline-flex; align-items: center; gap: 6px; color: var(--orange); }
+.braucht .chip svg { width: 14px; height: 14px; }
+h3 { margin: 20px 0 10px; color: var(--neben); font-size: 15px; font-weight: 600; }
+.detail section > h2 + h3, .abschnitte h2 + h3 { margin-top: 0; }
+.phasen { display: grid; gap: 16px; margin-top: 28px; list-style: none; }
+.phasen figure { margin: 10px 0 14px; }
+.phasen dl { display: grid; gap: 12px; margin: 16px 0 0; }
+.phasen dt { color: var(--neben); font-size: 14px; }
+.phasen dd { margin: 0; }
+.phasen .halt { padding-left: 14px; border-left: 3px solid var(--orange); }
+.bildtitel { margin-top: 28px; }
+.bildtitel + .vergleich { margin-top: 10px !important; }

@@ -1,8 +1,8 @@
 // Fehlerhilfe: Symptom -> Rückfragen -> Ursache -> Übung. Die Antworten stehen
-// in der Adresse (#/hilfe/symptom/bridge/0-1), damit "Zurück" überall funktioniert.
+// in der Adresse (#/hilfe/symptom/cc-klemmt/0), damit "Zurück" überall funktioniert.
 import { sicher } from './text.js';
 import { zustand, vorTagen } from './speicher.js';
-import { text, PFEIL, entwurf, leer, zurueck, bildFassung } from './bausteine.js';
+import { text, textMitLinks, skillName, PFEIL, entwurf, leer, zurueck, bildFassung } from './bausteine.js';
 import { haeufigeFehler } from './fehler.js';
 
 const pruefen = (x) => (x.geprueft ? '' : entwurf('Entwurf, bitte prüfen'));
@@ -16,7 +16,7 @@ export function fehlerListe(ursachen) {
   const liste = haeufigeFehler(ursachen).slice(0, 5);
   if (!liste.length) return '';
   return `<section><h2>Meine häufigen Fehler</h2><ul class="liste">${liste.map((u) =>
-    zeile(`#/hilfe/ursache/${u.id}`, text(u.name), `${u.anzahl}-mal gemerkt, zuletzt ${vorTagen(u.zuletzt)}`)).join('')}</ul></section>`;
+    zeile(`#/hilfe/ursache/${u.id}`, text(u.name), `${u.skill ? `${sicher(skillName(u.skill))} · ` : ''}${u.anzahl}-mal gemerkt, zuletzt ${vorTagen(u.zuletzt)}`)).join('')}</ul></section>`;
 }
 
 function deckZeile({ deckcheck }) {
@@ -32,14 +32,22 @@ function deckZeile({ deckcheck }) {
 function start(daten, skillId) {
   const skill = daten.skills.find((s) => s.id === skillId);
   if (skillId && !skill) return null;
-  const symptome = daten.symptome.filter((s) => !skill || s.skills === 'alle' || s.skills.includes(skillId));
+  const probleme = (liste) => `<ul class="liste">${liste.map((s) => zeile(`#/hilfe/symptom/${s.id}`, text(s.name))).join('')}</ul>`;
+  const allgemein = daten.symptome.filter((s) => !s.skill);
+  const eigene = daten.symptome.filter((s) => skill && s.skill === skillId);
+  const auswahl = daten.kategorien.map((k) => {
+    const liste = daten.skills.filter((s) => s.kategorie === k.id && daten.symptome.some((x) => x.skill === s.id));
+    return liste.length ? `<h3>${sicher(k.name)}</h3><ul class="liste">${liste.map((s) => zeile(`#/hilfe/skill/${s.id}`, sicher(s.name))).join('')}</ul>` : '';
+  }).join('');
   return {
-    titel: 'Fehlerhilfe',
+    titel: skill ? `Fehlerhilfe: ${skill.name}` : 'Fehlerhilfe',
     html: `${skill ? zurueck(`#/skill/${skillId}`, skill.name) : ''}${kopf('Fehlerhilfe')}<div class="abschnitte">
-      <section><h2>${skill ? `Was klappt beim ${sicher(skill.name)} nicht?` : 'Was klappt nicht?'}</h2><ul class="liste">${symptome.map((s) => zeile(`#/hilfe/symptom/${s.id}`, text(s.name))).join('')}</ul></section>
-      ${skill ? `<p><a class="text-link" href="#/hilfe">Alle Probleme anzeigen</a></p>` : ''}
+      ${skill
+        ? `<section><h2>${sicher(skill.name)}: Was klappt nicht?</h2>${eigene.length ? probleme(eigene) : leer('Für diesen Skill gibt es noch keine eigenen Probleme.')}</section>`
+        : `${fehlerListe(daten.ursachen)}<section><h2>Bei welchem Trick hakt es?</h2>${auswahl}</section>`}
+      <section><h2>${skill ? 'Oder ganz allgemein' : 'Bei allen Tricks'}</h2>${probleme(allgemein)}</section>
       <section><h2>Liegt es am Deck?</h2>${deckZeile(daten)}</section>
-      ${skill ? '' : fehlerListe(daten.ursachen)}</div>`,
+      ${skill ? '<p><a class="text-link" href="#/hilfe">Anderen Trick wählen</a></p>' : ''}</div>`,
   };
 }
 
@@ -56,43 +64,48 @@ function symptomSeite(daten, id, weg, gemerkt) {
     knoten = antwort.weiter;
   }
   const basis = `#/hilfe/symptom/${id}`;
-  const vorher = schritte.length ? zurueck([basis, schritte.slice(0, -1).join('-')].filter(Boolean).join('/'), 'Vorherige Frage') : zurueck('#/hilfe', 'Fehlerhilfe');
-  if (ursache) return ursacheSeite(daten, ursache, vorher, gemerkt);
+  const start = symptom.skill ? `#/hilfe/skill/${symptom.skill}` : '#/hilfe';
+  const vorher = schritte.length ? zurueck([basis, schritte.slice(0, -1).join('-')].filter(Boolean).join('/'), 'Vorherige Frage') : zurueck(start, symptom.skill ? `Probleme: ${skillName(symptom.skill)}` : 'Fehlerhilfe');
+  if (ursache) return ursacheSeite(daten, ursache, vorher, gemerkt, symptom.skill, start);
   return {
     titel: symptom.name,
-    html: `<article class="detail">${vorher}<p class="neben">${text(symptom.name)} · Frage ${schritte.length + 1}</p>
+    html: `<article class="detail">${vorher}<p class="neben">${symptom.skill ? `${sicher(skillName(symptom.skill))}: ` : ''}${text(symptom.name)} · Frage ${schritte.length + 1}</p>
       <h1 class="frage" tabindex="-1">${text(knoten.frage)}</h1><ul class="liste">${knoten.antworten.map((a, i) =>
         zeile(`${basis}/${[...schritte, i].join('-')}`, text(a.text), a.hinweis && text(a.hinweis))).join('')}</ul>
       <p>${pruefen(symptom)}</p></article>`,
   };
 }
 
-function bildpaar({ richtig, falsch }) {
+function bildpaar({ richtig, falsch }, beispiel) {
   const bild = (b, art, zeichen) => {
     const { datei, klasse, unangepasst } = bildFassung(b);
     return `<figure class="${art}"><img src="${sicher(datei)}"${klasse} alt=""><figcaption><b>${zeichen}</b> ${text(b.beschreibung)}${unangepasst ? ' <em>Zeigt die Rechtshänder-Fassung.</em>' : ''}</figcaption></figure>`;
   };
-  return `<section class="vergleich" aria-label="Richtig und falsch im Vergleich">${bild(richtig, 'richtig', '✓ Richtig')}${bild(falsch, 'falsch', '✕ Falsch')}</section>`;
+  return `${beispiel ? `<p class="neben bildtitel">Am Beispiel ${sicher(skillName(beispiel))}</p>` : ''}<section class="vergleich" aria-label="Richtig und falsch im Vergleich">${bild(richtig, 'richtig', '✓ Richtig')}${bild(falsch, 'falsch', '✕ Falsch')}</section>`;
 }
 
-function ursacheSeite(daten, id, vorher, gemerkt) {
+// skill ist bekannt, wenn man über die Fragen zu einem bestimmten Trick kam.
+function ursacheSeite(daten, id, vorher, gemerkt, skill, start = '#/hilfe') {
   const u = daten.ursachen.find((x) => x.id === id);
   if (!u) return null;
   const eintrag = zustand.fehler[id];
+  const trick = skill ?? eintrag?.skill;
+  // Bilder, die nur zu bestimmten Tricks passen, bei anderen weglassen.
+  const passt = !u.bilderFuer || !trick || u.bilderFuer.includes(trick);
   const merker = gemerkt || (vorher === null && eintrag)
     ? `<p class="neben">Gemerkt: ${eintrag.anzahl}-mal, zuletzt ${vorTagen(eintrag.zuletzt)}.</p><button type="button" class="leise" data-vergessen="${sicher(id)}">Aus meiner Liste entfernen</button>`
-    : `<p class="neben">${eintrag ? `Diesen Fehler hast du schon ${eintrag.anzahl}-mal gemerkt.` : 'Merke dir den Fehler. Du findest ihn dann bei „Fehlerhilfe“ und „Üben“ wieder.'}</p><button type="button" class="knopf" data-merken="${sicher(id)}">Das war mein Fehler</button>`;
+    : `<p class="neben">${eintrag ? `Diesen Fehler hast du schon ${eintrag.anzahl}-mal gemerkt.` : 'Merke dir den Fehler. Du findest ihn dann bei „Fehlerhilfe“ und „Üben“ wieder.'}</p><button type="button" class="knopf" data-merken="${sicher(id)}" data-skill="${sicher(skill ?? '')}">Das war mein Fehler</button>`;
   return {
     titel: u.name,
     html: `<article class="detail">${vorher ?? zurueck('#/hilfe', 'Fehlerhilfe')}
-      <p class="neben">Wahrscheinliche Ursache</p><h1 class="frage" tabindex="-1">${text(u.name)}</h1>${pruefen(u)}
-      <p class="vorspann">${text(u.erklaerung)}</p>
-      ${u.bilder ? bildpaar(u.bilder) : ''}
-      <section><h2>${id === 'pause' ? 'Das hilft jetzt' : `Übung: ${text(u.uebung.titel)}`}</h2><ol class="schritte">${u.uebung.schritte.map((s) => `<li>${text(s)}</li>`).join('')}</ol>
+      <p class="neben">Wahrscheinliche Ursache${trick ? ` beim ${sicher(skillName(trick))}` : ''}</p><h1 class="frage" tabindex="-1">${text(u.name)}</h1>${pruefen(u)}
+      <p class="vorspann">${textMitLinks(u.erklaerung)}</p>
+      ${u.bilder && passt ? bildpaar(u.bilder, trick ? null : u.bilderFuer?.[0]) : ''}
+      <section><h2>${id === 'pause' ? 'Das hilft jetzt' : `Übung: ${text(u.uebung.titel)}`}</h2><ol class="schritte">${u.uebung.schritte.map((s) => `<li>${textMitLinks(s)}</li>`).join('')}</ol>
         <p class="hinweis"><b>Ziel:</b> ${text(u.uebung.ziel)}</p></section>
       <section class="flaeche merker">${merker}</section>
       ${u.deck ? `<section>${deckZeile(daten)}</section>` : ''}
-      ${vorher === null ? '' : `<p><a class="text-link" href="#/hilfe">Passt nicht? Anderes Problem wählen</a></p>`}</article>`,
+      ${vorher === null ? '' : `<p><a class="text-link" href="${sicher(start)}">Passt nicht? Anderes Problem wählen</a></p>`}</article>`,
   };
 }
 

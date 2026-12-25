@@ -1,0 +1,270 @@
+[
+  {
+    "id": "faro-shuffle-zu-cascade",
+    "von": "faro-shuffle",
+    "nach": "cascade",
+    "geprueft": false,
+    "kurz": "Aus den verkeilten Hälften wird ein lockerer Bogen. Das Schwierige ist das Umgreifen: Eine Hand hält immer die Mitte.",
+    "schritte": [
+      {
+        "text": "Bleib nach dem Faro stehen. Schiebe die Hälften nur so weit zusammen, dass etwa ein Drittel der Karten überlappt.",
+        "linke": "Hält ihre Hälfte an den langen Kanten, nahe der Mitte.",
+        "rechte": "Hält ihre Hälfte genauso.",
+        "halt": "Beide Hände an den langen Kanten",
+        "bild": {
+          "datei": "media/skizzen/ue-faro-1.svg",
+          "dateiLinkshaender": "media/skizzen/ue-faro-1-links.svg"
+        }
+      },
+      {
+        "text": "Lockere die Verkeilung. Biege den langen Block minimal auf und ab, bis die Karten leicht gleiten.",
+        "linke": "Hält ihre Hälfte ruhig.",
+        "rechte": "Bewegt ihre Hälfte nur ganz leicht mit.",
+        "halt": "Beide Hände an den langen Kanten",
+        "bild": {
+          "datei": "media/skizzen/ue-faro-2.svg",
+          "dateiLinkshaender": "media/skizzen/ue-faro-2-links.svg"
+        }
+      },
+      {
+        "text": "Drehe beide Hände gemeinsam, bis die Kartenrückseiten flach nach oben zeigen. Die Hälften bleiben dabei auf einer Linie, als wären sie ein einziges langes Brett.",
+        "linke": "Dreht sich mit, der Daumen wandert nach oben.",
+        "rechte": "Dreht sich im gleichen Tempo mit, der Daumen wandert nach oben.",
+        "halt": "Beide Hände, die Daumen schon oben",
+        "bild": {
+          "datei": "media/skizzen/ue-faro-3.svg",
+          "dateiLinkshaender": "media/skizzen/ue-faro-3-links.svg"
+        }
+      },
+      {
+        "text": "Greife zuerst nur mit der {rechten} Hand um.",
+        "linke": "Hält die Mitte: Daumen oben auf der Verzahnung, Finger darunter.",
+        "rechte": "Legt den Daumen oben neben den {linken} Daumen. Die Finger gleiten unter das äußere kurze Ende.",
+        "halt": "{Linke} Hand an der Mitte",
+        "bild": {
+          "datei": "media/skizzen/ue-faro-4.svg",
+          "dateiLinkshaender": "media/skizzen/ue-faro-4-links.svg"
+        }
+      },
+      {
+        "text": "Jetzt greift die {linke} Hand um.",
+        "linke": "Lässt den Daumen oben liegen. Die Finger gleiten von der Mitte unter ihr äußeres kurzes Ende.",
+        "rechte": "Hält mit dem Daumen die Mitte und stützt mit den Fingern das äußere Ende.",
+        "halt": "{Rechter} Daumen auf der Mitte",
+        "bild": {
+          "datei": "media/skizzen/ue-faro-5.svg",
+          "dateiLinkshaender": "media/skizzen/ue-faro-5-links.svg"
+        }
+      },
+      {
+        "text": "Biege die äußeren Enden nach unten zum Bogen. Damit bist du in der Startposition vom [[cascade]].",
+        "linke": "Finger führen das Ende nach unten und innen, der Daumen hält oben dagegen.",
+        "rechte": "Macht dieselbe Bewegung spiegelbildlich.",
+        "halt": "Beide Daumen auf der Mitte",
+        "bild": {
+          "datei": "media/skizzen/ue-faro-6.svg",
+          "dateiLinkshaender": "media/skizzen/ue-faro-6-links.svg"
+        }
+      }
+    ],
+    "achtung": "Übe zuerst nur Schritt 3 bis 5, ohne Bogen. Erst wenn beim Umgreifen nichts mehr verrutscht, kommt der Cascade dazu."
+  },
+  {
+    "id": "mechanics-grip-zu-biddle-grip",
+    "von": "mechanics-grip",
+    "nach": "biddle-grip",
+    "geprueft": false,
+    "kurz": "Das Deck wandert von der unteren in die obere Hand.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Ist noch frei.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Mach die kurzen Kanten frei.",
+        "linke": "Der Zeigefinger geht von der vorderen Kante zur Seite.",
+        "rechte": "Kommt von oben über das Deck.",
+        "halt": "{Linke} Hand an den langen Kanten"
+      },
+      {
+        "text": "Greife die beiden kurzen Kanten.",
+        "linke": "Hält weiter locker fest.",
+        "rechte": "Daumen an die hintere, Mittel- und Ringfinger an die vordere kurze Kante.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Hebe das Deck ab.",
+        "linke": "Öffnet sich erst, wenn die andere Hand sicher hält.",
+        "rechte": "Hält das Deck im [[biddle-grip]].",
+        "halt": "{Rechte} Hand"
+      }
+    ],
+    "achtung": "Warte mit dem Loslassen, bis du beide kurzen Kanten spürst."
+  },
+  {
+    "id": "biddle-grip-zu-mechanics-grip",
+    "von": "biddle-grip",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das Deck wandert von der oberen zurück in die untere Hand.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[biddle-grip]] über die offene Hand.",
+        "linke": "Ist offen, die Handfläche zeigt nach oben.",
+        "rechte": "Hält das Deck.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege das Deck in die Hand.",
+        "linke": "Der Daumenballen berührt die {linke} lange Kante, drei Finger legen sich an die {rechte}.",
+        "rechte": "Führt das Deck und hält weiter.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Sichere vorne und löse oben.",
+        "linke": "Der Zeigefinger legt sich an die vordere Kante. Das ist der [[mechanics-grip]].",
+        "rechte": "Lässt zuerst die Finger, dann den Daumen los.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Lege das Deck ab, statt es fallen zu lassen."
+  },
+  {
+    "id": "mechanics-grip-zu-charlier-cut",
+    "von": "mechanics-grip",
+    "nach": "charlier-cut",
+    "geprueft": false,
+    "kurz": "Das Deck steigt aus der Handfläche an die Fingerspitzen.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[mechanics-grip]].",
+        "linke": "Hält das Deck locker.",
+        "rechte": "Kann am Anfang helfen.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Schiebe das Deck nach oben.",
+        "linke": "Daumen und Finger drücken leicht von den langen Kanten und heben das Deck an die Fingerspitzen.",
+        "rechte": "Schiebt bei Bedarf von unten nach.",
+        "halt": "Daumen und Finger der {linken} Hand"
+      },
+      {
+        "text": "Bringe den Zeigefinger unter das Deck.",
+        "linke": "Der Zeigefinger krümmt sich unter das Deck, der kleine Finger stützt hinten.",
+        "rechte": "Geht weg.",
+        "halt": "Daumen, Mittel- und Ringfinger"
+      },
+      {
+        "text": "Prüfe den Abstand. Zwischen Deck und Handfläche muss Platz sein. Dann beginnt der [[charlier-cut]].",
+        "linke": "Hält ruhig.",
+        "rechte": "Ist frei.",
+        "halt": "Fingerspitzen der {linken} Hand"
+      }
+    ],
+    "achtung": "Übe das Hochschieben zuerst mit einem halben Deck."
+  },
+  {
+    "id": "mechanics-grip-zu-thumb-fan",
+    "von": "mechanics-grip",
+    "nach": "thumb-fan",
+    "geprueft": false,
+    "kurz": "Das Deck wandert in den lockeren Fächergriff.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Ist frei.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Richte das Deck auf, sodass du auf die Karten schaust.",
+        "linke": "Dreht das Handgelenk nach oben.",
+        "rechte": "Stützt das Deck kurz an der oberen Kante.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Verschiebe den Griff nach unten.",
+        "linke": "Daumen vorne ans untere Ende, Finger flach an die Rückseite.",
+        "rechte": "Hält oben, bis der neue Griff sitzt.",
+        "halt": "{Rechte} Hand oben"
+      },
+      {
+        "text": "Setze den Daumen für den [[thumb-fan]] an.",
+        "linke": "Hält nur noch unten.",
+        "rechte": "Legt den Daumen an die obere {linke} Ecke.",
+        "halt": "{Linke} Hand unten"
+      }
+    ],
+    "achtung": "Halte unten nur so fest, dass die Karten noch gleiten."
+  },
+  {
+    "id": "biddle-grip-zu-ribbon-spread",
+    "von": "biddle-grip",
+    "nach": "ribbon-spread",
+    "geprueft": false,
+    "kurz": "Aus dem Griff in der Luft wird die Startposition auf der Matte.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[biddle-grip]].",
+        "linke": "Ist frei.",
+        "rechte": "Hält das Deck.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Setze das Deck auf der {linken} Seite der Matte ab.",
+        "linke": "Hält bei Bedarf die Matte fest.",
+        "rechte": "Setzt das Deck flach ab, ohne den Griff zu lösen.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Verlege den Zeigefinger.",
+        "linke": "Bleibt frei.",
+        "rechte": "Der Zeigefinger geht von oben an die {linke} lange Kante. Daumen und Mittelfinger bleiben an den kurzen Kanten.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Schiebe das Deck leicht schräg an und beginne den [[ribbon-spread]].",
+        "linke": "Bleibt frei.",
+        "rechte": "Zieht mit gleichmäßigem Druck nach {rechts}.",
+        "halt": "Die Unterlage"
+      }
+    ],
+    "achtung": "Halte vor dem Ziehen kurz an und prüfe den Zeigefinger."
+  },
+  {
+    "id": "biddle-grip-zu-card-spring",
+    "von": "biddle-grip",
+    "nach": "card-spring",
+    "geprueft": false,
+    "kurz": "Aus dem ruhigen Griff wird Spannung zwischen Daumen und Fingern.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[biddle-grip]].",
+        "linke": "Ist frei.",
+        "rechte": "Hält das Deck.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Nimm den Zeigefinger von der Oberseite.",
+        "linke": "Kann das Deck kurz von unten stützen.",
+        "rechte": "Der Zeigefinger geht zur vorderen kurzen Kante oder zur Seite.",
+        "halt": "{Rechter} Daumen und Finger"
+      },
+      {
+        "text": "Drehe die Hand, bis die Karten zur Fanghand zeigen.",
+        "linke": "Öffnet sich etwa eine Handbreit davor.",
+        "rechte": "Dreht sich, die Handfläche zeigt zur {linken} Hand.",
+        "halt": "{Rechter} Daumen und Finger"
+      },
+      {
+        "text": "Baue langsam Spannung auf. Dann folgt der [[card-spring]].",
+        "linke": "Bildet mit den Fingern eine Wand.",
+        "rechte": "Bringt Daumen und Finger näher zusammen, die Mitte wölbt sich zur Handfläche.",
+        "halt": "{Rechter} Daumen und Finger"
+      }
+    ],
+    "achtung": "Halte die Spannung zuerst nur, ohne die Karten springen zu lassen."
+  }
+]

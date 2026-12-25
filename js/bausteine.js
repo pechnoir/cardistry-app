@@ -2,7 +2,51 @@
 import { fuerHand, sicher } from './text.js';
 import { zustand } from './speicher.js';
 
-export const text = (t) => sicher(fuerHand(t, zustand.linkshaender));
+// Wo man gerade ist. "kette" sind die Seiten, von denen man über Links kam.
+const ort = { pfad: 'skills', kette: [], skills: [] };
+export const setzeOrt = (neu) => Object.assign(ort, neu);
+
+export const skillName = (id) => ort.skills.find((s) => s.id === id)?.name ?? id;
+
+// [[biddle-grip]] oder [[biddle-grip|eigener Text]]
+const VERWEIS = /\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g;
+
+export const text = (t) =>
+  sicher(fuerHand(String(t ?? '').replace(VERWEIS, (_, id, wort) => wort ?? skillName(id)), zustand.linkshaender));
+
+// Wie text(), aber Verweise auf andere Skills werden antippbar.
+export function textMitLinks(t) {
+  return sicher(fuerHand(t, zustand.linkshaender)).replace(VERWEIS, (_, id, wort) => {
+    const inhalt = wort ?? sicher(skillName(id));
+    const vorhanden = ort.skills.some((s) => s.id === id);
+    return vorhanden && ort.pfad !== `skill/${id}` ? `<a class="verweis" href="${sicher(ziel(`skill/${id}`))}">${inhalt}</a>` : inhalt;
+  });
+}
+
+const adresse = (pfad, kette) =>
+  `#/${pfad}${kette.length ? `/von/${kette.map(encodeURIComponent).join('+')}` : ''}`;
+
+// Link, der sich merkt, wohin "Zurück" führen soll.
+export function ziel(pfad) {
+  const kette = [...ort.kette, ort.pfad];
+  const schonDa = kette.indexOf(pfad);
+  return adresse(pfad, schonDa < 0 ? kette : kette.slice(0, schonDa));
+}
+
+function ortsName(pfad) {
+  const [art, id] = pfad.split('/');
+  if (art === 'skill') return skillName(id);
+  if (art === 'uebergang') return 'Übergang';
+  return { hilfe: 'Fehlerhilfe', ueben: 'Üben' }[art] ?? 'Zurück';
+}
+
+// "Zurück zu ..." oder null, wenn man nicht über einen Link kam.
+export function herkunft() {
+  const letzter = ort.kette.at(-1);
+  if (!letzter) return null;
+  const name = ortsName(letzter);
+  return zurueck(adresse(letzter, ort.kette.slice(0, -1)), name === 'Zurück' ? name : `Zurück zu ${name}`);
+}
 
 export const symbol = (pfad) =>
   `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${pfad}</svg>`;
@@ -26,7 +70,7 @@ export const istEntwurf = (s) => !s.geprueft?.wertung || !s.geprueft?.erklaerung
 export const leer = (t) => `<p class="leer">${t}</p>`;
 
 export function zurueck(ziel, name) {
-  return `<a class="zurueck" href="${sicher(ziel)}">${ZURUECK}${sicher(name)}</a>`;
+  return `<a class="zurueck" data-zurueck href="${sicher(ziel)}">${ZURUECK}${sicher(name)}</a>`;
 }
 
 // Wählt je nach Schalter die passende Bildfassung.

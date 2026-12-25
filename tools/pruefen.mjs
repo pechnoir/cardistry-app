@@ -9,13 +9,17 @@ const skills = lies('data/skills.json');
 const kategorien = new Set(lies('data/kategorien.json').map((k) => k.id));
 const ids = new Set(skills.map((s) => s.id));
 const probleme = [];
+const hinweise = [];
 const melde = (s, t) => probleme.push(`${s.id}: ${t}`);
 
 assert.equal(fuerHand('{Linke} Hand nach {rechts}, {im Uhrzeigersinn}', true), 'Rechte Hand nach links, gegen den Uhrzeigersinn');
 assert.equal(fuerHand('{linken} Hand', false), 'linken Hand');
 
 if (ids.size !== skills.length) probleme.push('Eine id kommt doppelt vor.');
+const verweise = (t) => [...t.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)].map((m) => m[1]);
 function pruefeText(s, t) {
+  for (const id of verweise(t)) if (!ids.has(id)) melde(s, `Verweis [[${id}]] führt ins Leere`);
+  if (/\[\[|\]\]/.test(t.replace(/\[\[[a-z0-9-]+(\|[^\]]+)?\]\]/g, ''))) melde(s, `Verweis falsch geschrieben: ${t}`);
   for (const [, wort] of t.matchAll(/\{([^{}]*)\}/g)) if (!istSeitenwort(wort)) melde(s, `unbekanntes Seitenwort {${wort}}`);
   const lose = t.replace(/\{[^{}]*\}/g, '').match(/\b(links|rechts|linke[nrsm]?|rechte[nrsm]?)\b/i);
   if (lose) melde(s, `"${lose[0]}" steht ohne geschweifte Klammern: ${t}`);
@@ -39,6 +43,19 @@ for (const s of skills) {
   const texte = [s.kurz, s.erklaerung, ...s.schritte, ...(s.fehler ?? []).flatMap((f) => [f.fehler, f.tipp]),
     ...(s.medien ?? []).map((m) => m.beschreibung)];
   for (const t of texte) pruefeText(s, t);
+  for (const t of [s.kurz, s.erklaerung, ...s.schritte, ...(s.fehler ?? []).map((f) => f.tipp)]) {
+    const ohneVerweise = t.replace(/\[\[[^\]]*\]\]/g, '');
+    for (const x of skills) if (x.id !== s.id && ohneVerweise.includes(x.name)) melde(s, `"${x.name}" ist nicht verlinkt, schreibe [[${x.id}]]`);
+  }
+  const verlinkt = new Set([s.erklaerung, ...s.schritte].flatMap(verweise));
+  for (const v of s.voraussetzungen ?? []) if (!verlinkt.has(v)) melde(s, `Voraussetzung "${v}" ist im Text nicht verlinkt, schreibe dort [[${v}]]`);
+  for (const v of verlinkt) if (!s.voraussetzungen?.includes(v)) hinweise.push(`${s.id}: [[${v}]] steht im Text, aber nicht bei den Voraussetzungen`);
+}
+
+for (const u of lies('data/uebergaenge.json')) {
+  for (const id of [u.von, u.nach]) if (!ids.has(id)) melde(u, `Skill "${id}" gibt es nicht`);
+  for (const t of [u.kurz, u.achtung, ...u.schritte.flatMap((s) => [s.text, s.linke, s.rechte, s.halt])].filter(Boolean)) pruefeText(u, t);
+  for (const b of u.schritte.map((s) => s.bild).filter(Boolean)) for (const d of [b.datei, b.dateiLinkshaender].filter(Boolean)) pruefeDatei(u, d);
 }
 
 const { symptome, ursachen, deckcheck } = lies('data/fehlerhilfe.json');
@@ -57,9 +74,11 @@ function pruefeFrage(s, knoten) {
 }
 for (const s of symptome) {
   pruefeFrage(s, s.start);
-  if (s.skills !== 'alle') for (const id of s.skills) if (!ids.has(id)) melde(s, `Skill "${id}" gibt es nicht`);
+  if (s.skill && !ids.has(s.skill)) melde(s, `Skill "${s.skill}" gibt es nicht`);
 }
+for (const s of skills) if (!symptome.some((x) => x.skill === s.id)) hinweise.push(`${s.id}: hat noch keine eigenen Probleme in der Fehlerhilfe`);
 for (const u of ursachen) {
+  for (const id of u.bilderFuer ?? []) if (!ids.has(id)) melde(u, `Skill "${id}" gibt es nicht`);
   if (!benutzt.has(u.id)) melde(u, 'wird von keinem Symptom erreicht');
   for (const t of [u.name, u.erklaerung, u.uebung.titel, u.uebung.ziel, ...u.uebung.schritte]) pruefeText(u, t);
   for (const b of Object.values(u.bilder ?? {})) {
@@ -73,4 +92,5 @@ if (probleme.length) {
   console.error(probleme.join('\n'));
   process.exit(1);
 }
+if (hinweise.length) console.log(`Hinweise:\n${hinweise.join('\n')}`);
 console.log(`Alles in Ordnung: ${skills.length} Skills, ${symptome.length} Symptome und ${ursachen.length} Ursachen geprüft.`);
