@@ -9,6 +9,8 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 1,
     "effekt": 1,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -53,6 +55,8 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 1,
     "effekt": 1,
+    "start": "biddle-grip",
+    "ende": "biddle-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -97,6 +101,8 @@
     "kategorie": "cuts",
     "schwierigkeit": 1,
     "effekt": 2,
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -145,6 +151,8 @@
     "kategorie": "cuts",
     "schwierigkeit": 2,
     "effekt": 3,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -196,6 +204,8 @@
     "kategorie": "shuffles",
     "schwierigkeit": 1,
     "effekt": 1,
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -289,6 +299,7 @@
     "gruppe": "Riffle",
     "schwierigkeit": 3,
     "effekt": 4,
+    "ende": "mechanics-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -342,6 +353,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 2,
     "effekt": 4,
+    "start": "biddle-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -393,6 +405,8 @@
     "kategorie": "flourishes",
     "schwierigkeit": 2,
     "effekt": 4,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -446,6 +460,8 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -500,6 +516,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 4,
     "effekt": 3,
+    "start": "mechanics-grip",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -550,6 +567,8 @@
     "kategorie": "shuffles",
     "schwierigkeit": 3,
     "effekt": 5,
+    "ende": "mechanics-grip",
+    "startHinweis": "Der Cascade beginnt mit verzahnten Karten. Setze davor den [[faro-shuffle]] oder den [[riffle-bridge]].",
     "geprueft": {
       "wertung": false,
       "erklaerung": false

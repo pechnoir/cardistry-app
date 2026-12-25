@@ -187,3 +187,30 @@ h3 { margin: 20px 0 10px; color: var(--neben); font-size: 15px; font-weight: 600
 .lohnt svg { width: 18px; height: 18px; }
 .lohnt [aria-pressed=true] svg { fill: currentColor; }
 .lohnt [aria-pressed=false] svg { color: var(--orange); }
+
+/* Kombos */
+.kombos { max-width: 680px; }
+.nummer { display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--flaeche-2); color: var(--orange); font-size: 15px; }
+.ablauf { margin-top: 24px; list-style: none; }
+.flaeche-link { border-radius: 20px; background: var(--flaeche); }
+.flaeche-link > span { flex: 1; }
+.verbindung { margin: 6px 0 6px 35px; padding: 10px 0 10px 22px; border-left: 2px solid var(--orange); }
+.verbindung.fehlt { border-left-style: dashed; border-color: #636366; color: var(--neben); }
+.verbindung .zeile { gap: 12px; }
+.ordnen li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; padding: 10px 10px 10px 16px; }
+.ordnen li > span:first-child { display: flex; flex: 1 1 150px; align-items: center; gap: 12px; }
+.ordnen small { display: block; color: var(--neben); font-size: 13px; }
+.knoepfe { display: flex; margin-left: auto; }
+.klein { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: var(--orange); }
+.klein:active { background: var(--flaeche-2); }
+.klein:disabled { color: #48484a; cursor: default; }
+.klein svg { width: 22px; height: 22px; }
+.feld { display: block; margin-top: 20px; }
+.feld .suche { margin: 6px 0 0; max-width: none; }
+.verweise button.chip { display: inline-flex; align-items: center; gap: 8px; }
+.verweise button.chip svg { width: 16px; height: 16px; color: var(--orange); }
+.detail > .neben:not(:first-child) { margin-top: 6px; }
+.aktionen { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 20px; }
+.aktionen .knopf { margin-top: 0; }
+.nur-vorlesen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.detail > section + .neben { margin-top: 24px !important; }

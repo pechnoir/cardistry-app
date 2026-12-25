@@ -266,5 +266,203 @@
       }
     ],
     "achtung": "Halte die Spannung zuerst nur, ohne die Karten springen zu lassen."
+  },
+  {
+    "id": "mechanics-grip-zu-riffle-bridge",
+    "von": "mechanics-grip",
+    "nach": "riffle-bridge",
+    "geprueft": false,
+    "kurz": "Aus einem Deck werden zwei Hälften, in jeder Hand eine.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Ist frei.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Hebe etwa die Hälfte nach oben ab.",
+        "linke": "Hält die untere Hälfte.",
+        "rechte": "Greift wie im [[biddle-grip]] von oben und nimmt die obere Hälfte mit.",
+        "halt": "Jede Hand hält ihre Hälfte"
+      },
+      {
+        "text": "Bring die untere Hälfte in den gleichen Griff.",
+        "linke": "Der Daumen geht an die eine kurze Kante, Mittel- und Ringfinger an die andere. Der Zeigefinger krümmt sich gegen die Rückseite.",
+        "rechte": "Stützt die untere Hälfte kurz mit den freien Fingern.",
+        "halt": "Beide Hände, bis der neue Griff sitzt"
+      },
+      {
+        "text": "Drehe die Hälften so, dass die Daumenseiten zueinander zeigen. Jetzt beginnt der [[riffle-bridge]].",
+        "linke": "Bringt die Daumenseite zur Mitte.",
+        "rechte": "Krümmt den Zeigefinger gegen die Rückseite und bringt die Daumenseite zur Mitte.",
+        "halt": "Jede Hand hält ihre Hälfte"
+      }
+    ],
+    "achtung": "Der dritte Schritt ist der schwierigste. Übe ihn zuerst über einem Tisch."
+  },
+  {
+    "id": "mechanics-grip-zu-riffle-tisch",
+    "von": "mechanics-grip",
+    "nach": "riffle-tisch",
+    "geprueft": false,
+    "kurz": "Das Deck wird geteilt und auf dem Tisch abgelegt.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[mechanics-grip]] über dem Tisch.",
+        "linke": "Hält das Deck.",
+        "rechte": "Ist frei.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Lege die obere Hälfte ab.",
+        "linke": "Hält die untere Hälfte.",
+        "rechte": "Greift wie im [[biddle-grip]], hebt die obere Hälfte ab und legt sie {rechts} auf den Tisch.",
+        "halt": "{Linke} Hand und der Tisch"
+      },
+      {
+        "text": "Lege die zweite Hälfte daneben.",
+        "linke": "Legt ihre Hälfte {links} daneben, sodass sich die inneren Ecken fast berühren.",
+        "rechte": "Hält die abgelegte Hälfte ruhig.",
+        "halt": "Der Tisch"
+      },
+      {
+        "text": "Gehe in die Startposition vom [[riffle-tisch]].",
+        "linke": "Daumen an die innere Ecke, die übrigen Finger halten die Hälfte unten.",
+        "rechte": "Macht dasselbe spiegelbildlich.",
+        "halt": "Der Tisch und beide Hände"
+      }
+    ],
+    "achtung": "Lege beide Hälften leicht schräg ab, dann musst du sie nicht mehr verschieben."
+  },
+  {
+    "id": "riffle-tisch-zu-mechanics-grip",
+    "von": "riffle-tisch",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das gemischte Deck kommt vom Tisch zurück in die Hand.",
+    "schritte": [
+      {
+        "text": "Schiebe die Hälften ganz zusammen.",
+        "linke": "Schiebt von {links} zur Mitte.",
+        "rechte": "Schiebt von {rechts} zur Mitte.",
+        "halt": "Der Tisch"
+      },
+      {
+        "text": "Klopfe alle Kanten gerade.",
+        "linke": "Führt die {linke} Seite.",
+        "rechte": "Führt die {rechte} Seite.",
+        "halt": "Der Tisch und beide Hände"
+      },
+      {
+        "text": "Hebe das Deck an.",
+        "linke": "Hält das Deck am Tisch ruhig.",
+        "rechte": "Greift von oben im [[biddle-grip]] und hebt das Deck an.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege das Deck in die andere Hand.",
+        "linke": "Nimmt das Deck im [[mechanics-grip]] auf.",
+        "rechte": "Lässt erst los, wenn das Deck sicher liegt.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Stehen noch Karten über, klopfe das Deck vor dem Anheben noch einmal gerade."
+  },
+  {
+    "id": "ribbon-spread-zu-mechanics-grip",
+    "von": "ribbon-spread",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das Band wird zusammengeschoben und aufgenommen.",
+    "schritte": [
+      {
+        "text": "Stelle eine Hand als Wand an den Anfang des Bandes.",
+        "linke": "Steht mit der Kante am {linken} Ende.",
+        "rechte": "Geht zum {rechten} Ende.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Schiebe das Band zusammen.",
+        "linke": "Bleibt stehen und bremst die Karten.",
+        "rechte": "Schiebt das Band ruhig nach {links}.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Klopfe die Kanten gerade und hebe das Deck an.",
+        "linke": "Hilft beim Geradeklopfen.",
+        "rechte": "Greift das Deck von oben im [[biddle-grip]].",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege das Deck in die andere Hand.",
+        "linke": "Nimmt das Deck im [[mechanics-grip]] auf.",
+        "rechte": "Lässt erst los, wenn das Deck sicher liegt.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Schiebe flach über die Unterlage, damit sich keine Karte aufstellt."
+  },
+  {
+    "id": "faro-shuffle-zu-mechanics-grip",
+    "von": "faro-shuffle",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die verzahnten Hälften werden wieder ein normales Deck.",
+    "schritte": [
+      {
+        "text": "Schiebe die Hälften langsam ganz ineinander.",
+        "linke": "Hält ihre Hälfte an den langen Kanten und schiebt zur Mitte.",
+        "rechte": "Schiebt im gleichen Tempo dagegen.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Mach das Deck gerade.",
+        "linke": "Führt die langen Kanten.",
+        "rechte": "Drückt die kurzen Kanten vorsichtig bündig.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schließe die Hand zum [[mechanics-grip]].",
+        "linke": "Lässt das Deck in die Handfläche sinken und legt den Zeigefinger nach vorne.",
+        "rechte": "Lässt los, sobald das Deck sicher liegt.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Klemmt es, ziehe die Hälften ein kleines Stück zurück und schiebe noch einmal."
+  },
+  {
+    "id": "riffle-bridge-zu-cascade",
+    "von": "riffle-bridge",
+    "nach": "cascade",
+    "geprueft": false,
+    "kurz": "Du riffelst wie gewohnt und baust statt der Bridge einen höheren Bogen.",
+    "schritte": [
+      {
+        "text": "Halte nach dem Riffeln an, bevor du die Bridge machst. Etwa ein Viertel bis ein Drittel sollte überlappen.",
+        "linke": "Hält ihre Hälfte und stützt die Mitte von unten.",
+        "rechte": "Hält ihre Hälfte und stützt die Mitte von unten.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Lege die Daumen nacheinander oben auf die Mitte.",
+        "linke": "Stützt die Mitte, während der andere Daumen wandert. Danach folgt ihr Daumen.",
+        "rechte": "Legt zuerst den Daumen oben auf die verzahnte Stelle.",
+        "halt": "{Linke} Hand von unten"
+      },
+      {
+        "text": "Schiebe die Finger unter die äußeren Enden.",
+        "linke": "Folgt, sobald die andere Hand sitzt.",
+        "rechte": "Geht zuerst mit den Fingern nach außen.",
+        "halt": "Beide Daumen oben, eine Hand unten"
+      },
+      {
+        "text": "Biege die Enden nach unten und etwas nach innen. Der Bogen wird höher als bei der Bridge. Dann folgt der [[cascade]].",
+        "linke": "Führt ihr Ende nach unten und innen.",
+        "rechte": "Macht dieselbe Bewegung spiegelbildlich.",
+        "halt": "Beide Daumen auf der Mitte"
+      }
+    ],
+    "achtung": "Kommst du aus der fertigen Bridge, sind die Karten schon gefallen. Dann musst du neu riffeln."
   }
 ]

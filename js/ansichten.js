@@ -8,8 +8,7 @@ export const TABS = [
   { id: 'skills', name: 'Skills', bild: symbol('<rect x="8.5" y="4" width="11" height="15" rx="2" transform="rotate(10 14 11.5)"/><path d="M6.8 6.2 4.6 7a1.6 1.6 0 0 0-1 2l3.2 9.6a1.6 1.6 0 0 0 1.7 1.1"/>') },
   { id: 'hilfe', name: 'Fehlerhilfe', bild: symbol('<circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8M12 16.8v.1"/>') },
   { id: 'ueben', name: 'Üben', bild: symbol('<path d="M20 12a8 8 0 1 1-2.4-5.7M20 3.5v4h-4"/><path d="m9 12.2 2.2 2.2 4-4.4"/>') },
-  { id: 'kombos', name: 'Kombos', bild: symbol('<circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M8 11 16 7M8 13l8 4"/>'),
-    bald: 'Hier reihst du bald Skills zu eigenen Abläufen aneinander.' },
+  { id: 'kombos', name: 'Kombos', bild: symbol('<circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M8 11 16 7M8 13l8 4"/>') },
   { id: 'lexikon', name: 'Lexikon', bild: symbol('<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5v13"/>') },
 ];
 
@@ -102,11 +101,6 @@ export function detail(skill, { skills, kategorien, stufen, uebergaenge }) {
     <p><a class="knopf" href="#/hilfe/skill/${sicher(skill.id)}">Etwas klappt nicht?</a></p></article>`;
 }
 
-export function bald(tab) {
-  return `<header class="kopf"><h1 tabindex="-1">${tab.name}</h1></header>
-    <div class="bald">${tab.bild}<h2>Kommt bald</h2><p>${tab.bald}</p></div>`;
-}
-
 export function meldung(titel, inhalt) {
   return `<header class="kopf"><h1 tabindex="-1">${sicher(titel)}</h1></header><p class="hinweis">${sicher(inhalt)}</p><p><a class="knopf" href="#/skills">Zu den Skills</a></p>`;
 }
@@ -114,5 +108,5 @@ export function meldung(titel, inhalt) {
 export function einstellungen() {
   return `<header class="blatt-kopf"><h2 id="einstellungen-titel">Einstellungen</h2><button type="button" class="text-knopf" data-schliessen>Fertig</button></header>
     <section class="flaeche">${handSchalter('hand-einstellung')}</section>
-    <p class="neben">Einstellungen, Lernstand und gemerkte Fehler bleiben nur in diesem Browser. Wenn du die Browserdaten löschst, gehen sie verloren.</p>`;
+    <p class="neben">Einstellungen, Lernstand, Kombos und gemerkte Fehler bleiben nur in diesem Browser. Wenn du die Browserdaten löschst, gehen sie verloren.</p>`;
 }

@@ -1,6 +1,6 @@
 # Cardistry lernen
 
-Eine Lern-App fürs Handy und den PC. Sie läuft im Browser, ohne Login. Einstellungen und Lernstand bleiben nur auf deinem Gerät.
+Eine Lern-App fürs Handy und den PC. Sie läuft im Browser, ohne Login. Einstellungen, Lernstand und Kombos bleiben nur auf deinem Gerät.
 
 ## Inhalte ändern
 
@@ -49,6 +49,8 @@ Der Filter zeigt Skills mit Schwierigkeit bis 2 und Effekt ab 4. Er richtet sich
 ### Übergänge
 
 Sie stehen in `data/uebergaenge.json`. `von` und `nach` sind die beiden Skills. Jeder Schritt sagt, was die linke und die rechte Hand machen (`linke`, `rechte`) und was die Karten gerade hält (`halt`). Schreibe auch hier für Rechtshänder, die App tauscht die Hände.
+
+Bei Kombos sucht die App den Weg zwischen zwei Skills selbst. Dafür stehen in `data/skills.json` zwei Felder: `start` ist der Griff, in dem ein Skill beginnt, `ende` der Griff, in dem er endet. Ohne passenden Weg zeigt die App, dass eine Anleitung fehlt. `startHinweis` ersetzt diese Meldung durch einen eigenen Text.
 
 ### Tutorial eintragen
 

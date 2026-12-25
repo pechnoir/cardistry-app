@@ -1,6 +1,7 @@
 // Prüft die Inhalte: node tools/pruefen.mjs
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
+import { findeWeg } from '../js/kombos.js';
 import { fuerHand, istSeitenwort } from '../js/text.js';
 
 const wurzel = new URL('../', import.meta.url);
@@ -36,6 +37,10 @@ for (const s of skills) {
   for (const w of ['schwierigkeit', 'effekt']) {
     if (!Number.isInteger(s[w]) || s[w] < 1 || s[w] > 5) melde(s, `${w} muss 1 bis 5 sein`);
   }
+  for (const g of [s.start, s.ende].filter(Boolean)) {
+    if (skills.find((x) => x.id === g)?.kategorie !== 'fundamentals') melde(s, `start und ende müssen ein Griff sein, "${g}" passt nicht`);
+  }
+  if (s.startHinweis) pruefeText(s, s.startHinweis);
   for (const v of s.voraussetzungen ?? []) if (!ids.has(v)) melde(s, `Voraussetzung "${v}" gibt es nicht`);
   for (const t of s.tutorials ?? []) if (!/^https?:\/\//.test(t.url)) melde(s, 'Tutorial-Link muss mit https:// beginnen');
   for (const m of s.medien ?? []) {
@@ -71,6 +76,13 @@ for (const u of lies('data/uebergaenge.json')) {
   for (const id of [u.von, u.nach]) if (!ids.has(id)) melde(u, `Skill "${id}" gibt es nicht`);
   for (const t of [u.kurz, u.achtung, ...u.schritte.flatMap((s) => [s.text, s.linke, s.rechte, s.halt])].filter(Boolean)) pruefeText(u, t);
   for (const b of u.schritte.map((s) => s.bild).filter(Boolean)) for (const d of [b.datei, b.dateiLinkshaender].filter(Boolean)) pruefeDatei(u, d);
+}
+
+// Zwischen welchen Skills fehlt noch ein erklärter Weg?
+const uebergaenge = lies('data/uebergaenge.json');
+for (const b of skills) {
+  const ohne = skills.filter((a) => findeWeg(a.id, b.id, { skills, uebergaenge }) === null).map((a) => a.name);
+  if (ohne.length && !b.startHinweis) hinweise.push(`${b.id}: Umgreifen fehlt von ${ohne.join(', ')}`);
 }
 
 const { symptome, ursachen, deckcheck } = lies('data/fehlerhilfe.json');

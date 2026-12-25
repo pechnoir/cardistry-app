@@ -2,10 +2,11 @@ import { zustand, merke } from './speicher.js';
 import { setzeOrt, setzeEintraege } from './bausteine.js';
 import { uebergangsSeite } from './uebergang.js';
 import { lexikonSeite, trefferListe, eintragSeite } from './lexikon.js';
+import * as kombos from './kombos.js';
 import { hilfe, deckBefunde } from './hilfe.js';
 import { ueben, setzeStatus, setzeStufe, heuteGeuebt } from './lernen.js';
 import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
-import { TABS, uebersicht, detail, bald, meldung, einstellungen } from './ansichten.js';
+import { TABS, uebersicht, detail, meldung, einstellungen } from './ansichten.js';
 
 const inhalt = document.getElementById('inhalt');
 const tabs = document.getElementById('tabs');
@@ -41,8 +42,7 @@ function zeichne() {
   const tab = TABS.find((t) => t.id === (['skill', 'uebergang'].includes(bereich) ? 'skills' : bereich));
   let titel = tab?.name ?? 'Nicht gefunden';
 
-  if (tab?.bald) inhalt.innerHTML = bald(tab);
-  else if (ladefehler) inhalt.innerHTML = meldung('Das hat nicht geklappt', ladefehler);
+  if (ladefehler) inhalt.innerHTML = meldung('Das hat nicht geklappt', ladefehler);
   else if (skill) {
     inhalt.innerHTML = detail(skill, daten);
     titel = skill.name;
@@ -55,6 +55,11 @@ function zeichne() {
     const eintrag = daten.lexikon.find((e) => e.id === id);
     inhalt.innerHTML = eintragSeite(eintrag, daten);
     titel = eintrag.name;
+  } else if (bereich === 'kombos' && !id) inhalt.innerHTML = kombos.kombosSeite();
+  else if (bereich === 'kombos' && kombos.finde(id)) {
+    const kombo = kombos.finde(id);
+    inhalt.innerHTML = rest[0] === 'bearbeiten' ? kombos.komboBearbeiten(kombo, daten) : kombos.komboSeite(kombo, daten);
+    titel = kombo.name.trim() || 'Kombo';
   } else if (bereich === 'hilfe') {
     const seite = hilfe([id, ...rest].filter(Boolean), daten, gemerktHier);
     inhalt.innerHTML = seite?.html ?? meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
@@ -75,7 +80,9 @@ function wechsle() {
   const zurueck = history.state?.besucht || zurueckGetippt;
   zurueckGetippt = false;
   if (!history.state?.besucht) history.replaceState({ besucht: true }, '');
+  const verlassen = vorherige?.match(/^#\/kombos\/([^/]+)\/bearbeiten$/)?.[1];
   vorherige = location.hash;
+  if (verlassen && !vorherige.startsWith(`#/kombos/${verlassen}`)) kombos.raeumeAuf(verlassen);
   gemerktHier = false;
   if (!zurueck && vorherige === '#/lexikon') suche = ''; // frisch geöffnet, nicht zurückgekehrt
   zeichne();
@@ -108,6 +115,36 @@ function aktualisiere(fokus) {
   if (inhalt.querySelector('.chips')) inhalt.querySelector('.chips').scrollLeft = chips;
   window.scrollTo(0, hoehe);
   if (fokus) document.querySelector(fokus)?.focus({ preventScroll: true });
+}
+
+function aendereKombo(knopf) {
+  const { kombo } = knopf.closest('[data-kombo]').dataset;
+  const { hinzu, hoch, runter, entfernen } = knopf.dataset;
+  const name = knopf.closest('li')?.querySelector('span > span')?.firstChild.textContent ?? knopf.textContent.trim();
+  const vorher = knopf.getBoundingClientRect().top;
+  let fokus;
+  let text;
+  if (hinzu) {
+    kombos.fuegeHinzu(kombo, hinzu);
+    fokus = [`[data-hinzu="${CSS.escape(hinzu)}"]`];
+    text = `${name} hinzugefügt`;
+  } else if (entfernen) {
+    kombos.entferne(kombo, Number(entfernen));
+    fokus = [`[data-entfernen="${entfernen}"]`, `[data-entfernen="${entfernen - 1}"]`, '[data-hinzu]'];
+    text = `${name} entfernt`;
+  } else {
+    const stelle = Number(hoch ?? runter);
+    const neu = stelle + (hoch ? -1 : 1);
+    kombos.verschiebe(kombo, stelle, neu - stelle);
+    fokus = [`[data-${hoch ? 'hoch' : 'runter'}="${neu}"]:enabled`, `[data-${hoch ? 'runter' : 'hoch'}="${neu}"]`];
+    text = `${name} ist jetzt an Stelle ${neu + 1}`;
+  }
+  aktualisiere();
+  const neuerKnopf = fokus.map((f) => inhalt.querySelector(f)).find(Boolean);
+  neuerKnopf?.focus({ preventScroll: true });
+  // Die Liste oben wächst: Der getippte Knopf soll unter dem Finger bleiben.
+  if (hinzu) window.scrollBy(0, neuerKnopf.getBoundingClientRect().top - vorher);
+  document.getElementById('meldung').textContent = text;
 }
 
 let letzteHoehe = 0;
@@ -144,6 +181,17 @@ document.addEventListener('click', (e) => {
   } else if (ziel.dataset.lexikonart) {
     merke({ lexikonArt: ziel.dataset.lexikonart });
     aktualisiere(`[data-lexikonart="${ziel.dataset.lexikonart}"]`);
+  } else if ('neuekombo' in ziel.dataset) {
+    location.hash = `#/kombos/${kombos.neueKombo()}/bearbeiten`;
+  } else if (ziel.dataset.hinzu || ziel.dataset.hoch || ziel.dataset.runter || ziel.dataset.entfernen) {
+    aendereKombo(ziel);
+  } else if ('komboweg' in ziel.dataset) {
+    blatt.innerHTML = kombos.loeschFrage(kombos.finde(ziel.closest('[data-kombo]').dataset.kombo));
+    blatt.showModal();
+  } else if (ziel.dataset.wirklichweg) {
+    blatt.close();
+    kombos.loescheKombo(ziel.dataset.wirklichweg);
+    location.replace('#/kombos');
   } else if (ziel.dataset.status) {
     setzeStatus(ziel.dataset.skill, ziel.dataset.status);
     aktualisiere(`[data-status="${ziel.dataset.status}"]`);
@@ -170,12 +218,13 @@ document.addEventListener('click', (e) => {
 });
 
 document.addEventListener('input', (e) => {
+  if (e.target.id === 'komboname') kombos.benenne(e.target.closest('[data-kombo]').dataset.kombo, e.target.value);
   if (e.target.id !== 'suche') return;
   suche = e.target.value;
   document.getElementById('treffer').innerHTML = trefferListe(daten, suche);
 });
 document.addEventListener('keydown', (e) => {
-  if (e.target.id === 'suche' && e.key === 'Enter') e.target.blur(); // blendet die Handy-Tastatur aus
+  if (['suche', 'komboname'].includes(e.target.id) && e.key === 'Enter') e.target.blur(); // blendet die Handy-Tastatur aus
 });
 
 document.addEventListener('change', (e) => {

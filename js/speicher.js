@@ -5,6 +5,7 @@ const STANDARD = {
   lohnt: false,
   lexikonArt: 'alle',
   lernen: {}, // je Skill: { status: 'will' | 'uebe' | 'kann', stufe: 1–4, geuebt: Zeitpunkt }
+  kombos: [], // { id, name, skills: [ids] }
   fehler: {}, // je Ursache: { anzahl, zuletzt }
   deck: null, // letzter Deck-Check: { datum, befunde }
 };

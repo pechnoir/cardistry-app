@@ -70,6 +70,7 @@ function ortsName(pfad) {
   const [art, id] = pfad.split('/');
   if (art === 'skill') return skillName(id);
   if (art === 'lexikon' && id) return eintragName(id);
+  if (art === 'kombos' && id) return zustand.kombos.find((k) => k.id === id)?.name.trim() || 'Kombo';
   if (art === 'uebergang') return 'Übergang';
   return { hilfe: 'Fehlerhilfe', ueben: 'Üben', lexikon: 'Lexikon' }[art] ?? 'Zurück';
 }
