@@ -1,6 +1,6 @@
 import { sicher } from './text.js';
 import { zustand } from './speicher.js';
-import { text, textMitLinks, ziel, herkunft, symbol, PFEIL, ZAHNRAD, wertungen, entwurf, istEntwurf, leer, zurueck, bildFassung } from './bausteine.js';
+import { text, textMitLinks, ziel, herkunft, symbol, PFEIL, ZAHNRAD, wertungen, sortiere, sortierung, entwurf, istEntwurf, leer, zurueck, bildFassung } from './bausteine.js';
 import { uebergangsListe } from './uebergang.js';
 import { standKurz, standBereich } from './lernen.js';
 import { erinnerung } from './plan.js';
@@ -8,6 +8,8 @@ import { sicherungBereich } from './sicherung.js';
 import { videoBereich, videoVon } from './video.js';
 import { zeichen } from './profil.js';
 import { rang } from './punkte.js';
+import { kombosMit } from './kombos.js';
+import { finde, suchen, suchfeld, anzahl, nichts } from './suche.js';
 
 export const TABS = [
   { id: 'skills', name: 'Skills', bild: symbol('<rect x="8.5" y="4" width="11" height="15" rx="2" transform="rotate(10 14 11.5)"/><path d="M6.8 6.2 4.6 7a1.6 1.6 0 0 0-1 2l3.2 9.6a1.6 1.6 0 0 0 1.7 1.1"/>') },
@@ -31,41 +33,42 @@ export function handSchalter(id) {
     <input id="${id}" class="schalter" type="checkbox" role="switch" data-hand ${zustand.linkshaender ? 'checked' : ''}></label>`;
 }
 
-export function sortiert(skills) {
-  const { sortierung, absteigend } = zustand;
-  // Bei Gleichstand: erst das andere Kriterium zu deinen Gunsten, dann der Name.
-  return [...skills].sort((a, b) =>
-    (a[sortierung] - b[sortierung]) * (absteigend ? -1 : 1)
-    || (sortierung === 'effekt' ? a.schwierigkeit - b.schwierigkeit : b.effekt - a.effekt)
-    || a.name.localeCompare(b.name, 'de'));
-}
-
-function sortierKnopf(id, name) {
-  const aktiv = zustand.sortierung === id;
-  const richtung = zustand.absteigend ? 'hoch zuerst' : 'niedrig zuerst';
-  return `<button type="button" data-sortierung="${id}" aria-pressed="${aktiv}" aria-label="Nach ${name} sortieren${aktiv ? `, ${richtung}` : ''}">
-    ${name}<span aria-hidden="true">${aktiv ? (zustand.absteigend ? ' ↓' : ' ↑') : ''}</span></button>`;
-}
-
 // Leicht zu lernen und trotzdem eindrucksvoll.
 const lohntSich = (s) => s.schwierigkeit <= 2 && s.effekt >= 4;
 
-export function uebersicht({ skills, kategorien }) {
-  const gewaehlt = kategorien.some((k) => k.id === zustand.kategorie) ? zustand.kategorie : 'alle';
-  const liste = sortiert(skills.filter((s) => (gewaehlt === 'alle' || s.kategorie === gewaehlt) && (!zustand.lohnt || lohntSich(s)) && (!zustand.nurFavoriten || zustand.favoriten.includes(s.id))));
+const skillKarte = (s, kategorien) => `<li><a class="karte" href="#/skill/${sicher(s.id)}">
+      <span class="karte-kopf"><strong>${sicher(s.name)}</strong>${istEntwurf(s) ? entwurf() : ''}</span>
+      <span class="neben">${kategorieName(s, kategorien)}${s.nurVideo ? ' · Video' : ''}${standKurz(s.id)}</span>${wertungen(s)}</a></li>`;
+
+// Beim Suchen zählen die Filter nicht, damit man nichts übersieht.
+export function skillListe({ skills, kategorien }) {
+  const reihe = (liste) => sortiere(liste, zustand.sortierung, zustand.absteigend);
+  if (suchen.skills.trim()) {
+    const liste = finde(reihe(skills), suchen.skills, (s) => ({ name: s.name, auch: kategorieName(s, kategorien), sonst: text(s.kurz) }));
+    return liste.length ? `${anzahl(liste.length, 'Skill', 'Skills')}<ul class="karten">${liste.map((s) => skillKarte(s, kategorien)).join('')}</ul>` : nichts;
+  }
+  const gewaehlt = gewaehlteKategorie(kategorien);
+  const liste = reihe(skills.filter((s) => (gewaehlt === 'alle' || s.kategorie === gewaehlt) && (!zustand.lohnt || lohntSich(s)) && (!zustand.nurFavoriten || zustand.favoriten.includes(s.id))));
+  return `<ul class="karten">${liste.map((s) => skillKarte(s, kategorien)).join('')
+      || `<li class="leer">${zustand.nurFavoriten ? 'Hier ist noch kein Favorit. Öffne einen Skill und tippe auf das Herz.' : zustand.lohnt ? 'In dieser Kategorie ist gerade nichts leicht und zugleich eindrucksvoll. Wähle „Alle“ oder schalte „Lohnt sich“ aus.' : 'In dieser Kategorie gibt es noch keine Skills.'}</li>`}</ul>`;
+}
+
+const gewaehlteKategorie = (kategorien) => (kategorien.some((k) => k.id === zustand.kategorie) ? zustand.kategorie : 'alle');
+
+export function uebersicht(daten) {
+  const { skills, kategorien } = daten;
+  const gewaehlt = gewaehlteKategorie(kategorien);
   const chips = [{ id: 'alle', name: 'Alle' }, ...kategorien].map((k) =>
     `<button type="button" class="chip" data-kategorie="${sicher(k.id)}" aria-pressed="${k.id === gewaehlt}">${sicher(k.name)}</button>`).join('');
   return `<header class="kopf"><h1 tabindex="-1">Skills</h1>
       <span class="kopf-knoepfe"><a class="rund" href="#/profil" aria-label="Profil, Rang ${sicher(rang().name)}">${zeichen('klein-zeichen')}</a><button type="button" class="rund" data-einstellungen aria-label="Einstellungen">${ZAHNRAD}</button></span></header>
-    ${erinnerung(skills)}
+    ${suchfeld('skills', 'Skills')}
+    <div class="filter"${suchen.skills.trim() ? ' hidden' : ''}>${erinnerung(skills)}
     <div class="chips" role="group" aria-label="Kategorie">${chips}</div>
-    <div class="segment" role="group" aria-label="Sortierung">${sortierKnopf('schwierigkeit', 'Schwierigkeit')}${sortierKnopf('effekt', 'Effekt')}</div>
+    ${sortierung('sortierung', zustand.sortierung, zustand.absteigend)}
     <div class="lohnt"><button type="button" class="chip" data-lohnt aria-pressed="${zustand.lohnt}">${STERN}Lohnt sich</button><button type="button" class="chip" data-nurfavoriten aria-pressed="${zustand.nurFavoriten}">${HERZ}Favoriten</button>
-      ${zustand.lohnt ? '<p class="neben">Leicht und eindrucksvoll: Schwierigkeit bis 2, Effekt ab 4.</p>' : ''}</div>
-    <ul class="karten">${liste.map((s) => `<li><a class="karte" href="#/skill/${sicher(s.id)}">
-      <span class="karte-kopf"><strong>${sicher(s.name)}</strong>${istEntwurf(s) ? entwurf() : ''}</span>
-      <span class="neben">${kategorieName(s, kategorien)}${s.nurVideo ? ' · Video' : ''}${standKurz(s.id)}</span>${wertungen(s)}</a></li>`).join('')
-      || `<li class="leer">${zustand.nurFavoriten ? 'Hier ist noch kein Favorit. Öffne einen Skill und tippe auf das Herz.' : zustand.lohnt ? 'In dieser Kategorie ist gerade nichts leicht und zugleich eindrucksvoll. Wähle „Alle“ oder schalte „Lohnt sich“ aus.' : 'In dieser Kategorie gibt es noch keine Skills.'}</li>`}</ul>`;
+      ${zustand.lohnt ? '<p class="neben">Leicht und eindrucksvoll: Schwierigkeit bis 2, Effekt ab 4.</p>' : ''}</div></div>
+    <div id="treffer">${skillListe(daten)}</div>`;
 }
 
 function medium(m) {
@@ -80,7 +83,7 @@ function medium(m) {
 const klappe = (titel, inhalt) =>
   `<details class="klappe" data-klappe="${titel}"><summary>${titel}${PFEIL}</summary><div class="klappe-inhalt">${inhalt}</div></details>`;
 
-export function detail(skill, { skills, kategorien, stufen, uebergaenge }) {
+export function detail(skill, { skills, kategorien, stufen, uebergaenge, vorlagen }) {
   const medien = skill.medien ?? [];
   const zeige = (typ) => medien.filter((m) => m.typ === typ).map(medium).join('');
   const vor = (skill.voraussetzungen ?? []).map((id) => skills.find((s) => s.id === id)).filter(Boolean);
@@ -105,6 +108,7 @@ export function detail(skill, { skills, kategorien, stufen, uebergaenge }) {
     ${skill.nurVideo ? '' : videoBereich(skill)}
     ${uebergangsListe(skill, uebergaenge)}
     <section class="klappen">
+      ${klappe('Kombos mit diesem Trick', kombosMit(skill.id, vorlagen) || leer('Noch keine Kombo mit diesem Trick.'))}
       ${(skill.fehler ?? []).length || !skill.nurVideo ? klappe('Typische Fehler', (skill.fehler ?? []).map((f) => `<div class="fehler"><b>${text(f.fehler)}</b><p>${textMitLinks(f.tipp)}</p></div>`).join('') || leer('Noch keine Fehler eingetragen.')) : ''}
       ${links.length || !(skill.tutorials ?? []).length ? klappe('Mehr im Netz', links.map((t) => `<a class="zeile" href="${sicher(t.url)}" target="_blank" rel="noopener noreferrer">${sicher(t.titel)}${PFEIL}</a>`).join('') || leer('Noch kein Tutorial eingetragen.')) : ''}
       ${klappe('Eigene Bilder und Clips', zeige('bild') + zeige('clip') || leer('Hier ist Platz für deine Bilder und Clips.'))}

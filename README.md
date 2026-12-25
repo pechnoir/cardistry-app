@@ -55,7 +55,9 @@ Bei Kombos sucht die App den Weg zwischen zwei Skills selbst. Dafür stehen in `
 
 ### Fertige Kombos
 
-Sie stehen in `data/kombos.json`. `art` ist `klassiker` (weit verbreitete Verbindung) oder `vorschlag` (eigene Idee). `skills` nennt die `id` der Skills in der richtigen Reihenfolge.
+Sie stehen in `data/kombos.json`. `art` ist `klassiker` (weit verbreitete Verbindung) oder `vorschlag` (eigene Idee). `schwierigkeit` und `effekt` gehen von 1 bis 5. Hast du beides geprüft, setze `geprueft` auf `true`. `skills` nennt die `id` der Skills in der richtigen Reihenfolge.
+
+Eigene Kombos in der App bekommen ihre Wertung automatisch: so schwer wie ihr schwerster Trick, so eindrucksvoll wie ihr stärkster.
 
 ### Videos und Tutorials eintragen
 

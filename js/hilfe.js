@@ -4,6 +4,7 @@ import { sicher } from './text.js';
 import { zustand, vorTagen } from './speicher.js';
 import { text, textMitLinks, skillName, PFEIL, entwurf, leer, zurueck, bildFassung } from './bausteine.js';
 import { haeufigeFehler } from './fehler.js';
+import { finde, suchen, suchfeld, anzahl, nichts } from './suche.js';
 
 const pruefen = (x) => (x.geprueft ? '' : entwurf('Entwurf, bitte prüfen'));
 const kopf = (titel) => `<header class="kopf"><h1 tabindex="-1">${titel}</h1></header>`;
@@ -29,6 +30,19 @@ function deckZeile({ deckcheck }) {
   return `<ul class="liste">${zeile('#/hilfe/deck', 'Deck-Check', stand)}</ul>`;
 }
 
+// Auch Rückfragen und Ursachen durchsuchen: Man nennt ein Problem oft anders als die App.
+const alleWorte = (knoten, ursachen) => knoten.antworten.flatMap((a) =>
+  [knoten.frage, a.text, ursachen.find((u) => u.id === a.ursache)?.name, ...(a.weiter ? alleWorte(a.weiter, ursachen) : [])]).join(' ');
+
+// Sucht in Tricks und Problemen. Ohne Suchtext bleibt die normale Startseite stehen.
+export function hilfeTreffer({ skills, symptome, ursachen }) {
+  if (!suchen.hilfe.trim()) return '';
+  const tricks = skills.filter((s) => symptome.some((x) => x.skill === s.id)).map((s) => ({ ...s, ziel: `#/hilfe/skill/${s.id}`, klein: 'Alle Probleme bei diesem Trick' }));
+  const probleme = symptome.map((s) => ({ ...s, name: text(s.name), trick: s.skill ? skillName(s.skill) : '', ziel: `#/hilfe/symptom/${s.id}`, klein: s.skill ? sicher(skillName(s.skill)) : 'Bei allen Tricks' }));
+  const liste = finde([...tricks, ...probleme], suchen.hilfe, (x) => ({ name: x.name, auch: x.trick, sonst: x.trick === undefined ? '' : text(alleWorte(x.start, ursachen)) }));
+  return liste.length ? `${anzahl(liste.length, 'Treffer', 'Treffer')}<ul class="liste">${liste.map((x) => zeile(x.ziel, x.trick === undefined ? sicher(x.name) : x.name, x.klein)).join('')}</ul>` : nichts;
+}
+
 function start(daten, skillId) {
   const skill = daten.skills.find((s) => s.id === skillId);
   if (skillId && !skill) return null;
@@ -41,7 +55,7 @@ function start(daten, skillId) {
   }).join('');
   return {
     titel: skill ? `Fehlerhilfe: ${skill.name}` : 'Fehlerhilfe',
-    html: `${skill ? zurueck(`#/skill/${skillId}`, skill.name) : ''}${kopf('Fehlerhilfe')}<div class="abschnitte">
+    html: `${skill ? zurueck(`#/skill/${skillId}`, skill.name) : ''}${kopf('Fehlerhilfe')}${skill ? '' : `${suchfeld('hilfe', 'Problem oder Trick')}<div id="treffer">${hilfeTreffer(daten)}</div>`}<div class="abschnitte filter"${!skill && suchen.hilfe.trim() ? ' hidden' : ''}>
       ${skill
         ? `<section><h2>${sicher(skill.name)}: Was klappt nicht?</h2>${eigene.length ? probleme(eigene) : leer('Für diesen Skill gibt es noch keine eigenen Probleme.')}</section>`
         : `${fehlerListe(daten.ursachen)}<section><h2>Bei welchem Trick hakt es?</h2>${auswahl}</section>`}

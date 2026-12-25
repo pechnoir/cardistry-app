@@ -70,7 +70,7 @@ function ortsName(pfad) {
   const [art, id] = pfad.split('/');
   if (art === 'skill') return skillName(id);
   if (art === 'lexikon' && id) return eintragName(id);
-  if (art === 'kombos' && id) return zustand.kombos.find((k) => k.id === id)?.name.trim() || 'Kombo';
+  if (art === 'kombos') return (id && zustand.kombos.find((k) => k.id === id)?.name.trim()) || 'Kombo';
   if (art === 'uebergang') return 'Übergang';
   return { hilfe: 'Fehlerhilfe', ueben: 'Üben', profil: 'Profil', lexikon: 'Lexikon' }[art] ?? 'Zurück';
 }
@@ -98,6 +98,22 @@ export function wertung(name, wert) {
 
 export const wertungen = (s) =>
   `<div class="wertungen">${wertung('Schwierigkeit', s.schwierigkeit)}${wertung('Effekt', s.effekt)}</div>`;
+
+// Bei Gleichstand: erst das andere Kriterium zu deinen Gunsten, dann der Name.
+export const sortiere = (liste, nach, absteigend) => [...liste].sort((a, b) =>
+  (a[nach] - b[nach]) * (absteigend ? -1 : 1)
+  || (nach === 'effekt' ? a.schwierigkeit - b.schwierigkeit : b.effekt - a.effekt)
+  || a.name.localeCompare(b.name, 'de'));
+
+// Umschalter "Schwierigkeit | Effekt". feld ist "sortierung" (Skills) oder "kombosortierung".
+export function sortierung(feld, aktuell, absteigend) {
+  const knopf = (id, name) => {
+    const aktiv = aktuell === id;
+    return `<button type="button" data-${feld}="${id}" aria-pressed="${aktiv}" aria-label="Nach ${name} sortieren${aktiv ? `, ${absteigend ? 'hoch' : 'niedrig'} zuerst` : ''}">
+    ${name}<span aria-hidden="true">${aktiv ? (absteigend ? ' ↓' : ' ↑') : ''}</span></button>`;
+  };
+  return `<div class="segment" role="group" aria-label="Sortierung">${knopf('schwierigkeit', 'Schwierigkeit')}${knopf('effekt', 'Effekt')}</div>`;
+}
 
 export const entwurf = (wort = 'Entwurf') => `<span class="entwurf">${wort}</span>`;
 export const istEntwurf = (s) => !s.geprueft?.wertung || !s.geprueft?.erklaerung;

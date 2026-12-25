@@ -3,7 +3,8 @@ import { setzeOrt, setzeEintraege } from './bausteine.js';
 import { uebergangsSeite } from './uebergang.js';
 import { lexikonSeite, trefferListe, eintragSeite } from './lexikon.js';
 import * as kombos from './kombos.js';
-import { hilfe, deckBefunde } from './hilfe.js';
+import { suchen } from './suche.js';
+import { hilfe, hilfeTreffer, deckBefunde } from './hilfe.js';
 import { ueben, setzeStatus, setzeStufe, heuteGeuebt } from './lernen.js';
 import { plan, bewerte, nimmZurueck } from './plan.js';
 import { sichere, pruefe, uebernimm, ladeFrage } from './sicherung.js';
@@ -11,14 +12,13 @@ import { spieleAb, spiegle } from './video.js';
 import { setzePunkte, ergaenzeTagebuch, trageKombo, punkte, rang } from './punkte.js';
 import { profilSeite, profilBlatt, setzeProfil, setzeFarbe, zahl } from './profil.js';
 import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
-import { TABS, uebersicht, detail, meldung, einstellungen } from './ansichten.js';
+import { TABS, uebersicht, skillListe, detail, meldung, einstellungen } from './ansichten.js';
 
 const inhalt = document.getElementById('inhalt');
 const tabs = document.getElementById('tabs');
 const blatt = document.getElementById('einstellungen');
 let daten;
 let ladefehler;
-let suche = '';
 let sicherungsMeldung = '';
 let gezeichnetAm;
 let gemerktHier = false; // Verhindert, dass ein Fehler beim selben Besuch doppelt zählt.
@@ -75,7 +75,7 @@ function zeichne(auffrischen = false) {
     const seite = uebergangsSeite(daten.uebergaenge.find((u) => u.id === id));
     inhalt.innerHTML = seite.html;
     titel = seite.titel;
-  } else if (bereich === 'lexikon' && !id) inhalt.innerHTML = lexikonSeite(daten, suche);
+  } else if (bereich === 'lexikon' && !id) inhalt.innerHTML = lexikonSeite(daten);
   else if (bereich === 'lexikon' && daten.lexikon.some((e) => e.id === id)) {
     const eintrag = daten.lexikon.find((e) => e.id === id);
     inhalt.innerHTML = eintragSeite(eintrag, daten);
@@ -120,7 +120,10 @@ function wechsle() {
   if (verlassen && !vorherige.startsWith(`#/kombos/${verlassen}`)) kombos.raeumeAuf(verlassen);
   gemerktHier = false;
   sicherungsMeldung = '';
-  if (!zurueck && vorherige === '#/lexikon') suche = ''; // frisch geöffnet, nicht zurückgekehrt
+  if (!zurueck) { // frisch geöffnet, nicht zurückgekehrt
+    const frisch = vorherige.match(/^#\/(skills|kombos|hilfe|lexikon)$/)?.[1] ?? (vorherige.endsWith('/bearbeiten') ? 'hinzu' : null);
+    if (frisch) suchen[frisch] = '';
+  }
   zeichne();
   inhalt.classList.remove('auftritt');
   void inhalt.offsetWidth; // startet die Animation neu
@@ -225,6 +228,13 @@ document.addEventListener('click', (e) => {
       absteigend: zustand.sortierung === sortierung ? !zustand.absteigend : sortierung === 'effekt',
     });
     aktualisiere(`[data-sortierung="${sortierung}"]`);
+  } else if (ziel.dataset.kombosortierung) {
+    const { kombosortierung: nach } = ziel.dataset;
+    merke({ komboSortierung: nach, komboAbsteigend: zustand.komboSortierung === nach ? !zustand.komboAbsteigend : nach === 'effekt' });
+    aktualisiere(`[data-kombosortierung="${nach}"]`);
+  } else if (ziel.dataset.komboart) {
+    merke({ komboArt: ziel.dataset.komboart });
+    aktualisiere(`[data-komboart="${ziel.dataset.komboart}"]`);
   } else if ('lohnt' in ziel.dataset) {
     merke({ lohnt: !zustand.lohnt });
     aktualisiere('[data-lohnt]');
@@ -313,15 +323,19 @@ document.addEventListener('click', (e) => {
   if (!('uebernehmen' in ziel.dataset)) juble(punkteVorher);
 });
 
+const TREFFER = { skills: skillListe, kombos: kombos.komboListe, hilfe: hilfeTreffer, lexikon: trefferListe, hinzu: kombos.hinzuListe };
 document.addEventListener('input', (e) => {
   if (e.target.id === 'komboname') kombos.benenne(e.target.closest('[data-kombo]').dataset.kombo, e.target.value);
   if (e.target.id === 'profilname') {
     setzeProfil({ name: e.target.value });
     zeichne();
   }
-  if (e.target.id !== 'suche') return;
-  suche = e.target.value;
-  document.getElementById('treffer').innerHTML = trefferListe(daten, suche);
+  const { suche } = e.target.dataset;
+  if (!suche) return;
+  suchen[suche] = e.target.value;
+  document.getElementById('treffer').innerHTML = TREFFER[suche](daten);
+  const filter = inhalt.querySelector('.filter');
+  if (filter) filter.hidden = Boolean(e.target.value.trim());
 });
 document.addEventListener('keydown', (e) => {
   if (['suche', 'komboname', 'profilname'].includes(e.target.id) && e.key === 'Enter') e.target.blur(); // blendet die Handy-Tastatur aus

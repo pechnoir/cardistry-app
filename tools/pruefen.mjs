@@ -90,7 +90,11 @@ for (const b of skills) {
   if (ohne.length && !b.startHinweis && !b.nurVideo) hinweise.push(`${b.id}: Umgreifen fehlt von ${ohne.join(', ')}`);
 }
 
-for (const k of lies('data/kombos.json')) {
+const kombos = lies('data/kombos.json');
+if (new Set(kombos.map((k) => k.id)).size !== kombos.length) probleme.push('Eine id kommt bei den Kombos doppelt vor.');
+for (const s of skills) if (s.kategorie !== 'fundamentals' && !kombos.some((k) => k.skills.includes(s.id))) hinweise.push(`${s.id}: kommt in keiner Kombo vor`);
+for (const k of kombos) {
+  for (const w of ['schwierigkeit', 'effekt']) if (!Number.isInteger(k[w]) || k[w] < 1 || k[w] > 5) melde(k, `${w} muss eine ganze Zahl von 1 bis 5 sein`);
   if (!/^[a-z0-9-]+$/.test(k.id)) melde(k, 'id nur aus Kleinbuchstaben, Zahlen und Bindestrichen');
   if (!['klassiker', 'vorschlag'].includes(k.art)) melde(k, 'art muss "klassiker" oder "vorschlag" sein');
   for (const id of k.skills) if (!ids.has(id)) melde(k, `Skill "${id}" gibt es nicht`);
@@ -137,4 +141,4 @@ if (probleme.length) {
   process.exit(1);
 }
 if (hinweise.length) console.log(`Hinweise:\n${hinweise.join('\n')}`);
-console.log(`Alles in Ordnung: ${skills.length} Skills, ${lexikon.length} Lexikon-Einträge, ${symptome.length} Symptome und ${ursachen.length} Ursachen geprüft.`);
+console.log(`Alles in Ordnung: ${skills.length} Skills, ${kombos.length} Kombos, ${lexikon.length} Lexikon-Einträge, ${symptome.length} Symptome und ${ursachen.length} Ursachen geprüft.`);

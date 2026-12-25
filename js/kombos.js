@@ -1,9 +1,10 @@
 // Kombos: Skills zu Abläufen aneinanderreihen. Gespeichert wird nach jeder Änderung.
 import { sicher } from './text.js';
 import { zustand, merke } from './speicher.js';
-import { textMitLinks, eintragName, symbol, PFEIL, entwurf, leer, zurueck, ziel } from './bausteine.js';
+import { text, textMitLinks, eintragName, symbol, PFEIL, entwurf, leer, zurueck, ziel, herkunft, wertungen, sortiere, sortierung } from './bausteine.js';
 import { standKurz } from './lernen.js';
 import { komboHeute } from './punkte.js';
+import { finde as sucheIn, suchen, suchfeld, anzahl, nichts } from './suche.js';
 
 const PLUS = symbol('<path d="M12 5v14M5 12h14"/>');
 const HOCH = symbol('<path d="m6 14.5 6-6 6 6"/>');
@@ -87,37 +88,62 @@ function wegAnzeige(von, nach, daten) {
     return `<div class="verbindung"><p>Passt direkt: Du bist schon im ${textMitLinks(`[[${griff}]]`)}.</p></div>`;
   }
   const [a, b] = [von, nach].map((id) => daten.skills.find((s) => s.id === id));
-  const hinweis = b?.startHinweis ?? (a?.nurVideo || b?.nurVideo ? 'Einer der beiden Tricks ist ein Video-Trick. Für das Umgreifen gibt es hier noch keine Anleitung.' : null);
+  const hinweis = b?.startHinweis ?? (a?.nurVideo || b?.nurVideo ? 'Für dieses Umgreifen gibt es noch keine Anleitung. Schließe zur Sicherheit erst das Deck und starte neu aus dem [[mechanics-grip]].' : null);
   return `<div class="verbindung fehlt"><p>${hinweis ? textMitLinks(hinweis) : 'Für dieses Umgreifen fehlt noch eine Anleitung.'}</p></div>`;
 }
 
 const ablaufText = (k) => k.skills.map((s) => sicher(eintragName(s))).join(' → ');
 
-function vorlagenListe(vorlagen, art, titel, text) {
-  const liste = vorlagen.filter((v) => v.art === art);
-  return liste.length ? `<section class="vorlagen"><h2>${titel}</h2><p class="neben unter">${text}</p><ul class="liste">${liste.map((v) =>
-    `<li><a class="auswahl" href="#/kombos/vorlage/${sicher(v.id)}"><span>${sicher(v.name)}<small>${ablaufText(v)}</small></span>${PFEIL}</a></li>`).join('')}</ul></section>` : '';
+// Eigene Kombos bekommen ihre Wertung aus den Skills, fertige haben eine eigene.
+export function mitWertung(k, skills) {
+  if (k.schwierigkeit) return k;
+  const drin = skills.filter((s) => k.skills.includes(s.id));
+  const hoechste = (feld) => Math.max(0, ...drin.map((s) => s[feld]));
+  return { ...k, schwierigkeit: hoechste('schwierigkeit'), effekt: hoechste('effekt') };
 }
 
-export function kombosSeite({ vorlagen }) {
-  const liste = zustand.kombos;
-  return `<header class="kopf"><h1 tabindex="-1">Kombos</h1>
-      <button type="button" class="rund" data-neuekombo aria-label="Neue Kombo">${PLUS}</button></header>
-    ${liste.length ? `<h2 class="unter">Meine Kombos</h2><ul class="liste kombos">${liste.map((k) =>
-      `<li><a class="auswahl" href="#/kombos/${sicher(k.id)}"><span>${anzeigeName(k)}<small>${ablaufText(k) || 'Noch leer'}</small></span>${PFEIL}</a></li>`).join('')}</ul>`
+const karte = (k) => `<li><a class="karte" href="#/kombos/${k.art ? 'vorlage/' : ''}${sicher(k.id)}">
+    <span class="karte-kopf"><strong>${anzeigeName(k)}</strong>${k.art && !k.geprueft ? entwurf() : ''}</span>
+    <span class="neben">${ablaufText(k) || 'Noch leer'}</span>${k.skills.length ? wertungen(k) : ''}</a></li>`;
+const karten = (liste) => `<ul class="karten">${liste.map(karte).join('')}</ul>`;
+
+// Für die Seite eines Skills: alle fertigen Kombos, in denen er vorkommt.
+export const kombosMit = (id, vorlagen) => sortiere(vorlagen.filter((v) => v.skills.includes(id)), 'schwierigkeit', false).map((v) =>
+  `<a class="zeile" href="${sicher(ziel(`kombos/vorlage/${v.id}`))}"><span>${sicher(v.name)}<small>${ablaufText(v)}</small></span>${PFEIL}</a>`).join('');
+
+const ARTEN = [['alle', 'Alle'], ['klassiker', 'Klassiker'], ['vorschlag', 'Zum Ausprobieren']];
+
+export function komboListe({ vorlagen, skills }) {
+  const eigene = zustand.kombos.map((k) => mitWertung(k, skills));
+  const reihe = (liste) => sortiere(liste, zustand.komboSortierung, zustand.komboAbsteigend);
+  if (suchen.kombos.trim()) {
+    const liste = sucheIn([...eigene, ...reihe(vorlagen)], suchen.kombos, (k) => ({ name: k.name, auch: k.skills.map(eintragName).join(' '), sonst: text(k.kurz) }));
+    return liste.length ? `${anzahl(liste.length, 'Kombo', 'Kombos')}${karten(liste)}` : nichts;
+  }
+  return `${eigene.length ? `<section><h2>Meine Kombos</h2>${karten(eigene)}</section>`
       : `<div class="bald kompakt">${symbol('<circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M8 11 16 7M8 13l8 4"/>')}<h2>Deine erste Kombo</h2>
         <p>Reihe Skills aneinander. Die App zeigt dir, wie du dazwischen umgreifst.</p><button type="button" class="knopf" data-neuekombo>Kombo anlegen</button></div>`}
-    ${vorlagenListe(vorlagen, 'klassiker', 'Klassiker', 'Verbindungen, die viele Cardists nutzen.')}
-    ${vorlagenListe(vorlagen, 'vorschlag', 'Zum Ausprobieren', 'Vorschläge der App, von leicht bis schwer.')}`;
+    <section class="vorlagen"><h2>Fertige Kombos</h2>
+      <div class="chips" role="group" aria-label="Art">${ARTEN.map(([id, name]) => `<button type="button" class="chip" data-komboart="${id}" aria-pressed="${zustand.komboArt === id}">${name}</button>`).join('')}</div>
+      ${sortierung('kombosortierung', zustand.komboSortierung, zustand.komboAbsteigend)}
+      ${karten(reihe(vorlagen.filter((v) => zustand.komboArt === 'alle' || v.art === zustand.komboArt)))}</section>`;
+}
+
+export function kombosSeite(daten) {
+  return `<header class="kopf"><h1 tabindex="-1">Kombos</h1>
+      <button type="button" class="rund" data-neuekombo aria-label="Neue Kombo">${PLUS}</button></header>
+    ${suchfeld('kombos', 'Kombos')}
+    <div id="treffer">${komboListe(daten)}</div>`;
 }
 
 export function komboSeite(k, daten, istVorlage) {
   const bekannt = (id) => daten.skills.some((s) => s.id === id);
   const kann = k.skills.filter((id) => zustand.lernen[id]?.status === 'kann').length;
-  return `<article class="detail">${zurueck('#/kombos', 'Kombos')}
+  return `<article class="detail">${herkunft() ?? zurueck('#/kombos', 'Kombos')}
     <h1 tabindex="-1">${anzeigeName(k)}</h1>
     ${istVorlage ? `<p class="vorspann">${sicher(k.kurz)}</p>${k.geprueft ? '' : entwurf('Entwurf, bitte prüfen')}` : ''}
-    ${k.skills.length ? `<p class="neben">${k.skills.length === 1 ? '1 Skill' : `${k.skills.length} Skills`}, davon ${kann} als „Kann ich“ markiert</p>
+    ${k.skills.length ? `<section class="flaeche">${wertungen(mitWertung(k, daten.skills))}${istVorlage ? '' : '<p class="neben wertung-text">Geschätzt: So schwer wie dein schwerster Trick, so eindrucksvoll wie dein stärkster.</p>'}</section>
+    <p class="neben">${k.skills.length === 1 ? '1 Skill' : `${k.skills.length} Skills`}, davon ${kann} als „Kann ich“ markiert</p>
     <ol class="ablauf">${k.skills.map((id, i) => `<li>${i ? wegAnzeige(k.skills[i - 1], id, daten) : ''}
       ${bekannt(id) ? `<a class="auswahl flaeche-link" href="${sicher(ziel(`skill/${id}`))}"><b class="nummer">${i + 1}</b><span><strong>${sicher(eintragName(id))}</strong>${standKurz(id)}</span>${PFEIL}</a>`
         : `<p class="flaeche">${i + 1}. Dieser Skill ist nicht mehr vorhanden.</p>`}</li>`).join('')}</ol>`
@@ -125,8 +151,20 @@ export function komboSeite(k, daten, istVorlage) {
     <p class="aktionen">${istVorlage ? `<button type="button" class="knopf" data-vorlage="${sicher(k.id)}">Zu meinen Kombos</button>` : `${k.skills.length > 1 ? `<button type="button" class="knopf" data-kombogeuebt="${sicher(k.id)}"${komboHeute(k.id) ? ' aria-disabled="true"' : ''}>${komboHeute(k.id) ? '✓ Heute geübt' : 'Heute geübt'}</button>` : ''}<a class="leise" href="#/kombos/${sicher(k.id)}/bearbeiten">Bearbeiten</a>`}</p></article>`;
 }
 
+export function hinzuListe({ skills, kategorien }) {
+  const chips = (liste) => `<div class="verweise">${liste.map((s) =>
+    `<button type="button" class="chip" data-hinzu="${sicher(s.id)}">${PLUS}${sicher(s.name)}</button>`).join('')}</div>`;
+  if (suchen.hinzu.trim()) {
+    const liste = sucheIn(skills, suchen.hinzu, (s) => ({ name: s.name, auch: kategorien.find((k) => k.id === s.kategorie)?.name }));
+    return liste.length ? chips(liste) : nichts;
+  }
+  return kategorien.map((kat) => {
+    const liste = skills.filter((s) => s.kategorie === kat.id);
+    return liste.length ? `<h3>${sicher(kat.name)}</h3>${chips(liste)}` : '';
+  }).join('');
+}
+
 export function komboBearbeiten(k, daten) {
-  const { skills, kategorien } = daten;
   const knopf = (art, i, bild, was, aus) =>
     `<button type="button" class="klein" data-${art}="${i}" aria-label="${sicher(eintragName(k.skills[i]))} ${was}"${aus ? ' disabled' : ''}>${bild}</button>`;
   const lage = (i) => {
@@ -140,11 +178,7 @@ export function komboBearbeiten(k, daten) {
       `<li><span><b class="nummer">${i + 1}</b><span>${sicher(eintragName(id))}${i ? lage(i) : ''}</span></span>
         <span class="knoepfe">${knopf('hoch', i, HOCH, 'nach oben', i === 0)}${knopf('runter', i, RUNTER, 'nach unten', i === k.skills.length - 1)}${knopf('entfernen', i, WEG, 'entfernen')}</span></li>`).join('')}</ol>`
       : leer('Tippe unten auf einen Skill, um ihn hinzuzufügen.')}</section>
-    <section><h2>Skill hinzufügen</h2>${kategorien.map((kat) => {
-      const liste = skills.filter((s) => s.kategorie === kat.id);
-      return liste.length ? `<h3>${sicher(kat.name)}</h3><div class="verweise">${liste.map((s) =>
-        `<button type="button" class="chip" data-hinzu="${sicher(s.id)}">${PLUS}${sicher(s.name)}</button>`).join('')}</div>` : '';
-    }).join('')}</section>
+    <section><h2>Skill hinzufügen</h2>${suchfeld('hinzu', 'Skill')}<div id="treffer">${hinzuListe(daten)}</div></section>
     <p class="neben">Änderungen werden sofort auf diesem Gerät gespeichert.</p>
     <p class="aktionen"><a class="knopf" href="#/kombos/${sicher(k.id)}">Fertig</a><button type="button" class="leise" data-komboweg>Kombo löschen</button></p>
     <p class="nur-vorlesen" role="status" id="meldung"></p></article>`;

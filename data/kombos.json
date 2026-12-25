@@ -1,221 +1,104 @@
 [
-  {
-    "id": "faro-cascade",
-    "name": "Faro mit Cascade",
-    "art": "klassiker",
-    "geprueft": false,
-    "kurz": "Verzahnen, Bogen bauen, rauschen lassen.",
-    "skills": [
-      "faro-shuffle",
-      "cascade"
-    ]
-  },
-  {
-    "id": "faro-giant-fan",
-    "name": "Vom Faro zum Riesenfächer",
-    "art": "klassiker",
-    "geprueft": false,
-    "kurz": "Aus zwei verzahnten Hälften wird ein doppelt hoher Fächer.",
-    "skills": [
-      "faro-shuffle",
-      "giant-fan"
-    ]
-  },
-  {
-    "id": "band-und-welle",
-    "name": "Band und Welle",
-    "art": "klassiker",
-    "geprueft": false,
-    "kurz": "Ausbreiten, umdrehen, aufnehmen. Sieht schwer aus und ist es nicht.",
-    "skills": [
-      "ribbon-spread",
-      "ribbon-turnover",
-      "mechanics-grip"
-    ]
-  },
-  {
-    "id": "riffle-cascade",
-    "name": "Riffle mit Cascade",
-    "art": "klassiker",
-    "geprueft": false,
-    "kurz": "Aus dem normalen Mischen wird ein hoher, langer Fall.",
-    "skills": [
-      "riffle-bridge",
-      "cascade"
-    ]
-  },
-  {
-    "id": "erste-schritte",
-    "name": "Ruhiger Einstieg",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Drei leichte Bewegungen, die gut ineinander übergehen.",
-    "skills": [
-      "swing-cut",
-      "charlier-cut",
-      "thumb-fan"
-    ]
-  },
-  {
-    "id": "tisch",
-    "name": "Am Tisch",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Mischen, ausbreiten und das ganze Deck umdrehen.",
-    "skills": [
-      "riffle-tisch",
-      "ribbon-spread",
-      "ribbon-turnover",
-      "mechanics-grip"
-    ]
-  },
-  {
-    "id": "regen",
-    "name": "Kartenregen",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Erst fließen die Karten langsam, dann springen sie.",
-    "skills": [
-      "running-cut",
-      "dribble",
-      "card-spring"
-    ]
-  },
-  {
-    "id": "faecher-runde",
-    "name": "Fächer-Runde",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Drei Fächer, jeder etwas schwerer als der letzte.",
-    "skills": [
-      "thumb-fan",
-      "one-hand-fan",
-      "pressure-fan"
-    ]
-  },
-  {
-    "id": "finale",
-    "name": "Großes Finale",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Beide Hände arbeiten, am Ende öffnet sich der Riesenfächer.",
-    "skills": [
-      "swing-cut",
-      "doppel-charlier",
-      "faro-shuffle",
-      "giant-fan"
-    ]
-  },
-  {
-    "id": "riffle-fan-schluss",
-    "name": "Riffle Fan mit Schluss",
-    "art": "klassiker",
-    "geprueft": false,
-    "kurz": "Schnurrend auf, einhändig wieder zu.",
-    "skills": [
-      "riffle-fan",
-      "one-hand-close"
-    ]
-  },
-  {
-    "id": "arm-fang",
-    "name": "Arm Spread mit Fang",
-    "art": "klassiker",
-    "geprueft": false,
-    "kurz": "Das Band liegt auf dem Arm, fliegt hoch und landet in der Hand.",
-    "skills": [
-      "arm-spread",
-      "arm-spread-catch"
-    ]
-  },
-  {
-    "id": "luftnummer",
-    "name": "Luftnummer",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Drei Würfe, vom ganzen Deck bis zur einzelnen Karte.",
-    "skills": [
-      "deck-flip",
-      "packet-toss",
-      "boomerang"
-    ]
-  },
-  {
-    "id": "eine-karte",
-    "name": "Nur eine Karte",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Schweben, drehen, fliegen. Alles mit einer einzigen Karte.",
-    "skills": [
-      "isolation",
-      "pirouette",
-      "boomerang"
-    ]
-  },
-  {
-    "id": "faecher-show",
-    "name": "Fächer-Show",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Vor, zurück und am Ende zwei Fächer auf einmal.",
-    "skills": [
-      "thumb-fan",
-      "reverse-fan",
-      "riffle-fan",
-      "one-hand-close",
-      "double-fan"
-    ]
-  },
-  {
-    "id": "fliegende-paeckchen",
-    "name": "Fliegende Päckchen",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Erst flach werfen, dann drehen.",
-    "skills": [
-      "packet-toss",
-      "deck-flip",
-      "card-throw"
-    ]
-  },
-  {
-    "id": "mischen-mit-stil",
-    "name": "Mischen mit Stil",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Vom Riffeln über den Bogen in den Fächer.",
-    "skills": [
-      "riffle-bridge",
-      "cascade",
-      "riffle-fan",
-      "one-hand-close"
-    ]
-  },
-  {
-    "id": "casino-tisch",
-    "name": "Am Kartentisch",
-    "art": "klassiker",
-    "geprueft": false,
-    "kurz": "Waschen, riffeln, abziehen, riffeln, abheben: So wird am Tisch oft gemischt.",
-    "skills": [
-      "wash",
-      "riffle-tisch",
-      "strip-shuffle",
-      "riffle-tisch",
-      "triple-cut"
-    ]
-  },
-  {
-    "id": "cut-klassiker",
-    "name": "Cut-Klassiker",
-    "art": "vorschlag",
-    "geprueft": false,
-    "kurz": "Vom einfachen Schwung zum berühmten Sybil. Zwei Tricks lernst du per Video.",
-    "skills": [
-      "swing-cut",
-      "charlier-cut",
-      "sybil-cut",
-      "revolution-cut"
-    ]
-  }
+  { "id": "faro-cascade", "name": "Faro mit Cascade", "art": "klassiker", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Verzahnen, Bogen bauen, rauschen lassen.", "skills": [ "faro-shuffle", "cascade" ] },
+  { "id": "faro-giant-fan", "name": "Vom Faro zum Riesenfächer", "art": "klassiker", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Aus zwei verzahnten Hälften wird ein doppelt hoher Fächer.", "skills": [ "faro-shuffle", "giant-fan" ] },
+  { "id": "band-und-welle", "name": "Band und Welle", "art": "klassiker", "geprueft": false, "schwierigkeit": 2, "effekt": 5, "kurz": "Ausbreiten, umdrehen, aufnehmen. Sieht schwer aus und ist es nicht.", "skills": [ "ribbon-spread", "ribbon-turnover", "mechanics-grip" ] },
+  { "id": "riffle-cascade", "name": "Riffle mit Cascade", "art": "klassiker", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Aus dem normalen Mischen wird ein hoher, langer Fall.", "skills": [ "riffle-bridge", "cascade" ] },
+  { "id": "erste-schritte", "name": "Ruhiger Einstieg", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 3, "kurz": "Drei leichte Bewegungen, die gut ineinander übergehen.", "skills": [ "swing-cut", "charlier-cut", "thumb-fan" ] },
+  { "id": "tisch", "name": "Am Tisch", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 5, "kurz": "Mischen, ausbreiten und das ganze Deck umdrehen.", "skills": [ "riffle-tisch", "ribbon-spread", "ribbon-turnover", "mechanics-grip" ] },
+  { "id": "regen", "name": "Kartenregen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Erst fließen die Karten langsam, dann springen sie.", "skills": [ "running-cut", "dribble", "card-spring" ] },
+  { "id": "faecher-runde", "name": "Fächer-Runde", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Drei Fächer, jeder etwas schwerer als der letzte.", "skills": [ "thumb-fan", "one-hand-fan", "pressure-fan" ] },
+  { "id": "finale", "name": "Großes Finale", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Beide Hände arbeiten, am Ende öffnet sich der Riesenfächer.", "skills": [ "swing-cut", "doppel-charlier", "faro-shuffle", "giant-fan" ] },
+  { "id": "riffle-fan-schluss", "name": "Riffle Fan mit Schluss", "art": "klassiker", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Schnurrend auf, einhändig wieder zu.", "skills": [ "riffle-fan", "one-hand-close" ] },
+  { "id": "arm-fang", "name": "Arm Spread mit Fang", "art": "klassiker", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Das Band liegt auf dem Arm, fliegt hoch und landet in der Hand.", "skills": [ "arm-spread", "arm-spread-catch" ] },
+  { "id": "luftnummer", "name": "Luftnummer", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 5, "kurz": "Drei Würfe, vom ganzen Deck bis zur einzelnen Karte.", "skills": [ "deck-flip", "packet-toss", "boomerang" ] },
+  { "id": "eine-karte", "name": "Nur eine Karte", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Schweben, drehen, fliegen. Alles mit einer einzigen Karte.", "skills": [ "isolation", "pirouette", "boomerang" ] },
+  { "id": "faecher-show", "name": "Fächer-Show", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Vor, zurück und am Ende zwei Fächer auf einmal.", "skills": [ "thumb-fan", "reverse-fan", "riffle-fan", "one-hand-close", "double-fan" ] },
+  { "id": "fliegende-paeckchen", "name": "Fliegende Päckchen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 4, "kurz": "Erst flach werfen, dann drehen.", "skills": [ "packet-toss", "deck-flip", "card-throw" ] },
+  { "id": "mischen-mit-stil", "name": "Mischen mit Stil", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Vom Riffeln über den Bogen in den Fächer.", "skills": [ "riffle-bridge", "cascade", "riffle-fan", "one-hand-close" ] },
+  { "id": "casino-tisch", "name": "Am Kartentisch", "art": "klassiker", "geprueft": false, "schwierigkeit": 2, "effekt": 3, "kurz": "Waschen, riffeln, abziehen, riffeln, abheben: So wird am Tisch oft gemischt.", "skills": [ "wash", "riffle-tisch", "strip-shuffle", "riffle-tisch", "triple-cut" ] },
+  { "id": "cut-klassiker", "name": "Cut-Klassiker", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 4, "kurz": "Vom einfachen Schwung zum berühmten Sybil. Zwei Tricks lernst du per Video.", "skills": [ "swing-cut", "charlier-cut", "sybil-cut", "revolution-cut" ] },
+  { "id": "erster-auftritt", "name": "Erster Auftritt", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 3, "kurz": "Karten regnen lassen, abheben, auffächern.", "skills": [ "dribble", "swing-cut", "thumb-fan" ] },
+  { "id": "ganz-in-ruhe", "name": "Ganz in Ruhe", "art": "vorschlag", "geprueft": false, "schwierigkeit": 1, "effekt": 2, "kurz": "Drei leichte Bewegungen zum Warmwerden.", "skills": [ "overhand-shuffle", "swing-cut", "hand-spread" ] },
+  { "id": "tisch-start", "name": "Tisch-Start", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 2, "kurz": "Durchmischen, abziehen, abheben.", "skills": [ "wash", "strip-shuffle", "triple-cut" ] },
+  { "id": "ausbreiten", "name": "Alles zeigen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 4, "kurz": "Drei Arten, die Karten auszubreiten.", "skills": [ "hand-spread", "thumb-fan", "ribbon-spread" ] },
+  { "id": "mischen-und-regnen", "name": "Mischen und regnen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 3, "kurz": "Ein ruhiger Mix, dann ein Regen und ein einhändiger Schluss.", "skills": [ "hindu-shuffle", "dribble", "charlier-cut" ] },
+  { "id": "warm-werden", "name": "Warm werden", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 3, "kurz": "Gut für die ersten Minuten jeder Runde.", "skills": [ "overhand-shuffle", "running-cut", "dribble" ] },
+  { "id": "tisch-zu-hand", "name": "Vom Tisch in die Hand", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 3, "kurz": "Drei Päckchen stapeln, dann in den Händen weiter abheben.", "skills": [ "triple-cut", "running-cut", "charlier-cut" ] },
+  { "id": "abziehen-und-legen", "name": "Abziehen und auslegen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 4, "kurz": "Zwei Tisch-Mischungen, dann das lange Kartenband.", "skills": [ "strip-shuffle", "riffle-tisch", "ribbon-spread" ] },
+  { "id": "casino-show", "name": "Casino-Show", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 4, "kurz": "Vom Kartenhaufen zum sauberen Band.", "skills": [ "wash", "riffle-tisch", "ribbon-spread" ] },
+  { "id": "band-finale", "name": "Band-Finale", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 5, "kurz": "Ruhig mischen, auslegen, die Welle laufen lassen.", "skills": [ "hindu-shuffle", "ribbon-spread", "ribbon-turnover" ] },
+  { "id": "einhand-solo", "name": "Einhand-Solo", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Cut, Fächer und Schließen mit nur einer Hand.", "skills": [ "charlier-cut", "one-hand-fan", "one-hand-close" ] },
+  { "id": "auf-und-zu", "name": "Auf und zu", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Zwei Fächer in zwei Richtungen, jedes Mal einhändig geschlossen.", "skills": [ "thumb-fan", "one-hand-close", "reverse-fan", "one-hand-close" ] },
+  { "id": "druck-faecher", "name": "Weit auf, sauber zu", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Ein großer Fächer, einhändig geschlossen, dann ein Cut.", "skills": [ "pressure-fan", "one-hand-close", "charlier-cut" ] },
+  { "id": "zwei-haende", "name": "Beide Hände", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Beide Hände machen gleichzeitig dasselbe.", "skills": [ "doppel-charlier", "double-fan" ] },
+  { "id": "drei-haelften", "name": "Schritt für Schritt doppelt", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Erst eine Hand, dann beide.", "skills": [ "swing-cut", "charlier-cut", "doppel-charlier", "double-fan" ] },
+  { "id": "riesen-finale", "name": "Riesen-Finale", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Zweimal verzahnen, dann der riesige Fächer.", "skills": [ "riffle-bridge", "faro-shuffle", "giant-fan" ] },
+  { "id": "wasserfall", "name": "Wasserfall", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Dreimal rauschende Karten hintereinander.", "skills": [ "dribble", "riffle-bridge", "cascade" ] },
+  { "id": "feder", "name": "Gespannte Feder", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Die Karten springen zwischen zwei ruhigen Bewegungen.", "skills": [ "swing-cut", "card-spring", "thumb-fan" ] },
+  { "id": "arm-show", "name": "Arm-Show", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Karten auf dem Arm ausbreiten und auffangen.", "skills": [ "dribble", "arm-spread", "arm-spread-catch" ] },
+  { "id": "bumerang-cut", "name": "Cut und Wurf", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 5, "kurz": "Einhändig abheben, eine Karte kreisen lassen, das Deck drehen.", "skills": [ "charlier-cut", "boomerang", "deck-flip" ] },
+  { "id": "wurf-starter", "name": "Wurf-Starter", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 4, "kurz": "Drei Würfe für den Anfang.", "skills": [ "deck-flip", "boomerang", "card-throw" ] },
+  { "id": "paeckchen-cut", "name": "Päckchen im Flug", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 4, "kurz": "Ein Päckchen schwingt, eins fliegt.", "skills": [ "swing-cut", "packet-toss", "charlier-cut" ] },
+  { "id": "karte-tanzt", "name": "Die Karte tanzt", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Erst dreht sie sich, dann steht sie still in der Luft.", "skills": [ "pirouette", "isolation" ] },
+  { "id": "wirbel", "name": "Wirbel", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 4, "kurz": "Drei Drehungen mit einer einzigen Karte.", "skills": [ "ferris-twirl", "around-the-world", "pirouette" ] },
+  { "id": "charmeur", "name": "Der Beschwörer", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Eine Karte wandert, schwebt und dreht sich.", "skills": [ "snake-charmer", "isolation", "ferris-twirl" ] },
+  { "id": "einmal-um-die-welt", "name": "Einmal um die Welt", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Die Karte wandert um die Finger und fliegt am Ende davon.", "skills": [ "around-the-world", "snake-charmer", "flick" ] },
+  { "id": "schnipser", "name": "Schnipser", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Eine Karte schnipsen, kreisen lassen, werfen.", "skills": [ "flick", "boomerang", "card-throw" ] },
+  { "id": "sybil-faecher", "name": "Sybil und Fächer", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Viele Päckchen, dann ein ruhiger Fächer.", "skills": [ "sybil-cut", "thumb-fan", "one-hand-close" ] },
+  { "id": "display-duo", "name": "Display-Duo", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Zwei bekannte Bilder aus mehreren Päckchen.", "skills": [ "sybil-cut", "spin-doctor" ] },
+  { "id": "spin-finale", "name": "Spin-Finale", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Ruhig anfangen, mit Drehung enden.", "skills": [ "swing-cut", "spin-doctor", "deck-flip" ] },
+  { "id": "einhand-cuts", "name": "Einhand-Cuts", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Drei einhändige Cuts hintereinander.", "skills": [ "charlier-cut", "revolution-cut", "scissor-cut" ] },
+  { "id": "einhand-leiter", "name": "Einhand-Leiter", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Vom leichtesten zum schwersten einhändigen Cut.", "skills": [ "charlier-cut", "shovel-cut", "scissor-cut", "kryptonite" ] },
+  { "id": "drehmoment", "name": "Alles dreht sich", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Zwei drehende Cuts, dann eine einzelne Karte.", "skills": [ "swivel-cut", "revolution-cut", "pirouette" ] },
+  { "id": "cut-starter", "name": "Cut-Starter", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 3, "kurz": "Drei Cuts, mit denen du früh anfangen kannst.", "skills": [ "swing-cut", "swivel-cut", "tumblr-cut" ] },
+  { "id": "schaufel-und-schere", "name": "Schaufel und Schere", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 3, "kurz": "Zwei einhändige Cuts mit einem zweihändigen dazwischen.", "skills": [ "shovel-cut", "tumblr-cut", "scissor-cut" ] },
+  { "id": "sturm", "name": "Sturm", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Schnelle Cuts, am Ende fliegt eine Karte.", "skills": [ "tumblr-cut", "tornado-cut", "hot-shot-cut" ] },
+  { "id": "zweihand-reise", "name": "Zweihand-Reise", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Drei Cuts, die ineinander übergehen sollen.", "skills": [ "kalush-cut", "werm", "tornado-cut" ] },
+  { "id": "wurm-und-schlange", "name": "Wurm und Schlange", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Erst kriecht es, dann schlängelt es.", "skills": [ "werm", "anaconda" ] },
+  { "id": "anaconda-regen", "name": "Regen und Schlange", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Dreimal lose fallende Karten, immer wilder.", "skills": [ "dribble", "anaconda", "card-spring" ] },
+  { "id": "arm-schlange", "name": "Arm und Schlange", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Eine lange Reihe auf dem Arm, dann der große Dribble.", "skills": [ "arm-spread", "anaconda", "thumb-fan" ] },
+  { "id": "pandora-box", "name": "Die Büchse öffnen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Vom Klassiker zu zwei anspruchsvollen Cuts.", "skills": [ "sybil-cut", "pandora", "molecule-cut" ] },
+  { "id": "meister-cuts", "name": "Meister-Cuts", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Drei sehr anspruchsvolle Cuts. Ein Ziel für später.", "skills": [ "molecule-cut", "jackson-five", "spin-doctor" ] },
+  { "id": "spinnennetz", "name": "Spinnennetz", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Drei Cuts mit wechselndem Tempo.", "skills": [ "spider-cut", "kalush-cut", "swivel-cut" ] },
+  { "id": "spinne-und-wurm", "name": "Spinne und Wurm", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Zwei auffällige Cuts, dann ein ruhiger Schluss.", "skills": [ "spider-cut", "werm", "charlier-cut" ] },
+  { "id": "finger-akrobatik", "name": "Finger-Akrobatik", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Zwei schwere Cuts für geübte Finger.", "skills": [ "kryptonite", "jackson-five" ] },
+  { "id": "fuenf-paeckchen", "name": "Fünf auf einen Streich", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Ein schwerer Cut, umrahmt von zwei leichten.", "skills": [ "swing-cut", "jackson-five", "charlier-cut" ] },
+  { "id": "spinnen-kryptonite", "name": "Kleines Kraftwerk", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Zwei Cuts, dann ein großer Fächer.", "skills": [ "spider-cut", "kryptonite", "pressure-fan" ] },
+  { "id": "pandora-faecher", "name": "Pandora und Fächer", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Ein großer Cut, ein großer Fächer, ein kleiner Schluss.", "skills": [ "pandora", "riffle-fan", "one-hand-close" ] },
+  { "id": "pandora-kurz", "name": "Pandora in Kürze", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 4, "kurz": "Rein mit Schwung, raus mit einem Wurf.", "skills": [ "swing-cut", "pandora", "deck-flip" ] },
+  { "id": "faecher-meister", "name": "Fächer-Meister", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Drei schwere Fächer nacheinander.", "skills": [ "riffle-fan", "s-fan", "faro-fan" ] },
+  { "id": "faro-dreier", "name": "Faro-Dreier", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Drei Bewegungen, die mit verzahnten Karten spielen.", "skills": [ "faro-shuffle", "friffle", "faro-fan" ] },
+  { "id": "faro-gross", "name": "Faro und Fächer", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Verzahnen, rauschen lassen, groß auffächern.", "skills": [ "faro-shuffle", "cascade", "faro-fan" ] },
+  { "id": "mischwerk", "name": "Mischwerk", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Drei Mischungen, jede auffälliger als die letzte.", "skills": [ "riffle-bridge", "friffle", "cascade" ] },
+  { "id": "friffle-band", "name": "Friffle und Band", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 4, "kurz": "Erst mischen, dann alles auf dem Tisch zeigen.", "skills": [ "overhand-shuffle", "friffle", "ribbon-spread" ] },
+  { "id": "einhand-mischer", "name": "Einhand-Mischer", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Mischen, abheben und fächern mit nur einer Hand.", "skills": [ "one-hand-shuffle", "charlier-cut", "one-hand-fan" ] },
+  { "id": "eine-hand-reicht", "name": "Eine Hand reicht", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Drei Bewegungen für starke Finger.", "skills": [ "one-hand-shuffle", "kryptonite", "one-hand-fan" ] },
+  { "id": "ruhig-einhaendig", "name": "Vom Tisch zur Einhand", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Vom einfachsten zum schwersten Mischen.", "skills": [ "overhand-shuffle", "riffle-bridge", "one-hand-shuffle" ] },
+  { "id": "verwischt", "name": "Drei Fächer", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Drei Arten, einen Fächer zu ziehen.", "skills": [ "smear-fan", "pressure-fan", "thumb-fan" ] },
+  { "id": "schmieren-und-schliessen", "name": "Schnell auf, schnell zu", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 3, "kurz": "Zwei schnelle Fächer mit einem Cut dazwischen.", "skills": [ "smear-fan", "charlier-cut", "reverse-fan" ] },
+  { "id": "lepaul-runde", "name": "LePaul-Runde", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 4, "kurz": "Erst zwischen den Händen, dann zweimal als Fächer.", "skills": [ "lepaul-spread", "smear-fan", "one-hand-fan" ] },
+  { "id": "lepaul-regen", "name": "Breite Karten", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 4, "kurz": "Dribble, Spread und Wurf mit viel Luft.", "skills": [ "dribble", "lepaul-spread", "deck-flip" ] },
+  { "id": "unter-druck", "name": "Unter Druck", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Erst der Fächer, dann die bekannte Abwandlung.", "skills": [ "pressure-fan", "under-pressure" ] },
+  { "id": "druckwelle", "name": "Druckwelle", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Drei geschwungene Formen nacheinander.", "skills": [ "under-pressure", "lepaul-spread", "s-fan" ] },
+  { "id": "form-wechsel", "name": "Formwechsel", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Vom Halbkreis zum S.", "skills": [ "thumb-fan", "under-pressure", "s-fan" ] },
+  { "id": "fangspiel", "name": "Fangspiel", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Dreimal ein Päckchen werfen und fangen.", "skills": [ "flying-packet", "fountain-toss", "packet-toss" ] },
+  { "id": "springbrunnen", "name": "Springbrunnen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Päckchen, Deck und Karte fliegen nacheinander.", "skills": [ "fountain-toss", "deck-flip", "hot-shot-cut" ] },
+  { "id": "brunnen-und-cut", "name": "Brunnen und Cut", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Ein Wurf zwischen zwei ruhigen Cuts.", "skills": [ "swing-cut", "fountain-toss", "charlier-cut" ] },
+  { "id": "muskelspiel", "name": "Muskelspiel", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Drei Päckchen-Würfe, der mittlere kommt aus der Hand.", "skills": [ "packet-toss", "packet-muscle-pass", "flying-packet" ] },
+  { "id": "muskel-karte", "name": "Kraft aus der Hand", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Erst ein Päckchen, dann eine einzelne Karte.", "skills": [ "packet-muscle-pass", "boomerang", "deck-flip" ] },
+  { "id": "ueber-den-ruecken", "name": "Mit Schwung", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Drei Würfe mit viel Drehung.", "skills": [ "back-drop", "deck-flip", "boomerang" ] },
+  { "id": "schnips-schule", "name": "Schnips-Schule", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Drei Arten, eine Karte loszuschicken.", "skills": [ "flick", "flicker-shot", "hot-shot-cut" ] },
+  { "id": "akrobat", "name": "Der Akrobat", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Vom leichten zum sehr schweren Dreh in der Luft.", "skills": [ "deck-flip", "back-drop", "crazy-aerial" ] },
+  { "id": "luft-finale", "name": "Luft-Finale", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Drei schwere Würfe. Übe jeden erst einzeln.", "skills": [ "packet-muscle-pass", "flicker-shot", "crazy-aerial" ] },
+  { "id": "looping", "name": "Looping", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Ein ruhiger Anfang, dann einmal ganz herum.", "skills": [ "swing-cut", "crazy-aerial", "thumb-fan" ] },
+  { "id": "rueckfall", "name": "Fallen lassen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Regen, Fall und Fächer.", "skills": [ "dribble", "back-drop", "riffle-fan" ] },
+  { "id": "flug-und-dreh", "name": "Flug und Dreh", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Ein Päckchen fliegt, eine Karte dreht sich.", "skills": [ "flying-packet", "charlier-cut", "pirouette" ] },
+  { "id": "grosse-show", "name": "Große Show", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Fünf Tricks, vom Mischen bis zum Wurf.", "skills": [ "riffle-bridge", "cascade", "sybil-cut", "thumb-fan", "boomerang" ] },
+  { "id": "molekuel-regen", "name": "Molekül und Regen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 5, "effekt": 5, "kurz": "Ein schwerer Cut, dann darf es regnen.", "skills": [ "charlier-cut", "molecule-cut", "dribble" ] },
+  { "id": "tornado-faecher", "name": "Tornado und Fächer", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Erst wirbeln, dann stehen bleiben.", "skills": [ "tornado-cut", "riffle-fan", "one-hand-close" ] },
+  { "id": "sanfter-anfang", "name": "Sanfter Anfang", "art": "vorschlag", "geprueft": false, "schwierigkeit": 2, "effekt": 4, "kurz": "Mischen, ausbreiten, dann dreht sich eine Karte.", "skills": [ "hindu-shuffle", "hand-spread", "ferris-twirl" ] },
+  { "id": "schwebende-reise", "name": "Schwebende Reise", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 5, "kurz": "Die Karte wandert um die Finger und steht dann still.", "skills": [ "around-the-world", "snake-charmer", "isolation" ] },
+  { "id": "arm-und-dreh", "name": "Fangen und drehen", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Vom Arm in die Hand, dann dreht sich das ganze Deck.", "skills": [ "arm-spread", "arm-spread-catch", "deck-flip" ] },
+  { "id": "schaufel-schuss", "name": "Schaufel und Schuss", "art": "vorschlag", "geprueft": false, "schwierigkeit": 4, "effekt": 5, "kurz": "Ein einhändiger Cut, dann fliegt eine Karte.", "skills": [ "shovel-cut", "flicker-shot", "charlier-cut" ] },
+  { "id": "kalush-start", "name": "Kalush zum Einstieg", "art": "vorschlag", "geprueft": false, "schwierigkeit": 3, "effekt": 4, "kurz": "Ein auffälliger Cut zwischen zwei Grundlagen.", "skills": [ "swing-cut", "kalush-cut", "charlier-cut" ] }
 ]

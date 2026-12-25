@@ -181,8 +181,13 @@ h3 { margin: 20px 0 10px; color: var(--neben); font-size: 15px; font-weight: 600
 .begriff { color: inherit; text-decoration: underline dotted var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .suche { display: block; width: 100%; max-width: 560px; height: 48px; margin-bottom: 14px; padding: 0 18px; border: 0; border-radius: 14px; background: var(--flaeche); color: var(--text); font: inherit; appearance: none; -webkit-appearance: none; }
 .suche::placeholder { color: var(--neben); opacity: 1; }
-#treffer { max-width: 680px; margin-top: 18px; }
-#treffer .liste { margin-top: 10px; }
+#treffer { margin-top: 18px; }
+#treffer .liste { max-width: 680px; margin-top: 10px; }
+.gefunden { margin-bottom: 12px; }
+[hidden] { display: none !important; }
+#treffer section + section, #treffer .bald + section { margin-top: 36px; }
+#treffer section > h2 { margin-bottom: 12px; }
+.wertung-text { margin-top: 16px; }
 .lohnt { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: -8px 0 24px; }
 .lohnt .chip { display: inline-flex; align-items: center; gap: 8px; }
 .lohnt svg { width: 18px; height: 18px; }
@@ -306,3 +311,5 @@ a.leise, label.leise { display: inline-flex; align-items: center; }
 .ziel .klein { font-size: 26px; line-height: 1; }
 #jubel { position: fixed; left: 50%; bottom: calc(var(--leiste) + 14px); z-index: 3; width: max-content; max-width: calc(100vw - 40px); padding: 10px 20px; border-radius: 22px; background: var(--orange); color: #000; font-weight: 600; text-align: center; opacity: 0; transform: translate(-50%, 12px); transition: opacity .25s, transform .25s; pointer-events: none; }
 #jubel.sichtbar { opacity: 1; transform: translate(-50%, 0); }
+.klappe .zeile:has(small) { gap: 12px; padding: 8px 0; }
+.zeile small { display: block; color: var(--neben); font-size: 14px; }

@@ -6,6 +6,7 @@ const STANDARD = {
   linkshaender: false, kategorie: 'alle', sortierung: 'schwierigkeit', absteigend: false,
   lohnt: false,
   lexikonArt: 'alle',
+  komboArt: 'alle', komboSortierung: 'schwierigkeit', komboAbsteigend: false,
   lernen: {}, // je Skill: { status: 'will' | 'uebe' | 'kann', stufe: 1–4, geuebt: Zeitpunkt, abstand: 0–5 (siehe plan.js) }
   kombos: [], // { id, name, skills: [ids] }
   fehler: {}, // je Ursache: { anzahl, zuletzt }
@@ -45,9 +46,11 @@ export function bereinige(roh) {
   const ganz = (x, von, bis) => (Number.isInteger(x) && x >= von && x <= bis ? x : undefined);
   const paare = (x, fn) => Object.fromEntries(Object.entries(objekt(x)).filter(([id]) => istId(id)).map(([id, w]) => [id, fn(objekt(w))]).filter(([, w]) => w));
   const neu = JSON.parse(JSON.stringify(STANDARD));
-  for (const k of ['linkshaender', 'absteigend', 'lohnt', 'nurFavoriten']) neu[k] = roh[k] === true;
+  for (const k of ['linkshaender', 'absteigend', 'lohnt', 'nurFavoriten', 'komboAbsteigend']) neu[k] = roh[k] === true;
   if (istId(roh.kategorie)) neu.kategorie = roh.kategorie;
   if (roh.sortierung === 'effekt') neu.sortierung = 'effekt';
+  if (roh.komboSortierung === 'effekt') neu.komboSortierung = 'effekt';
+  if (['klassiker', 'vorschlag'].includes(roh.komboArt)) neu.komboArt = roh.komboArt;
   if (['griff', 'begriff', 'skill'].includes(roh.lexikonArt)) neu.lexikonArt = roh.lexikonArt;
   neu.lernen = paare(roh.lernen, (s) => ({
     status: ['will', 'uebe', 'kann'].includes(s.status) ? s.status : null,
