@@ -1,6 +1,6 @@
 # Cardistry lernen
 
-Eine Lern-App fürs Handy und den PC. Sie läuft im Browser, ohne Login. Einstellungen bleiben nur auf deinem Gerät.
+Eine Lern-App fürs Handy und den PC. Sie läuft im Browser, ohne Login. Einstellungen und Lernstand bleiben nur auf deinem Gerät.
 
 ## Inhalte ändern
 
@@ -45,6 +45,20 @@ Lade die Datei in `media/eigene/` hoch und ergänze sie bei `medien`:
 - `"spiegeln": true` spiegelt das Bild für Linkshänder. Schrift und Kartenwerte stehen dann verkehrt herum.
 - Besser ist eine eigene Aufnahme: `"dateiLinkshaender": "media/eigene/mein-bild-links.jpg"`.
 - Clips brauchen Internet, Bilder funktionieren auch offline.
+
+### Fehlerhilfe
+
+Sie steht in `data/fehlerhilfe.json` und hat drei Teile:
+
+- `symptome`: das Problem und die Rückfragen. Jede Antwort führt mit `weiter` zur nächsten Frage oder mit `ursache` zum Ergebnis.
+- `ursachen`: Erklärung, Bilder für richtig und falsch und die Korrekturübung. Die Bilder kannst du durch eigene Fotos ersetzen.
+- `deckcheck`: die drei Fragen zum Zustand des Decks.
+
+Auch hier gilt: `"geprueft": true` entfernt die Entwurf-Markierung.
+
+### Lernstufen
+
+Die vier Stufen bei „Übe ich“ stehen in `data/lernstufen.json`. Du kannst die Texte ändern, aber es müssen vier bleiben.
 
 ## Für den PC
 

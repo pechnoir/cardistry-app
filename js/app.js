@@ -1,4 +1,7 @@
 import { zustand, merke } from './speicher.js';
+import { hilfe, deckBefunde } from './hilfe.js';
+import { ueben, setzeStatus, setzeStufe, heuteGeuebt } from './lernen.js';
+import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
 import { TABS, uebersicht, detail, bald, meldung, einstellungen } from './ansichten.js';
 
 const inhalt = document.getElementById('inhalt');
@@ -6,6 +9,7 @@ const tabs = document.getElementById('tabs');
 const blatt = document.getElementById('einstellungen');
 let daten;
 let ladefehler;
+let gemerktHier = false; // Verhindert, dass ein Fehler beim selben Besuch doppelt zählt.
 let vorherige;
 const positionen = new Map();
 
@@ -20,7 +24,7 @@ async function ladeJson(datei) {
 }
 
 function zeichne() {
-  const [, bereich = 'skills', id] = location.hash.split('/');
+  const [, bereich = 'skills', id, ...rest] = location.hash.split('/');
   const skill = bereich === 'skill' && daten?.skills.find((s) => s.id === id);
   const tab = TABS.find((t) => t.id === (bereich === 'skill' ? 'skills' : bereich));
   let titel = tab?.name ?? 'Nicht gefunden';
@@ -30,7 +34,12 @@ function zeichne() {
   else if (skill) {
     inhalt.innerHTML = detail(skill, daten);
     titel = skill.name;
-  } else if (bereich === 'skills') inhalt.innerHTML = uebersicht(daten);
+  } else if (bereich === 'hilfe') {
+    const seite = hilfe([id, ...rest].filter(Boolean), daten, gemerktHier);
+    inhalt.innerHTML = seite?.html ?? meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
+    titel = seite?.titel ?? 'Nicht gefunden';
+  } else if (bereich === 'ueben') inhalt.innerHTML = ueben(daten);
+  else if (bereich === 'skills') inhalt.innerHTML = uebersicht(daten);
   else inhalt.innerHTML = meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
 
   document.title = `${titel} – Cardistry`;
@@ -43,6 +52,7 @@ function wechsle() {
   const start = vorherige === undefined;
   const zurUebersicht = /^(#\/skills)?$/.test(location.hash) && vorherige?.startsWith('#/skill/');
   vorherige = location.hash;
+  gemerktHier = false;
   zeichne();
   inhalt.classList.remove('auftritt');
   void inhalt.offsetWidth; // startet die Animation neu
@@ -86,6 +96,25 @@ document.addEventListener('click', (e) => {
       absteigend: zustand.sortierung === sortierung ? !zustand.absteigend : sortierung === 'effekt',
     });
     aktualisiere(`[data-sortierung="${sortierung}"]`);
+  } else if (ziel.dataset.status) {
+    setzeStatus(ziel.dataset.skill, ziel.dataset.status);
+    aktualisiere(`[data-status="${ziel.dataset.status}"]`);
+  } else if (ziel.dataset.stufe) {
+    setzeStufe(ziel.dataset.skill, Number(ziel.dataset.stufe));
+    aktualisiere(`[data-stufe="${ziel.dataset.stufe}"]`);
+  } else if (ziel.dataset.geuebt) {
+    heuteGeuebt(ziel.dataset.geuebt);
+    aktualisiere(`[data-geuebt="${CSS.escape(ziel.dataset.geuebt)}"]`);
+  } else if (ziel.dataset.merken) {
+    merkeFehler(ziel.dataset.merken);
+    gemerktHier = true;
+    aktualisiere('[data-vergessen]');
+  } else if (ziel.dataset.vergessen) {
+    vergissFehler(ziel.dataset.vergessen);
+    gemerktHier = false;
+    aktualisiere('[data-merken]');
+  } else if (ziel.dataset.deckfertig) {
+    merkeDeck(deckBefunde(ziel.dataset.deckfertig, daten));
   } else if ('einstellungen' in ziel.dataset) {
     blatt.innerHTML = einstellungen();
     blatt.showModal();
@@ -103,8 +132,9 @@ document.addEventListener('change', (e) => {
 
 try {
   history.scrollRestoration = 'manual';
-  const [skills, kategorien] = await Promise.all([ladeJson('data/skills.json'), ladeJson('data/kategorien.json')]);
-  daten = { skills, kategorien };
+  const [skills, kategorien, stufen, fehlerhilfe] = await Promise.all(
+    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe'].map((name) => ladeJson(`data/${name}.json`)));
+  daten = { skills, kategorien, stufen, ...fehlerhilfe };
 } catch (fehler) {
   ladefehler = fehler.message;
 }

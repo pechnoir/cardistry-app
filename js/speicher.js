@@ -1,6 +1,11 @@
-// Einstellungen und (ab Etappe 2) Fortschritt, nur lokal in diesem Browser.
+// Einstellungen und Fortschritt, nur lokal in diesem Browser.
 const SCHLUESSEL = 'cardistry.v1';
-const STANDARD = { linkshaender: false, kategorie: 'alle', sortierung: 'schwierigkeit', absteigend: false };
+const STANDARD = {
+  linkshaender: false, kategorie: 'alle', sortierung: 'schwierigkeit', absteigend: false,
+  lernen: {}, // je Skill: { status: 'will' | 'uebe' | 'kann', stufe: 1–4, geuebt: Zeitpunkt }
+  fehler: {}, // je Ursache: { anzahl, zuletzt }
+  deck: null, // letzter Deck-Check: { datum, befunde }
+};
 
 function lade() {
   try {
@@ -19,4 +24,10 @@ export function merke(aenderung) {
   } catch {
     // Privater Modus oder voller Speicher: App läuft weiter, merkt sich aber nichts.
   }
+}
+
+export function vorTagen(zeitpunkt) {
+  const tag = (d) => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  const tage = Math.max(0, Math.round((tag(new Date()) - tag(new Date(zeitpunkt))) / 86400000));
+  return tage === 0 ? 'heute' : tage === 1 ? 'gestern' : `vor ${tage} Tagen`;
 }

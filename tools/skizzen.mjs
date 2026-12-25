@@ -1,8 +1,8 @@
 // Zeichnet die eigenen Skizzen für beide Hände: node tools/skizzen.mjs
 import fs from 'node:fs';
-const B = 480, H = 300, ORANGE = '#FF9F0A', HELL = '#F5F5F7';
+const ORANGE = '#FF9F0A', HELL = '#F5F5F7';
 
-function zeichnung(links) {
+function zeichnung(links, B = 480, H = 300) {
   const X = (x) => (links ? B - x : x);
   const W = (w) => (links ? -w : w);
   const teile = [];
@@ -14,8 +14,8 @@ function zeichnung(links) {
     faecher(x, y, b, h, w) {
       teile.push(`<rect x="${-b / 2}" y="${-h}" width="${b}" height="${h}" rx="7" fill="#E5E5EA" stroke="#3A3A3C" stroke-width="1.5" transform="translate(${X(x)} ${y}) rotate(${W(w)})"/>`);
     },
-    finger(x, y) {
-      teile.push(`<circle cx="${X(x)}" cy="${y}" r="12" fill="${ORANGE}" stroke="#141416" stroke-width="3"/>`);
+    finger(x, y, r = 12) {
+      teile.push(`<circle cx="${X(x)}" cy="${y}" r="${r}" fill="${ORANGE}" stroke="#141416" stroke-width="3"/>`);
     },
     text(x, y, inhalt, anker = 'middle') {
       const a = links ? { start: 'end', end: 'start', middle: 'middle' }[anker] : anker;
@@ -106,5 +106,91 @@ for (const [id, male] of Object.entries(skizzen)) {
     const z = zeichnung(links);
     male(z.api);
     fs.writeFileSync(new URL(`../media/skizzen/${id}${links ? '-links' : ''}.svg`, import.meta.url), z.svg());
+  }
+}
+
+// Bildpaare der Fehlerhilfe (240 x 200, ohne Schrift). f = falsche Fassung.
+const reihe = (z, xs) => xs.forEach((x, i) => z.karte(x, 100, 44, 100, 0, i % 2 ? '#D1D1D6' : '#E5E5EA'));
+const paare = {
+  'zu-viel-druck'(z, f) {
+    for (const w of f ? [-62, -58, -54, -20, -16, -12, 30, 34, 60] : [-60, -45, -30, -15, 0, 15, 30, 45, 60]) z.faecher(120, 160, 50, 104, w);
+    z.finger(120, 152, f ? 20 : 9);
+  },
+  'griff-zu-fest'(z, f) {
+    z.karte(120, 100, 84, 118);
+    for (const y of [70, 100, 130]) z.finger(f ? 156 : 168, y, f ? 14 : 9);
+    z.finger(f ? 84 : 72, 90, f ? 14 : 9);
+    if (f) { z.pfeil(214, 100, 200, 100, 184, 100); z.pfeil(26, 90, 40, 90, 56, 90); }
+  },
+  'handgelenk'(z, f) {
+    for (let i = 0; i < 12; i++) z.karte(44 + i * 14, f ? 72 + ((i - 5.5) ** 2) * 1.9 : 90, 40, 62, f ? (i - 5.5) * 7 : 0, i % 2 ? '#D1D1D6' : '#E5E5EA');
+    if (!f) z.pfeil(40, 156, 120, 156, 200, 156);
+    else z.pfeil(60, 178, 120, 90, 180, 178);
+  },
+  'zeigefinger-fehlt'(z, f) {
+    if (f) for (let i = 3; i > 0; i--) z.karte(120 + i * 3, 112 - i * 20, 78, 108, i * 4, '#AEAEB2');
+    z.karte(120, 112, 78, 108);
+    if (!f) z.finger(120, 58);
+    z.finger(80, 104, 9); for (const y of [90, 114, 138]) z.finger(160, y, 9);
+  },
+  'griff-zu-locker'(z, f) {
+    // Blick von der Seite auf den Kartenstapel.
+    for (let i = 0; i < 9; i++) z.karte(120 + (f && i > 5 ? (i - 5) * 5 : 0), 56 + i * 9 + (f && i > 5 ? (i - 5) * 9 : 0), 124, 6, f && i > 5 ? (i - 5) * 4 : 0);
+    for (const x of [50, 190]) z.karte(x, f ? 74 : 92, 14, f ? 48 : 88, 0, ORANGE);
+  },
+  'zu-schnell'(z, f) { reihe(z, f ? [36, 41, 46, 51, 112, 117, 122, 192, 197] : [40, 60, 80, 100, 120, 140, 160, 180, 200]); },
+  'weg-zu-kurz'(z, f) {
+    z.karte(126, 54, 130, 20); z.karte(f ? 128 : 108, f ? 122 : 106, 116, 20, f ? 24 : 62, '#AEAEB2');
+    z.finger(50, 54); z.finger(202, 54);
+    z.finger(f ? 176 : 150, f ? 164 : 158);
+  },
+  'unsauber-geteilt'(z, f) {
+    const stapel = (x, n) => { for (let i = 0; i < n; i++) z.karte(x, 150 - i * 8, 82, 5, 0, x > 120 ? '#AEAEB2' : undefined); };
+    stapel(70, f ? 13 : 8); stapel(170, f ? 3 : 8);
+  },
+  'daumen-ungleich'(z, f) {
+    for (let i = 0; i < 12; i++) {
+      const linkeSeite = f ? i < 6 : i % 2 === 0;
+      z.karte(linkeSeite ? 92 : 148, 156 - i * 10, 116, 6, 0, linkeSeite ? undefined : '#AEAEB2');
+    }
+  },
+  'zu-viel-spannung'(z, f) {
+    for (let i = 0; i < 5; i++) z.bogen(f ? 72 : 36, 160 - i * 7, 120, (f ? -60 : 86) - i * 7, f ? 168 : 204, 160 - i * 7, i % 2 ? '#AEAEB2' : HELL, 4);
+    z.finger(f ? 64 : 28, 148); z.finger(f ? 176 : 212, 148);
+  },
+  'wenig-ueberlappung'(z, f) {
+    for (let i = 0; i < 8; i++) {
+      const linkeSeite = i % 2 === 0, d = f ? 53 : 32;
+      z.karte(linkeSeite ? 120 - d : 120 + d, 134 - i * 9, 112, 6, 0, linkeSeite ? undefined : '#AEAEB2');
+    }
+    if (!f) { z.finger(110, 54, 10); z.finger(130, 54, 10); }
+  },
+  'haende-versetzt'(z, f) {
+    for (let i = 0; i < 4; i++) z.bogen(196 - i * 5, 58, 232 - i * 5, 100, 196 - i * 5, 142);
+    for (let i = 0; i < 5; i++) z.karte(166 - i * 20, 100, 5, 80, i % 2 ? 7 : -7);
+    z.bogen(46, f ? 104 : 50, 0, f ? 150 : 100, 46, f ? 196 : 150, ORANGE, 9);
+  },
+  'druck-laesst-nach'(z, f) {
+    for (let i = 0; i < (f ? 5 : 9); i++) z.karte(48 + i * 7, 100, 5, 100, 0, '#AEAEB2');
+    if (f) for (let i = 0; i < 4; i++) z.bogen(186 - i * 5, 56, 222 - i * 5, 100, 186 - i * 5, 144);
+    z.finger(190, 44); z.finger(190, 156);
+  },
+  'deck-verbogen'(z, f) {
+    for (let i = 0; i < 8; i++) z.bogen(40, 142 - i * 8, 120, (f ? 60 : 142) - i * 8, 200, 142 - i * 8, i % 2 ? '#AEAEB2' : HELL, 4);
+    z.bogen(20, 154, 120, 154, 220, 154, '#636366', 4);
+  },
+  'deck-klebrig'(z, f) {
+    reihe(z, f ? [40, 48, 104, 112, 176, 184] : [40, 68, 96, 124, 152, 180]);
+    if (f) for (const x of [44, 108, 180]) z.finger(x, 100, 8);
+  },
+};
+
+for (const [id, male] of Object.entries(paare)) {
+  for (const falsch of [false, true]) {
+    for (const links of [false, true]) {
+      const z = zeichnung(links, 240, 200);
+      male(z.api, falsch);
+      fs.writeFileSync(new URL(`../media/skizzen/u-${id}-${falsch ? 'falsch' : 'richtig'}${links ? '-links' : ''}.svg`, import.meta.url), z.svg());
+    }
   }
 }
