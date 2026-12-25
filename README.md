@@ -52,6 +52,10 @@ Sie stehen in `data/uebergaenge.json`. `von` und `nach` sind die beiden Skills. 
 
 Bei Kombos sucht die App den Weg zwischen zwei Skills selbst. Dafür stehen in `data/skills.json` zwei Felder: `start` ist der Griff, in dem ein Skill beginnt, `ende` der Griff, in dem er endet. Ohne passenden Weg zeigt die App, dass eine Anleitung fehlt. `startHinweis` ersetzt diese Meldung durch einen eigenen Text.
 
+### Fertige Kombos
+
+Sie stehen in `data/kombos.json`. `art` ist `klassiker` (weit verbreitete Verbindung) oder `vorschlag` (eigene Idee). `skills` nennt die `id` der Skills in der richtigen Reihenfolge.
+
 ### Tutorial eintragen
 
 ```json
@@ -86,6 +90,14 @@ Auch hier gilt: `"geprueft": true` entfernt die Entwurf-Markierung.
 ### Lernstufen
 
 Die vier Stufen bei „Übe ich“ stehen in `data/lernstufen.json`. Du kannst die Texte ändern, aber es müssen vier bleiben.
+
+### Wiederholungsplan
+
+Im Tab „Üben“ kommen höchstens drei Skills pro Tag dran. „Klappt“ verlängert die Pause bis zum nächsten Mal (1, 2, 4, 7, 14, 30 Tage), „Hakt noch“ setzt sie auf einen Tag zurück. Die Zahlen stehen oben in `js/plan.js`.
+
+### Sicherung
+
+„Fortschritt sichern“ speichert Lernstand, Kombos und gemerkte Fehler als Datei. „Sicherung laden“ ersetzt damit den Stand auf dem Gerät.
 
 ## Für den PC
 

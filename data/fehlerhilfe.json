@@ -685,6 +685,348 @@
       }
     },
     {
+      "id": "dr-klumpen",
+      "skill": "dribble",
+      "name": "Die Karten fallen in Klumpen",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie hältst du das Deck?",
+        "antworten": [
+          {
+            "text": "Fast ohne Bogen",
+            "ursache": "bogen-fehlt"
+          },
+          {
+            "text": "Mit Bogen, aber ich öffne schnell",
+            "ursache": "zu-schnell"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dr-daneben",
+      "skill": "dribble",
+      "name": "Karten landen neben der Hand",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie steht die untere Hand?",
+        "antworten": [
+          {
+            "text": "Weit unter dem Deck",
+            "ursache": "abstand-gross"
+          },
+          {
+            "text": "Nah dran, aber ganz flach",
+            "ursache": "fanghand-flach"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tu-bleibt",
+      "skill": "ribbon-turnover",
+      "name": "Die Welle bleibt stehen",
+      "geprueft": false,
+      "start": {
+        "frage": "Was siehst du an der Stelle?",
+        "antworten": [
+          {
+            "text": "Eine Lücke",
+            "ursache": "luecke-im-band"
+          },
+          {
+            "text": "Viele Karten auf einem Haufen",
+            "ursache": "tempo-ungleich"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tu-rutscht",
+      "skill": "ribbon-turnover",
+      "name": "Das Band rutscht weg",
+      "geprueft": false,
+      "start": {
+        "frage": "Wann rutscht es?",
+        "antworten": [
+          {
+            "text": "Schon beim Berühren",
+            "ursache": "unterlage"
+          },
+          {
+            "text": "Beim Anheben der ersten Karte",
+            "ursache": "kante-zu-hoch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pf-klumpen",
+      "skill": "pressure-fan",
+      "name": "Der Fächer hat Klumpen",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie lösen sich die Karten?",
+        "antworten": [
+          {
+            "text": "Alle fast gleichzeitig",
+            "ursache": "zu-schnell"
+          },
+          {
+            "text": "Kaum, ich spüre keine Spannung",
+            "ursache": "bogen-fehlt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pf-klein",
+      "skill": "pressure-fan",
+      "name": "Der Fächer öffnet sich kaum",
+      "geprueft": false,
+      "start": {
+        "frage": "Was machen deine Hände?",
+        "antworten": [
+          {
+            "text": "Nur eine Hand bewegt sich",
+            "ursache": "dreht-nicht"
+          },
+          {
+            "text": "Beide drehen, aber unten rutscht es",
+            "ursache": "drehpunkt-wandert"
+          }
+        ]
+      }
+    },
+    {
+      "id": "of-klein",
+      "skill": "one-hand-fan",
+      "name": "Der Fächer öffnet sich kaum",
+      "geprueft": false,
+      "start": {
+        "frage": "Was bewegt sich?",
+        "antworten": [
+          {
+            "text": "Nur der Daumen",
+            "ursache": "finger-helfen-nicht"
+          },
+          {
+            "text": "Daumen und Finger, aber der Weg ist kurz",
+            "ursache": "daumen-zu-mittig"
+          }
+        ]
+      }
+    },
+    {
+      "id": "of-faellt",
+      "skill": "one-hand-fan",
+      "name": "Karten fallen heraus",
+      "geprueft": false,
+      "start": {
+        "frage": "Womit übst du?",
+        "antworten": [
+          {
+            "text": "Mit dem ganzen Deck",
+            "ursache": "zu-viele-karten"
+          },
+          {
+            "text": "Mit wenigen Karten",
+            "ursache": "finger-hinten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gf-bricht",
+      "skill": "giant-fan",
+      "name": "Die obere Hälfte löst sich",
+      "geprueft": false,
+      "start": {
+        "frage": "Wann löst sie sich?",
+        "antworten": [
+          {
+            "text": "Schon beim Halten",
+            "ursache": "verzahnung-knapp"
+          },
+          {
+            "text": "Erst wenn ich den Fächer öffne",
+            "ursache": "finger-hinten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gf-luecken",
+      "skill": "giant-fan",
+      "name": "Der Fächer hat Lücken",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie sah die Verzahnung aus?",
+        "antworten": [
+          {
+            "text": "Stellenweise lagen mehrere Karten zusammen",
+            "ursache": "faro-luecken"
+          },
+          {
+            "text": "Sauber, aber ich drücke fest",
+            "ursache": "zu-viel-druck"
+          }
+        ]
+      }
+    },
+    {
+      "id": "as-rutscht",
+      "skill": "arm-spread",
+      "name": "Die Karten rutschen vom Arm",
+      "geprueft": false,
+      "start": {
+        "frage": "Wohin rutschen sie?",
+        "antworten": [
+          {
+            "text": "Zur Seite oder nach unten",
+            "ursache": "arm-schief"
+          },
+          {
+            "text": "Sie finden nirgends Halt",
+            "ursache": "arm-untergrund"
+          }
+        ]
+      }
+    },
+    {
+      "id": "as-luecken",
+      "skill": "arm-spread",
+      "name": "Das Band hat Lücken",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie ziehst du?",
+        "antworten": [
+          {
+            "text": "Mal schneller, mal langsamer",
+            "ursache": "tempo-ungleich"
+          },
+          {
+            "text": "Gleichmäßig, aber mit viel Druck",
+            "ursache": "zu-viel-druck"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rc-wenige",
+      "skill": "running-cut",
+      "name": "Ich schaffe nur zwei oder drei Päckchen",
+      "geprueft": false,
+      "start": {
+        "frage": "Was passiert beim Abheben?",
+        "antworten": [
+          {
+            "text": "Ich hebe gleich viele Karten ab",
+            "ursache": "paeckchen-gross"
+          },
+          {
+            "text": "Der Rest rutscht mit",
+            "ursache": "rest-nicht-gehalten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rc-stockt",
+      "skill": "running-cut",
+      "name": "Der Ablauf stockt",
+      "geprueft": false,
+      "start": {
+        "frage": "Wo hakt es?",
+        "antworten": [
+          {
+            "text": "Das Päckchen schwingt nicht",
+            "ursache": "drehpunkt-loest"
+          },
+          {
+            "text": "Das Aufnehmen dauert lange",
+            "ursache": "hand-zu-weit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dc-ungleich",
+      "skill": "doppel-charlier",
+      "name": "Eine Hand ist langsamer",
+      "geprueft": false,
+      "start": {
+        "frage": "Klappt der Cut mit jeder Hand einzeln?",
+        "antworten": [
+          {
+            "text": "Nein, eine Hand kann es noch nicht",
+            "ursache": "schwache-hand"
+          },
+          {
+            "text": "Ja, nur zusammen klappt es nicht",
+            "ursache": "zwei-takte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dc-faellt",
+      "skill": "doppel-charlier",
+      "name": "Ein Päckchen fällt heraus",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie liegen die Hälften?",
+        "antworten": [
+          {
+            "text": "Tief in der Hand",
+            "ursache": "deck-zu-tief"
+          },
+          {
+            "text": "Eine Hälfte ist viel dicker",
+            "ursache": "unsauber-geteilt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hs-viele",
+      "skill": "hindu-shuffle",
+      "name": "Es kommen zu viele Karten mit",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie greifst du?",
+        "antworten": [
+          {
+            "text": "Tief an den Kanten",
+            "ursache": "greift-zu-tief"
+          },
+          {
+            "text": "Nur oben, aber der Rest rutscht mit",
+            "ursache": "rest-nicht-gehalten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hs-stapel",
+      "skill": "hindu-shuffle",
+      "name": "Der neue Stapel wird unordentlich",
+      "geprueft": false,
+      "start": {
+        "frage": "Was passiert mit den Päckchen?",
+        "antworten": [
+          {
+            "text": "Sie kippen aus der Hand",
+            "ursache": "auffang-fehlt"
+          },
+          {
+            "text": "Sie fallen weit und landen versetzt",
+            "ursache": "hand-zu-weit"
+          }
+        ]
+      }
+    },
+    {
       "id": "tempo",
       "name": "Langsam klappt es, schnell nicht",
       "geprueft": false,
@@ -790,7 +1132,8 @@
         "ziel": "Fünf saubere Versuche hintereinander."
       },
       "bilderFuer": [
-        "thumb-fan"
+        "thumb-fan",
+        "giant-fan"
       ]
     },
     {
@@ -1238,7 +1581,8 @@
         }
       },
       "bilderFuer": [
-        "charlier-cut"
+        "charlier-cut",
+        "doppel-charlier"
       ],
       "uebung": {
         "titel": "Hochschieben",
@@ -1971,6 +2315,246 @@
           "Höre nach einem guten Versuch auf."
         ],
         "ziel": "Du hörst auf, bevor es schlechter wird."
+      }
+    },
+    {
+      "id": "bogen-fehlt",
+      "name": "Das Deck ist kaum gebogen",
+      "geprueft": false,
+      "erklaerung": "Der Bogen erzeugt die Spannung, durch die sich die Karten einzeln lösen. Ohne ihn fallen sie als Block.",
+      "uebung": {
+        "titel": "Bogen spüren",
+        "schritte": [
+          "Halte das Deck von oben an den kurzen Kanten.",
+          "Drücke, bis sich die Mitte leicht wölbt.",
+          "Halte die Spannung drei Sekunden, ohne eine Karte zu verlieren.",
+          "Lockere die Finger dann ganz langsam."
+        ],
+        "ziel": "Zehnmal hörst du ein gleichmäßiges Rieseln."
+      }
+    },
+    {
+      "id": "abstand-gross",
+      "name": "Der Abstand ist zu groß",
+      "geprueft": false,
+      "erklaerung": "Je weiter die Karten fallen, desto mehr streuen sie.",
+      "uebung": {
+        "titel": "Höhe steigern",
+        "schritte": [
+          "Halte die Hände nur drei Finger breit auseinander.",
+          "Lass das ganze Deck fallen und fange es.",
+          "Vergrößere den Abstand um einen Finger.",
+          "Geh wieder zurück, sobald Karten danebenfallen."
+        ],
+        "ziel": "Zehnmal ohne verlorene Karte, dann erst höher."
+      }
+    },
+    {
+      "id": "luecke-im-band",
+      "name": "Im Band ist eine Lücke",
+      "geprueft": false,
+      "erklaerung": "Jede Karte wird von ihrer Nachbarin umgedreht. Berühren sich zwei nicht, endet die Welle dort.",
+      "uebung": {
+        "titel": "Lücken finden",
+        "schritte": [
+          "Breite nur ein halbes Deck aus.",
+          "Fahre mit dem Blick am Band entlang und schließe jede Lücke.",
+          "Starte die Welle langsam.",
+          "Merke dir, wo sie stehen bleibt, und ziehe dort beim nächsten Mal gleichmäßiger."
+        ],
+        "ziel": "Fünf Wellen laufen ganz durch."
+      }
+    },
+    {
+      "id": "kante-zu-hoch",
+      "name": "Du hebst die erste Karte zu ruckartig an",
+      "geprueft": false,
+      "erklaerung": "Ein Ruck schiebt das ganze Band weg. Die Karte soll sich drehen und nicht hochspringen.",
+      "uebung": {
+        "titel": "Nur aufstellen",
+        "schritte": [
+          "Schiebe den Finger flach unter die äußere Kante.",
+          "Richte die Karte in drei Sekunden auf.",
+          "Lege sie wieder ab, ohne das Band zu verschieben.",
+          "Lass die Welle erst danach weiterlaufen."
+        ],
+        "ziel": "Fünfmal steht die erste Karte, ohne dass das Band rutscht."
+      }
+    },
+    {
+      "id": "dreht-nicht",
+      "name": "Die Hände drehen sich nicht gegeneinander",
+      "geprueft": false,
+      "erklaerung": "Der Fächer braucht einen weiten Bogen. Dreht nur eine Hand, ist der Weg schnell zu Ende.",
+      "uebung": {
+        "titel": "Lenkrad",
+        "schritte": [
+          "Halte ein halbes Deck wie zum Fächern, aber ohne es zu öffnen.",
+          "Drehe die obere Hand in einem weiten Bogen.",
+          "Drehe die untere Hand gleichzeitig etwas dagegen.",
+          "Wiederhole die Bewegung und lass jetzt die Karten los."
+        ],
+        "ziel": "Der Fächer öffnet sich fünfmal weiter als ein Halbkreis."
+      }
+    },
+    {
+      "id": "finger-helfen-nicht",
+      "name": "Die Finger hinten bewegen sich nicht",
+      "geprueft": false,
+      "erklaerung": "Der Daumen allein kommt nicht weit. Erst mit den Fingern in Gegenrichtung wird der Fächer groß.",
+      "uebung": {
+        "titel": "Langsam schnipsen",
+        "schritte": [
+          "Mach die Bewegung ohne Karten: Der Daumen schiebt, die Finger ziehen zur Handfläche.",
+          "Nimm zehn Karten und wiederhole sie langsam.",
+          "Achte darauf, dass beide Seiten gleichzeitig starten.",
+          "Nimm nach und nach mehr Karten dazu."
+        ],
+        "ziel": "Zehn Fächer mit wenigen Karten."
+      }
+    },
+    {
+      "id": "zu-viele-karten",
+      "name": "Es sind zu viele Karten für den Anfang",
+      "geprueft": false,
+      "erklaerung": "Ein ganzes Deck ist dick und schwer. Mit weniger Karten lernt die Hand die Bewegung schneller.",
+      "uebung": {
+        "titel": "Stapel wachsen lassen",
+        "schritte": [
+          "Beginne mit zehn Karten.",
+          "Schaffst du fünf saubere Versuche, nimm fünf Karten dazu.",
+          "Klappt es nicht mehr, geh eine Stufe zurück.",
+          "Ein halbes Deck reicht für einen schönen Fächer."
+        ],
+        "ziel": "Fünf saubere Versuche pro Stufe."
+      }
+    },
+    {
+      "id": "verzahnung-knapp",
+      "name": "Die Hälften stecken zu knapp ineinander",
+      "geprueft": false,
+      "erklaerung": "Ist nur ein schmaler Streifen verzahnt, kann die untere Hälfte die obere nicht tragen.",
+      "uebung": {
+        "titel": "Standfest",
+        "schritte": [
+          "Schiebe die Hälften nach dem Faro etwa ein Drittel ineinander.",
+          "Halte nur die untere Hälfte fest.",
+          "Neige den Block langsam ein wenig.",
+          "Wackelt er, schiebe die Hälften ein kleines Stück tiefer."
+        ],
+        "ziel": "Die obere Hälfte steht zehn Sekunden sicher."
+      }
+    },
+    {
+      "id": "faro-luecken",
+      "name": "Der Faro war nicht gleichmäßig",
+      "geprueft": false,
+      "erklaerung": "Liegen mehrere Karten derselben Hälfte zusammen, sieht man das im Fächer als Lücke oder Stufe.",
+      "uebung": {
+        "titel": "Erst prüfen, dann fächern",
+        "schritte": [
+          "Mache einen [[faro-shuffle]] und halte an.",
+          "Schau dir die Verzahnung von der Seite an.",
+          "Trenne die Hälften wieder, wenn du Blöcke siehst.",
+          "Fächere erst, wenn sich die Karten fast überall abwechseln."
+        ],
+        "ziel": "Drei gleichmäßige Verzahnungen hintereinander."
+      }
+    },
+    {
+      "id": "arm-schief",
+      "name": "Der Unterarm ist nicht waagerecht",
+      "geprueft": false,
+      "erklaerung": "Schon eine kleine Neigung reicht, damit die Karten ins Rutschen kommen.",
+      "uebung": {
+        "titel": "Arm wie ein Tisch",
+        "schritte": [
+          "Strecke den Arm aus und drehe die Handfläche ganz nach oben.",
+          "Lege eine einzelne Karte auf die Mitte des Unterarms.",
+          "Bewege den Arm langsam, bis sie sicher liegt.",
+          "Merke dir diese Haltung und breite dann ein halbes Deck aus."
+        ],
+        "ziel": "Eine Karte bleibt zehn Sekunden auf dem Unterarm liegen."
+      }
+    },
+    {
+      "id": "arm-untergrund",
+      "name": "Die Karten finden auf dem Arm keinen Halt",
+      "geprueft": false,
+      "erklaerung": "Glatte Ärmel lassen die Karten rutschen. Falten und Schmuck stoppen sie.",
+      "uebung": {
+        "titel": "Untergrund testen",
+        "schritte": [
+          "Lege Uhr und Schmuck ab.",
+          "Probiere es auf der Haut und auf einem glatt gezogenen Baumwollärmel.",
+          "Breite jeweils ein halbes Deck aus.",
+          "Bleib bei dem Untergrund, der besser hält."
+        ],
+        "ziel": "Du weißt, worauf dein Band am besten liegt."
+      }
+    },
+    {
+      "id": "paeckchen-gross",
+      "name": "Die Päckchen sind zu groß",
+      "geprueft": false,
+      "erklaerung": "Je mehr Karten du auf einmal nimmst, desto schneller ist das Deck leer.",
+      "uebung": {
+        "titel": "Fünf Teile",
+        "schritte": [
+          "Hebe mit dem Zeigefinger nur wenige Karten an der Ecke an.",
+          "Schwinge sie herüber und zähle laut mit.",
+          "Versuche, das Deck in fünf Päckchen zu teilen.",
+          "Achte erst danach auf das Tempo."
+        ],
+        "ziel": "Dreimal hintereinander fünf Päckchen."
+      }
+    },
+    {
+      "id": "schwache-hand",
+      "name": "Eine Hand kann den Cut noch nicht allein",
+      "geprueft": false,
+      "erklaerung": "Zusammen klappt es erst, wenn jede Hand die Bewegung für sich kann.",
+      "uebung": {
+        "titel": "Schwächere Hand zuerst",
+        "schritte": [
+          "Nimm ein halbes Deck nur in die schwächere Hand.",
+          "Mache zehn langsame [[charlier-cut|Charlier Cuts]].",
+          "Wechsle kurz die Hand und vergleiche die Fingerhaltung.",
+          "Übe die beiden Hände erst danach zusammen."
+        ],
+        "ziel": "Zehn saubere Cuts nur mit der schwächeren Hand."
+      }
+    },
+    {
+      "id": "zwei-takte",
+      "name": "Die Hände haben keinen gemeinsamen Takt",
+      "geprueft": false,
+      "erklaerung": "Jede Hand läuft in ihrem eigenen Tempo. Feste Zählzeiten bringen sie zusammen.",
+      "uebung": {
+        "titel": "Auf drei zählen",
+        "schritte": [
+          "Zähle eins: Beide Daumen lockern sich.",
+          "Zähle zwei: Beide Zeigefinger schieben.",
+          "Zähle drei: Beide Hände schließen.",
+          "Warte bei jeder Zahl, bis beide Hände so weit sind."
+        ],
+        "ziel": "Fünfmal schließen beide Hände gleichzeitig."
+      }
+    },
+    {
+      "id": "greift-zu-tief",
+      "name": "Die Finger greifen zu tief",
+      "geprueft": false,
+      "erklaerung": "Fassen Daumen und Finger weit unten an die Kanten, nehmen sie automatisch viele Karten mit.",
+      "uebung": {
+        "titel": "Nur die obersten",
+        "schritte": [
+          "Lege Daumen und Mittelfinger nur an den oberen Rand der langen Kanten.",
+          "Drücke ganz leicht und ziehe das Deck zurück.",
+          "Zähle, wie viele Päckchen du schaffst.",
+          "Werden es weniger als sechs, greife noch höher."
+        ],
+        "ziel": "Mindestens sechs Päckchen pro Durchgang."
       }
     }
   ],

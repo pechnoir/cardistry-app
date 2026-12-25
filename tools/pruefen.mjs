@@ -85,6 +85,15 @@ for (const b of skills) {
   if (ohne.length && !b.startHinweis) hinweise.push(`${b.id}: Umgreifen fehlt von ${ohne.join(', ')}`);
 }
 
+for (const k of lies('data/kombos.json')) {
+  if (!/^[a-z0-9-]+$/.test(k.id)) melde(k, 'id nur aus Kleinbuchstaben, Zahlen und Bindestrichen');
+  if (!['klassiker', 'vorschlag'].includes(k.art)) melde(k, 'art muss "klassiker" oder "vorschlag" sein');
+  for (const id of k.skills) if (!ids.has(id)) melde(k, `Skill "${id}" gibt es nicht`);
+  k.skills.slice(1).forEach((id, i) => {
+    if (findeWeg(k.skills[i], id, { skills, uebergaenge }) === null) melde(k, `zwischen ${k.skills[i]} und ${id} fehlt ein Übergang`);
+  });
+}
+
 const { symptome, ursachen, deckcheck } = lies('data/fehlerhilfe.json');
 const ursachenIds = new Set(ursachen.map((u) => u.id));
 const benutzt = new Set();

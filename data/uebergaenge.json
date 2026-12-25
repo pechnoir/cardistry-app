@@ -464,5 +464,191 @@
       }
     ],
     "achtung": "Kommst du aus der fertigen Bridge, sind die Karten schon gefallen. Dann musst du neu riffeln."
+  },
+  {
+    "id": "ribbon-spread-zu-ribbon-turnover",
+    "von": "ribbon-spread",
+    "nach": "ribbon-turnover",
+    "geprueft": false,
+    "kurz": "Das Band bleibt liegen, nur die Hände wechseln ihre Aufgabe.",
+    "schritte": [
+      {
+        "text": "Beende das Band sauber und nimm die ziehende Hand weg.",
+        "linke": "Ist frei.",
+        "rechte": "Hebt sich am {rechten} Ende vorsichtig ab.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Prüfe das Band kurz: Jede Karte sollte die nächste berühren.",
+        "linke": "Ist frei.",
+        "rechte": "Schließt kleine Lücken mit einem Finger.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Gehe an den Anfang des Bandes. Jetzt beginnt der [[ribbon-turnover]].",
+        "linke": "Schiebt einen Finger unter die äußere Kante am {linken} Ende.",
+        "rechte": "Wartet am {rechten} Ende und kann die Welle dort bremsen.",
+        "halt": "Die Unterlage"
+      }
+    ],
+    "achtung": "Eine Lücke stoppt die Welle. Der kurze Blick in Schritt 2 lohnt sich."
+  },
+  {
+    "id": "ribbon-turnover-zu-mechanics-grip",
+    "von": "ribbon-turnover",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das umgedrehte Band wird zusammengeschoben und aufgenommen.",
+    "schritte": [
+      {
+        "text": "Lass die Welle ganz auslaufen.",
+        "linke": "Ist frei.",
+        "rechte": "Bremst die letzten Karten am {rechten} Ende.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Schiebe das Band zusammen.",
+        "linke": "Steht als Wand am {linken} Ende.",
+        "rechte": "Schiebt das Band ruhig nach {links}.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Klopfe die Kanten gerade und hebe das Deck an.",
+        "linke": "Hilft beim Geradeklopfen.",
+        "rechte": "Greift das Deck von oben im [[biddle-grip]].",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege das Deck in die andere Hand.",
+        "linke": "Nimmt das Deck im [[mechanics-grip]] auf.",
+        "rechte": "Lässt erst los, wenn das Deck sicher liegt.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Nach einem einzelnen Turnover zeigen die Karten andersherum. Eine zweite Welle dreht sie zurück."
+  },
+  {
+    "id": "faro-shuffle-zu-giant-fan",
+    "von": "faro-shuffle",
+    "nach": "giant-fan",
+    "geprueft": false,
+    "kurz": "Der lange Block bleibt stehen und wandert in eine Hand.",
+    "schritte": [
+      {
+        "text": "Halte nach dem Faro an. Etwa ein Drittel der Karten sollte überlappen.",
+        "linke": "Hält ihre Hälfte an den langen Kanten.",
+        "rechte": "Hält ihre Hälfte genauso.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Richte den Block auf, sodass eine Hälfte über der anderen steht.",
+        "linke": "Geht mit ihrer Hälfte nach unten.",
+        "rechte": "Führt ihre Hälfte nach oben und hält die Verzahnung gerade.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Greife unten um.",
+        "linke": "Rutscht ans untere Ende: Daumen vorne, Finger flach dahinter.",
+        "rechte": "Hält den Block an der Verzahnung.",
+        "halt": "{Rechte} Hand an der Mitte"
+      },
+      {
+        "text": "Löse die obere Hand. Jetzt beginnt der [[giant-fan]].",
+        "linke": "Hält das untere Ende und stützt hinten.",
+        "rechte": "Legt den Daumen an die obere {linke} Ecke.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Wackelt die obere Hälfte, schiebe beide noch ein kleines Stück ineinander."
+  },
+  {
+    "id": "giant-fan-zu-mechanics-grip",
+    "von": "giant-fan",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Aus dem hohen Block wird wieder ein normales Deck.",
+    "schritte": [
+      {
+        "text": "Schließe den Fächer ganz.",
+        "linke": "Hält den Drehpunkt unten.",
+        "rechte": "Schiebt den Fächer zu.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Schiebe die Hälften langsam ineinander.",
+        "linke": "Hält die untere Hälfte an den langen Kanten.",
+        "rechte": "Drückt die obere Hälfte gerade nach unten.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Mach das Deck bündig und schließe die Hand zum [[mechanics-grip]].",
+        "linke": "Lässt das Deck in die Handfläche sinken.",
+        "rechte": "Drückt die Kanten gerade und lässt dann los.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Klemmt es, bewege die Hälften leicht hin und her, statt fester zu drücken."
+  },
+  {
+    "id": "mechanics-grip-zu-doppel-charlier",
+    "von": "mechanics-grip",
+    "nach": "doppel-charlier",
+    "geprueft": false,
+    "kurz": "Jede Hand bekommt eine Hälfte im gleichen Griff.",
+    "schritte": [
+      {
+        "text": "Halte das Deck im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Ist frei.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Hebe die obere Hälfte ab.",
+        "linke": "Hält die untere Hälfte.",
+        "rechte": "Greift von oben wie im [[biddle-grip]] und nimmt die obere Hälfte mit.",
+        "halt": "Jede Hand hält ihre Hälfte"
+      },
+      {
+        "text": "Drehe die zweite Hälfte in die Handfläche.",
+        "linke": "Stützt die Hälfte kurz mit den Fingerspitzen.",
+        "rechte": "Dreht die Handfläche nach oben und lässt die Hälfte hineinsinken.",
+        "halt": "{Linke} Finger, bis der neue Griff sitzt"
+      },
+      {
+        "text": "Beide Hände sind jetzt spiegelgleich. Es folgt der [[doppel-charlier]].",
+        "linke": "Schiebt ihre Hälfte hoch an die Fingerspitzen.",
+        "rechte": "Macht dasselbe.",
+        "halt": "Jede Hand hält ihre Hälfte"
+      }
+    ],
+    "achtung": "Prüfe vor dem Start, ob beide Hälften gleich hoch in den Händen liegen."
+  },
+  {
+    "id": "doppel-charlier-zu-mechanics-grip",
+    "von": "doppel-charlier",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Zwei Hälften werden wieder ein Deck.",
+    "schritte": [
+      {
+        "text": "Schließe beide Cuts ganz.",
+        "linke": "Hält ihre Hälfte im [[mechanics-grip]].",
+        "rechte": "Hält ihre Hälfte genauso.",
+        "halt": "Jede Hand hält ihre Hälfte"
+      },
+      {
+        "text": "Greife eine Hälfte von oben.",
+        "linke": "Stützt die andere Hälfte kurz mit den Fingerspitzen.",
+        "rechte": "Dreht sich um und fasst ihre Hälfte an den kurzen Kanten wie im [[biddle-grip]].",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege die Hälfte obendrauf und mach das Deck bündig.",
+        "linke": "Nimmt beide Hälften im [[mechanics-grip]] auf.",
+        "rechte": "Legt ihre Hälfte ab und lässt los.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Lege die Hälfte ruhig ab. Ein sauberes Ende wirkt mehr als Tempo."
   }
 ]

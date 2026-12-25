@@ -3,6 +3,8 @@ import { zustand } from './speicher.js';
 import { text, textMitLinks, ziel, herkunft, symbol, PFEIL, ZAHNRAD, wertungen, entwurf, istEntwurf, leer, zurueck, bildFassung } from './bausteine.js';
 import { uebergangsListe } from './uebergang.js';
 import { standKurz, standBereich } from './lernen.js';
+import { erinnerung } from './plan.js';
+import { sicherungBereich } from './sicherung.js';
 
 export const TABS = [
   { id: 'skills', name: 'Skills', bild: symbol('<rect x="8.5" y="4" width="11" height="15" rx="2" transform="rotate(10 14 11.5)"/><path d="M6.8 6.2 4.6 7a1.6 1.6 0 0 0-1 2l3.2 9.6a1.6 1.6 0 0 0 1.7 1.1"/>') },
@@ -51,6 +53,7 @@ export function uebersicht({ skills, kategorien }) {
     `<button type="button" class="chip" data-kategorie="${sicher(k.id)}" aria-pressed="${k.id === gewaehlt}">${sicher(k.name)}</button>`).join('');
   return `<header class="kopf"><h1 tabindex="-1">Skills</h1>
       <button type="button" class="rund" data-einstellungen aria-label="Einstellungen">${ZAHNRAD}</button></header>
+    ${erinnerung(skills)}
     <div class="chips" role="group" aria-label="Kategorie">${chips}</div>
     <div class="segment" role="group" aria-label="Sortierung">${sortierKnopf('schwierigkeit', 'Schwierigkeit')}${sortierKnopf('effekt', 'Effekt')}</div>
     <div class="lohnt"><button type="button" class="chip" data-lohnt aria-pressed="${zustand.lohnt}">${STERN}Lohnt sich</button>
@@ -105,8 +108,9 @@ export function meldung(titel, inhalt) {
   return `<header class="kopf"><h1 tabindex="-1">${sicher(titel)}</h1></header><p class="hinweis">${sicher(inhalt)}</p><p><a class="knopf" href="#/skills">Zu den Skills</a></p>`;
 }
 
-export function einstellungen() {
+export function einstellungen(sicherungsMeldung) {
   return `<header class="blatt-kopf"><h2 id="einstellungen-titel">Einstellungen</h2><button type="button" class="text-knopf" data-schliessen>Fertig</button></header>
     <section class="flaeche">${handSchalter('hand-einstellung')}</section>
-    <p class="neben">Einstellungen, Lernstand, Kombos und gemerkte Fehler bleiben nur in diesem Browser. Wenn du die Browserdaten löschst, gehen sie verloren.</p>`;
+    ${sicherungBereich(sicherungsMeldung)}
+    <p class="neben">Einstellungen, Lernstand, Kombos und gemerkte Fehler bleiben nur in diesem Browser. Wenn du die Browserdaten löschst, gehen sie verloren. Eine Sicherung schützt davor.</p>`;
 }

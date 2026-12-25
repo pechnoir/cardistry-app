@@ -5,6 +5,8 @@ import { lexikonSeite, trefferListe, eintragSeite } from './lexikon.js';
 import * as kombos from './kombos.js';
 import { hilfe, deckBefunde } from './hilfe.js';
 import { ueben, setzeStatus, setzeStufe, heuteGeuebt } from './lernen.js';
+import { plan, bewerte, nimmZurueck } from './plan.js';
+import { sichere, pruefe, uebernimm, ladeFrage } from './sicherung.js';
 import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
 import { TABS, uebersicht, detail, meldung, einstellungen } from './ansichten.js';
 
@@ -14,6 +16,8 @@ const blatt = document.getElementById('einstellungen');
 let daten;
 let ladefehler;
 let suche = '';
+let sicherungsMeldung = '';
+let gezeichnetAm;
 let gemerktHier = false; // Verhindert, dass ein Fehler beim selben Besuch doppelt zählt.
 let vorherige;
 const positionen = new Map();
@@ -29,6 +33,7 @@ async function ladeJson(datei) {
 }
 
 function zeichne() {
+  gezeichnetAm = new Date().toDateString();
   const [weg, von] = location.hash.replace(/^#\/?/, '').split('/von/');
   const [bereich = 'skills', id, ...rest] = (weg || 'skills').split('/');
   let kette = [];
@@ -55,7 +60,12 @@ function zeichne() {
     const eintrag = daten.lexikon.find((e) => e.id === id);
     inhalt.innerHTML = eintragSeite(eintrag, daten);
     titel = eintrag.name;
-  } else if (bereich === 'kombos' && !id) inhalt.innerHTML = kombos.kombosSeite();
+  } else if (bereich === 'kombos' && !id) inhalt.innerHTML = kombos.kombosSeite(daten);
+  else if (bereich === 'kombos' && id === 'vorlage' && daten.vorlagen.some((v) => v.id === rest[0])) {
+    const vorlage = daten.vorlagen.find((v) => v.id === rest[0]);
+    inhalt.innerHTML = kombos.komboSeite(vorlage, daten, true);
+    titel = vorlage.name;
+  }
   else if (bereich === 'kombos' && kombos.finde(id)) {
     const kombo = kombos.finde(id);
     inhalt.innerHTML = rest[0] === 'bearbeiten' ? kombos.komboBearbeiten(kombo, daten) : kombos.komboSeite(kombo, daten);
@@ -64,13 +74,15 @@ function zeichne() {
     const seite = hilfe([id, ...rest].filter(Boolean), daten, gemerktHier);
     inhalt.innerHTML = seite?.html ?? meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
     titel = seite?.titel ?? 'Nicht gefunden';
-  } else if (bereich === 'ueben') inhalt.innerHTML = ueben(daten);
+  } else if (bereich === 'ueben') inhalt.innerHTML = ueben(daten, sicherungsMeldung);
   else if (bereich === 'skills') inhalt.innerHTML = uebersicht(daten);
   else inhalt.innerHTML = meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
 
   document.title = `${titel} – Cardistry`;
+  const dran = daten ? plan(daten.skills).heute.length : 0;
   tabs.innerHTML = TABS.map((t) =>
-    `<a href="#/${t.id}"${t === tab ? ' aria-current="page"' : ''}>${t.bild}<span>${t.name}</span></a>`).join('');
+    `<a href="#/${t.id}"${t === tab ? ' aria-current="page"' : ''}>${t.bild}<span>${t.name}</span>${t.id === 'ueben' && dran
+      ? `<b class="marke" aria-hidden="true">${dran}</b><span class="nur-vorlesen">, heute ${dran} dran</span>` : ''}</a>`).join('');
 }
 
 function wechsle() {
@@ -84,6 +96,7 @@ function wechsle() {
   vorherige = location.hash;
   if (verlassen && !vorherige.startsWith(`#/kombos/${verlassen}`)) kombos.raeumeAuf(verlassen);
   gemerktHier = false;
+  sicherungsMeldung = '';
   if (!zurueck && vorherige === '#/lexikon') suche = ''; // frisch geöffnet, nicht zurückgekehrt
   zeichne();
   inhalt.classList.remove('auftritt');
@@ -201,6 +214,25 @@ document.addEventListener('click', (e) => {
   } else if (ziel.dataset.geuebt) {
     heuteGeuebt(ziel.dataset.geuebt);
     aktualisiere(`[data-geuebt="${CSS.escape(ziel.dataset.geuebt)}"]`);
+  } else if (ziel.dataset.klappt || ziel.dataset.hakt) {
+    const id = ziel.dataset.klappt ?? ziel.dataset.hakt;
+    bewerte(id, 'klappt' in ziel.dataset);
+    aktualisiere(`[data-planzurueck="${CSS.escape(id)}"]`);
+  } else if (ziel.dataset.planzurueck) {
+    nimmZurueck(ziel.dataset.planzurueck);
+    aktualisiere(`[data-klappt="${CSS.escape(ziel.dataset.planzurueck)}"]`);
+  } else if (ziel.dataset.vorlage) {
+    const { name, skills } = daten.vorlagen.find((v) => v.id === ziel.dataset.vorlage);
+    location.hash = `#/kombos/${kombos.neueKombo({ name, skills: [...skills] })}`;
+  } else if ('sichern' in ziel.dataset) {
+    sichere().then((fertig) => {
+      if (fertig) zeigeSicherung('Datei erstellt. Bewahre sie gut auf.', '[data-sichern]');
+    });
+  } else if ('uebernehmen' in ziel.dataset) {
+    uebernimm();
+    blatt.close();
+    sicherungsMeldung = 'Sicherung geladen.';
+    aktualisiere('#sicherungsdatei');
   } else if (ziel.dataset.merken) {
     merkeFehler(ziel.dataset.merken, ziel.dataset.skill);
     gemerktHier = true;
@@ -227,7 +259,27 @@ document.addEventListener('keydown', (e) => {
   if (['suche', 'komboname'].includes(e.target.id) && e.key === 'Enter') e.target.blur(); // blendet die Handy-Tastatur aus
 });
 
-document.addEventListener('change', (e) => {
+function zeigeSicherung(meldung, fokus) {
+  sicherungsMeldung = meldung;
+  const imBlatt = blatt.open;
+  aktualisiere();
+  if (imBlatt) blatt.innerHTML = einstellungen(meldung);
+  (imBlatt ? blatt : inhalt).querySelector(fokus)?.focus({ preventScroll: true });
+}
+
+document.addEventListener('change', async (e) => {
+  if (e.target.id === 'sicherungsdatei' && e.target.files[0]) {
+    try {
+      await pruefe(e.target.files[0]);
+    } catch (fehler) {
+      zeigeSicherung(fehler.message, '#sicherungsdatei');
+      return;
+    }
+    e.target.value = ''; // dieselbe Datei soll sich noch einmal wählen lassen
+    blatt.innerHTML = ladeFrage();
+    if (!blatt.open) blatt.showModal();
+    return;
+  }
   if (!e.target.matches('[data-hand]')) return;
   const { id } = e.target;
   merke({ linkshaender: e.target.checked });
@@ -238,14 +290,19 @@ document.addEventListener('change', (e) => {
 
 try {
   history.scrollRestoration = 'manual';
-  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge, lexikon] = await Promise.all(
-    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge', 'lexikon'].map((name) => ladeJson(`data/${name}.json`)));
-  daten = { skills, kategorien, stufen, uebergaenge, lexikon, ...fehlerhilfe };
+  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge, lexikon, vorlagen] = await Promise.all(
+    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge', 'lexikon', 'kombos'].map((name) => ladeJson(`data/${name}.json`)));
+  daten = { skills, kategorien, stufen, uebergaenge, lexikon, vorlagen, ...fehlerhilfe };
   setzeEintraege(skills, lexikon);
 } catch (fehler) {
   ladefehler = fehler.message;
 }
 addEventListener('hashchange', wechsle);
 wechsle();
+// Die App bleibt am Handy oft tagelang offen. Am neuen Tag den Plan auffrischen.
+document.addEventListener('visibilitychange', () => {
+  const tippt = ['suche', 'komboname'].includes(document.activeElement?.id);
+  if (!document.hidden && !tippt && gezeichnetAm !== new Date().toDateString()) aktualisiere();
+});
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

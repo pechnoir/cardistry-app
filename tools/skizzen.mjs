@@ -263,6 +263,64 @@ const extra = {
     z.pfeil(240, 128, 240, 150, 240, 176);
     z.text(240, 44, 'Daumen halten die Mitte'); z.text(240, 276, 'Finger öffnen sich langsam');
   },
+  'dribble'(z) {
+    for (let i = 0; i < 5; i++) z.bogen(150, 92 - i * 6, 240, 58 - i * 6, 330, 92 - i * 6, i % 2 ? '#AEAEB2' : HELL, 4);
+    for (let i = 0; i < 6; i++) z.karte(240 + (i % 2 ? 5 : -5), 112 + i * 17, 176, 5, i % 2 ? 3 : -3);
+    for (let i = 0; i < 3; i++) z.karte(240, 222 + i * 7, 178, 5, 0, '#AEAEB2');
+    z.finger(140, 88); z.text(118, 82, 'Daumen', 'end'); z.finger(340, 88); z.text(362, 82, 'Finger', 'start');
+    z.bogen(136, 216, 146, 254, 240, 252, ORANGE, 8); z.bogen(344, 216, 334, 254, 240, 252, ORANGE, 8);
+    z.text(240, 286, 'untere Hand fängt');
+  },
+  'ribbon-turnover'(z) {
+    for (let i = 0; i < 9; i++) z.karte(260 + i * 20, 206, 66, 6, 6, i % 2 ? '#AEAEB2' : undefined);
+    [-24, -46, -68, -90, -112, -134].forEach((w, i) => z.karte(248 - i * 17, 202 - [12, 24, 31, 33, 30, 22][i], 66, 6, w, i % 2 ? '#AEAEB2' : undefined));
+    for (let i = 0; i < 4; i++) z.karte(122 - i * 20, 206, 66, 6, 6, i % 2 ? '#AEAEB2' : undefined);
+    z.bogen(20, 218, 240, 218, 460, 218, '#636366', 4);
+    z.finger(196, 122); z.pfeil(150, 92, 240, 40, 340, 104); z.text(240, 40, 'Welle läuft weiter');
+    z.text(96, 256, 'schon umgedreht'); z.text(376, 256, 'noch nicht');
+  },
+  'pressure-fan'(z) {
+    for (let i = 0; i < 12; i++) z.faecher(240, 226, 70, 140, -70 + i * 11);
+    z.finger(240, 214); z.text(240, 288, 'Drehpunkt');
+    z.finger(312, 104); z.pfeil(146, 78, 240, 14, 330, 74); z.text(240, 26, 'biegen und drehen');
+  },
+  'one-hand-fan'(z) {
+    for (let i = 0; i < 9; i++) z.faecher(240, 220, 76, 140, -44 + i * 11);
+    z.finger(240, 178); z.pfeil(264, 172, 296, 162, 326, 182);
+    for (const x of [196, 218, 240]) z.finger(x, 236, 9);
+    z.pfeil(300, 252, 240, 264, 176, 250); z.text(350, 204, 'Daumen', 'start'); z.text(240, 290, 'Finger ziehen dagegen');
+  },
+  'giant-fan'(z) {
+    for (let i = 0; i < 11; i++) z.faecher(240, 246, 48, 206, -60 + i * 12);
+    for (let i = 0; i < 11; i++) z.faecher(240, 246, 48, 116, -60 + i * 12);
+    z.finger(240, 238); z.text(240, 284, 'Drehpunkt');
+    z.text(70, 34, 'obere Hälfte'); z.text(414, 246, 'untere Hälfte');
+  },
+  'arm-spread'(z) {
+    z.karte(250, 150, 380, 74, 0, '#48484A'); z.karte(70, 150, 74, 92, 0, '#48484A');
+    for (let i = 0; i < 13; i++) z.karte(92 + i * 20, 150, 62, 90, 0, i % 2 ? '#D1D1D6' : '#E5E5EA');
+    z.finger(332, 150); z.pfeil(90, 230, 220, 230, 350, 230);
+    z.text(76, 78, 'Hand'); z.text(406, 78, 'Ellenbogen'); z.text(230, 268, 'gleichmäßig ziehen');
+  },
+  'running-cut'(z) {
+    for (let i = 0; i < 4; i++) z.karte(350 + i * 4, 144 - i * 4, 96, 140, 0, '#AEAEB2');
+    z.karte(236, 142, 96, 140, -24); for (let i = 0; i < 3; i++) z.karte(108 + i * 5, 158 - i * 5, 96, 140, -4 + i * 4);
+    z.pfeil(340, 50, 240, 14, 140, 58); z.text(108, 266, 'kleine Päckchen'); z.text(356, 250, 'Rest');
+  },
+  'doppel-charlier'(z) {
+    for (const [x, s] of [[120, 1], [360, -1]]) {
+      z.karte(x, 92, 130, 18); z.karte(x - s * 6, 160, 130, 18, s * 40, '#AEAEB2');
+      z.finger(x - 74, 92, 10); z.finger(x + 74, 92, 10); z.finger(x + s * 44, 224, 10); z.pfeil(x + s * 62, 212, x + s * 72, 176, x + s * 52, 142);
+    }
+    z.text(240, 50, 'spiegelbildlich, gleicher Takt'); z.text(240, 272, 'Zeigefinger schieben');
+  },
+  'hindu-shuffle'(z) {
+    for (let i = 0; i < 4; i++) z.karte(252 + i * 3, 176 - i * 3, 104, 146, 0, '#AEAEB2');
+    z.karte(240, 104, 104, 146);
+    z.finger(184, 76); z.finger(296, 76); z.text(164, 82, 'Päckchen halten', 'end');
+    z.finger(200, 226); z.finger(318, 226); z.pfeil(370, 150, 378, 196, 370, 238); z.text(392, 200, 'zurück', 'start');
+    z.text(250, 286, 'Rest des Decks');
+  },
   'ue-faro-1'(z) { verzahnt(z, 240, 140, 170, 56); for (const x of [190, 290]) { z.finger(x, 90); z.finger(x, 192); } z.text(240, 254, 'ein Drittel überlappt'); },
   'ue-faro-2'(z) {
     verzahnt(z, 240, 140, 170, 56); z.pfeil(60, 150, 50, 120, 60, 88); z.pfeil(420, 150, 430, 120, 420, 88);

@@ -611,5 +611,465 @@
         "geprueft": false
       }
     ]
+  },
+  {
+    "id": "dribble",
+    "name": "Dribble",
+    "auch": [
+      "Kartenregen"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 1,
+    "effekt": 3,
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Karten rieseln von der oberen in die untere Hand.",
+    "erklaerung": "Du biegst das Deck leicht und lässt die Karten von den Fingern gleiten. Es ist der einfachste Weg, ein Gefühl für gleichmäßiges Lösen zu bekommen.",
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand im [[biddle-grip]].",
+      "Halte die {linke} Hand geöffnet etwa eine Handbreit darunter.",
+      "Drücke die kurzen Kanten leicht zusammen, bis sich das Deck ein wenig wölbt.",
+      "Lockere die Finger langsam. Die unteren Karten fallen zuerst.",
+      "Fange die Karten auf. Die Finger der {linken} Hand bilden dabei eine Wand.",
+      "Schließe die {linke} Hand zum [[mechanics-grip]]."
+    ],
+    "voraussetzungen": [
+      "biddle-grip",
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karten fallen in Klumpen.",
+        "tipp": "Biege das Deck etwas mehr und lockere die Finger langsamer."
+      },
+      {
+        "fehler": "Karten landen neben der Hand.",
+        "tipp": "Beginne mit weniger Abstand und krümme die unteren Finger."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/dribble.svg",
+        "dateiLinkshaender": "media/skizzen/dribble-links.svg",
+        "beschreibung": "Von der Seite: Die unteren Karten lösen sich zuerst.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "ribbon-turnover",
+    "name": "Ribbon Spread Turnover",
+    "auch": [
+      "Turnover",
+      "Domino-Welle",
+      "Band umdrehen"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 2,
+    "effekt": 5,
+    "startHinweis": "Dafür müssen die Karten ausgebreitet auf dem Tisch liegen. Setze davor den [[ribbon-spread]].",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Das ganze Band dreht sich in einer Welle um.",
+    "erklaerung": "Du hebst nur die erste Karte an. Sie nimmt die nächste mit, und so läuft eine Welle durch das ganze Band. Je gleichmäßiger der [[ribbon-spread]] ist, desto besser klappt es.",
+    "schritte": [
+      "Breite das Deck von {links} nach {rechts} mit einem gleichmäßigen [[ribbon-spread]] aus.",
+      "Schiebe einen {linken} Finger unter die äußere Kante der ersten Karte am {linken} Ende.",
+      "Richte die Karte langsam auf, bis sie steht.",
+      "Führe sie weiter nach {rechts}. Die nächsten Karten klappen von selbst mit.",
+      "Begleite die Welle mit dem Finger an den oberen Kanten bis zum {rechten} Ende.",
+      "Für den Rückweg beginnst du am {rechten} Ende."
+    ],
+    "voraussetzungen": [
+      "ribbon-spread"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Welle bleibt stehen.",
+        "tipp": "Dort ist meist eine Lücke im Band. Breite die Karten noch einmal gleichmäßiger aus."
+      },
+      {
+        "fehler": "Das Band rutscht weg.",
+        "tipp": "Nimm eine weiche Unterlage und hebe die erste Karte langsamer an."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "52Kards: Ribbon Spread and Flip (Englisch)",
+        "url": "https://shop.52kards.com/blogs/tutorials/ribbon-spread"
+      },
+      {
+        "titel": "YouTube: Ribbon-Spread Turnover, Full Tutorial (Englisch)",
+        "url": "https://www.youtube.com/watch?v=8SNyCL64o60"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/ribbon-turnover.svg",
+        "dateiLinkshaender": "media/skizzen/ribbon-turnover-links.svg",
+        "beschreibung": "Die Welle läuft vom {linken} zum {rechten} Ende.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "pressure-fan",
+    "name": "Pressure Fan",
+    "auch": [
+      "Druckfächer"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein sehr gleichmäßiger Fächer durch Biegen und Drehen.",
+    "erklaerung": "Beim [[thumb-fan]] schiebt der Daumen. Hier biegst du das Deck und lässt die Karten beim Drehen nacheinander los. Dadurch werden die Abstände besonders gleichmäßig.",
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand im [[biddle-grip]].",
+      "Lege das untere Ende in die {linke} Hand: Daumen oben, Finger darunter. Hier ist der Drehpunkt.",
+      "Biege das Deck mit der {rechten} Hand leicht über die {linken} Finger.",
+      "Drehe die {rechte} Hand in einem Bogen {im Uhrzeigersinn} um den Drehpunkt. Die {linke} Hand dreht sich etwas dagegen.",
+      "Lass die Karten dabei nacheinander von den {rechten} Fingern gleiten.",
+      "Schließe den Fächer in der Gegenrichtung."
+    ],
+    "voraussetzungen": [
+      "biddle-grip",
+      "thumb-fan"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karten kommen in Klumpen.",
+        "tipp": "Biege etwas stärker und lass langsamer los."
+      },
+      {
+        "fehler": "Der Fächer bleibt klein.",
+        "tipp": "Drehe beide Hände gegeneinander, nicht nur eine."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/pressure-fan.svg",
+        "dateiLinkshaender": "media/skizzen/pressure-fan-links.svg",
+        "beschreibung": "Die obere Hand biegt und dreht, unten bleibt der Drehpunkt.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "one-hand-fan",
+    "name": "One-Hand Fan",
+    "auch": [
+      "Einhand-Fächer",
+      "One-Handed Fan"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Fächer mit nur einer Hand.",
+    "erklaerung": "Daumen und Finger bewegen sich gegeneinander, fast wie bei einem langsamen Schnipsen. Den Drehpunkt kennst du schon vom [[thumb-fan]].",
+    "schritte": [
+      "Beginne mit etwa einem halben Deck in der {linken} Hand im [[mechanics-grip]].",
+      "Schiebe die Karten hoch, bis du sie nur noch am unteren Ende hältst. Der Daumen liegt vorne nahe der unteren Ecke, die Finger liegen hinten.",
+      "Schiebe den Daumen in einem Bogen nach {rechts}.",
+      "Ziehe gleichzeitig die Finger hinten in Richtung Handfläche.",
+      "Halte die Karten am unteren Ende zusammen, bis der Fächer offen ist.",
+      "Schließe ihn, indem du die äußerste Karte mit den Fingern zurückschiebst. Am Anfang darf die andere Hand helfen."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip",
+      "thumb-fan"
+    ],
+    "fehler": [
+      {
+        "fehler": "Der Fächer öffnet sich nur ein Stück.",
+        "tipp": "Bewege auch die Finger hinten, nicht nur den Daumen."
+      },
+      {
+        "fehler": "Karten fallen heraus.",
+        "tipp": "Übe mit weniger Karten und steigere dich langsam."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/one-hand-fan.svg",
+        "dateiLinkshaender": "media/skizzen/one-hand-fan-links.svg",
+        "beschreibung": "Daumen und Finger bewegen sich gegeneinander.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "giant-fan",
+    "name": "Giant Fan",
+    "auch": [
+      "Riesenfächer"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "startHinweis": "Der Giant Fan braucht zwei verzahnte Hälften. Setze davor den [[faro-shuffle]].",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein doppelt so hoher Fächer aus zwei verzahnten Hälften.",
+    "erklaerung": "Nach dem [[faro-shuffle]] schiebst du die Hälften nicht ganz zusammen. Den langen Block öffnest du dann wie beim [[thumb-fan]].",
+    "schritte": [
+      "Mache einen [[faro-shuffle]] und schiebe die Hälften nur etwa ein Drittel ineinander.",
+      "Halte die untere Hälfte in der {linken} Hand am unteren Ende: Daumen vorne, Finger flach dahinter.",
+      "Prüfe, ob die obere Hälfte fest sitzt und gerade steht.",
+      "Lege den {rechten} Daumen an die obere {linke} Ecke des langen Blocks.",
+      "Schiebe in einem großen, ruhigen Bogen nach {rechts}, wie beim [[thumb-fan]].",
+      "Schließe den Fächer langsam wieder, bevor du die Hälften zusammenschiebst."
+    ],
+    "voraussetzungen": [
+      "faro-shuffle",
+      "thumb-fan"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die obere Hälfte löst sich.",
+        "tipp": "Schiebe die Hälften etwas tiefer ineinander und stütze hinten mit den Fingern."
+      },
+      {
+        "fehler": "Der Fächer hat Lücken.",
+        "tipp": "Achte schon beim Faro darauf, dass sich die Karten einzeln abwechseln."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/giant-fan.svg",
+        "dateiLinkshaender": "media/skizzen/giant-fan-links.svg",
+        "beschreibung": "Zwei verzahnte Hälften ergeben einen doppelt hohen Fächer.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "arm-spread",
+    "name": "Arm Spread",
+    "auch": [
+      "Armband-Spread"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Das Deck breitet sich auf deinem Unterarm aus.",
+    "erklaerung": "Die Bewegung ist fast dieselbe wie beim [[ribbon-spread]]. Nur ist dein Unterarm jetzt der Tisch, und er muss ganz ruhig bleiben.",
+    "schritte": [
+      "Strecke den {linken} Arm nach vorne. Die Handfläche zeigt nach oben, der Unterarm ist waagerecht.",
+      "Halte das Deck mit der {rechten} Hand im [[biddle-grip]] und lege es auf die {linken} Finger.",
+      "Schiebe das Deck unten etwas schräg, wie beim [[ribbon-spread]].",
+      "Ziehe die {rechte} Hand gleichmäßig in Richtung Ellenbogen und lass die Karten herausgleiten.",
+      "Halte den Arm still, bis das Band ruhig liegt.",
+      "Schiebe das Band vom Ellenbogen zurück in die {linke} Hand und schließe sie zum [[mechanics-grip]]."
+    ],
+    "voraussetzungen": [
+      "biddle-grip",
+      "ribbon-spread",
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karten rutschen vom Arm.",
+        "tipp": "Halte den Unterarm waagerecht und drehe die Handfläche ganz nach oben."
+      },
+      {
+        "fehler": "Das Band hat Lücken.",
+        "tipp": "Ziehe langsamer und drücke weniger."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/arm-spread.svg",
+        "dateiLinkshaender": "media/skizzen/arm-spread-links.svg",
+        "beschreibung": "Von oben: Das Band läuft von den Fingern zum Ellenbogen.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "running-cut",
+    "name": "Running Cut",
+    "auch": [
+      "Mehrfacher Swing Cut"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 2,
+    "effekt": 3,
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Viele kleine Päckchen schwingen nacheinander herüber.",
+    "erklaerung": "Du wiederholst den [[swing-cut]] mit kleinen Päckchen, bis das ganze Deck gewandert ist. So entsteht aus einer einfachen Bewegung ein Fluss.",
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand im [[biddle-grip]].",
+      "Hebe mit dem {rechten} Zeigefinger ein kleines Päckchen an, etwa ein Fünftel des Decks.",
+      "Schwinge es wie beim [[swing-cut]] in die {linke} Hand.",
+      "Schwinge das nächste kleine Päckchen herüber und lege es oben auf das erste.",
+      "Wiederhole das im gleichen Takt.",
+      "Lege den letzten Rest obendrauf und halte das Deck im [[mechanics-grip]]."
+    ],
+    "voraussetzungen": [
+      "biddle-grip",
+      "swing-cut",
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Nach zwei Päckchen ist das Deck schon leer.",
+        "tipp": "Nimm kleinere Päckchen. Zähle mit und versuche, fünf zu schaffen."
+      },
+      {
+        "fehler": "Der Ablauf stockt.",
+        "tipp": "Halte beide Hände nah beieinander und lass den Daumen als Drehpunkt liegen."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/running-cut.svg",
+        "dateiLinkshaender": "media/skizzen/running-cut-links.svg",
+        "beschreibung": "Ein kleines Päckchen nach dem anderen wandert herüber.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "doppel-charlier",
+    "name": "Doppelter Charlier Cut",
+    "auch": [
+      "Double Charlier",
+      "Zweihändiger Charlier"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Beide Hände heben gleichzeitig ab, jede für sich.",
+    "erklaerung": "In jeder Hand liegt ein halbes Deck. Beide Hände machen denselben [[charlier-cut]], spiegelbildlich und im gleichen Takt.",
+    "schritte": [
+      "Teile das Deck und nimm in jede Hand eine Hälfte im [[mechanics-grip]].",
+      "Schiebe beide Hälften gleichzeitig hoch an die Fingerspitzen.",
+      "Lockere beide Daumen, bis je ein Päckchen in die Handfläche fällt.",
+      "Schiebe beide unteren Päckchen mit den Zeigefingern hoch, wie beim [[charlier-cut]].",
+      "Lass beide oberen Päckchen gleichzeitig fallen.",
+      "Schließe beide Hände und lege die Hälften wieder zusammen."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip",
+      "charlier-cut"
+    ],
+    "fehler": [
+      {
+        "fehler": "Eine Hand ist langsamer.",
+        "tipp": "Übe die langsamere Hand allein und passe das Tempo an sie an."
+      },
+      {
+        "fehler": "Ein Päckchen fällt heraus.",
+        "tipp": "Ein halbes Deck ist leichter, bietet aber weniger Halt. Übe über einem weichen Untergrund."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/doppel-charlier.svg",
+        "dateiLinkshaender": "media/skizzen/doppel-charlier-links.svg",
+        "beschreibung": "Beide Hände arbeiten spiegelbildlich.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "hindu-shuffle",
+    "name": "Hindu Shuffle",
+    "auch": [
+      "Hindu-Mischen"
+    ],
+    "kategorie": "shuffles",
+    "schwierigkeit": 2,
+    "effekt": 2,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Kleine Päckchen gleiten von oben in die andere Hand.",
+    "erklaerung": "Er ist mit dem [[overhand-shuffle]] verwandt. Hier greifst du das Deck aber an den langen Kanten, und die Karten bleiben flach.",
+    "schritte": [
+      "Beginne im [[mechanics-grip]]. Greife das Deck dann mit der {rechten} Hand von oben am hinteren Ende: Daumen an der einen langen Kante, Mittel- und Ringfinger an der anderen.",
+      "Halte die {linke} Hand offen unter das vordere Ende.",
+      "Fasse mit {linkem} Daumen und Mittelfinger ein kleines Päckchen oben an den langen Kanten.",
+      "Ziehe das übrige Deck mit der {rechten} Hand zu dir zurück. Das Päckchen fällt in die {linke} Handfläche.",
+      "Bringe das Deck wieder nach vorne und nimm das nächste Päckchen oben ab.",
+      "Wiederhole das, bis alle Karten in der {linken} Hand liegen."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip",
+      "overhand-shuffle"
+    ],
+    "fehler": [
+      {
+        "fehler": "Es kommen zu viele Karten mit.",
+        "tipp": "Fasse nur die obersten Karten und halte den Rest etwas fester."
+      },
+      {
+        "fehler": "Der neue Stapel wird unordentlich.",
+        "tipp": "Lass die Päckchen aus geringer Höhe fallen und krümme die Finger als Wand."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/hindu-shuffle.svg",
+        "dateiLinkshaender": "media/skizzen/hindu-shuffle-links.svg",
+        "beschreibung": "Von oben: Das Deck gleitet zurück, das Päckchen bleibt.",
+        "geprueft": false
+      }
+    ]
   }
 ]

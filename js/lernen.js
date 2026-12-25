@@ -3,6 +3,8 @@ import { sicher } from './text.js';
 import { zustand, merke, vorTagen } from './speicher.js';
 import { PFEIL, leer } from './bausteine.js';
 import { fehlerListe } from './hilfe.js';
+import { planBereich, wiederDran, vergissVorher } from './plan.js';
+import { sicherungBereich } from './sicherung.js';
 
 const STATUS = [['will', 'Will ich'], ['uebe', 'Übe ich'], ['kann', 'Kann ich']];
 const STUFEN = 4;
@@ -10,16 +12,17 @@ const STUFEN = 4;
 const stand = (id) => zustand.lernen[id];
 
 function setze(id, aenderung) {
+  vergissVorher(id);
   merke({ lernen: { ...zustand.lernen, [id]: { stufe: 1, ...stand(id), ...aenderung } } });
 }
 
 export function setzeStatus(id, status) {
-  if (stand(id)?.status !== status) return setze(id, { status });
+  if (stand(id)?.status !== status) return setze(id, { status, abstand: undefined });
   // Nochmal tippen hebt die Auswahl auf. Stufe und Übungsdatum bleiben erhalten.
-  setze(id, { status: null });
+  setze(id, { status: null, abstand: undefined });
 }
 
-export const setzeStufe = (id, stufe) => setze(id, { stufe });
+export const setzeStufe = (id, stufe) => setze(id, { stufe, abstand: undefined });
 export const heuteGeuebt = (id) => setze(id, { geuebt: new Date().toISOString() });
 
 export function standKurz(id) {
@@ -33,7 +36,7 @@ function geuebtKnopf(id, name) {
   const wann = stand(id)?.geuebt && vorTagen(stand(id).geuebt);
   const heute = wann === 'heute';
   return `<div class="geuebt"><button type="button" class="leise" data-geuebt="${sicher(id)}"${heute ? ' aria-disabled="true"' : ''}${name ? ` aria-label="${sicher(name)}: ${heute ? 'Heute geübt, eingetragen' : 'Als heute geübt eintragen'}"` : ''}>${heute ? '✓ Heute geübt' : 'Heute geübt'}</button>
-    <span class="neben">${wann ? (heute ? '' : `Zuletzt ${wann}`) : 'Noch nicht eingetragen'}</span></div>`;
+    <span class="neben">${[wann ? (heute ? '' : `Zuletzt ${wann}`) : 'Noch nicht eingetragen', wiederDran(id)].filter(Boolean).join(' · ')}</span></div>`;
 }
 
 export function standBereich(id, stufen) {
@@ -46,7 +49,7 @@ export function standBereich(id, stufen) {
     ${leiter}${s?.status === 'uebe' || s?.status === 'kann' ? geuebtKnopf(id) : ''}</section>`;
 }
 
-export function ueben({ skills, stufen, ursachen }) {
+export function ueben({ skills, stufen, ursachen }, sicherungsMeldung) {
   const mit = (status) => skills.filter((s) => stand(s.id)?.status === status);
   const kann = mit('kann');
   const zeile = (s) => {
@@ -62,6 +65,8 @@ export function ueben({ skills, stufen, ursachen }) {
   return `<header class="kopf"><h1 tabindex="-1">Üben</h1></header><div class="abschnitte">
     <section class="flaeche"><p><strong>${kann.length} von ${skills.length}</strong> Skills kannst du schon.</p>
       <div class="fortschritt" aria-hidden="true"><i style="width:${anteil}%"></i></div></section>
+    ${planBereich({ skills, ursachen })}
     ${inhalt || `<section>${leer('Öffne einen Skill und wähle unter „Mein Stand“, wie weit du bist. Dann erscheint er hier.')}<a class="knopf" href="#/skills">Skill aussuchen</a></section>`}
-    ${fehlerListe(ursachen)}</div>`;
+    ${fehlerListe(ursachen)}
+    ${sicherungBereich(sicherungsMeldung)}</div>`;
 }

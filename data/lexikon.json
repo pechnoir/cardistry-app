@@ -512,5 +512,51 @@
       "finish",
       "card-spring"
     ]
+  },
+  {
+    "id": "revolution-cut",
+    "name": "Revolution Cut",
+    "auch": [
+      "Umdrehungs-Cut"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Ein einhändiger Cut mit einer zusätzlichen Drehung.",
+    "text": "Er ist mit dem [[charlier-cut]] verwandt. Das obere Päckchen dreht sich dabei um weitere 180 Grad, bevor sich das Deck schließt. Er ist deutlich schwerer. Eine eigene Anleitung gibt es in der App noch nicht.",
+    "siehe": [
+      "charlier-cut",
+      "einhaendiger-cut"
+    ]
+  },
+  {
+    "id": "scissor-cut",
+    "name": "Scissor Cut",
+    "auch": [
+      "Scheren-Cut"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Ein einhändiger Cut, der sich wie eine Schere öffnet.",
+    "text": "Er beginnt meist im [[straddle-grip]] und wird oft nach dem [[charlier-cut]] gelernt. Eine eigene Anleitung gibt es in der App noch nicht.",
+    "siehe": [
+      "straddle-grip",
+      "einhaendiger-cut"
+    ]
+  },
+  {
+    "id": "sybil-cut",
+    "name": "Sybil Cut",
+    "auch": [
+      "Sybil",
+      "Five Faces of Sybil"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Ein berühmter Cut mit fünf sichtbaren Päckchen.",
+    "text": "Chris Kenner veröffentlichte ihn 1992 unter dem Namen „The Five Faces of Sybil“. Viele zweihändige Cuts bauen auf dieser Idee auf. Eine eigene Anleitung gibt es in der App noch nicht.",
+    "siehe": [
+      "z-grip",
+      "zweihaendiger-cut"
+    ]
   }
 ]

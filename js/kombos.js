@@ -13,11 +13,12 @@ export const finde = (id) => zustand.kombos.find((k) => k.id === id);
 const speichere = (id, aenderung) =>
   merke({ kombos: zustand.kombos.map((k) => (k.id === id ? { ...k, ...aenderung } : k)) });
 
-export function neueKombo() {
+export function neueKombo(vorlage) {
   const id = Date.now().toString(36);
+  // Eine übernommene Vorlage bringt Namen und Skills schon mit.
   let nr = zustand.kombos.length + 1;
   while (zustand.kombos.some((k) => k.name === `Kombo ${nr}`)) nr += 1;
-  merke({ kombos: [...zustand.kombos, { id, name: `Kombo ${nr}`, skills: [] }] });
+  merke({ kombos: [...zustand.kombos, { id, name: `Kombo ${nr}`, skills: [], ...vorlage }] });
   return id;
 }
 export const loescheKombo = (id) => merke({ kombos: zustand.kombos.filter((k) => k.id !== id) });
@@ -88,27 +89,38 @@ function wegAnzeige(von, nach, daten) {
   return `<div class="verbindung fehlt"><p>${hinweis ? textMitLinks(hinweis) : 'Für dieses Umgreifen fehlt noch eine Anleitung.'}</p></div>`;
 }
 
-export function kombosSeite() {
+const ablaufText = (k) => k.skills.map((s) => sicher(eintragName(s))).join(' → ');
+
+function vorlagenListe(vorlagen, art, titel, text) {
+  const liste = vorlagen.filter((v) => v.art === art);
+  return liste.length ? `<section class="vorlagen"><h2>${titel}</h2><p class="neben unter">${text}</p><ul class="liste">${liste.map((v) =>
+    `<li><a class="auswahl" href="#/kombos/vorlage/${sicher(v.id)}"><span>${sicher(v.name)}<small>${ablaufText(v)}</small></span>${PFEIL}</a></li>`).join('')}</ul></section>` : '';
+}
+
+export function kombosSeite({ vorlagen }) {
   const liste = zustand.kombos;
   return `<header class="kopf"><h1 tabindex="-1">Kombos</h1>
       <button type="button" class="rund" data-neuekombo aria-label="Neue Kombo">${PLUS}</button></header>
-    ${liste.length ? `<ul class="liste kombos">${liste.map((k) =>
-      `<li><a class="auswahl" href="#/kombos/${sicher(k.id)}"><span>${anzeigeName(k)}<small>${k.skills.map((s) => sicher(eintragName(s))).join(' → ') || 'Noch leer'}</small></span>${PFEIL}</a></li>`).join('')}</ul>`
-      : `<div class="bald">${symbol('<circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M8 11 16 7M8 13l8 4"/>')}<h2>Deine erste Kombo</h2>
-        <p>Reihe Skills aneinander. Die App zeigt dir, wie du dazwischen umgreifst.</p><button type="button" class="knopf" data-neuekombo>Kombo anlegen</button></div>`}`;
+    ${liste.length ? `<h2 class="unter">Meine Kombos</h2><ul class="liste kombos">${liste.map((k) =>
+      `<li><a class="auswahl" href="#/kombos/${sicher(k.id)}"><span>${anzeigeName(k)}<small>${ablaufText(k) || 'Noch leer'}</small></span>${PFEIL}</a></li>`).join('')}</ul>`
+      : `<div class="bald kompakt">${symbol('<circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M8 11 16 7M8 13l8 4"/>')}<h2>Deine erste Kombo</h2>
+        <p>Reihe Skills aneinander. Die App zeigt dir, wie du dazwischen umgreifst.</p><button type="button" class="knopf" data-neuekombo>Kombo anlegen</button></div>`}
+    ${vorlagenListe(vorlagen, 'klassiker', 'Klassiker', 'Verbindungen, die viele Cardists nutzen.')}
+    ${vorlagenListe(vorlagen, 'vorschlag', 'Zum Ausprobieren', 'Vorschläge der App, von leicht bis schwer.')}`;
 }
 
-export function komboSeite(k, daten) {
+export function komboSeite(k, daten, istVorlage) {
   const bekannt = (id) => daten.skills.some((s) => s.id === id);
   const kann = k.skills.filter((id) => zustand.lernen[id]?.status === 'kann').length;
   return `<article class="detail">${zurueck('#/kombos', 'Kombos')}
     <h1 tabindex="-1">${anzeigeName(k)}</h1>
+    ${istVorlage ? `<p class="vorspann">${sicher(k.kurz)}</p>${k.geprueft ? '' : entwurf('Entwurf, bitte prüfen')}` : ''}
     ${k.skills.length ? `<p class="neben">${k.skills.length === 1 ? '1 Skill' : `${k.skills.length} Skills`}, davon ${kann} als „Kann ich“ markiert</p>
     <ol class="ablauf">${k.skills.map((id, i) => `<li>${i ? wegAnzeige(k.skills[i - 1], id, daten) : ''}
       ${bekannt(id) ? `<a class="auswahl flaeche-link" href="${sicher(ziel(`skill/${id}`))}"><b class="nummer">${i + 1}</b><span><strong>${sicher(eintragName(id))}</strong>${standKurz(id)}</span>${PFEIL}</a>`
         : `<p class="flaeche">${i + 1}. Dieser Skill ist nicht mehr vorhanden.</p>`}</li>`).join('')}</ol>`
       : `<section>${leer('Noch keine Skills in dieser Kombo.')}</section>`}
-    <p><a class="knopf" href="#/kombos/${sicher(k.id)}/bearbeiten">Bearbeiten</a></p></article>`;
+    <p>${istVorlage ? `<button type="button" class="knopf" data-vorlage="${sicher(k.id)}">Zu meinen Kombos</button>` : `<a class="knopf" href="#/kombos/${sicher(k.id)}/bearbeiten">Bearbeiten</a>`}</p></article>`;
 }
 
 export function komboBearbeiten(k, daten) {

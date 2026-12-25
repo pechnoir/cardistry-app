@@ -214,3 +214,29 @@ h3 { margin: 20px 0 10px; color: var(--neben); font-size: 15px; font-weight: 600
 .aktionen .knopf { margin-top: 0; }
 .nur-vorlesen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .detail > section + .neben { margin-top: 24px !important; }
+
+/* Wiederholungsplan, Sicherung, fertige Kombos */
+.unter { margin-bottom: 12px; }
+p.unter { margin-top: 2px; }
+.vorlagen { max-width: 680px; margin-top: 36px; }
+.bald.kompakt { margin: 12px auto 0; }
+.erinnerung { max-width: 420px; margin-bottom: 18px; border-left: 3px solid var(--orange); }
+.bewerten { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.bewerten .leise { justify-content: center; text-align: center; }
+.bewerten .gut { background: var(--orange); color: #000; }
+.achte { margin-top: 6px; font-size: 15px; gap: 12px; }
+.achte small { color: var(--neben); }
+.klappe.allein { margin-top: 16px; border-radius: 20px; background: var(--flaeche); }
+.klappe.allein .flaeche { background: var(--flaeche-2); }
+.klappe.allein .leise:not(.gut) { background: #3a3a3c; }
+.geschafft { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; min-height: 56px; padding: 10px 20px; }
+.geschafft > span { flex: 1 1 130px; }
+.geschafft small { display: block; color: var(--neben); font-size: 14px; }
+.tabs a { position: relative; }
+.marke { position: absolute; top: 5px; left: calc(50% + 7px); display: grid; place-items: center; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 9px; background: var(--orange); color: #000; font-size: 11px; line-height: 1; }
+.dateiwahl { position: relative; cursor: pointer; }
+.dateiwahl input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.dateiwahl:focus-within { outline: 3px solid var(--orange); outline-offset: 3px; }
+.blatt .flaeche + .flaeche { margin-top: 14px; }
+a.leise, label.leise { display: inline-flex; align-items: center; }
+.blatt p.unter { margin-top: 12px; }

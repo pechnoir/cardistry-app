@@ -1,0 +1,109 @@
+[
+  {
+    "id": "faro-cascade",
+    "name": "Faro mit Cascade",
+    "art": "klassiker",
+    "geprueft": false,
+    "kurz": "Verzahnen, Bogen bauen, rauschen lassen.",
+    "skills": [
+      "faro-shuffle",
+      "cascade"
+    ]
+  },
+  {
+    "id": "faro-giant-fan",
+    "name": "Vom Faro zum Riesenfächer",
+    "art": "klassiker",
+    "geprueft": false,
+    "kurz": "Aus zwei verzahnten Hälften wird ein doppelt hoher Fächer.",
+    "skills": [
+      "faro-shuffle",
+      "giant-fan"
+    ]
+  },
+  {
+    "id": "band-und-welle",
+    "name": "Band und Welle",
+    "art": "klassiker",
+    "geprueft": false,
+    "kurz": "Ausbreiten, umdrehen, aufnehmen. Sieht schwer aus und ist es nicht.",
+    "skills": [
+      "ribbon-spread",
+      "ribbon-turnover",
+      "mechanics-grip"
+    ]
+  },
+  {
+    "id": "riffle-cascade",
+    "name": "Riffle mit Cascade",
+    "art": "klassiker",
+    "geprueft": false,
+    "kurz": "Aus dem normalen Mischen wird ein hoher, langer Fall.",
+    "skills": [
+      "riffle-bridge",
+      "cascade"
+    ]
+  },
+  {
+    "id": "erste-schritte",
+    "name": "Ruhiger Einstieg",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Drei leichte Bewegungen, die gut ineinander übergehen.",
+    "skills": [
+      "swing-cut",
+      "charlier-cut",
+      "thumb-fan"
+    ]
+  },
+  {
+    "id": "tisch",
+    "name": "Am Tisch",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Mischen, ausbreiten und das ganze Deck umdrehen.",
+    "skills": [
+      "riffle-tisch",
+      "ribbon-spread",
+      "ribbon-turnover",
+      "mechanics-grip"
+    ]
+  },
+  {
+    "id": "regen",
+    "name": "Kartenregen",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Erst fließen die Karten langsam, dann springen sie.",
+    "skills": [
+      "running-cut",
+      "dribble",
+      "card-spring"
+    ]
+  },
+  {
+    "id": "faecher-runde",
+    "name": "Fächer-Runde",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Drei Fächer, jeder etwas schwerer als der letzte.",
+    "skills": [
+      "thumb-fan",
+      "one-hand-fan",
+      "pressure-fan"
+    ]
+  },
+  {
+    "id": "finale",
+    "name": "Großes Finale",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Beide Hände arbeiten, am Ende öffnet sich der Riesenfächer.",
+    "skills": [
+      "swing-cut",
+      "doppel-charlier",
+      "faro-shuffle",
+      "giant-fan"
+    ]
+  }
+]
