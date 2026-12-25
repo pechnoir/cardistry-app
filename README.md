@@ -1,1 +1,53 @@
-# cardistry-app
+# Cardistry lernen
+
+Eine Lern-App fürs Handy und den PC. Sie läuft im Browser, ohne Login. Einstellungen bleiben nur auf deinem Gerät.
+
+## Inhalte ändern
+
+Alle Skills stehen in `data/skills.json`. Auf GitHub öffnest du die Datei, tippst auf den Stift und speicherst mit „Commit changes“.
+
+| Feld | Bedeutung |
+|---|---|
+| `id` | Kurzname ohne Leerzeichen, später nicht mehr ändern |
+| `kategorie` | `fundamentals`, `flourishes`, `cuts` oder `shuffles` |
+| `gruppe` | Freiwillig, zum Beispiel `Riffle` |
+| `schwierigkeit`, `effekt` | Zahl von 1 bis 5 |
+| `geprueft` | Auf `true` setzen, wenn du Wertung oder Erklärung geprüft hast. Dann verschwindet „Entwurf“. |
+| `voraussetzungen` | Die `id` anderer Skills |
+
+### Links- und Rechtshänder
+
+Schreibe Texte immer für Rechtshänder und setze Seiten in geschweifte Klammern:
+
+```
+Halte das Deck in der {linken} Hand und drehe nach {rechts}.
+```
+
+Ist der Schalter „Linkshänder“ an, tauscht die App diese Wörter. Auch `{im Uhrzeigersinn}` und `{gegen den Uhrzeigersinn}` funktionieren.
+
+### Tutorial eintragen
+
+```json
+"tutorials": [
+  { "titel": "Name des Videos", "url": "https://..." }
+]
+```
+
+### Eigene Bilder und Clips
+
+Lade die Datei in `media/eigene/` hoch und ergänze sie bei `medien`:
+
+```json
+{ "typ": "bild", "datei": "media/eigene/mein-bild.jpg", "beschreibung": "Was man sieht", "spiegeln": true }
+```
+
+- `typ` ist `bild`, `infografik` oder `clip` (am besten MP4).
+- `"spiegeln": true` spiegelt das Bild für Linkshänder. Schrift und Kartenwerte stehen dann verkehrt herum.
+- Besser ist eine eigene Aufnahme: `"dateiLinkshaender": "media/eigene/mein-bild-links.jpg"`.
+- Clips brauchen Internet, Bilder funktionieren auch offline.
+
+## Für den PC
+
+- App starten: `python3 -m http.server 8000`, dann `http://localhost:8000` öffnen
+- Inhalte prüfen: `node tools/pruefen.mjs`
+- Skizzen neu zeichnen: `node tools/skizzen.mjs`

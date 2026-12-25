@@ -1,0 +1,458 @@
+[
+  {
+    "id": "mechanics-grip",
+    "name": "Mechanic's Grip",
+    "kategorie": "fundamentals",
+    "schwierigkeit": 1,
+    "effekt": 1,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Der Grundgriff, aus dem fast alles beginnt.",
+    "erklaerung": "Das Deck liegt sicher in der {linken} Hand. Der Zeigefinger sichert die Karten vorne, die übrigen Finger halten die Seite. So bleibt die andere Hand frei.",
+    "schritte": [
+      "Lege das Deck mit der Rückseite nach oben in die {linke} Handfläche.",
+      "Lege den Zeigefinger an die vordere kurze Kante.",
+      "Lege Mittel-, Ring- und kleinen Finger an die {rechte} lange Kante.",
+      "Lege den Daumen locker an die {linke} lange Kante oder oben auf das Deck.",
+      "Lockere die Hand so weit, dass die Karten gerade noch sicher liegen."
+    ],
+    "voraussetzungen": [],
+    "fehler": [
+      {
+        "fehler": "Die Hand verkrampft.",
+        "tipp": "Drücke nur so fest, dass nichts rutscht. Schüttle die Hand zwischendurch aus."
+      },
+      {
+        "fehler": "Die Karten rutschen nach vorne heraus.",
+        "tipp": "Prüfe, ob der Zeigefinger wirklich an der vorderen Kante liegt."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/mechanics-grip.svg",
+        "dateiLinkshaender": "media/skizzen/mechanics-grip-links.svg",
+        "beschreibung": "Deck von oben: Zeigefinger vorne, Daumen {links}, drei Finger {rechts}.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "biddle-grip",
+    "name": "Biddle Grip",
+    "kategorie": "fundamentals",
+    "schwierigkeit": 1,
+    "effekt": 1,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Das Deck von oben an den kurzen Kanten halten.",
+    "erklaerung": "Die {rechte} Hand greift das Deck von oben. Nur die Fingerspitzen berühren die kurzen Kanten. Viele Cuts starten aus diesem Griff.",
+    "schritte": [
+      "Halte das Deck zuerst mit der {linken} Hand.",
+      "Komm mit der {rechten} Hand von oben.",
+      "Lege den Daumen an die kurze Kante, die zu dir zeigt.",
+      "Lege Mittel- und Ringfinger an die gegenüberliegende kurze Kante.",
+      "Lege den Zeigefinger leicht gekrümmt oben auf das Deck.",
+      "Hebe das Deck an und nimm die {linke} Hand weg."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Karten fallen unten heraus.",
+        "tipp": "Achte darauf, dass Daumen und Finger die ganze Höhe des Decks greifen."
+      },
+      {
+        "fehler": "Die Handfläche liegt auf dem Deck.",
+        "tipp": "Halte das Deck mit den Fingerspitzen und lass etwas Luft zur Handfläche."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/biddle-grip.svg",
+        "dateiLinkshaender": "media/skizzen/biddle-grip-links.svg",
+        "beschreibung": "Deck von oben: Daumen an der nahen kurzen Kante, Mittel- und Ringfinger gegenüber.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "swing-cut",
+    "name": "Swing Cut",
+    "kategorie": "cuts",
+    "schwierigkeit": 1,
+    "effekt": 2,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die obere Hälfte schwingt zur Seite in die andere Hand.",
+    "erklaerung": "Das Deck liegt im Biddle Grip. Der Zeigefinger dreht die obere Hälfte wie eine Tür auf. Der Daumen ist dabei das Scharnier.",
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand im Biddle Grip.",
+      "Setze den {rechten} Zeigefinger an die vordere kurze Kante, nahe der {linken} Ecke.",
+      "Hebe dort etwa die Hälfte der Karten leicht an.",
+      "Schwinge dieses Päckchen nach {links}. Der Daumen bleibt als Drehpunkt liegen.",
+      "Nimm das Päckchen zwischen {linken} Daumen und Zeigefinger auf und lege es in die Hand.",
+      "Lege die restlichen Karten aus der {rechten} Hand obendrauf."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip",
+      "biddle-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Das Päckchen löst sich vom Drehpunkt.",
+        "tipp": "Lass den Daumen an der hinteren Kante liegen und schwinge langsamer."
+      },
+      {
+        "fehler": "Es schwingen einzelne Karten nach.",
+        "tipp": "Hebe das Päckchen erst sauber an, bevor du es drehst."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/swing-cut.svg",
+        "dateiLinkshaender": "media/skizzen/swing-cut-links.svg",
+        "beschreibung": "Die obere Hälfte dreht sich um den Daumen nach {links}.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "charlier-cut",
+    "name": "Charlier Cut",
+    "kategorie": "cuts",
+    "schwierigkeit": 2,
+    "effekt": 3,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Klassiker: abheben mit nur einer Hand.",
+    "erklaerung": "Du teilst das Deck mit einer Hand und tauschst beide Hälften. Hier ist er für die {linke} Hand beschrieben, er klappt aber mit beiden Händen gleich.",
+    "schritte": [
+      "Halte das Deck hoch an den Fingerspitzen der {linken} Hand: Daumen an einer langen Kante, Mittel- und Ringfinger an der anderen.",
+      "Stütze die kurzen Kanten leicht mit Zeigefinger und kleinem Finger.",
+      "Lockere den Daumen, bis die untere Hälfte in die Handfläche fällt.",
+      "Schiebe die untere Hälfte mit dem Zeigefinger von unten hoch in Richtung Daumen.",
+      "Schiebe weiter, bis die obere Hälfte an ihr vorbei nach unten fällt.",
+      "Nimm den Zeigefinger weg und schließe beide Hälften."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Hälften bleiben aneinander hängen.",
+        "tipp": "Schiebe die untere Hälfte weiter zum Daumen, bis die obere frei ist."
+      },
+      {
+        "fehler": "Das Deck fällt aus der Hand.",
+        "tipp": "Übe über einem Bett oder Tisch und beginne mit einem halben Deck."
+      },
+      {
+        "fehler": "Es fällt zu wenig oder zu viel ab.",
+        "tipp": "Lockere den Daumen langsamer und ziele auf die Mitte."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/charlier-cut.svg",
+        "dateiLinkshaender": "media/skizzen/charlier-cut-links.svg",
+        "beschreibung": "Von vorne: Der Zeigefinger schiebt die untere Hälfte zum Daumen hoch.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "overhand-shuffle",
+    "name": "Overhand Shuffle",
+    "kategorie": "shuffles",
+    "schwierigkeit": 1,
+    "effekt": 1,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Einfaches Mischen in kleinen Päckchen.",
+    "erklaerung": "Der {linke} Daumen zieht immer wieder kleine Päckchen von oben ab. Das ist der einfachste Einstieg ins Mischen ohne Tisch.",
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand an den kurzen Kanten. Eine lange Kante zeigt nach unten.",
+      "Führe das Deck zur geöffneten {linken} Hand.",
+      "Ziehe mit dem {linken} Daumen ein kleines Päckchen von oben ab.",
+      "Hebe die {rechte} Hand mit den restlichen Karten wieder an.",
+      "Ziehe das nächste Päckchen auf das vorherige.",
+      "Wiederhole das, bis alle Karten in der {linken} Hand liegen."
+    ],
+    "voraussetzungen": [],
+    "fehler": [
+      {
+        "fehler": "Es fallen große Blöcke auf einmal.",
+        "tipp": "Ziehe mit dem Daumen weniger Karten ab und halte den Rest etwas fester."
+      },
+      {
+        "fehler": "Das Deck wird unordentlich.",
+        "tipp": "Lass die Karten in die gekrümmten Finger gleiten und klopfe die Kanten zwischendurch gerade."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/overhand-shuffle.svg",
+        "dateiLinkshaender": "media/skizzen/overhand-shuffle-links.svg",
+        "beschreibung": "Kleine Päckchen wandern von der {rechten} in die {linke} Hand.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "riffle-tisch",
+    "name": "Riffle Shuffle (Tisch)",
+    "kategorie": "shuffles",
+    "gruppe": "Riffle",
+    "schwierigkeit": 2,
+    "effekt": 2,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Zwei Hälften blättern auf dem Tisch ineinander.",
+    "erklaerung": "Du hebst die Ecken von zwei Hälften mit den Daumen an und lässt sie abwechselnd fallen. Der Tisch trägt die Karten, das macht den Einstieg leichter.",
+    "schritte": [
+      "Teile das Deck in zwei etwa gleich große Hälften.",
+      "Lege beide Hälften leicht schräg nebeneinander. Die inneren Ecken berühren sich fast.",
+      "Halte die Hälften mit den Fingern unten. Hebe die inneren Ecken mit den Daumen leicht an.",
+      "Lass die Karten von beiden Daumen langsam und abwechselnd fallen.",
+      "Schiebe die verzahnten Hälften vorsichtig zusammen."
+    ],
+    "voraussetzungen": [],
+    "fehler": [
+      {
+        "fehler": "Die Karten fallen in dicken Blöcken.",
+        "tipp": "Lockere die Daumen langsamer und biege die Ecken weniger stark."
+      },
+      {
+        "fehler": "Die Hälften lassen sich nicht zusammenschieben.",
+        "tipp": "Richte beide Hälften gerade aus und schiebe mit gleichem Druck."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/riffle-tisch.svg",
+        "dateiLinkshaender": "media/skizzen/riffle-tisch-links.svg",
+        "beschreibung": "Die inneren Ecken beider Hälften überlappen sich.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "riffle-bridge",
+    "name": "Riffle in der Hand mit Bridge",
+    "kategorie": "shuffles",
+    "gruppe": "Riffle",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Riffeln ohne Tisch, mit rauschendem Bogen am Ende.",
+    "erklaerung": "Du blätterst zwei Hälften in der Luft ineinander. Danach biegst du sie zu einer Brücke, aus der die Karten nach unten rauschen.",
+    "schritte": [
+      "Halte in jeder Hand eine Hälfte: Daumen an der einen kurzen Kante, Mittel- und Ringfinger an der anderen.",
+      "Stütze die Rückseite jeder Hälfte mit dem gekrümmten Zeigefinger.",
+      "Biege beide Hälften leicht und bringe die Daumenseiten dicht zusammen.",
+      "Lass die Karten von beiden Daumen abwechselnd fallen, bis sie sich etwas überlappen.",
+      "Lege beide Daumen oben auf die verzahnte Stelle. Die Finger stützen die Karten von unten.",
+      "Biege die äußeren Enden nach unten, bis ein Bogen entsteht.",
+      "Lockere den Druck der Finger langsam. Die Karten fallen flach zusammen."
+    ],
+    "voraussetzungen": [
+      "riffle-tisch"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Hälften fallen beim Biegen auseinander.",
+        "tipp": "Lass sie etwas weiter überlappen und halte die Daumen oben auf der Mitte."
+      },
+      {
+        "fehler": "Die Karten springen weg.",
+        "tipp": "Biege weniger stark und lockere den Druck gleichmäßig."
+      },
+      {
+        "fehler": "Die Karten bleiben verbogen.",
+        "tipp": "Übe mit wenig Spannung und biege das Deck danach sanft in die Gegenrichtung."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/riffle-bridge.svg",
+        "dateiLinkshaender": "media/skizzen/riffle-bridge-links.svg",
+        "beschreibung": "Die Daumen halten die Mitte, die Enden werden nach unten gebogen.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "ribbon-spread",
+    "name": "Ribbon Spread",
+    "kategorie": "flourishes",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Das Deck als gleichmäßiges Band auf dem Tisch.",
+    "erklaerung": "Mit einer fließenden Bewegung verteilst du das Deck auf einer weichen Unterlage. Entscheidend sind gleichmäßiger Druck und gleichmäßiges Tempo.",
+    "schritte": [
+      "Lege das Deck auf eine weiche Unterlage, zum Beispiel eine Kartenmatte. Eine kurze Kante zeigt zu dir.",
+      "Greife das Deck mit der {rechten} Hand von oben an beiden kurzen Kanten.",
+      "Lege den Zeigefinger an die {linke} lange Kante.",
+      "Drücke leicht nach unten und bewege die Hand gerade nach {rechts}.",
+      "Lass die Karten dabei nacheinander unter dem Zeigefinger herausgleiten."
+    ],
+    "voraussetzungen": [
+      "biddle-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Es entstehen Lücken oder Klumpen.",
+        "tipp": "Bewege die Hand gleichmäßig und ändere den Druck unterwegs nicht."
+      },
+      {
+        "fehler": "Die Karten rutschen unkontrolliert.",
+        "tipp": "Nimm eine weiche Unterlage statt einer glatten Tischplatte."
+      },
+      {
+        "fehler": "Das Band wird krumm.",
+        "tipp": "Bewege den ganzen Unterarm und nicht nur das Handgelenk."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/ribbon-spread.svg",
+        "dateiLinkshaender": "media/skizzen/ribbon-spread-links.svg",
+        "beschreibung": "Die Hand zieht das Deck von {links} nach {rechts} zu einem Band.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "thumb-fan",
+    "name": "Thumb Fan",
+    "kategorie": "flourishes",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Daumenstrich öffnet das Deck zum Fächer.",
+    "erklaerung": "Die {linke} Hand hält das Deck unten fest. Der {rechte} Daumen schiebt die Karten in einem Bogen auf.",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand am unteren Ende: Daumen auf der einen Seite, Finger auf der anderen.",
+      "Richte die Karten so aus, dass sie leicht aneinander vorbeigleiten können.",
+      "Lege den {rechten} Daumen an die obere {linke} Ecke.",
+      "Schiebe den Daumen in einem weiten Bogen nach {rechts} und dann nach unten.",
+      "Halte den Druck gleichmäßig. Der {linke} Daumen bleibt der Drehpunkt.",
+      "Schließe den Fächer in der Gegenrichtung."
+    ],
+    "linkshaenderHinweis": "Gespiegelt zeigt der Fächer bei vielen Standard-Decks leere Ecken statt der Kartenwerte. Das liegt am Aufdruck, nicht an deiner Technik. Decks mit Werten in allen vier Ecken lösen das.",
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Der Fächer hat Lücken.",
+        "tipp": "Drücke mit dem Daumen leichter und bewege ihn langsamer."
+      },
+      {
+        "fehler": "Der Fächer öffnet nur ein Stück.",
+        "tipp": "Halte das Deck weiter unten und lockere den Griff ein wenig."
+      },
+      {
+        "fehler": "Die Karten kleben aneinander.",
+        "tipp": "Prüfe, ob das Deck sauber und trocken ist. Abgenutzte Karten fächern schlechter."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/thumb-fan.svg",
+        "dateiLinkshaender": "media/skizzen/thumb-fan-links.svg",
+        "beschreibung": "Der Daumen schiebt die Karten im Bogen nach {rechts}. Der Drehpunkt liegt unten.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "card-spring",
+    "name": "Card Spring",
+    "kategorie": "flourishes",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karten springen durch die Luft von Hand zu Hand.",
+    "erklaerung": "Du spannst das Deck zwischen Daumen und Fingern. Dann lässt du die Karten einzeln von den Fingern in die andere Hand springen.",
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand an den kurzen Kanten: Daumen an der einen, Mittel- und Ringfinger an der anderen.",
+      "Drücke die Enden zusammen, sodass sich die Mitte zu deiner Handfläche wölbt.",
+      "Halte die {linke} Hand geöffnet etwa eine Handbreit davor.",
+      "Erhöhe den Druck langsam, bis sich die Karten nacheinander von den Fingern lösen.",
+      "Fange sie mit der {linken} Hand und bremse sie mit den Fingern.",
+      "Vergrößere den Abstand erst, wenn der Strom gleichmäßig ist."
+    ],
+    "voraussetzungen": [
+      "riffle-bridge"
+    ],
+    "fehler": [
+      {
+        "fehler": "Alle Karten springen auf einmal.",
+        "tipp": "Steigere den Druck langsamer und übe das Lösen zuerst ganz ohne Abstand."
+      },
+      {
+        "fehler": "Die Karten fliegen zur Seite.",
+        "tipp": "Halte beide Hände auf einer Linie und den Druck auf beiden Seiten gleich."
+      },
+      {
+        "fehler": "Die letzten Karten bleiben hängen.",
+        "tipp": "Drücke bis zum Schluss gleichmäßig weiter."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/card-spring.svg",
+        "dateiLinkshaender": "media/skizzen/card-spring-links.svg",
+        "beschreibung": "Die Karten springen von der {rechten} in die {linke} Hand.",
+        "geprueft": false
+      }
+    ]
+  }
+]
