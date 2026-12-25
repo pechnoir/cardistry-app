@@ -3,10 +3,28 @@ import { fuerHand, sicher } from './text.js';
 import { zustand } from './speicher.js';
 
 // Wo man gerade ist. "kette" sind die Seiten, von denen man über Links kam.
-const ort = { pfad: 'skills', kette: [], skills: [] };
-export const setzeOrt = (neu) => Object.assign(ort, neu);
+const ort = { pfad: 'skills', kette: [] };
+let schonVerlinkt = new Set();
+export function setzeOrt(neu) {
+  Object.assign(ort, neu);
+  schonVerlinkt = new Set();
+}
 
-export const skillName = (id) => ort.skills.find((s) => s.id === id)?.name ?? id;
+// Alle Skills und Lexikon-Einträge, auf die Texte verweisen können.
+const eintraege = new Map();
+const wortformen = new Map();
+let suchmuster;
+export function setzeEintraege(skills, lexikon) {
+  for (const s of skills) eintraege.set(s.id, { name: s.name, pfad: `skill/${s.id}`, formen: [s.name] });
+  for (const e of lexikon) eintraege.set(e.id, { name: e.name, pfad: `lexikon/${e.id}`, formen: [e.name, ...(e.formen ?? [])] });
+  for (const [id, e] of eintraege) for (const form of e.formen) wortformen.set(sicher(form), id);
+  // Längere Wörter zuerst, damit "Swing Cut" vor "Cut" gefunden wird.
+  const worte = [...wortformen.keys()].sort((a, b) => b.length - a.length).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  suchmuster = new RegExp(`(^|[^\\p{L}\\d-])(${worte.join('|')})(?![\\p{L}\\d-])`, 'gu');
+}
+
+export const eintragName = (id) => eintraege.get(id)?.name ?? id;
+export const skillName = eintragName;
 
 // [[biddle-grip]] oder [[biddle-grip|eigener Text]]
 const VERWEIS = /\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g;
@@ -14,13 +32,28 @@ const VERWEIS = /\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g;
 export const text = (t) =>
   sicher(fuerHand(String(t ?? '').replace(VERWEIS, (_, id, wort) => wort ?? skillName(id)), zustand.linkshaender));
 
-// Wie text(), aber Verweise auf andere Skills werden antippbar.
+// Verlinkt bekannte Begriffe von selbst, jeden nur einmal pro Seite.
+function begriffeVerlinken(html) {
+  if (!suchmuster) return html;
+  return html.split(/(<a .*?<\/a>)/).map((teil) => (teil.startsWith('<a ') ? teil : teil.replace(suchmuster, (alles, davor, wort) => {
+    const id = wortformen.get(wort);
+    const { pfad } = eintraege.get(id);
+    if (pfad === ort.pfad || schonVerlinkt.has(id)) return alles;
+    schonVerlinkt.add(id);
+    return `${davor}<a class="${pfad.startsWith('skill/') ? 'verweis' : 'verweis begriff'}" href="${sicher(ziel(pfad))}">${wort}</a>`;
+  }))).join('');
+}
+
+// Wie text(), aber Skills und Begriffe werden antippbar.
 export function textMitLinks(t) {
-  return sicher(fuerHand(t, zustand.linkshaender)).replace(VERWEIS, (_, id, wort) => {
+  const html = sicher(fuerHand(t, zustand.linkshaender)).replace(VERWEIS, (_, id, wort) => {
     const inhalt = wort ?? sicher(skillName(id));
-    const vorhanden = ort.skills.some((s) => s.id === id);
-    return vorhanden && ort.pfad !== `skill/${id}` ? `<a class="verweis" href="${sicher(ziel(`skill/${id}`))}">${inhalt}</a>` : inhalt;
+    const pfad = eintraege.get(id)?.pfad;
+    if (!pfad || pfad === ort.pfad) return inhalt;
+    schonVerlinkt.add(id);
+    return `<a class="verweis" href="${sicher(ziel(pfad))}">${inhalt}</a>`;
   });
+  return begriffeVerlinken(html);
 }
 
 const adresse = (pfad, kette) =>
@@ -36,8 +69,9 @@ export function ziel(pfad) {
 function ortsName(pfad) {
   const [art, id] = pfad.split('/');
   if (art === 'skill') return skillName(id);
+  if (art === 'lexikon' && id) return eintragName(id);
   if (art === 'uebergang') return 'Übergang';
-  return { hilfe: 'Fehlerhilfe', ueben: 'Üben' }[art] ?? 'Zurück';
+  return { hilfe: 'Fehlerhilfe', ueben: 'Üben', lexikon: 'Lexikon' }[art] ?? 'Zurück';
 }
 
 // "Zurück zu ..." oder null, wenn man nicht über einen Link kam.

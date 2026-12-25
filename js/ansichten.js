@@ -10,9 +10,10 @@ export const TABS = [
   { id: 'ueben', name: 'Üben', bild: symbol('<path d="M20 12a8 8 0 1 1-2.4-5.7M20 3.5v4h-4"/><path d="m9 12.2 2.2 2.2 4-4.4"/>') },
   { id: 'kombos', name: 'Kombos', bild: symbol('<circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M8 11 16 7M8 13l8 4"/>'),
     bald: 'Hier reihst du bald Skills zu eigenen Abläufen aneinander.' },
-  { id: 'lexikon', name: 'Lexikon', bild: symbol('<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5v13"/>'),
-    bald: 'Hier schlägst du bald Griffe und Begriffe nach.' },
+  { id: 'lexikon', name: 'Lexikon', bild: symbol('<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5v13"/>') },
 ];
+
+const STERN = symbol('<path d="m12 3.8 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>');
 
 function kategorieName(s, kategorien) {
   const name = kategorien.find((k) => k.id === s.kategorie)?.name ?? s.kategorie;
@@ -41,19 +42,24 @@ function sortierKnopf(id, name) {
     ${name}<span aria-hidden="true">${aktiv ? (zustand.absteigend ? ' ↓' : ' ↑') : ''}</span></button>`;
 }
 
+// Leicht zu lernen und trotzdem eindrucksvoll.
+const lohntSich = (s) => s.schwierigkeit <= 2 && s.effekt >= 4;
+
 export function uebersicht({ skills, kategorien }) {
   const gewaehlt = kategorien.some((k) => k.id === zustand.kategorie) ? zustand.kategorie : 'alle';
-  const liste = sortiert(skills.filter((s) => gewaehlt === 'alle' || s.kategorie === gewaehlt));
+  const liste = sortiert(skills.filter((s) => (gewaehlt === 'alle' || s.kategorie === gewaehlt) && (!zustand.lohnt || lohntSich(s))));
   const chips = [{ id: 'alle', name: 'Alle' }, ...kategorien].map((k) =>
     `<button type="button" class="chip" data-kategorie="${sicher(k.id)}" aria-pressed="${k.id === gewaehlt}">${sicher(k.name)}</button>`).join('');
   return `<header class="kopf"><h1 tabindex="-1">Skills</h1>
       <button type="button" class="rund" data-einstellungen aria-label="Einstellungen">${ZAHNRAD}</button></header>
     <div class="chips" role="group" aria-label="Kategorie">${chips}</div>
     <div class="segment" role="group" aria-label="Sortierung">${sortierKnopf('schwierigkeit', 'Schwierigkeit')}${sortierKnopf('effekt', 'Effekt')}</div>
+    <div class="lohnt"><button type="button" class="chip" data-lohnt aria-pressed="${zustand.lohnt}">${STERN}Lohnt sich</button>
+      ${zustand.lohnt ? '<p class="neben">Leicht und eindrucksvoll: Schwierigkeit bis 2, Effekt ab 4.</p>' : ''}</div>
     <ul class="karten">${liste.map((s) => `<li><a class="karte" href="#/skill/${sicher(s.id)}">
       <span class="karte-kopf"><strong>${sicher(s.name)}</strong>${istEntwurf(s) ? entwurf() : ''}</span>
       <span class="neben">${kategorieName(s, kategorien)}${standKurz(s.id)}</span>${wertungen(s)}</a></li>`).join('')
-      || '<li class="leer">In dieser Kategorie gibt es noch keine Skills.</li>'}</ul>`;
+      || `<li class="leer">${zustand.lohnt ? 'In dieser Kategorie ist gerade nichts leicht und zugleich eindrucksvoll. Wähle „Alle“ oder schalte „Lohnt sich“ aus.' : 'In dieser Kategorie gibt es noch keine Skills.'}</li>`}</ul>`;
 }
 
 function medium(m) {
@@ -78,7 +84,7 @@ export function detail(skill, { skills, kategorien, stufen, uebergaenge }) {
     <h1 tabindex="-1">${sicher(skill.name)}</h1>
     <p class="neben">${kategorieName(skill, kategorien)}</p>
     <p class="vorspann">${textMitLinks(skill.kurz)}</p>
-    ${vor.length ? `<section class="braucht"><h2>Das brauchst du dafür</h2><div>${vor.map((s) => `<a class="chip" href="${sicher(ziel(`skill/${s.id}`))}">${sicher(s.name)}${PFEIL}</a>`).join('')}</div></section>` : ''}
+    ${vor.length ? `<section class="braucht"><h2>Das brauchst du dafür</h2><div class="verweise">${vor.map((s) => `<a class="chip" href="${sicher(ziel(`skill/${s.id}`))}">${sicher(s.name)}${PFEIL}</a>`).join('')}</div></section>` : ''}
     <section class="flaeche">${wertungen(skill)}${skill.geprueft?.wertung ? '' : entwurf('Wertung: Entwurf, bitte prüfen')}</section>
     ${standBereich(skill.id, stufen)}
     ${zeige('infografik')}

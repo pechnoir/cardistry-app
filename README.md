@@ -31,6 +31,21 @@ Schreibe die `id` in doppelte eckige Klammern: `[[biddle-grip]]`. Mit eigenem Wo
 
 Jede Voraussetzung muss auch im Text verlinkt sein. Das Prüfprogramm meldet sich sonst.
 
+### Lexikon
+
+Die Einträge stehen in `data/lexikon.json`. Skills erscheinen dort von selbst.
+
+- `art` ist `griff` oder `begriff`.
+- `auch` sind andere Namen. Die Suche findet sie.
+- `formen` sind Schreibweisen, die in Texten von selbst zum Link werden, zum Beispiel `"kurzen Kanten"`.
+- `siehe` nennt verwandte Einträge oder Skills.
+
+Jeder Begriff wird pro Seite nur einmal verlinkt.
+
+### „Lohnt sich“
+
+Der Filter zeigt Skills mit Schwierigkeit bis 2 und Effekt ab 4. Er richtet sich also nach deinen Wertungen.
+
 ### Übergänge
 
 Sie stehen in `data/uebergaenge.json`. `von` und `nach` sind die beiden Skills. Jeder Schritt sagt, was die linke und die rechte Hand machen (`linke`, `rechte`) und was die Karten gerade hält (`halt`). Schreibe auch hier für Rechtshänder, die App tauscht die Hände.

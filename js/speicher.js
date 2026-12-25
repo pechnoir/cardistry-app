@@ -2,6 +2,8 @@
 const SCHLUESSEL = 'cardistry.v1';
 const STANDARD = {
   linkshaender: false, kategorie: 'alle', sortierung: 'schwierigkeit', absteigend: false,
+  lohnt: false,
+  lexikonArt: 'alle',
   lernen: {}, // je Skill: { status: 'will' | 'uebe' | 'kann', stufe: 1–4, geuebt: Zeitpunkt }
   fehler: {}, // je Ursache: { anzahl, zuletzt }
   deck: null, // letzter Deck-Check: { datum, befunde }

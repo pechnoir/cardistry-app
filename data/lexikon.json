@@ -1,0 +1,516 @@
+[
+  {
+    "id": "straddle-grip",
+    "name": "Straddle Grip",
+    "art": "griff",
+    "geprueft": false,
+    "kurz": "Ein sicherer Haltegriff mit Fingern an allen vier Seiten.",
+    "text": "Das Deck liegt ähnlich wie im [[mechanics-grip]]. Der Zeigefinger sichert die vordere, der kleine Finger die hintere kurze Kante. Daumen, Mittel- und Ringfinger halten die langen Kanten.",
+    "siehe": [
+      "mechanics-grip"
+    ]
+  },
+  {
+    "id": "end-grip",
+    "name": "End Grip",
+    "art": "griff",
+    "geprueft": false,
+    "kurz": "Das Deck wird von oben an den kurzen Kanten gehalten.",
+    "text": "Der Daumen liegt an der einen kurzen Kante, die Finger an der anderen. Der [[biddle-grip]] ist sehr ähnlich, viele benutzen beide Namen für denselben Griff.",
+    "siehe": [
+      "biddle-grip"
+    ]
+  },
+  {
+    "id": "fingerspitzengriff",
+    "name": "Fingerspitzengriff",
+    "auch": [
+      "Fingertip Grip"
+    ],
+    "formen": [
+      "an die Fingerspitzen",
+      "an den Fingerspitzen"
+    ],
+    "art": "griff",
+    "geprueft": false,
+    "kurz": "Das Deck liegt hoch an den Fingerspitzen, darunter ist Platz.",
+    "text": "Daumen und Finger halten nur die langen Kanten. In den freien Raum darunter kann ein Päckchen fallen. Das ist der Start für den [[charlier-cut]].",
+    "siehe": [
+      "charlier-cut"
+    ]
+  },
+  {
+    "id": "faechergriff",
+    "name": "Fächergriff",
+    "auch": [
+      "Fan Grip"
+    ],
+    "art": "griff",
+    "geprueft": false,
+    "kurz": "Das Deck wird nur am unteren Ende gehalten.",
+    "text": "Der Daumen liegt vorne, die Finger stützen flach die Rückseite. So können sich die Karten oben frei auffächern. Du brauchst ihn für den [[thumb-fan]].",
+    "siehe": [
+      "thumb-fan",
+      "drehpunkt"
+    ]
+  },
+  {
+    "id": "z-grip",
+    "name": "Z-Grip",
+    "art": "griff",
+    "geprueft": false,
+    "kurz": "Drei Päckchen bilden von der Seite ein Z.",
+    "text": "Beide Hände halten zusammen drei Päckchen, die zueinander versetzt liegen. Viele zweihändige Cuts beginnen so.",
+    "siehe": [
+      "paeckchen",
+      "zweihaendiger-cut"
+    ]
+  },
+  {
+    "id": "cardistry",
+    "name": "Cardistry",
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Die Kunst, Spielkarten kunstvoll zu bewegen.",
+    "text": "Es geht um schöne Bewegungen und nicht um Täuschung wie bei der Kartenzauberei. Der Name verbindet die englischen Wörter „card“ und „artistry“.",
+    "siehe": [
+      "flourish"
+    ]
+  },
+  {
+    "id": "flourish",
+    "name": "Flourish",
+    "formen": [
+      "Flourishes"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Eine Bewegung, die vor allem gut aussehen soll.",
+    "text": "Dazu gehören Fächer, Spreads, Springs und viele Cuts. In der App findest du sie in der Kategorie „Flourishes“.",
+    "siehe": [
+      "faecher",
+      "spread"
+    ]
+  },
+  {
+    "id": "cut",
+    "name": "Cut",
+    "auch": [
+      "Abheben"
+    ],
+    "formen": [
+      "Cuts"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Das Deck wird geteilt und wieder zusammengesetzt.",
+    "text": "Ein einfacher Cut tauscht die obere und die untere Hälfte. In der Cardistry teilt man oft in viele Päckchen und bewegt sie dabei sichtbar.",
+    "siehe": [
+      "swing-cut",
+      "charlier-cut",
+      "paeckchen"
+    ]
+  },
+  {
+    "id": "einhaendiger-cut",
+    "name": "Einhändiger Cut",
+    "auch": [
+      "One-Handed Cut",
+      "einhändig"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Ein Cut mit nur einer Hand.",
+    "text": "Der bekannteste ist der [[charlier-cut]]. Einhändige Cuts brauchen Platz unter dem Deck und lockere Finger.",
+    "siehe": [
+      "charlier-cut",
+      "fingerspitzengriff"
+    ]
+  },
+  {
+    "id": "zweihaendiger-cut",
+    "name": "Zweihändiger Cut",
+    "auch": [
+      "Two-Handed Cut",
+      "zweihändig"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Ein Cut, bei dem beide Hände Päckchen bewegen.",
+    "text": "Der [[swing-cut]] ist ein einfacher Einstieg. Schwierigere Formen arbeiten mit drei oder mehr Päckchen.",
+    "siehe": [
+      "swing-cut",
+      "z-grip"
+    ]
+  },
+  {
+    "id": "paeckchen",
+    "name": "Päckchen",
+    "auch": [
+      "Packet",
+      "Stapel"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Ein Teil des Decks, der zusammen bewegt wird.",
+    "text": "Ein Päckchen kann aus wenigen Karten oder aus einem halben Deck bestehen. In englischen Tutorials heißt es „packet“."
+  },
+  {
+    "id": "lange-kante",
+    "name": "Lange Kante",
+    "auch": [
+      "Längsseite",
+      "long edge"
+    ],
+    "formen": [
+      "lange Kante",
+      "langen Kante",
+      "langen Kanten",
+      "lange Kanten"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Die beiden langen Seiten der Karte.",
+    "text": "Eine Spielkarte hat zwei lange und zwei kurze Kanten. Im [[mechanics-grip]] liegen Daumen und drei Finger an den langen Kanten.",
+    "siehe": [
+      "kurze-kante"
+    ]
+  },
+  {
+    "id": "kurze-kante",
+    "name": "Kurze Kante",
+    "auch": [
+      "Schmalseite",
+      "short edge"
+    ],
+    "formen": [
+      "kurze Kante",
+      "kurzen Kante",
+      "kurzen Kanten",
+      "kurze Kanten"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Die beiden kurzen Seiten der Karte.",
+    "text": "Hältst du das Deck vor dir, zeigt eine kurze Kante zu dir und eine von dir weg. Im [[biddle-grip]] greifst du genau diese beiden.",
+    "siehe": [
+      "lange-kante"
+    ]
+  },
+  {
+    "id": "buendig",
+    "name": "Bündig",
+    "auch": [
+      "Square",
+      "gerade klopfen"
+    ],
+    "formen": [
+      "bündig",
+      "bündige"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Alle Karten liegen genau übereinander, nichts steht über.",
+    "text": "Klopfe das Deck dafür auf dem Tisch gerade. Ein bündiges Deck macht fast jeden Trick leichter, vor allem den [[faro-shuffle]].",
+    "siehe": [
+      "bevel"
+    ]
+  },
+  {
+    "id": "bevel",
+    "name": "Bevel (Schräge)",
+    "auch": [
+      "Abschrägen",
+      "Treppe"
+    ],
+    "formen": [
+      "kleine Treppe",
+      "Schräge"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Das Deck ist leicht schräg verschoben wie eine kleine Treppe.",
+    "text": "Die Karten sind dadurch schon etwas voneinander getrennt. Das hilft beim [[ribbon-spread]] und oft auch beim Fächern.",
+    "siehe": [
+      "buendig",
+      "ribbon-spread"
+    ]
+  },
+  {
+    "id": "drehpunkt",
+    "name": "Drehpunkt",
+    "auch": [
+      "Pivot",
+      "Scharnier"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Die Stelle, um die sich Karten oder Päckchen drehen.",
+    "text": "Meist ist es ein Daumen, der ruhig liegen bleibt. Beim [[thumb-fan]] sitzt er unten, beim [[swing-cut]] an der hinteren kurzen Kante."
+  },
+  {
+    "id": "verzahnung",
+    "name": "Verzahnung",
+    "auch": [
+      "Weave",
+      "Verweben"
+    ],
+    "formen": [
+      "verzahnte Stelle",
+      "verzahnten Stelle",
+      "verzahnten Hälften",
+      "verzahnte Hälften"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Karten aus zwei Hälften liegen abwechselnd ineinander.",
+    "text": "Beim Riffle entsteht sie durch Fallenlassen, beim [[faro-shuffle]] durch Zusammendrücken. Für eine Bridge dürfen die Hälften nicht zu tief ineinanderstecken.",
+    "siehe": [
+      "bridge",
+      "riffle"
+    ]
+  },
+  {
+    "id": "riffle",
+    "name": "Riffle",
+    "auch": [
+      "Riffeln",
+      "Blättern"
+    ],
+    "formen": [
+      "Riffles"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Karten schnell nacheinander vom Daumen fallen lassen.",
+    "text": "Ein Riffle kann ein Deck mischen oder nur ein Geräusch erzeugen. Als Mischtechnik gibt es ihn auf dem Tisch und in der Hand.",
+    "siehe": [
+      "riffle-tisch",
+      "riffle-bridge"
+    ]
+  },
+  {
+    "id": "bridge",
+    "name": "Bridge",
+    "auch": [
+      "Brücke"
+    ],
+    "formen": [
+      "Brücke"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Ein Bogen aus verzahnten Karten, die danach zusammenfallen.",
+    "text": "Die Daumen halten die Mitte, die Finger biegen die Enden nach unten. Ist der Bogen höher und der Fall länger, spricht man oft vom [[cascade]].",
+    "siehe": [
+      "riffle-bridge",
+      "cascade"
+    ]
+  },
+  {
+    "id": "faecher",
+    "name": "Fächer",
+    "auch": [
+      "Fan"
+    ],
+    "formen": [
+      "Fächers",
+      "Fächern"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Karten, die sich kreisförmig um einen Punkt verteilen.",
+    "text": "Ein guter Fächer hat gleiche Abstände und einen ruhigen Drehpunkt. Es gibt viele Arten, der [[thumb-fan]] ist ein guter Anfang.",
+    "siehe": [
+      "thumb-fan",
+      "drehpunkt"
+    ]
+  },
+  {
+    "id": "spread",
+    "name": "Spread",
+    "auch": [
+      "Band",
+      "Ausbreiten"
+    ],
+    "formen": [
+      "Spreads"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Karten, die zu einem Band ausgebreitet sind.",
+    "text": "Auf dem Tisch heißt das meist [[ribbon-spread]]. Man kann Karten auch zwischen den Händen ausbreiten.",
+    "siehe": [
+      "ribbon-spread",
+      "bevel"
+    ]
+  },
+  {
+    "id": "spring",
+    "name": "Spring",
+    "auch": [
+      "Springen"
+    ],
+    "formen": [
+      "Springs"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Karten springen durch Spannung von Hand zu Hand.",
+    "text": "Das Deck wird gebogen, bis sich die Karten einzeln lösen. Mehr dazu beim [[card-spring]].",
+    "siehe": [
+      "card-spring",
+      "fanghand"
+    ]
+  },
+  {
+    "id": "fanghand",
+    "name": "Fanghand",
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Die Hand, die Karten auffängt.",
+    "text": "Sie ist beim [[card-spring]] fast so wichtig wie die Hand, die die Karten springen lässt. Die Finger bilden eine Wand, die die Karten bremst.",
+    "siehe": [
+      "card-spring"
+    ]
+  },
+  {
+    "id": "opener",
+    "name": "Opener",
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Der Anfang eines Ablaufs.",
+    "text": "Ein Opener bringt das Deck aus der Ruhe in Bewegung. Für den Anfang eignet sich etwas Einfaches, das sicher klappt.",
+    "siehe": [
+      "closer",
+      "uebergang"
+    ]
+  },
+  {
+    "id": "closer",
+    "name": "Closer",
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Der Schluss eines Ablaufs.",
+    "text": "Am Ende ist das Deck wieder geschlossen. Oft nimmt man dafür den eindrucksvollsten Teil, der sicher klappt.",
+    "siehe": [
+      "opener",
+      "uebergang"
+    ]
+  },
+  {
+    "id": "uebergang",
+    "name": "Übergang",
+    "auch": [
+      "Transition",
+      "Kombination"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Die Bewegung von einem Skill zum nächsten.",
+    "text": "Ein guter Übergang braucht wenig Umgreifen, und immer hält etwas die Karten. Auf vielen Skill-Seiten findest du unten eigene Anleitungen dafür.",
+    "siehe": [
+      "opener",
+      "closer"
+    ]
+  },
+  {
+    "id": "rueckseite",
+    "name": "Rückseite",
+    "auch": [
+      "Back",
+      "Muster"
+    ],
+    "formen": [
+      "Rückseiten",
+      "Kartenrückseiten"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Die Seite mit dem Muster.",
+    "text": "Sie ist bei allen Karten eines Decks gleich. Die Seite mit Wert und Symbol heißt Bildseite.",
+    "siehe": [
+      "bildseite"
+    ]
+  },
+  {
+    "id": "bildseite",
+    "name": "Bildseite",
+    "auch": [
+      "Face",
+      "Vorderseite"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Die Seite mit Wert und Symbol.",
+    "text": "In englischen Tutorials heißt sie „face“. „Face up“ bedeutet, dass die Bildseite nach oben zeigt.",
+    "siehe": [
+      "rueckseite",
+      "index"
+    ]
+  },
+  {
+    "id": "index",
+    "name": "Index",
+    "auch": [
+      "Eckzeichen",
+      "Kartenwert"
+    ],
+    "formen": [
+      "Kartenwerte"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Wert und Symbol in der Ecke der Karte.",
+    "text": "Viele Decks haben ihn nur in zwei Ecken. Darum sieht ein Fächer für Linkshänder oft leer aus. Decks mit vier Indizes lösen das.",
+    "siehe": [
+      "bildseite",
+      "faecher"
+    ]
+  },
+  {
+    "id": "poker-format",
+    "name": "Poker-Format",
+    "auch": [
+      "Poker Size",
+      "Bridge-Format",
+      "Bridge Size",
+      "Kartengröße"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Das übliche, breitere Kartenformat.",
+    "text": "Die meisten Cardistry-Decks haben dieses Format. Karten im Bridge-Format sind schmaler und liegen in kleinen Händen oft leichter."
+  },
+  {
+    "id": "finish",
+    "name": "Finish",
+    "auch": [
+      "Beschichtung",
+      "Oberfläche"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Die Oberfläche der Karten.",
+    "text": "Sie bestimmt mit, wie leicht die Karten gleiten. Schmutz und Feuchtigkeit verschlechtern das Gleiten, auch bei guten Karten.",
+    "siehe": [
+      "einspielen"
+    ]
+  },
+  {
+    "id": "einspielen",
+    "name": "Einspielen",
+    "auch": [
+      "Break in",
+      "neues Deck"
+    ],
+    "art": "begriff",
+    "geprueft": false,
+    "kurz": "Ein neues Deck durch Benutzen weicher machen.",
+    "text": "Neue Karten sind oft steif. Mische sie eine Weile und biege sie sanft in beide Richtungen, dann lassen sie sich leichter kontrollieren.",
+    "siehe": [
+      "finish",
+      "card-spring"
+    ]
+  }
+]

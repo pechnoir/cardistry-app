@@ -8,6 +8,8 @@ const lies = (p) => JSON.parse(fs.readFileSync(new URL(p, wurzel), 'utf8'));
 const skills = lies('data/skills.json');
 const kategorien = new Set(lies('data/kategorien.json').map((k) => k.id));
 const ids = new Set(skills.map((s) => s.id));
+const lexikon = lies('data/lexikon.json');
+const alleIds = new Set([...ids, ...lexikon.map((e) => e.id)]);
 const probleme = [];
 const hinweise = [];
 const melde = (s, t) => probleme.push(`${s.id}: ${t}`);
@@ -18,7 +20,7 @@ assert.equal(fuerHand('{linken} Hand', false), 'linken Hand');
 if (ids.size !== skills.length) probleme.push('Eine id kommt doppelt vor.');
 const verweise = (t) => [...t.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)].map((m) => m[1]);
 function pruefeText(s, t) {
-  for (const id of verweise(t)) if (!ids.has(id)) melde(s, `Verweis [[${id}]] führt ins Leere`);
+  for (const id of verweise(t)) if (!alleIds.has(id)) melde(s, `Verweis [[${id}]] führt ins Leere`);
   if (/\[\[|\]\]/.test(t.replace(/\[\[[a-z0-9-]+(\|[^\]]+)?\]\]/g, ''))) melde(s, `Verweis falsch geschrieben: ${t}`);
   for (const [, wort] of t.matchAll(/\{([^{}]*)\}/g)) if (!istSeitenwort(wort)) melde(s, `unbekanntes Seitenwort {${wort}}`);
   const lose = t.replace(/\{[^{}]*\}/g, '').match(/\b(links|rechts|linke[nrsm]?|rechte[nrsm]?)\b/i);
@@ -49,7 +51,20 @@ for (const s of skills) {
   }
   const verlinkt = new Set([s.erklaerung, ...s.schritte].flatMap(verweise));
   for (const v of s.voraussetzungen ?? []) if (!verlinkt.has(v)) melde(s, `Voraussetzung "${v}" ist im Text nicht verlinkt, schreibe dort [[${v}]]`);
-  for (const v of verlinkt) if (!s.voraussetzungen?.includes(v)) hinweise.push(`${s.id}: [[${v}]] steht im Text, aber nicht bei den Voraussetzungen`);
+  for (const v of verlinkt) if (ids.has(v) && !s.voraussetzungen?.includes(v)) hinweise.push(`${s.id}: [[${v}]] steht im Text, aber nicht bei den Voraussetzungen`);
+}
+
+if (alleIds.size !== skills.length + lexikon.length) probleme.push('Eine id kommt im Lexikon doppelt oder schon bei den Skills vor.');
+const formen = new Map(skills.map((s) => [s.name, s.id]));
+for (const e of lexikon) {
+  if (!/^[a-z0-9-]+$/.test(e.id)) melde(e, 'id nur aus Kleinbuchstaben, Zahlen und Bindestrichen');
+  if (!['griff', 'begriff'].includes(e.art)) melde(e, 'art muss "griff" oder "begriff" sein');
+  for (const f of [e.name, ...(e.formen ?? [])]) {
+    if (formen.has(f)) melde(e, `Wortform "${f}" gehört schon zu ${formen.get(f)}`);
+    formen.set(f, e.id);
+  }
+  for (const id of e.siehe ?? []) if (!alleIds.has(id) || id === e.id) melde(e, `"siehe": "${id}" gibt es nicht`);
+  for (const t of [e.kurz, e.text]) pruefeText(e, t);
 }
 
 for (const u of lies('data/uebergaenge.json')) {
@@ -93,4 +108,4 @@ if (probleme.length) {
   process.exit(1);
 }
 if (hinweise.length) console.log(`Hinweise:\n${hinweise.join('\n')}`);
-console.log(`Alles in Ordnung: ${skills.length} Skills, ${symptome.length} Symptome und ${ursachen.length} Ursachen geprüft.`);
+console.log(`Alles in Ordnung: ${skills.length} Skills, ${lexikon.length} Lexikon-Einträge, ${symptome.length} Symptome und ${ursachen.length} Ursachen geprüft.`);

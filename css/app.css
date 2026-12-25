@@ -162,7 +162,7 @@ summary svg, .zeile svg { width: 18px; height: 18px; color: var(--neben); transi
 /* Verweise, Voraussetzungen, Übergänge */
 .verweis { color: var(--orange); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .schritte .verweis, .phasen .verweis { padding: 8px 0; }
-.braucht div { display: flex; flex-wrap: wrap; gap: 8px; }
+.verweise { display: flex; flex-wrap: wrap; gap: 8px; }
 .braucht .chip { display: inline-flex; align-items: center; gap: 6px; color: var(--orange); }
 .braucht .chip svg { width: 14px; height: 14px; }
 h3 { margin: 20px 0 10px; color: var(--neben); font-size: 15px; font-weight: 600; }
@@ -175,3 +175,15 @@ h3 { margin: 20px 0 10px; color: var(--neben); font-size: 15px; font-weight: 600
 .phasen .halt { padding-left: 14px; border-left: 3px solid var(--orange); }
 .bildtitel { margin-top: 28px; }
 .bildtitel + .vergleich { margin-top: 10px !important; }
+
+/* Lexikon und "Lohnt sich" */
+.begriff { color: inherit; text-decoration: underline dotted var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.suche { display: block; width: 100%; max-width: 560px; height: 48px; margin-bottom: 14px; padding: 0 18px; border: 0; border-radius: 14px; background: var(--flaeche); color: var(--text); font: inherit; appearance: none; -webkit-appearance: none; }
+.suche::placeholder { color: var(--neben); opacity: 1; }
+#treffer { max-width: 680px; margin-top: 18px; }
+#treffer .liste { margin-top: 10px; }
+.lohnt { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: -8px 0 24px; }
+.lohnt .chip { display: inline-flex; align-items: center; gap: 8px; }
+.lohnt svg { width: 18px; height: 18px; }
+.lohnt [aria-pressed=true] svg { fill: currentColor; }
+.lohnt [aria-pressed=false] svg { color: var(--orange); }

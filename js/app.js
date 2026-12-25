@@ -1,6 +1,7 @@
 import { zustand, merke } from './speicher.js';
-import { setzeOrt } from './bausteine.js';
+import { setzeOrt, setzeEintraege } from './bausteine.js';
 import { uebergangsSeite } from './uebergang.js';
+import { lexikonSeite, trefferListe, eintragSeite } from './lexikon.js';
 import { hilfe, deckBefunde } from './hilfe.js';
 import { ueben, setzeStatus, setzeStufe, heuteGeuebt } from './lernen.js';
 import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
@@ -11,6 +12,7 @@ const tabs = document.getElementById('tabs');
 const blatt = document.getElementById('einstellungen');
 let daten;
 let ladefehler;
+let suche = '';
 let gemerktHier = false; // Verhindert, dass ein Fehler beim selben Besuch doppelt zählt.
 let vorherige;
 const positionen = new Map();
@@ -48,6 +50,11 @@ function zeichne() {
     const seite = uebergangsSeite(daten.uebergaenge.find((u) => u.id === id));
     inhalt.innerHTML = seite.html;
     titel = seite.titel;
+  } else if (bereich === 'lexikon' && !id) inhalt.innerHTML = lexikonSeite(daten, suche);
+  else if (bereich === 'lexikon' && daten.lexikon.some((e) => e.id === id)) {
+    const eintrag = daten.lexikon.find((e) => e.id === id);
+    inhalt.innerHTML = eintragSeite(eintrag, daten);
+    titel = eintrag.name;
   } else if (bereich === 'hilfe') {
     const seite = hilfe([id, ...rest].filter(Boolean), daten, gemerktHier);
     inhalt.innerHTML = seite?.html ?? meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
@@ -70,6 +77,7 @@ function wechsle() {
   if (!history.state?.besucht) history.replaceState({ besucht: true }, '');
   vorherige = location.hash;
   gemerktHier = false;
+  if (!zurueck && vorherige === '#/lexikon') suche = ''; // frisch geöffnet, nicht zurückgekehrt
   zeichne();
   inhalt.classList.remove('auftritt');
   void inhalt.offsetWidth; // startet die Animation neu
@@ -130,6 +138,12 @@ document.addEventListener('click', (e) => {
       absteigend: zustand.sortierung === sortierung ? !zustand.absteigend : sortierung === 'effekt',
     });
     aktualisiere(`[data-sortierung="${sortierung}"]`);
+  } else if ('lohnt' in ziel.dataset) {
+    merke({ lohnt: !zustand.lohnt });
+    aktualisiere('[data-lohnt]');
+  } else if (ziel.dataset.lexikonart) {
+    merke({ lexikonArt: ziel.dataset.lexikonart });
+    aktualisiere(`[data-lexikonart="${ziel.dataset.lexikonart}"]`);
   } else if (ziel.dataset.status) {
     setzeStatus(ziel.dataset.skill, ziel.dataset.status);
     aktualisiere(`[data-status="${ziel.dataset.status}"]`);
@@ -155,6 +169,15 @@ document.addEventListener('click', (e) => {
   } else if ('schliessen' in ziel.dataset) blatt.close();
 });
 
+document.addEventListener('input', (e) => {
+  if (e.target.id !== 'suche') return;
+  suche = e.target.value;
+  document.getElementById('treffer').innerHTML = trefferListe(daten, suche);
+});
+document.addEventListener('keydown', (e) => {
+  if (e.target.id === 'suche' && e.key === 'Enter') e.target.blur(); // blendet die Handy-Tastatur aus
+});
+
 document.addEventListener('change', (e) => {
   if (!e.target.matches('[data-hand]')) return;
   const { id } = e.target;
@@ -166,10 +189,10 @@ document.addEventListener('change', (e) => {
 
 try {
   history.scrollRestoration = 'manual';
-  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge] = await Promise.all(
-    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge'].map((name) => ladeJson(`data/${name}.json`)));
-  daten = { skills, kategorien, stufen, uebergaenge, ...fehlerhilfe };
-  setzeOrt({ skills });
+  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge, lexikon] = await Promise.all(
+    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge', 'lexikon'].map((name) => ladeJson(`data/${name}.json`)));
+  daten = { skills, kategorien, stufen, uebergaenge, lexikon, ...fehlerhilfe };
+  setzeEintraege(skills, lexikon);
 } catch (fehler) {
   ladefehler = fehler.message;
 }

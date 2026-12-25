@@ -2,6 +2,10 @@
   {
     "id": "mechanics-grip",
     "name": "Mechanic's Grip",
+    "auch": [
+      "Dealer's Grip",
+      "Mechanikergriff"
+    ],
     "kategorie": "fundamentals",
     "schwierigkeit": 1,
     "effekt": 1,
@@ -43,6 +47,9 @@
   {
     "id": "biddle-grip",
     "name": "Biddle Grip",
+    "auch": [
+      "Biddle-Griff"
+    ],
     "kategorie": "fundamentals",
     "schwierigkeit": 1,
     "effekt": 1,
@@ -132,6 +139,9 @@
   {
     "id": "charlier-cut",
     "name": "Charlier Cut",
+    "auch": [
+      "Einhand-Cut"
+    ],
     "kategorie": "cuts",
     "schwierigkeit": 2,
     "effekt": 3,
@@ -180,6 +190,9 @@
   {
     "id": "overhand-shuffle",
     "name": "Overhand Shuffle",
+    "auch": [
+      "Überhandmischen"
+    ],
     "kategorie": "shuffles",
     "schwierigkeit": 1,
     "effekt": 1,
@@ -222,6 +235,10 @@
   {
     "id": "riffle-tisch",
     "name": "Riffle Shuffle (Tisch)",
+    "auch": [
+      "Riffeln",
+      "Table Riffle"
+    ],
     "kategorie": "shuffles",
     "gruppe": "Riffle",
     "schwierigkeit": 2,
@@ -264,6 +281,10 @@
   {
     "id": "riffle-bridge",
     "name": "Riffle in der Hand mit Bridge",
+    "auch": [
+      "Riffeln",
+      "Brücke"
+    ],
     "kategorie": "shuffles",
     "gruppe": "Riffle",
     "schwierigkeit": 3,
@@ -314,6 +335,10 @@
   {
     "id": "ribbon-spread",
     "name": "Ribbon Spread",
+    "auch": [
+      "Bandspread",
+      "Kartenband"
+    ],
     "kategorie": "flourishes",
     "schwierigkeit": 2,
     "effekt": 4,
@@ -362,6 +387,9 @@
   {
     "id": "thumb-fan",
     "name": "Thumb Fan",
+    "auch": [
+      "Daumenfächer"
+    ],
     "kategorie": "flourishes",
     "schwierigkeit": 2,
     "effekt": 4,
@@ -411,6 +439,10 @@
   {
     "id": "card-spring",
     "name": "Card Spring",
+    "auch": [
+      "Kartenfeder",
+      "Springen"
+    ],
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
@@ -460,6 +492,11 @@
   {
     "id": "faro-shuffle",
     "name": "Faro Shuffle",
+    "auch": [
+      "Pharaoh Shuffle",
+      "Pharao",
+      "Weave Shuffle"
+    ],
     "kategorie": "shuffles",
     "schwierigkeit": 4,
     "effekt": 3,
@@ -505,6 +542,11 @@
   {
     "id": "cascade",
     "name": "Cascade",
+    "auch": [
+      "Waterfall",
+      "Wasserfall",
+      "Kaskade"
+    ],
     "kategorie": "shuffles",
     "schwierigkeit": 3,
     "effekt": 5,
