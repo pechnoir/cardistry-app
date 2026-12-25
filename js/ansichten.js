@@ -6,17 +6,16 @@ import { standKurz, standBereich } from './lernen.js';
 import { erinnerung } from './plan.js';
 import { sicherungBereich } from './sicherung.js';
 import { videoBereich, videoVon } from './video.js';
-import { zeichen } from './profil.js';
-import { rang } from './punkte.js';
 import { kombosMit } from './kombos.js';
 import { finde, suchen, suchfeld, anzahl, nichts } from './suche.js';
 
 export const TABS = [
   { id: 'skills', name: 'Skills', bild: symbol('<rect x="8.5" y="4" width="11" height="15" rx="2" transform="rotate(10 14 11.5)"/><path d="M6.8 6.2 4.6 7a1.6 1.6 0 0 0-1 2l3.2 9.6a1.6 1.6 0 0 0 1.7 1.1"/>') },
-  { id: 'hilfe', name: 'Fehlerhilfe', bild: symbol('<circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8M12 16.8v.1"/>') },
+  { id: 'hilfe', name: 'Fehlerhilfe', kurz: 'Hilfe', bild: symbol('<circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8M12 16.8v.1"/>') },
   { id: 'ueben', name: 'Üben', bild: symbol('<path d="M20 12a8 8 0 1 1-2.4-5.7M20 3.5v4h-4"/><path d="m9 12.2 2.2 2.2 4-4.4"/>') },
   { id: 'kombos', name: 'Kombos', bild: symbol('<circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M8 11 16 7M8 13l8 4"/>') },
   { id: 'lexikon', name: 'Lexikon', bild: symbol('<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5v13"/>') },
+  { id: 'profil', name: 'Profil', bild: symbol('<circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 19.5c.9-3.6 3.7-5.4 7.2-5.4s6.3 1.8 7.2 5.4"/>') },
 ];
 
 const HERZ = symbol('<path d="M12 19.5S4.5 15 4.5 9.6A4 4 0 0 1 12 7.7a4 4 0 0 1 7.5 1.9C19.5 15 12 19.5 12 19.5z"/>');
@@ -61,7 +60,7 @@ export function uebersicht(daten) {
   const chips = [{ id: 'alle', name: 'Alle' }, ...kategorien].map((k) =>
     `<button type="button" class="chip" data-kategorie="${sicher(k.id)}" aria-pressed="${k.id === gewaehlt}">${sicher(k.name)}</button>`).join('');
   return `<header class="kopf"><h1 tabindex="-1">Skills</h1>
-      <span class="kopf-knoepfe"><a class="rund" href="#/profil" aria-label="Profil, Rang ${sicher(rang().name)}">${zeichen('klein-zeichen')}</a><button type="button" class="rund" data-einstellungen aria-label="Einstellungen">${ZAHNRAD}</button></span></header>
+      <span class="kopf-knoepfe"><button type="button" class="rund" data-einstellungen aria-label="Einstellungen">${ZAHNRAD}</button></span></header>
     ${suchfeld('skills', 'Skills')}
     <div class="filter"${suchen.skills.trim() ? ' hidden' : ''}>${erinnerung(skills)}
     <div class="chips" role="group" aria-label="Kategorie">${chips}</div>

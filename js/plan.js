@@ -4,6 +4,7 @@ import { zustand, merke, tageSeit, vorTagen } from './speicher.js';
 import { text, eintragName, PFEIL } from './bausteine.js';
 import { haeufigeFehler } from './fehler.js';
 import { trageSkill, streiche } from './punkte.js';
+import { neuImPfad } from './pfad.js';
 
 // Tage bis zur nächsten Wiederholung. "Klappt" geht eine Stufe weiter, "Hakt noch" zurück zum Anfang.
 const ABSTAENDE = [1, 2, 4, 7, 14, 30];
@@ -66,13 +67,16 @@ function karte(s, ursachen) {
     <div class="bewerten"><button type="button" class="leise" data-hakt="${sicher(s.id)}" aria-label="${sicher(s.name)}: Hakt noch">Hakt noch</button><button type="button" class="leise gut" data-klappt="${sicher(s.id)}" aria-label="${sicher(s.name)}: Klappt">Klappt</button></div></li>`;
 }
 
-// Leichtester Skill, für den alles Nötige schon geübt wird. Vorgemerktes zuerst.
+// Vorgemerktes zuerst, dann der nächste Trick im Lernpfad, sonst der leichteste.
+// Alles Nötige muss dafür schon geübt werden.
 function vorschlag(skills) {
   if (skills.filter((s) => stand(s.id)?.status === 'uebe').length >= Math.max(3, zustand.ziel)) return null;
+  const pfad = neuImPfad();
+  const platz = (s) => (pfad.includes(s.id) ? pfad.indexOf(s.id) : pfad.length);
   return skills
     .filter((s) => !amUeben(stand(s.id)) && (s.voraussetzungen ?? []).every((v) => amUeben(stand(v))))
     .sort((a, b) => (stand(b.id)?.status === 'will') - (stand(a.id)?.status === 'will')
-      || a.schwierigkeit - b.schwierigkeit || b.effekt - a.effekt)[0];
+      || platz(a) - platz(b) || a.schwierigkeit - b.schwierigkeit || b.effekt - a.effekt)[0];
 }
 
 export function planBereich({ skills, ursachen }) {

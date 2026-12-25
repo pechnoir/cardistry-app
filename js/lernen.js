@@ -6,7 +6,8 @@ import { fehlerListe } from './hilfe.js';
 import { planBereich, wiederDran, vergissVorher } from './plan.js';
 import { sicherungBereich } from './sicherung.js';
 import { trageSkill } from './punkte.js';
-import { profilKarte } from './profil.js';
+import { rundenKarte } from './runde.js';
+import { pfadKarte } from './pfad.js';
 
 const STATUS = [['will', 'Will ich'], ['uebe', 'Übe ich'], ['kann', 'Kann ich']];
 const STUFEN = 4;
@@ -67,7 +68,7 @@ export function ueben({ skills, stufen, ursachen }, sicherungsMeldung) {
   const [uebe, will] = [mit('uebe'), mit('will')];
   const inhalt = gruppe('Übe ich', uebe) + gruppe('Will ich lernen', will) + gruppe('Kann ich', kann);
   return `<header class="kopf"><h1 tabindex="-1">Üben</h1></header><div class="abschnitte">
-    <section>${profilKarte()}</section>
+    <section class="start">${rundenKarte()}${pfadKarte()}</section>
     ${planBereich({ skills, ursachen })}
     ${inhalt || `<section>${leer('Öffne einen Skill und wähle unter „Mein Stand“, wie weit du bist. Dann erscheint er hier.')}<a class="knopf" href="#/skills">Skill aussuchen</a></section>`}
     ${fehlerListe(ursachen)}

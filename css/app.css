@@ -313,3 +313,58 @@ a.leise, label.leise { display: inline-flex; align-items: center; }
 #jubel.sichtbar { opacity: 1; transform: translate(-50%, 0); }
 .klappe .zeile:has(small) { gap: 12px; padding: 8px 0; }
 .zeile small { display: block; color: var(--neben); font-size: 14px; }
+
+/* Lernpfad, Übungsrunde, Stärkenkarte, Wischen */
+main { touch-action: pan-y pinch-zoom; }
+.wischt { overflow-x: clip; }
+.von-rechts { animation: von-rechts .25s ease-out; }
+.von-links { animation: von-links .25s ease-out; }
+@keyframes von-rechts { from { opacity: 0; transform: translateX(28px); } }
+@keyframes von-links { from { opacity: 0; transform: translateX(-28px); } }
+.start { display: grid; gap: 12px; max-width: 680px; }
+.runden-karte strong { display: block; font-size: 20px; }
+.runden-karte small { display: block; color: var(--neben); font-size: 15px; }
+.runden-karte .knopf { margin-top: 14px; }
+.pfad-karte .fortschritt { display: block; margin-top: 14px; }
+.kreis { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; background: #3a3a3c; color: var(--text); font-size: 15px; font-weight: 600; }
+.kreis.voll { background: var(--orange); color: #000; }
+.auswahl .kreis svg, summary .kreis svg, .kreis svg { width: 18px; height: 18px; color: inherit; transform: none !important; }
+.breit { flex: 1; }
+.breit small { display: block; color: var(--neben); font-size: 14px; font-weight: 400; }
+.pfad-text { margin: 16px 0 6px; font-size: 19px; }
+.pfad-text ~ .entwurf { margin-top: 12px; }
+.etappen { max-width: 680px; margin-bottom: 20px; }
+.etappen summary { gap: 14px; min-height: 68px; padding: 10px 20px; }
+.etappen .auswahl { gap: 14px; border-top: 1px solid var(--linie); }
+.etappen .jetzt { outline: 2px solid var(--orange); }
+.runden-teile { margin: 20px 0 !important; list-style: none; }
+.runden-teile li { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 60px; padding: 10px 20px; }
+.runden-teile small { display: block; color: var(--neben); font-size: 14px; }
+.runde { text-align: center; }
+.uhr { position: relative; width: min(230px, 62vw, 34vh); min-width: 150px; margin: 20px auto; }
+.uhr svg { display: block; width: 100%; height: auto; transform: rotate(-90deg); }
+.uhr circle { fill: none; stroke: #2c2c2e; stroke-width: 7; }
+.uhr #ring { stroke: var(--orange); stroke-linecap: round; stroke-dasharray: 100; transition: stroke-dashoffset .25s linear; }
+.uhr b { position: absolute; inset: 0; display: grid; place-items: center; font-size: 34px; font-variant-numeric: tabular-nums; }
+.runde .text-link svg { width: 16px; height: 16px; }
+.runde .bewerten .leise { min-height: 56px; border-radius: 28px; font-size: 17px; }
+.breit-knopf { justify-content: center; width: 100%; min-height: 56px; margin-top: 14px; border-radius: 28px; }
+.runden-leiste { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; margin-top: 16px; }
+.netzkarte { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; }
+.netzkarte .netz { fill: none; stroke: #48484a; stroke-width: 1; }
+.netzkarte .form { fill: var(--orange); fill-opacity: .3; stroke: var(--orange); stroke-width: 2.5; stroke-linejoin: round; }
+.netzkarte circle { fill: var(--orange); }
+.netzkarte text { fill: var(--text); font-size: 13px; }
+.staerken > * + .bereich, .staerken .tipp { margin-top: 12px; }
+.bereich .fortschritt + .neben { margin-top: 8px; font-size: 14px; }
+.raenge { list-style: none; }
+.raenge li { display: flex; align-items: center; gap: 12px; min-height: 44px; color: var(--neben); }
+.raenge span { flex: 1; }
+.raenge i { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--flaeche-2); font-size: 13px; font-style: normal; }
+.raenge i svg { width: 16px; height: 16px; color: var(--orange); }
+.raenge .hier { color: var(--text); font-weight: 600; }
+.raenge .hier i { background: var(--orange); }
+.raenge .hier svg { color: #000; }
+.runden-start { margin-bottom: 28px !important; }
+.runden-start .knopf { margin-top: 0; }
+.profil > .klappe.allein { margin-top: 0; }

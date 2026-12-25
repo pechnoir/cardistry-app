@@ -10,6 +10,9 @@ import { plan, bewerte, nimmZurueck } from './plan.js';
 import { sichere, pruefe, uebernimm, ladeFrage } from './sicherung.js';
 import { spieleAb, spiegle } from './video.js';
 import { setzePunkte, ergaenzeTagebuch, trageKombo, punkte, rang } from './punkte.js';
+import { setzePfade, pfadSeite, fertigeEtappen } from './pfad.js';
+import * as runden from './runde.js';
+import { wischen } from './wischen.js';
 import { profilSeite, profilBlatt, setzeProfil, setzeFarbe, zahl } from './profil.js';
 import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
 import { TABS, uebersicht, skillListe, detail, meldung, einstellungen } from './ansichten.js';
@@ -64,7 +67,7 @@ function zeichne(auffrischen = false) {
   }
   setzeOrt({ pfad: weg || 'skills', kette });
   const skill = bereich === 'skill' && daten?.skills.find((s) => s.id === id);
-  const tab = TABS.find((t) => t.id === ({ skill: 'skills', uebergang: 'skills', profil: 'ueben' }[bereich] ?? bereich));
+  const tab = TABS.find((t) => t.id === ({ skill: 'skills', uebergang: 'skills', pfad: 'ueben', runde: 'ueben' }[bereich] ?? bereich));
   let titel = tab?.name ?? 'Nicht gefunden';
 
   if (ladefehler) inhalt.innerHTML = meldung('Das hat nicht geklappt', ladefehler);
@@ -98,13 +101,19 @@ function zeichne(auffrischen = false) {
   else if (bereich === 'profil') {
     inhalt.innerHTML = profilSeite(daten, sicherungsMeldung);
     titel = 'Profil';
+  } else if (bereich === 'pfad') {
+    inhalt.innerHTML = pfadSeite(daten);
+    titel = 'Lernpfad';
+  } else if (bereich === 'runde') {
+    inhalt.innerHTML = runden.rundenSeite();
+    titel = 'Übungsrunde';
   } else if (bereich === 'skills') inhalt.innerHTML = uebersicht(daten);
   else inhalt.innerHTML = meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
 
   document.title = `${titel} – Cardistry`;
   const dran = daten ? plan(daten.skills).heute.length : 0;
   tabs.innerHTML = TABS.map((t) =>
-    `<a href="#/${t.id}"${t === tab ? ' aria-current="page"' : ''}>${t.bild}<span>${t.name}</span>${t.id === 'ueben' && dran
+    `<a href="#/${t.id}"${t === tab ? ' aria-current="page"' : ''}>${t.bild}<span>${t.kurz ?? t.name}</span>${t.id === 'ueben' && dran
       ? `<b class="marke" aria-hidden="true">${dran}</b><span class="nur-vorlesen">, heute ${dran} dran</span>` : ''}</a>`).join('');
 }
 
@@ -118,6 +127,7 @@ function wechsle() {
   const verlassen = vorherige?.match(/^#\/kombos\/([^/]+)\/bearbeiten$/)?.[1];
   vorherige = location.hash;
   if (verlassen && !vorherige.startsWith(`#/kombos/${verlassen}`)) kombos.raeumeAuf(verlassen);
+  if (!/^#\/runde(\/|$)/.test(vorherige)) runden.halteAn(); // Nachschlagen soll keine Zeit kosten
   gemerktHier = false;
   sicherungsMeldung = '';
   if (!zurueck) { // frisch geöffnet, nicht zurückgekehrt
@@ -125,9 +135,10 @@ function wechsle() {
     if (frisch) suchen[frisch] = '';
   }
   zeichne();
-  inhalt.classList.remove('auftritt');
+  inhalt.classList.remove('auftritt', 'von-rechts', 'von-links');
   void inhalt.offsetWidth; // startet die Animation neu
-  inhalt.classList.add('auftritt');
+  inhalt.classList.add(wischRichtung ? (wischRichtung > 0 ? 'von-rechts' : 'von-links') : 'auftritt');
+  wischRichtung = 0;
   const hoehe = zurueck ? positionen.get(vorherige) ?? 0 : 0;
   window.scrollTo(0, hoehe);
   if (hoehe) haltePosition(hoehe);
@@ -158,15 +169,17 @@ function aktualisiere(fokus) {
 
 // Kurze Rückmeldung, wenn Punkte dazukommen.
 let jubelEnde;
-function juble(vorher) {
+function juble(vorher, etappen) {
   const jetzt = punkte();
-  if (jetzt <= vorher) return;
+  const etappe = fertigeEtappen() > etappen;
+  if (jetzt <= vorher && !etappe) return;
   const [alt, neu] = [rang(vorher), rang(jetzt)];
   const feld = document.getElementById('jubel');
-  feld.textContent = neu.nr > alt.nr ? `+${zahl(jetzt - vorher)} Punkte. Neuer Rang: ${neu.name}` : `+${zahl(jetzt - vorher)} Punkte`;
+  const gross = neu.nr > alt.nr || etappe;
+  feld.textContent = [jetzt > vorher && `+${zahl(jetzt - vorher)} Punkte`, etappe && 'Etappe geschafft', neu.nr > alt.nr && `Neuer Rang: ${neu.name}`].filter(Boolean).join('. ');
   feld.classList.add('sichtbar');
   clearTimeout(jubelEnde);
-  jubelEnde = setTimeout(() => feld.classList.remove('sichtbar'), neu.nr > alt.nr ? 4500 : 2200);
+  jubelEnde = setTimeout(() => feld.classList.remove('sichtbar'), gross ? 4500 : 2200);
 }
 
 function aendereKombo(knopf) {
@@ -201,6 +214,7 @@ function aendereKombo(knopf) {
 
 let letzteHoehe = 0;
 let zurueckGetippt = false;
+let wischRichtung = 0;
 let selbstGescrollt = false;
 for (const art of ['wheel', 'touchstart', 'keydown', 'pointerdown']) {
   addEventListener(art, () => { selbstGescrollt = true; }, { passive: true });
@@ -218,6 +232,7 @@ document.addEventListener('click', (e) => {
   if ('zurueck' in ziel.dataset && !e.ctrlKey && !e.metaKey && !e.shiftKey) zurueckGetippt = true;
   const { kategorie, sortierung } = ziel.dataset;
   const punkteVorher = punkte();
+  const etappenVorher = fertigeEtappen();
   if (kategorie) {
     merke({ kategorie });
     aktualisiere(`[data-kategorie="${CSS.escape(kategorie)}"]`);
@@ -262,6 +277,38 @@ document.addEventListener('click', (e) => {
   } else if (ziel.dataset.kombogeuebt) {
     trageKombo(kombos.finde(ziel.dataset.kombogeuebt));
     aktualisiere('[data-kombogeuebt]');
+  } else if (ziel.dataset.geschafft) {
+    const { geschafft: id } = ziel.dataset;
+    const da = zustand.geschafft.includes(id);
+    if (!da) trageKombo(daten.vorlagen.find((v) => v.id === id));
+    merke({ geschafft: da ? zustand.geschafft.filter((x) => x !== id) : [...zustand.geschafft, id] });
+    aktualisiere('[data-geschafft]');
+  } else if (ziel.dataset.pfad) {
+    merke({ pfad: ziel.dataset.pfad });
+    const { scrollLeft } = inhalt.querySelector('.chips');
+    zeichne();
+    inhalt.querySelector('.chips').scrollLeft = scrollLeft;
+    inhalt.querySelector('[data-pfad][aria-pressed=true]').focus({ preventScroll: true });
+  } else if (ziel.dataset.dauer) {
+    merke({ runde: Number(ziel.dataset.dauer) });
+    aktualisiere(`[data-dauer="${ziel.dataset.dauer}"]`);
+  } else if ('rundestart' in ziel.dataset || ziel.dataset.rundeteil) {
+    if ('rundestart' in ziel.dataset) runden.starteRunde();
+    else runden.rundenTeil(ziel.dataset.rundeteil);
+    zeichne();
+    window.scrollTo(0, 0);
+    inhalt.querySelector('h1').focus({ preventScroll: true });
+  } else if ('rundepause' in ziel.dataset) {
+    runden.pausiere();
+    aktualisiere('[data-rundepause]');
+  } else if ('rundeende' in ziel.dataset) {
+    const lief = runden.laeuftRunde();
+    runden.beendeRunde();
+    if (lief && !runden.rundeOffen()) location.hash = '#/ueben';
+    else if (lief) {
+      zeichne();
+      inhalt.querySelector('h1').focus({ preventScroll: true });
+    } else location.hash = '#/ueben';
   } else if (ziel.dataset.lexikonart) {
     merke({ lexikonArt: ziel.dataset.lexikonart });
     aktualisiere(`[data-lexikonart="${ziel.dataset.lexikonart}"]`);
@@ -320,7 +367,7 @@ document.addEventListener('click', (e) => {
     blatt.innerHTML = einstellungen();
     blatt.showModal();
   } else if ('schliessen' in ziel.dataset) blatt.close();
-  if (!('uebernehmen' in ziel.dataset)) juble(punkteVorher);
+  if (!('uebernehmen' in ziel.dataset || 'pfad' in ziel.dataset)) juble(punkteVorher, etappenVorher);
 });
 
 const TREFFER = { skills: skillListe, kombos: kombos.komboListe, hilfe: hilfeTreffer, lexikon: trefferListe, hinzu: kombos.hinzuListe };
@@ -362,6 +409,7 @@ document.addEventListener('change', async (e) => {
     if (!blatt.open) blatt.showModal();
     return;
   }
+  if (e.target.matches('[data-ton]')) merke({ ton: e.target.checked });
   if (!e.target.matches('[data-hand]')) return;
   const { id } = e.target;
   merke({ linkshaender: e.target.checked });
@@ -373,14 +421,26 @@ document.addEventListener('change', async (e) => {
 setzeFarbe();
 try {
   history.scrollRestoration = 'manual';
-  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge, lexikon, vorlagen, raenge] = await Promise.all(
-    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge', 'lexikon', 'kombos', 'raenge'].map((name) => ladeJson(`data/${name}.json`)));
+  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge, lexikon, vorlagen, raenge, lernpfad] = await Promise.all(
+    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge', 'lexikon', 'kombos', 'raenge', 'lernpfad'].map((name) => ladeJson(`data/${name}.json`)));
   daten = { skills, kategorien, stufen, uebergaenge, lexikon, vorlagen, ...fehlerhilfe };
   setzeEintraege(skills, lexikon);
   setzePunkte({ skills, raenge });
+  setzePfade(lernpfad);
+  runden.setzeRundenDaten(daten);
 } catch (fehler) {
   ladefehler = fehler.message;
 }
+// Der Tab daneben, aber nur auf der Startseite eines Tabs.
+function nachbar(richtung) {
+  if (!daten) return null;
+  const hier = TABS.findIndex((t) => `#/${t.id}` === (location.hash.replace(/^#?\/?$/, '#/skills')));
+  return hier < 0 ? null : TABS[hier + richtung]?.id ?? null;
+}
+wischen(inhalt, { nachbar, gehe: (id, richtung) => {
+  wischRichtung = richtung;
+  location.hash = `#/${id}`;
+} });
 addEventListener('hashchange', wechsle);
 wechsle();
 // Die App bleibt am Handy oft tagelang offen. Am neuen Tag den Plan auffrischen.

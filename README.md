@@ -102,6 +102,18 @@ Die vier Stufen bei „Übe ich“ stehen in `data/lernstufen.json`. Du kannst d
 
 Im Tab „Üben“ kommen höchstens so viele Skills pro Tag dran, wie im Profil als Tagesziel steht (am Anfang drei). „Klappt“ verlängert die Pause bis zum nächsten Mal (1, 2, 4, 7, 14, 30 Tage), „Hakt noch“ setzt sie auf einen Tag zurück. Die Zahlen stehen oben in `js/plan.js`.
 
+### Lernpfad
+
+Er steht in `data/lernpfad.json`. Jede Richtung hat `etappen` mit einem Namen, den `skills` in der richtigen Reihenfolge und einer `kombo` als Abschluss (die `id` aus `data/kombos.json`). `"geprueft": true` entfernt die Entwurf-Markierung.
+
+### Übungsrunde
+
+Wie sich 5, 10 und 20 Minuten aufteilen, steht oben in `js/runde.js`.
+
+### Stärkenkarte
+
+Jede Kategorie hat einen eigenen Rang. Schwere Tricks zählen mehr. Ab wann welcher Rang gilt, steht oben in `js/staerken.js`.
+
 ### Punkte und Rang
 
 Die Ränge stehen in `data/raenge.json`: `ab` ist die nötige Punktzahl. Wie viele Punkte es wofür gibt, steht oben in `js/punkte.js`. Wenn du das änderst, passe auch den Text „So bekommst du Punkte“ in `js/profil.js` an.

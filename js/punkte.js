@@ -53,6 +53,8 @@ export function punkte() {
   return geuebt + skills.filter((s) => zustand.lernen[s.id]?.status === 'kann').reduce((a, s) => a + KANN(s), 0);
 }
 
+export const alleRaenge = () => raenge;
+
 export function rang(summe = punkte()) {
   const nr = raenge.findLastIndex ? raenge.findLastIndex((r) => r.ab <= summe) : raenge.filter((r) => r.ab <= summe).length - 1;
   const [hier, naechster] = [raenge[nr], raenge[nr + 1]];

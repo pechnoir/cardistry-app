@@ -72,7 +72,7 @@ function ortsName(pfad) {
   if (art === 'lexikon' && id) return eintragName(id);
   if (art === 'kombos') return (id && zustand.kombos.find((k) => k.id === id)?.name.trim()) || 'Kombo';
   if (art === 'uebergang') return 'Übergang';
-  return { hilfe: 'Fehlerhilfe', ueben: 'Üben', profil: 'Profil', lexikon: 'Lexikon' }[art] ?? 'Zurück';
+  return { hilfe: 'Fehlerhilfe', ueben: 'Üben', profil: 'Profil', pfad: 'Lernpfad', runde: 'Übungsrunde', lexikon: 'Lexikon' }[art] ?? 'Zurück';
 }
 
 // "Zurück zu ..." oder null, wenn man nicht über einen Link kam.

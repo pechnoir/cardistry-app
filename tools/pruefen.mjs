@@ -104,6 +104,22 @@ for (const k of kombos) {
   });
 }
 
+// Lernpfad: Jeder Trick kommt nach seinen Voraussetzungen, jede Kombo nach ihren Tricks.
+for (const p of lies('data/lernpfad.json')) {
+  const bekannt = new Set();
+  for (const e of p.etappen) {
+    for (const id of e.skills) {
+      if (!ids.has(id)) melde(p, `Skill "${id}" gibt es nicht`);
+      if (bekannt.has(id)) melde(p, `"${id}" kommt doppelt vor`);
+      for (const v of skills.find((s) => s.id === id)?.voraussetzungen ?? []) if (!bekannt.has(v)) hinweise.push(`Lernpfad ${p.id}: ${id} kommt vor seiner Voraussetzung ${v}`);
+      bekannt.add(id);
+    }
+    const k = kombos.find((x) => x.id === e.kombo);
+    if (!k) melde(p, `Kombo "${e.kombo}" gibt es nicht`);
+    for (const id of k?.skills ?? []) if (!bekannt.has(id)) melde(p, `Etappe "${e.name}": Kombo braucht ${id}, das kommt erst später`);
+  }
+}
+
 const { symptome, ursachen, deckcheck } = lies('data/fehlerhilfe.json');
 const ursachenIds = new Set(ursachen.map((u) => u.id));
 const benutzt = new Set();

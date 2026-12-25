@@ -4,6 +4,7 @@ import { zustand, merke } from './speicher.js';
 import { text, textMitLinks, eintragName, symbol, PFEIL, entwurf, leer, zurueck, ziel, herkunft, wertungen, sortiere, sortierung } from './bausteine.js';
 import { standKurz } from './lernen.js';
 import { komboHeute } from './punkte.js';
+import { komboGeschafft } from './pfad.js';
 import { finde as sucheIn, suchen, suchfeld, anzahl, nichts } from './suche.js';
 
 const PLUS = symbol('<path d="M12 5v14M5 12h14"/>');
@@ -148,7 +149,7 @@ export function komboSeite(k, daten, istVorlage) {
       ${bekannt(id) ? `<a class="auswahl flaeche-link" href="${sicher(ziel(`skill/${id}`))}"><b class="nummer">${i + 1}</b><span><strong>${sicher(eintragName(id))}</strong>${standKurz(id)}</span>${PFEIL}</a>`
         : `<p class="flaeche">${i + 1}. Dieser Skill ist nicht mehr vorhanden.</p>`}</li>`).join('')}</ol>`
       : `<section>${leer('Noch keine Skills in dieser Kombo.')}</section>`}
-    <p class="aktionen">${istVorlage ? `<button type="button" class="knopf" data-vorlage="${sicher(k.id)}">Zu meinen Kombos</button>` : `${k.skills.length > 1 ? `<button type="button" class="knopf" data-kombogeuebt="${sicher(k.id)}"${komboHeute(k.id) ? ' aria-disabled="true"' : ''}>${komboHeute(k.id) ? '✓ Heute geübt' : 'Heute geübt'}</button>` : ''}<a class="leise" href="#/kombos/${sicher(k.id)}/bearbeiten">Bearbeiten</a>`}</p></article>`;
+    <p class="aktionen">${istVorlage ? `<button type="button" class="knopf" data-vorlage="${sicher(k.id)}">Zu meinen Kombos</button><button type="button" class="leise" data-geschafft="${sicher(k.id)}" aria-pressed="${komboGeschafft(k.id)}">${komboGeschafft(k.id) ? '✓ Geschafft' : 'Geschafft'}</button>` : `${k.skills.length > 1 ? `<button type="button" class="knopf" data-kombogeuebt="${sicher(k.id)}"${komboHeute(k.id) ? ' aria-disabled="true"' : ''}>${komboHeute(k.id) ? '✓ Heute geübt' : 'Heute geübt'}</button>` : ''}<a class="leise" href="#/kombos/${sicher(k.id)}/bearbeiten">Bearbeiten</a>`}</p></article>`;
 }
 
 export function hinzuListe({ skills, kategorien }) {

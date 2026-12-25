@@ -15,6 +15,9 @@ const STANDARD = {
   ziel: 3, // so viele Skills pro Tag schlägt der Plan vor
   favoriten: [], // ids
   nurFavoriten: false,
+  pfad: 'gemischt', // gewählter Lernpfad
+  geschafft: [], // fertige Kombos, die sitzen (ids aus kombos.json)
+  runde: 10, ton: true, // Übungsrunde: Minuten und Signal
   tagebuch: null, // je Tag: { skill-id oder "kombo-…": Punkte }, siehe punkte.js
   gesichert: null, // Zeitpunkt der letzten Sicherung
 };
@@ -75,6 +78,10 @@ export function bereinige(roh) {
   };
   neu.ziel = ganz(roh.ziel, 1, 8) ?? 3;
   neu.favoriten = [...new Set(Array.isArray(roh.favoriten) ? roh.favoriten.filter(istId) : [])];
+  if (istId(roh.pfad)) neu.pfad = roh.pfad;
+  neu.geschafft = [...new Set(Array.isArray(roh.geschafft) ? roh.geschafft.filter(istId) : [])];
+  if ([5, 10, 20].includes(roh.runde)) neu.runde = roh.runde;
+  neu.ton = roh.ton !== false;
   if (roh.tagebuch && typeof roh.tagebuch === 'object') { // Ältere Sicherungen haben noch keins.
     neu.tagebuch = {};
     for (const [tag, was] of Object.entries(objekt(roh.tagebuch))) {

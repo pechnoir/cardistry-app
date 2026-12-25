@@ -1,0 +1,284 @@
+[
+  {
+    "id": "gemischt",
+    "name": "Gemischt",
+    "kurz": "Von allem etwas. Gut, wenn du noch nicht weißt, was dir liegt.",
+    "etappen": [
+      {
+        "name": "Erste Griffe",
+        "skills": [
+          "mechanics-grip",
+          "biddle-grip",
+          "overhand-shuffle",
+          "swing-cut",
+          "hand-spread"
+        ],
+        "kombo": "ganz-in-ruhe"
+      },
+      {
+        "name": "Lockere Karten",
+        "skills": [
+          "dribble",
+          "running-cut",
+          "charlier-cut"
+        ],
+        "kombo": "warm-werden"
+      },
+      {
+        "name": "Erste Fächer",
+        "skills": [
+          "thumb-fan",
+          "ribbon-spread",
+          "reverse-fan"
+        ],
+        "kombo": "ausbreiten"
+      },
+      {
+        "name": "Erste Würfe",
+        "skills": [
+          "boomerang",
+          "deck-flip",
+          "packet-toss"
+        ],
+        "kombo": "luftnummer"
+      },
+      {
+        "name": "Rauschende Karten",
+        "skills": [
+          "riffle-tisch",
+          "riffle-bridge",
+          "cascade"
+        ],
+        "kombo": "wasserfall"
+      },
+      {
+        "name": "Mit einer Hand",
+        "skills": [
+          "one-hand-fan",
+          "one-hand-close",
+          "revolution-cut"
+        ],
+        "kombo": "einhand-solo"
+      },
+      {
+        "name": "Nur eine Karte",
+        "skills": [
+          "pirouette",
+          "isolation",
+          "ferris-twirl"
+        ],
+        "kombo": "karte-tanzt"
+      },
+      {
+        "name": "Große Fächer",
+        "skills": [
+          "pressure-fan",
+          "riffle-fan",
+          "arm-spread"
+        ],
+        "kombo": "riffle-fan-schluss"
+      },
+      {
+        "name": "Verzahnt",
+        "skills": [
+          "faro-shuffle",
+          "giant-fan",
+          "card-spring"
+        ],
+        "kombo": "riesen-finale"
+      },
+      {
+        "name": "Große Show",
+        "skills": [
+          "sybil-cut",
+          "spin-doctor",
+          "hot-shot-cut"
+        ],
+        "kombo": "grosse-show"
+      }
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "faecher",
+    "name": "Fächer",
+    "kurz": "Vom ersten Fächer bis zu geschwungenen Formen.",
+    "etappen": [
+      {
+        "name": "Karten zeigen",
+        "skills": [
+          "mechanics-grip",
+          "biddle-grip",
+          "hand-spread",
+          "thumb-fan",
+          "ribbon-spread"
+        ],
+        "kombo": "ausbreiten"
+      },
+      {
+        "name": "Auf und zu",
+        "skills": [
+          "one-hand-close",
+          "reverse-fan",
+          "ribbon-turnover"
+        ],
+        "kombo": "auf-und-zu"
+      },
+      {
+        "name": "Mehr Auswahl",
+        "skills": [
+          "one-hand-fan",
+          "pressure-fan",
+          "smear-fan"
+        ],
+        "kombo": "faecher-runde"
+      },
+      {
+        "name": "Groß auffächern",
+        "skills": [
+          "dribble",
+          "riffle-fan",
+          "double-fan"
+        ],
+        "kombo": "faecher-show"
+      },
+      {
+        "name": "Neue Formen",
+        "skills": [
+          "under-pressure",
+          "s-fan",
+          "arm-spread"
+        ],
+        "kombo": "form-wechsel"
+      },
+      {
+        "name": "Verzahnt",
+        "skills": [
+          "faro-shuffle",
+          "giant-fan",
+          "faro-fan"
+        ],
+        "kombo": "faecher-meister"
+      }
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "cuts",
+    "name": "Cuts",
+    "kurz": "Vom einfachen Abheben bis zu vielen Päckchen.",
+    "etappen": [
+      {
+        "name": "Erste Cuts",
+        "skills": [
+          "mechanics-grip",
+          "biddle-grip",
+          "swing-cut",
+          "swivel-cut",
+          "tumblr-cut"
+        ],
+        "kombo": "cut-starter"
+      },
+      {
+        "name": "Mit einer Hand",
+        "skills": [
+          "charlier-cut",
+          "revolution-cut",
+          "scissor-cut"
+        ],
+        "kombo": "einhand-cuts"
+      },
+      {
+        "name": "Mehr Schwung",
+        "skills": [
+          "kalush-cut",
+          "werm",
+          "tornado-cut"
+        ],
+        "kombo": "zweihand-reise"
+      },
+      {
+        "name": "Starke Finger",
+        "skills": [
+          "shovel-cut",
+          "kryptonite",
+          "doppel-charlier"
+        ],
+        "kombo": "einhand-leiter"
+      },
+      {
+        "name": "Viele Päckchen",
+        "skills": [
+          "sybil-cut",
+          "spin-doctor",
+          "spider-cut"
+        ],
+        "kombo": "display-duo"
+      },
+      {
+        "name": "Meister-Cuts",
+        "skills": [
+          "pandora",
+          "molecule-cut",
+          "jackson-five"
+        ],
+        "kombo": "pandora-box"
+      }
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "wuerfe",
+    "name": "Würfe",
+    "kurz": "Karten, Päckchen und das ganze Deck in der Luft.",
+    "etappen": [
+      {
+        "name": "Erste Würfe",
+        "skills": [
+          "mechanics-grip",
+          "boomerang",
+          "deck-flip",
+          "card-throw"
+        ],
+        "kombo": "wurf-starter"
+      },
+      {
+        "name": "Päckchen im Flug",
+        "skills": [
+          "biddle-grip",
+          "swing-cut",
+          "charlier-cut",
+          "packet-toss"
+        ],
+        "kombo": "paeckchen-cut"
+      },
+      {
+        "name": "Schnipsen und drehen",
+        "skills": [
+          "flick",
+          "hot-shot-cut",
+          "back-drop"
+        ],
+        "kombo": "ueber-den-ruecken"
+      },
+      {
+        "name": "Werfen und fangen",
+        "skills": [
+          "fountain-toss",
+          "flying-packet"
+        ],
+        "kombo": "fangspiel"
+      },
+      {
+        "name": "Luft-Finale",
+        "skills": [
+          "flicker-shot",
+          "packet-muscle-pass",
+          "crazy-aerial"
+        ],
+        "kombo": "luft-finale"
+      }
+    ],
+    "geprueft": false
+  }
+]
