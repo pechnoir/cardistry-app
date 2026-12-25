@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { findeWeg } from '../js/kombos.js';
+import { videoVon } from '../js/video.js';
 import { fuerHand, istSeitenwort } from '../js/text.js';
 
 const wurzel = new URL('../', import.meta.url);
@@ -40,9 +41,13 @@ for (const s of skills) {
   for (const g of [s.start, s.ende].filter(Boolean)) {
     if (skills.find((x) => x.id === g)?.kategorie !== 'fundamentals') melde(s, `start und ende müssen ein Griff sein, "${g}" passt nicht`);
   }
+  if (s.nurVideo && !s.tutorials?.length) melde(s, 'ein Video-Trick braucht mindestens einen Eintrag bei tutorials');
+  if (!s.nurVideo && !s.schritte.length) melde(s, 'hat keine Schritte. Schreibe welche oder setze "nurVideo": true');
   if (s.startHinweis) pruefeText(s, s.startHinweis);
   for (const v of s.voraussetzungen ?? []) if (!ids.has(v)) melde(s, `Voraussetzung "${v}" gibt es nicht`);
   for (const t of s.tutorials ?? []) if (!/^https?:\/\//.test(t.url)) melde(s, 'Tutorial-Link muss mit https:// beginnen');
+  if (s.tutorials?.some((t) => /youtu\.?be/.test(t.url) && !videoVon(t.url))) melde(s, 'YouTube-Link nicht erkannt, nimm die Adresse aus „Teilen“');
+  if (!s.tutorials?.some((t) => videoVon(t.url))) hinweise.push(`${s.id}: hat noch kein Video`);
   for (const m of s.medien ?? []) {
     if (!['bild', 'infografik', 'clip'].includes(m.typ)) melde(s, `unbekannter Medientyp "${m.typ}"`);
     for (const d of [m.datei, m.dateiLinkshaender].filter(Boolean)) pruefeDatei(s, d);
@@ -81,8 +86,8 @@ for (const u of lies('data/uebergaenge.json')) {
 // Zwischen welchen Skills fehlt noch ein erklärter Weg?
 const uebergaenge = lies('data/uebergaenge.json');
 for (const b of skills) {
-  const ohne = skills.filter((a) => findeWeg(a.id, b.id, { skills, uebergaenge }) === null).map((a) => a.name);
-  if (ohne.length && !b.startHinweis) hinweise.push(`${b.id}: Umgreifen fehlt von ${ohne.join(', ')}`);
+  const ohne = skills.filter((a) => !a.nurVideo && findeWeg(a.id, b.id, { skills, uebergaenge }) === null).map((a) => a.name);
+  if (ohne.length && !b.startHinweis && !b.nurVideo) hinweise.push(`${b.id}: Umgreifen fehlt von ${ohne.join(', ')}`);
 }
 
 for (const k of lies('data/kombos.json')) {
@@ -90,6 +95,7 @@ for (const k of lies('data/kombos.json')) {
   if (!['klassiker', 'vorschlag'].includes(k.art)) melde(k, 'art muss "klassiker" oder "vorschlag" sein');
   for (const id of k.skills) if (!ids.has(id)) melde(k, `Skill "${id}" gibt es nicht`);
   k.skills.slice(1).forEach((id, i) => {
+    if ([id, k.skills[i]].some((x) => skills.find((s) => s.id === x)?.nurVideo) || skills.find((s) => s.id === id)?.startHinweis) return;
     if (findeWeg(k.skills[i], id, { skills, uebergaenge }) === null) melde(k, `zwischen ${k.skills[i]} und ${id} fehlt ein Übergang`);
   });
 }
@@ -112,7 +118,7 @@ for (const s of symptome) {
   pruefeFrage(s, s.start);
   if (s.skill && !ids.has(s.skill)) melde(s, `Skill "${s.skill}" gibt es nicht`);
 }
-for (const s of skills) if (!symptome.some((x) => x.skill === s.id)) hinweise.push(`${s.id}: hat noch keine eigenen Probleme in der Fehlerhilfe`);
+for (const s of skills) if (!s.nurVideo && !symptome.some((x) => x.skill === s.id)) hinweise.push(`${s.id}: hat noch keine eigenen Probleme in der Fehlerhilfe`);
 for (const u of ursachen) {
   for (const id of u.bilderFuer ?? []) if (!ids.has(id)) melde(u, `Skill "${id}" gibt es nicht`);
   if (!benutzt.has(u.id)) melde(u, 'wird von keinem Symptom erreicht');
@@ -122,6 +128,8 @@ for (const u of ursachen) {
     for (const d of [b.datei, b.dateiLinkshaender].filter(Boolean)) pruefeDatei(u, d);
   }
 }
+const raenge = lies('data/raenge.json');
+if (raenge[0]?.ab !== 0 || raenge.some((r, i) => !r.name || !Number.isInteger(r.ab) || (i && r.ab <= raenge[i - 1].ab))) probleme.push('Ränge: Der erste beginnt bei 0, danach muss "ab" immer größer werden.');
 if (lies('data/lernstufen.json').length !== 4) probleme.push('Es müssen genau vier Lernstufen sein.');
 for (const d of deckcheck) for (const t of [d.frage, d.test, d.ja, d.nein, d.tipp]) pruefeText(d, t);
 if (probleme.length) {

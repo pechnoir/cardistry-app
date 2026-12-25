@@ -1027,6 +1027,538 @@
       }
     },
     {
+      "id": "rf-klumpen",
+      "skill": "riffle-fan",
+      "name": "Die Karten kommen in Klumpen",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie fühlt sich der Druck an?",
+        "antworten": [
+          {
+            "text": "Fest",
+            "ursache": "zu-viel-druck"
+          },
+          {
+            "text": "Leicht, aber alles löst sich auf einmal",
+            "ursache": "zu-schnell"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rf-stoppt",
+      "skill": "riffle-fan",
+      "name": "Der Fächer stoppt vor dem Ende",
+      "geprueft": false,
+      "start": {
+        "frage": "Was ist am Ende anders?",
+        "antworten": [
+          {
+            "text": "Mein Unterarm liegt flach",
+            "ursache": "arm-winkel"
+          },
+          {
+            "text": "Die untere Ecke rutscht weg",
+            "ursache": "drehpunkt-wandert"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rv-klein",
+      "skill": "reverse-fan",
+      "name": "Der Fächer öffnet nur ein Stück",
+      "geprueft": false,
+      "start": {
+        "frage": "Wo liegt dein Daumen?",
+        "antworten": [
+          {
+            "text": "Eher in der Mitte",
+            "ursache": "daumen-zu-mittig"
+          },
+          {
+            "text": "An der Ecke, aber unten halte ich fest",
+            "ursache": "griff-zu-fest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rv-luecken",
+      "skill": "reverse-fan",
+      "name": "Der Fächer hat Lücken",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie gleiten die Karten?",
+        "antworten": [
+          {
+            "text": "Ich drücke fest",
+            "ursache": "zu-viel-druck"
+          },
+          {
+            "text": "Sie haften aneinander",
+            "ursache": "deck-klebrig"
+          }
+        ]
+      }
+    },
+    {
+      "id": "df-ungleich",
+      "skill": "double-fan",
+      "name": "Ein Fächer bleibt kleiner",
+      "geprueft": false,
+      "start": {
+        "frage": "Klappt der Fächer mit jeder Hand allein?",
+        "antworten": [
+          {
+            "text": "Nein, eine Hand kann es noch nicht",
+            "ursache": "schwache-faecherhand"
+          },
+          {
+            "text": "Ja, nur gleichzeitig nicht",
+            "ursache": "nacheinander"
+          }
+        ]
+      }
+    },
+    {
+      "id": "df-faellt",
+      "skill": "double-fan",
+      "name": "Karten fallen heraus",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie viele Karten hältst du pro Hand?",
+        "antworten": [
+          {
+            "text": "Ein halbes Deck",
+            "ursache": "zu-viele-karten"
+          },
+          {
+            "text": "Nur wenige",
+            "ursache": "finger-hinten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "oc-haengt",
+      "skill": "one-hand-close",
+      "name": "Der Fächer geht nicht ganz zu",
+      "geprueft": false,
+      "start": {
+        "frage": "Was bremst?",
+        "antworten": [
+          {
+            "text": "Mein Finger kommt nicht an die äußerste Karte",
+            "ursache": "finger-aussen"
+          },
+          {
+            "text": "Die Karten reiben aneinander",
+            "ursache": "deck-klebrig"
+          }
+        ]
+      }
+    },
+    {
+      "id": "oc-schief",
+      "skill": "one-hand-close",
+      "name": "Das Deck ist danach schief",
+      "geprueft": false,
+      "start": {
+        "frage": "Was macht der Daumen?",
+        "antworten": [
+          {
+            "text": "Er wandert mit",
+            "ursache": "drehpunkt-wandert"
+          },
+          {
+            "text": "Er liegt ruhig, aber die Finger halten nur oben",
+            "ursache": "griff-zu-locker"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-bloecke",
+      "skill": "hand-spread",
+      "name": "Die Karten kommen in Blöcken",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie schiebst du?",
+        "antworten": [
+          {
+            "text": "Mit viel Druck",
+            "ursache": "zu-viel-druck"
+          },
+          {
+            "text": "Mal schnell, mal langsam",
+            "ursache": "tempo-ungleich"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-faellt",
+      "skill": "hand-spread",
+      "name": "Das Band fällt herunter",
+      "geprueft": false,
+      "start": {
+        "frage": "Wo bricht es?",
+        "antworten": [
+          {
+            "text": "In der Mitte",
+            "ursache": "band-zu-weit"
+          },
+          {
+            "text": "An einer Hand",
+            "ursache": "finger-stuetze"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ac-verstreut",
+      "skill": "arm-spread-catch",
+      "name": "Die Karten fliegen auseinander",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie hebst du den Arm?",
+        "antworten": [
+          {
+            "text": "Schnell und kräftig",
+            "ursache": "arm-ruck"
+          },
+          {
+            "text": "Weich, aber das Band war ungleichmäßig",
+            "ursache": "tempo-ungleich"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ac-haelfte",
+      "skill": "arm-spread-catch",
+      "name": "Ich fange nur einen Teil",
+      "geprueft": false,
+      "start": {
+        "frage": "Wann bewegt sich die Fanghand?",
+        "antworten": [
+          {
+            "text": "Erst wenn die Karten schon fallen",
+            "ursache": "fang-zu-spaet"
+          },
+          {
+            "text": "Rechtzeitig, aber nur auf ein kurzes Stück",
+            "ursache": "fang-zu-kurz"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-flattert",
+      "skill": "boomerang",
+      "name": "Die Karte flattert",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie dreht sie sich?",
+        "antworten": [
+          {
+            "text": "Kaum",
+            "ursache": "spin-fehlt"
+          },
+          {
+            "text": "Schnell, aber sie eiert",
+            "ursache": "deck-verbogen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-zurueck",
+      "skill": "boomerang",
+      "name": "Sie kommt nicht zurück",
+      "geprueft": false,
+      "start": {
+        "frage": "Wohin fliegt sie?",
+        "antworten": [
+          {
+            "text": "Weit nach vorne",
+            "ursache": "wurf-zu-flach"
+          },
+          {
+            "text": "Jedes Mal woanders hin",
+            "ursache": "arm-wirft"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cw-flattert",
+      "skill": "card-throw",
+      "name": "Die Karte fliegt nicht weit",
+      "geprueft": false,
+      "start": {
+        "frage": "Was siehst du beim Flug?",
+        "antworten": [
+          {
+            "text": "Sie dreht sich kaum",
+            "ursache": "spin-fehlt"
+          },
+          {
+            "text": "Sie dreht sich, aber mein ganzer Arm arbeitet",
+            "ursache": "arm-wirft"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cw-daneben",
+      "skill": "card-throw",
+      "name": "Ich treffe das Ziel nicht",
+      "geprueft": false,
+      "start": {
+        "frage": "Wohin fliegt die Karte?",
+        "antworten": [
+          {
+            "text": "Immer zur gleichen Seite",
+            "ursache": "loslassen-zeitpunkt"
+          },
+          {
+            "text": "Jedes Mal anders",
+            "ursache": "tempo-zu-frueh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt-offen",
+      "skill": "packet-toss",
+      "name": "Das Päckchen geht in der Luft auf",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie lässt du los?",
+        "antworten": [
+          {
+            "text": "Ein Finger klebt noch",
+            "ursache": "paeckchen-offen"
+          },
+          {
+            "text": "Gleichzeitig, aber ich drehe die Hand mit",
+            "ursache": "dreht-ungewollt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt-fangen",
+      "skill": "packet-toss",
+      "name": "Ich fange es schlecht",
+      "geprueft": false,
+      "start": {
+        "frage": "Was stört?",
+        "antworten": [
+          {
+            "text": "Es fliegt weit",
+            "ursache": "wurf-zu-weit"
+          },
+          {
+            "text": "Es stößt gegen meine Finger",
+            "ursache": "hand-nicht-offen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-offen",
+      "skill": "deck-flip",
+      "name": "Karten fliegen heraus",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie waren die Kanten vor dem Wurf?",
+        "antworten": [
+          {
+            "text": "Nicht ganz bündig",
+            "ursache": "kanten-schief"
+          },
+          {
+            "text": "Bündig, aber ein Finger bremst beim Loslassen",
+            "ursache": "paeckchen-offen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fl-dreht",
+      "skill": "deck-flip",
+      "name": "Das Deck landet nicht flach",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie dreht es sich?",
+        "antworten": [
+          {
+            "text": "Zu weit",
+            "ursache": "zu-viel-schwung"
+          },
+          {
+            "text": "Passend, aber es fliegt weg von der Hand",
+            "ursache": "wurf-zu-weit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "is-wandert",
+      "skill": "isolation",
+      "name": "Die Karte wandert mit",
+      "geprueft": false,
+      "start": {
+        "frage": "Worauf schaust du?",
+        "antworten": [
+          {
+            "text": "Auf meine Hand",
+            "ursache": "kein-fixpunkt"
+          },
+          {
+            "text": "Auf den Punkt, aber ich bin schnell",
+            "ursache": "tempo-zu-frueh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "is-faellt",
+      "skill": "isolation",
+      "name": "Die Karte rutscht heraus",
+      "geprueft": false,
+      "start": {
+        "frage": "Wann passiert das?",
+        "antworten": [
+          {
+            "text": "Von Anfang an",
+            "ursache": "klemme-locker"
+          },
+          {
+            "text": "Erst nach einer Weile",
+            "ursache": "muede"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pi-kippt",
+      "skill": "pirouette",
+      "name": "Die Karte kippt herunter",
+      "geprueft": false,
+      "start": {
+        "frage": "Wann kippt sie?",
+        "antworten": [
+          {
+            "text": "Schon beim Auflegen",
+            "ursache": "nicht-mittig"
+          },
+          {
+            "text": "Erst beim Drehen",
+            "ursache": "finger-schraeg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pi-kurz",
+      "skill": "pirouette",
+      "name": "Sie dreht sich nur kurz",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie gibst du Schwung?",
+        "antworten": [
+          {
+            "text": "Eher nach oben oder zaghaft",
+            "ursache": "schwung-fehlt"
+          },
+          {
+            "text": "Kräftig, aber die Karte ist gewölbt",
+            "ursache": "deck-verbogen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wa-knicken",
+      "skill": "wash",
+      "name": "Karten knicken oder klemmen",
+      "geprueft": false,
+      "start": {
+        "frage": "Was spürst du?",
+        "antworten": [
+          {
+            "text": "Ich drücke stark auf",
+            "ursache": "zu-viel-druck"
+          },
+          {
+            "text": "Die Karten kleben",
+            "ursache": "deck-klebrig"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ss-bloecke",
+      "skill": "strip-shuffle",
+      "name": "Die Päckchen sind zu groß",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie greifst du?",
+        "antworten": [
+          {
+            "text": "Tief an den Kanten",
+            "ursache": "greift-zu-tief"
+          },
+          {
+            "text": "Nur oben, aber mehr rutscht mit",
+            "ursache": "rest-nicht-gehalten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ss-schief",
+      "skill": "strip-shuffle",
+      "name": "Der Stapel wird schief",
+      "geprueft": false,
+      "start": {
+        "frage": "Was passiert mit den Päckchen?",
+        "antworten": [
+          {
+            "text": "Sie fallen aus großer Höhe",
+            "ursache": "hand-zu-weit"
+          },
+          {
+            "text": "Sie waren schon vorher nicht bündig",
+            "ursache": "kanten-schief"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tc-ungleich",
+      "skill": "triple-cut",
+      "name": "Die Päckchen sind ungleich",
+      "geprueft": false,
+      "start": {
+        "frage": "Wie teilst du?",
+        "antworten": [
+          {
+            "text": "Nach Gefühl, ohne zu vergleichen",
+            "ursache": "unsauber-geteilt"
+          },
+          {
+            "text": "Möglichst schnell",
+            "ursache": "tempo-zu-frueh"
+          }
+        ]
+      }
+    },
+    {
       "id": "tempo",
       "name": "Langsam klappt es, schnell nicht",
       "geprueft": false,
@@ -1133,7 +1665,9 @@
       },
       "bilderFuer": [
         "thumb-fan",
-        "giant-fan"
+        "giant-fan",
+        "riffle-fan",
+        "reverse-fan"
       ]
     },
     {
@@ -2555,6 +3089,358 @@
           "Werden es weniger als sechs, greife noch höher."
         ],
         "ziel": "Mindestens sechs Päckchen pro Durchgang."
+      }
+    },
+    {
+      "id": "arm-winkel",
+      "name": "Der Unterarm liegt zu flach",
+      "geprueft": false,
+      "erklaerung": "Am Ende des Bogens fehlt der Hand der Weg, wenn der Unterarm flach bleibt.",
+      "uebung": {
+        "titel": "Ellenbogen hoch",
+        "schritte": [
+          "Mach den Bogen ohne Karten und beobachte deinen Ellenbogen.",
+          "Hebe ihn so weit an, dass der Unterarm leicht nach oben zeigt.",
+          "Wiederhole den Bogen bis ganz zum Ende.",
+          "Nimm erst danach die Karten dazu."
+        ],
+        "ziel": "Fünfmal läuft der Bogen ohne Stocken."
+      }
+    },
+    {
+      "id": "schwache-faecherhand",
+      "name": "Eine Hand kann den Fächer noch nicht allein",
+      "geprueft": false,
+      "erklaerung": "Beide Fächer gleichzeitig klappen erst, wenn jede Hand es für sich kann.",
+      "uebung": {
+        "titel": "Schwächere Hand zuerst",
+        "schritte": [
+          "Nimm zehn Karten in die schwächere Hand.",
+          "Öffne langsam einen [[one-hand-fan]].",
+          "Vergleiche die Fingerhaltung mit der anderen Hand.",
+          "Nimm nach fünf sauberen Versuchen fünf Karten dazu."
+        ],
+        "ziel": "Zehn Fächer nur mit der schwächeren Hand."
+      }
+    },
+    {
+      "id": "nacheinander",
+      "name": "Die Hände starten nicht gleichzeitig",
+      "geprueft": false,
+      "erklaerung": "Wer sich nur auf eine Hand konzentriert, lässt die andere warten.",
+      "uebung": {
+        "titel": "Gemeinsam ausatmen",
+        "schritte": [
+          "Bring beide Hände in Startposition und halte still.",
+          "Atme ein und öffne beide Fächer beim Ausatmen.",
+          "Schau dabei zwischen die Hände, nicht auf eine davon.",
+          "Bleib langsam, bis beide gleichzeitig enden."
+        ],
+        "ziel": "Fünfmal gehen beide Fächer zusammen auf."
+      }
+    },
+    {
+      "id": "finger-aussen",
+      "name": "Der Finger erreicht die äußerste Karte nicht",
+      "geprueft": false,
+      "erklaerung": "Ist der Fächer sehr weit offen, liegt die letzte Karte außer Reichweite.",
+      "uebung": {
+        "titel": "Kleiner Fächer",
+        "schritte": [
+          "Öffne den Fächer nur zu einem Viertelkreis.",
+          "Lege den Zeigefinger hinten an die äußere Kante.",
+          "Schiebe zu, ohne den Daumen zu bewegen.",
+          "Öffne den Fächer jedes Mal ein kleines Stück weiter."
+        ],
+        "ziel": "Zehnmal ganz geschlossen."
+      }
+    },
+    {
+      "id": "finger-stuetze",
+      "name": "Die Finger stützen das Band nicht",
+      "geprueft": false,
+      "erklaerung": "Das Band liegt auf den Fingern. Sind sie gekrümmt oder zu weit außen, kippt es weg.",
+      "uebung": {
+        "titel": "Finger als Tablett",
+        "schritte": [
+          "Breite nur zehn Karten aus.",
+          "Strecke die Finger beider Hände unter das Band.",
+          "Lockere die Daumen kurz und prüfe, ob das Band liegen bleibt.",
+          "Nimm nach und nach mehr Karten."
+        ],
+        "ziel": "Das Band liegt fünf Sekunden ruhig."
+      }
+    },
+    {
+      "id": "band-zu-weit",
+      "name": "Das Band ist zu lang",
+      "geprueft": false,
+      "erklaerung": "In der Mitte trägt niemand die Karten. Je weiter die Hände auseinandergehen, desto eher bricht es.",
+      "uebung": {
+        "titel": "Stück für Stück",
+        "schritte": [
+          "Breite das Band nur so weit aus, dass sich die Fingerspitzen fast berühren.",
+          "Schließe es wieder.",
+          "Gehe beim nächsten Mal einen Finger weiter.",
+          "Merke dir die Weite, die sicher hält."
+        ],
+        "ziel": "Zehnmal ohne Bruch."
+      }
+    },
+    {
+      "id": "arm-ruck",
+      "name": "Der Arm gibt einen Ruck",
+      "geprueft": false,
+      "erklaerung": "Ein Ruck trifft jede Karte anders. Dann fliegen sie auseinander.",
+      "uebung": {
+        "titel": "Fahrstuhl",
+        "schritte": [
+          "Lege nur zehn Karten eng gestaffelt auf den Unterarm.",
+          "Senke den Arm ein wenig und hebe ihn weich an.",
+          "Stoppe sanft, damit sich die Karten von selbst lösen.",
+          "Beobachte nur, ob sie zusammenbleiben. Fangen kommt später."
+        ],
+        "ziel": "Fünfmal bleibt das Band in der Luft zusammen."
+      }
+    },
+    {
+      "id": "fang-zu-spaet",
+      "name": "Die Fanghand startet zu spät",
+      "geprueft": false,
+      "erklaerung": "Die Karten schweben nur kurz. Die Hand muss schon unterwegs sein.",
+      "uebung": {
+        "titel": "Eins, zwei",
+        "schritte": [
+          "Zähle eins: Der Arm hebt sich.",
+          "Zähle zwei: Die Fanghand fährt los, bevor die Karten fallen.",
+          "Übe erst ohne Karten, dann mit zehn.",
+          "Steigere die Kartenzahl langsam."
+        ],
+        "ziel": "Fünfmal zehn Karten gefangen."
+      }
+    },
+    {
+      "id": "fang-zu-kurz",
+      "name": "Die Fanghand stoppt zu früh",
+      "geprueft": false,
+      "erklaerung": "Das Band ist lang. Die Hand muss von einem Ende bis zum anderen durchziehen.",
+      "uebung": {
+        "titel": "Ganz durchziehen",
+        "schritte": [
+          "Zeige mit der Fanghand den ganzen Weg am Arm entlang, ohne Karten.",
+          "Mach das Band kürzer als sonst.",
+          "Zieh die Hand bis über die Fingerspitzen des anderen Arms hinaus.",
+          "Verlängere das Band erst, wenn nichts mehr fällt."
+        ],
+        "ziel": "Fünfmal bleibt keine Karte zurück."
+      }
+    },
+    {
+      "id": "spin-fehlt",
+      "name": "Der Karte fehlt die Drehung",
+      "geprueft": false,
+      "erklaerung": "Eine drehende Karte liegt stabil in der Luft. Ohne Drehung kippt und flattert sie.",
+      "uebung": {
+        "titel": "Nur Handgelenk",
+        "schritte": [
+          "Drücke den Ellenbogen an den Körper.",
+          "Klappe nur das Handgelenk ein und schnell wieder auf.",
+          "Spüre, wie die Ecke am Zeigefinger abrollt.",
+          "Wirf kurz und gerade nach oben, bis die Karte ruhig rotiert."
+        ],
+        "ziel": "Zehnmal dreht sich die Karte ruhig."
+      }
+    },
+    {
+      "id": "wurf-zu-flach",
+      "name": "Du wirfst zu flach",
+      "geprueft": false,
+      "erklaerung": "Zurück kommt die Karte nur, wenn sie nach oben steigt und dort langsamer wird.",
+      "uebung": {
+        "titel": "Steiler werden",
+        "schritte": [
+          "Wirf zuerst senkrecht nach oben und fange die Karte.",
+          "Neige die Karte ein wenig zu dir.",
+          "Wirf jetzt leicht nach vorne, aber immer noch steil.",
+          "Verändere pro Versuch nur eines: Neigung oder Richtung."
+        ],
+        "ziel": "Fünfmal landet die Karte höchstens einen Schritt entfernt."
+      }
+    },
+    {
+      "id": "arm-wirft",
+      "name": "Der Arm wirft statt des Handgelenks",
+      "geprueft": false,
+      "erklaerung": "Der Arm bringt Kraft, aber keine Drehung. Außerdem wird jeder Wurf anders.",
+      "uebung": {
+        "titel": "Arm ruhigstellen",
+        "schritte": [
+          "Lege den Unterarm auf eine Sessellehne.",
+          "Wirf nur aus dem Handgelenk.",
+          "Achte darauf, dass der Unterarm liegen bleibt.",
+          "Nimm ihn erst dazu, wenn die Karte sauber dreht."
+        ],
+        "ziel": "Zehn Würfe mit gleicher Flugbahn."
+      }
+    },
+    {
+      "id": "loslassen-zeitpunkt",
+      "name": "Du lässt zum falschen Zeitpunkt los",
+      "geprueft": false,
+      "erklaerung": "Fliegt die Karte immer zur gleichen Seite, öffnen sich die Finger zu früh oder zu spät.",
+      "uebung": {
+        "titel": "Zeigen und loslassen",
+        "schritte": [
+          "Stell dich zwei Meter vor ein Kissen.",
+          "Lass die Hand nach dem Wurf stehen und schau, wohin sie zeigt.",
+          "Öffne die Finger genau dann, wenn sie auf das Ziel zeigen.",
+          "Geh erst nach fünf Treffern einen Schritt zurück."
+        ],
+        "ziel": "Fünf Treffer hintereinander auf ein Kissen."
+      }
+    },
+    {
+      "id": "paeckchen-offen",
+      "name": "Die Finger lassen nicht gleichzeitig los",
+      "geprueft": false,
+      "erklaerung": "Löst sich eine Seite später, wird das Päckchen schief gezogen und geht auf.",
+      "uebung": {
+        "titel": "Alle auf einmal",
+        "schritte": [
+          "Stecke das Deck in die Schachtel oder nimm ein Gummiband.",
+          "Wirf es zwei Finger breit hoch und öffne alle Finger zugleich.",
+          "Fange es flach.",
+          "Wiederhole es ohne Gummiband, zuerst ganz niedrig."
+        ],
+        "ziel": "Zehn Würfe, bei denen alles geschlossen bleibt."
+      }
+    },
+    {
+      "id": "dreht-ungewollt",
+      "name": "Die Hand dreht sich beim Werfen mit",
+      "geprueft": false,
+      "erklaerung": "Schon eine kleine Drehung reicht, damit das Päckchen kippt.",
+      "uebung": {
+        "titel": "Flach wie ein Tablett",
+        "schritte": [
+          "Stell dir vor, auf dem Päckchen steht ein Glas Wasser.",
+          "Schiebe es waagerecht zur anderen Hand, ohne loszulassen.",
+          "Lass es erst auf den letzten Zentimetern los.",
+          "Vergrößere den Weg langsam."
+        ],
+        "ziel": "Zehn flache Würfe."
+      }
+    },
+    {
+      "id": "wurf-zu-weit",
+      "name": "Der Wurf ist zu weit",
+      "geprueft": false,
+      "erklaerung": "Je länger etwas fliegt, desto mehr Zeit hat es zum Kippen.",
+      "uebung": {
+        "titel": "Kurz und niedrig",
+        "schritte": [
+          "Verkürze den Abstand auf eine Handbreit.",
+          "Wirf nur so hoch, wie das Deck lang ist.",
+          "Fange zehnmal sauber.",
+          "Erhöhe dann Höhe oder Weite, nie beides zugleich."
+        ],
+        "ziel": "Zehnmal gefangen, dann ein Stück weiter."
+      }
+    },
+    {
+      "id": "zu-viel-schwung",
+      "name": "Zu viel Schubs mit den Fingern",
+      "geprueft": false,
+      "erklaerung": "Die Finger bestimmen die Drehung, der Arm die Höhe. Zu viel Schubs dreht das Deck zu weit.",
+      "uebung": {
+        "titel": "Halbe Drehung",
+        "schritte": [
+          "Nimm das Deck mit Gummiband.",
+          "Wirf es ohne Drehung hoch und fange es.",
+          "Gib der langen Kante jetzt einen ganz kleinen Schubs.",
+          "Steigere ihn, bis genau eine halbe Drehung entsteht."
+        ],
+        "ziel": "Fünfmal landet das Deck genau andersherum."
+      }
+    },
+    {
+      "id": "kein-fixpunkt",
+      "name": "Dir fehlt ein fester Punkt",
+      "geprueft": false,
+      "erklaerung": "Ohne Vergleichspunkt merkst du nicht, dass die Karte wandert.",
+      "uebung": {
+        "titel": "Spiegel und Punkt",
+        "schritte": [
+          "Klebe einen kleinen Punkt auf einen Spiegel.",
+          "Halte die Karte so, dass eine Ecke den Punkt berührt.",
+          "Bewege nur die Hand. Die Ecke bleibt am Punkt.",
+          "Halte an, sobald sie wandert, und beginne neu."
+        ],
+        "ziel": "Die Karte bleibt drei Durchgänge lang am Punkt."
+      }
+    },
+    {
+      "id": "klemme-locker",
+      "name": "Die Karte ist nicht richtig geklemmt",
+      "geprueft": false,
+      "erklaerung": "Der Halt entsteht, weil äußere und mittlere Finger gegeneinander drücken.",
+      "uebung": {
+        "titel": "Klemmen und schütteln",
+        "schritte": [
+          "Lege Zeigefinger und kleinen Finger oben auf die lange Kante.",
+          "Drücke Mittel- und Ringfinger von unten dagegen.",
+          "Nimm den Daumen weg und bewege die Hand leicht.",
+          "Korrigiere die Finger, bis nichts mehr rutscht."
+        ],
+        "ziel": "Die Karte hält zehn Sekunden ohne Daumen."
+      }
+    },
+    {
+      "id": "nicht-mittig",
+      "name": "Die Karte liegt nicht in der Mitte",
+      "geprueft": false,
+      "erklaerung": "Schon wenige Millimeter daneben ziehen die Karte zu einer Seite.",
+      "uebung": {
+        "titel": "Mitte ertasten",
+        "schritte": [
+          "Lege die Karte auf den gestreckten Zeigefinger.",
+          "Merke dir, zu welcher Seite sie kippt.",
+          "Schiebe sie ein kleines Stück in die Gegenrichtung.",
+          "Wiederhole das, bis sie von selbst liegen bleibt."
+        ],
+        "ziel": "Fünf Sekunden Balance ohne Drehung."
+      }
+    },
+    {
+      "id": "finger-schraeg",
+      "name": "Der Finger steht nicht senkrecht",
+      "geprueft": false,
+      "erklaerung": "Auf einem schrägen Finger rutscht die Karte beim Drehen weg.",
+      "uebung": {
+        "titel": "Kerzengerade",
+        "schritte": [
+          "Strecke den Zeigefinger senkrecht nach oben.",
+          "Berühre die Karte nur mit der Fingerspitze.",
+          "Gib einen kleinen Schubs und bewege nur die Hand mit.",
+          "Stütze den Ellenbogen am Anfang auf dem Tisch ab."
+        ],
+        "ziel": "Fünf Drehungen ohne Herunterfallen."
+      }
+    },
+    {
+      "id": "schwung-fehlt",
+      "name": "Der Schwung geht in die falsche Richtung",
+      "geprueft": false,
+      "erklaerung": "Nur ein waagerechter Schubs an der Ecke wird zur Drehung. Alles andere hebt oder kippt die Karte.",
+      "uebung": {
+        "titel": "Ecke wegwischen",
+        "schritte": [
+          "Lege Daumen und Zeigefinger locker an eine Ecke.",
+          "Wische die Ecke waagerecht zur Seite.",
+          "Lass sofort los.",
+          "Steigere das Tempo, nicht den Druck."
+        ],
+        "ziel": "Drei volle Drehungen."
       }
     }
   ],

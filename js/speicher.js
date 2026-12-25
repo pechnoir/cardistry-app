@@ -1,5 +1,7 @@
 // Einstellungen und Fortschritt, nur lokal in diesem Browser.
 const SCHLUESSEL = 'cardistry.v1';
+export const FARBEN = { orange: '#ff9f0a', gelb: '#ffd60a', gruen: '#30d158', blau: '#64d2ff', lila: '#c79bff', rosa: '#ff8fa8' };
+export const SYMBOLE = ['♠', '♥', '♦', '♣', '★', '∞'];
 const STANDARD = {
   linkshaender: false, kategorie: 'alle', sortierung: 'schwierigkeit', absteigend: false,
   lohnt: false,
@@ -8,6 +10,11 @@ const STANDARD = {
   kombos: [], // { id, name, skills: [ids] }
   fehler: {}, // je Ursache: { anzahl, zuletzt }
   deck: null, // letzter Deck-Check: { datum, befunde }
+  profil: { name: '', symbol: '♠', farbe: 'orange' },
+  ziel: 3, // so viele Skills pro Tag schlägt der Plan vor
+  favoriten: [], // ids
+  nurFavoriten: false,
+  tagebuch: null, // je Tag: { skill-id oder "kombo-…": Punkte }, siehe punkte.js
   gesichert: null, // Zeitpunkt der letzten Sicherung
 };
 
@@ -38,7 +45,7 @@ export function bereinige(roh) {
   const ganz = (x, von, bis) => (Number.isInteger(x) && x >= von && x <= bis ? x : undefined);
   const paare = (x, fn) => Object.fromEntries(Object.entries(objekt(x)).filter(([id]) => istId(id)).map(([id, w]) => [id, fn(objekt(w))]).filter(([, w]) => w));
   const neu = JSON.parse(JSON.stringify(STANDARD));
-  for (const k of ['linkshaender', 'absteigend', 'lohnt']) neu[k] = roh[k] === true;
+  for (const k of ['linkshaender', 'absteigend', 'lohnt', 'nurFavoriten']) neu[k] = roh[k] === true;
   if (istId(roh.kategorie)) neu.kategorie = roh.kategorie;
   if (roh.sortierung === 'effekt') neu.sortierung = 'effekt';
   if (['griff', 'begriff', 'skill'].includes(roh.lexikonArt)) neu.lexikonArt = roh.lexikonArt;
@@ -57,9 +64,27 @@ export function bereinige(roh) {
   }
   const deck = objekt(roh.deck);
   if (zeit(deck.datum) && Array.isArray(deck.befunde)) neu.deck = { datum: zeit(deck.datum), befunde: deck.befunde.filter(istId) };
+  const profil = objekt(roh.profil);
+  neu.profil = {
+    name: typeof profil.name === 'string' ? profil.name.slice(0, 30) : '',
+    symbol: SYMBOLE.includes(profil.symbol) ? profil.symbol : '♠',
+    farbe: Object.keys(FARBEN).includes(profil.farbe) ? profil.farbe : 'orange',
+  };
+  neu.ziel = ganz(roh.ziel, 1, 8) ?? 3;
+  neu.favoriten = [...new Set(Array.isArray(roh.favoriten) ? roh.favoriten.filter(istId) : [])];
+  if (roh.tagebuch && typeof roh.tagebuch === 'object') { // Ältere Sicherungen haben noch keins.
+    neu.tagebuch = {};
+    for (const [tag, was] of Object.entries(objekt(roh.tagebuch))) {
+      if (!/^\d{4}-\d\d-\d\d$/.test(tag) || Number.isNaN(Date.parse(tag)) || tag > tagName(new Date())) continue;
+      const gut = Object.entries(objekt(was)).filter(([id, p]) => istId(id) && ganz(p, 1, 100));
+      if (gut.length) neu.tagebuch[tag] = Object.fromEntries(gut);
+    }
+  }
   neu.gesichert = zeit(roh.gesichert) ?? null;
   return neu;
 }
+
+export const tagName = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
 export function tageSeit(zeitpunkt) {
   const tag = (d) => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());

@@ -1,6 +1,26 @@
 [
-  { "id": "fundamentals", "name": "Fundamentals" },
-  { "id": "flourishes", "name": "Flourishes" },
-  { "id": "cuts", "name": "Cuts" },
-  { "id": "shuffles", "name": "Shuffles" }
+  {
+    "id": "fundamentals",
+    "name": "Fundamentals"
+  },
+  {
+    "id": "flourishes",
+    "name": "Flourishes"
+  },
+  {
+    "id": "cuts",
+    "name": "Cuts"
+  },
+  {
+    "id": "shuffles",
+    "name": "Shuffles"
+  },
+  {
+    "id": "wuerfe",
+    "name": "Würfe"
+  },
+  {
+    "id": "einzelkarten",
+    "name": "Einzelkarten"
+  }
 ]

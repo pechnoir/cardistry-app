@@ -514,49 +514,57 @@
     ]
   },
   {
-    "id": "revolution-cut",
-    "name": "Revolution Cut",
+    "id": "aerial",
+    "name": "Aerial",
     "auch": [
-      "Umdrehungs-Cut"
+      "Wurf",
+      "Luftnummer"
+    ],
+    "formen": [
+      "Aerials"
     ],
     "art": "begriff",
     "geprueft": false,
-    "kurz": "Ein einhändiger Cut mit einer zusätzlichen Drehung.",
-    "text": "Er ist mit dem [[charlier-cut]] verwandt. Das obere Päckchen dreht sich dabei um weitere 180 Grad, bevor sich das Deck schließt. Er ist deutlich schwerer. Eine eigene Anleitung gibt es in der App noch nicht.",
+    "kurz": "Eine Bewegung, bei der Karten durch die Luft fliegen.",
+    "text": "Das kann eine einzelne Karte sein wie beim [[boomerang]] oder ein ganzes Päckchen wie beim [[packet-toss]]. In der App findest du sie in der Kategorie „Würfe“.",
     "siehe": [
-      "charlier-cut",
-      "einhaendiger-cut"
+      "boomerang",
+      "deck-flip"
     ]
   },
   {
-    "id": "scissor-cut",
-    "name": "Scissor Cut",
+    "id": "display",
+    "name": "Display",
     "auch": [
-      "Scheren-Cut"
+      "Bild",
+      "Pose"
+    ],
+    "formen": [
+      "Displays"
     ],
     "art": "begriff",
     "geprueft": false,
-    "kurz": "Ein einhändiger Cut, der sich wie eine Schere öffnet.",
-    "text": "Er beginnt meist im [[straddle-grip]] und wird oft nach dem [[charlier-cut]] gelernt. Eine eigene Anleitung gibt es in der App noch nicht.",
+    "kurz": "Ein Moment, in dem die Päckchen ein schönes Bild zeigen.",
+    "text": "Viele Cuts halten kurz an, damit man die Form sehen kann. Ein bekanntes Beispiel ist der [[sybil-cut]] mit fünf Päckchen.",
     "siehe": [
-      "straddle-grip",
-      "einhaendiger-cut"
+      "sybil-cut",
+      "spin-doctor"
     ]
   },
   {
-    "id": "sybil-cut",
-    "name": "Sybil Cut",
+    "id": "drehung",
+    "name": "Drehung",
     "auch": [
-      "Sybil",
-      "Five Faces of Sybil"
+      "Spin",
+      "Rotation"
     ],
     "art": "begriff",
     "geprueft": false,
-    "kurz": "Ein berühmter Cut mit fünf sichtbaren Päckchen.",
-    "text": "Chris Kenner veröffentlichte ihn 1992 unter dem Namen „The Five Faces of Sybil“. Viele zweihändige Cuts bauen auf dieser Idee auf. Eine eigene Anleitung gibt es in der App noch nicht.",
+    "kurz": "Sie hält fliegende Karten stabil.",
+    "text": "Eine Karte ohne Drehung flattert. Beim [[card-throw]] und beim [[boomerang]] kommt sie aus dem Handgelenk.",
     "siehe": [
-      "z-grip",
-      "zweihaendiger-cut"
+      "card-throw",
+      "boomerang"
     ]
   }
 ]

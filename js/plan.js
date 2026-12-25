@@ -3,10 +3,10 @@ import { sicher } from './text.js';
 import { zustand, merke, tageSeit, vorTagen } from './speicher.js';
 import { text, eintragName, PFEIL } from './bausteine.js';
 import { haeufigeFehler } from './fehler.js';
+import { trageSkill, streiche } from './punkte.js';
 
 // Tage bis zur nächsten Wiederholung. "Klappt" geht eine Stufe weiter, "Hakt noch" zurück zum Anfang.
 const ABSTAENDE = [1, 2, 4, 7, 14, 30];
-const PRO_TAG = 3;
 
 const stand = (id) => zustand.lernen[id];
 const amUeben = (s) => ['uebe', 'kann'].includes(s?.status);
@@ -21,7 +21,7 @@ export function plan(skills) {
   const geschafft = aktive.filter((s) => heute(stand(s.id)));
   const offen = aktive.filter((s) => !heute(stand(s.id)) && tageBis(stand(s.id)) <= 0)
     .sort((a, b) => dringend(stand(b.id)) - dringend(stand(a.id)) || a.schwierigkeit - b.schwierigkeit);
-  const platz = Math.max(0, PRO_TAG - geschafft.length);
+  const platz = Math.max(0, zustand.ziel - geschafft.length);
   const spaeter = aktive.filter((s) => tageBis(stand(s.id)) > 0)
     .sort((a, b) => tageBis(stand(a.id)) - tageBis(stand(b.id)));
   return { heute: offen.slice(0, platz), weitere: offen.slice(platz), geschafft, spaeter };
@@ -39,14 +39,16 @@ export function wiederDran(id) {
 const vorher = new Map(); // für "Rückgängig", nur bis die App geschlossen wird
 export function bewerte(id, klappt) {
   const s = stand(id);
-  vorher.set(id, s);
+  vorher.set(id, { stand: s, neu: trageSkill(id) });
   merke({ lernen: { ...zustand.lernen, [id]: {
     ...s, geuebt: new Date().toISOString(), abstand: klappt ? Math.min(abstandNr(s) + 1, ABSTAENDE.length - 1) : 0,
   } } });
 }
 export function nimmZurueck(id) {
   if (!vorher.has(id)) return;
-  merke({ lernen: { ...zustand.lernen, [id]: vorher.get(id) } });
+  const { stand: alt, neu } = vorher.get(id);
+  merke({ lernen: { ...zustand.lernen, [id]: alt } });
+  if (neu) streiche(id);
   vorher.delete(id);
 }
 export const vergissVorher = (id) => vorher.delete(id);
@@ -66,7 +68,7 @@ function karte(s, ursachen) {
 
 // Leichtester Skill, für den alles Nötige schon geübt wird. Vorgemerktes zuerst.
 function vorschlag(skills) {
-  if (skills.filter((s) => stand(s.id)?.status === 'uebe').length >= PRO_TAG) return null;
+  if (skills.filter((s) => stand(s.id)?.status === 'uebe').length >= Math.max(3, zustand.ziel)) return null;
   return skills
     .filter((s) => !amUeben(stand(s.id)) && (s.voraussetzungen ?? []).every((v) => amUeben(stand(v))))
     .sort((a, b) => (stand(b.id)?.status === 'will') - (stand(a.id)?.status === 'will')

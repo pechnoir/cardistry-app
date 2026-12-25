@@ -105,5 +105,117 @@
       "faro-shuffle",
       "giant-fan"
     ]
+  },
+  {
+    "id": "riffle-fan-schluss",
+    "name": "Riffle Fan mit Schluss",
+    "art": "klassiker",
+    "geprueft": false,
+    "kurz": "Schnurrend auf, einhändig wieder zu.",
+    "skills": [
+      "riffle-fan",
+      "one-hand-close"
+    ]
+  },
+  {
+    "id": "arm-fang",
+    "name": "Arm Spread mit Fang",
+    "art": "klassiker",
+    "geprueft": false,
+    "kurz": "Das Band liegt auf dem Arm, fliegt hoch und landet in der Hand.",
+    "skills": [
+      "arm-spread",
+      "arm-spread-catch"
+    ]
+  },
+  {
+    "id": "luftnummer",
+    "name": "Luftnummer",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Drei Würfe, vom ganzen Deck bis zur einzelnen Karte.",
+    "skills": [
+      "deck-flip",
+      "packet-toss",
+      "boomerang"
+    ]
+  },
+  {
+    "id": "eine-karte",
+    "name": "Nur eine Karte",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Schweben, drehen, fliegen. Alles mit einer einzigen Karte.",
+    "skills": [
+      "isolation",
+      "pirouette",
+      "boomerang"
+    ]
+  },
+  {
+    "id": "faecher-show",
+    "name": "Fächer-Show",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Vor, zurück und am Ende zwei Fächer auf einmal.",
+    "skills": [
+      "thumb-fan",
+      "reverse-fan",
+      "riffle-fan",
+      "one-hand-close",
+      "double-fan"
+    ]
+  },
+  {
+    "id": "fliegende-paeckchen",
+    "name": "Fliegende Päckchen",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Erst flach werfen, dann drehen.",
+    "skills": [
+      "packet-toss",
+      "deck-flip",
+      "card-throw"
+    ]
+  },
+  {
+    "id": "mischen-mit-stil",
+    "name": "Mischen mit Stil",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Vom Riffeln über den Bogen in den Fächer.",
+    "skills": [
+      "riffle-bridge",
+      "cascade",
+      "riffle-fan",
+      "one-hand-close"
+    ]
+  },
+  {
+    "id": "casino-tisch",
+    "name": "Am Kartentisch",
+    "art": "klassiker",
+    "geprueft": false,
+    "kurz": "Waschen, riffeln, abziehen, riffeln, abheben: So wird am Tisch oft gemischt.",
+    "skills": [
+      "wash",
+      "riffle-tisch",
+      "strip-shuffle",
+      "riffle-tisch",
+      "triple-cut"
+    ]
+  },
+  {
+    "id": "cut-klassiker",
+    "name": "Cut-Klassiker",
+    "art": "vorschlag",
+    "geprueft": false,
+    "kurz": "Vom einfachen Schwung zum berühmten Sybil. Zwei Tricks lernst du per Video.",
+    "skills": [
+      "swing-cut",
+      "charlier-cut",
+      "sybil-cut",
+      "revolution-cut"
+    ]
   }
 ]

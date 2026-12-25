@@ -1,0 +1,12 @@
+[
+  { "name": "Neuling", "ab": 0 },
+  { "name": "Anfänger", "ab": 60 },
+  { "name": "Lehrling", "ab": 200 },
+  { "name": "Fingerfertig", "ab": 450 },
+  { "name": "Flourisher", "ab": 900 },
+  { "name": "Könner", "ab": 1600 },
+  { "name": "Cardist", "ab": 2600 },
+  { "name": "Virtuose", "ab": 4200 },
+  { "name": "Meister", "ab": 6500 },
+  { "name": "Legende", "ab": 10000 }
+]

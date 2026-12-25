@@ -3,6 +3,7 @@ import { sicher } from './text.js';
 import { zustand, merke } from './speicher.js';
 import { textMitLinks, eintragName, symbol, PFEIL, entwurf, leer, zurueck, ziel } from './bausteine.js';
 import { standKurz } from './lernen.js';
+import { komboHeute } from './punkte.js';
 
 const PLUS = symbol('<path d="M12 5v14M5 12h14"/>');
 const HOCH = symbol('<path d="m6 14.5 6-6 6 6"/>');
@@ -85,7 +86,8 @@ function wegAnzeige(von, nach, daten) {
     const griff = daten.skills.find((s) => s.id === von).ende;
     return `<div class="verbindung"><p>Passt direkt: Du bist schon im ${textMitLinks(`[[${griff}]]`)}.</p></div>`;
   }
-  const hinweis = daten.skills.find((s) => s.id === nach)?.startHinweis;
+  const [a, b] = [von, nach].map((id) => daten.skills.find((s) => s.id === id));
+  const hinweis = b?.startHinweis ?? (a?.nurVideo || b?.nurVideo ? 'Einer der beiden Tricks ist ein Video-Trick. Für das Umgreifen gibt es hier noch keine Anleitung.' : null);
   return `<div class="verbindung fehlt"><p>${hinweis ? textMitLinks(hinweis) : 'Für dieses Umgreifen fehlt noch eine Anleitung.'}</p></div>`;
 }
 
@@ -120,7 +122,7 @@ export function komboSeite(k, daten, istVorlage) {
       ${bekannt(id) ? `<a class="auswahl flaeche-link" href="${sicher(ziel(`skill/${id}`))}"><b class="nummer">${i + 1}</b><span><strong>${sicher(eintragName(id))}</strong>${standKurz(id)}</span>${PFEIL}</a>`
         : `<p class="flaeche">${i + 1}. Dieser Skill ist nicht mehr vorhanden.</p>`}</li>`).join('')}</ol>`
       : `<section>${leer('Noch keine Skills in dieser Kombo.')}</section>`}
-    <p>${istVorlage ? `<button type="button" class="knopf" data-vorlage="${sicher(k.id)}">Zu meinen Kombos</button>` : `<a class="knopf" href="#/kombos/${sicher(k.id)}/bearbeiten">Bearbeiten</a>`}</p></article>`;
+    <p class="aktionen">${istVorlage ? `<button type="button" class="knopf" data-vorlage="${sicher(k.id)}">Zu meinen Kombos</button>` : `${k.skills.length > 1 ? `<button type="button" class="knopf" data-kombogeuebt="${sicher(k.id)}"${komboHeute(k.id) ? ' aria-disabled="true"' : ''}>${komboHeute(k.id) ? '✓ Heute geübt' : 'Heute geübt'}</button>` : ''}<a class="leise" href="#/kombos/${sicher(k.id)}/bearbeiten">Bearbeiten</a>`}</p></article>`;
 }
 
 export function komboBearbeiten(k, daten) {

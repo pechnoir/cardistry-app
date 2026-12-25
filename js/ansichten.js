@@ -5,6 +5,9 @@ import { uebergangsListe } from './uebergang.js';
 import { standKurz, standBereich } from './lernen.js';
 import { erinnerung } from './plan.js';
 import { sicherungBereich } from './sicherung.js';
+import { videoBereich, videoVon } from './video.js';
+import { zeichen } from './profil.js';
+import { rang } from './punkte.js';
 
 export const TABS = [
   { id: 'skills', name: 'Skills', bild: symbol('<rect x="8.5" y="4" width="11" height="15" rx="2" transform="rotate(10 14 11.5)"/><path d="M6.8 6.2 4.6 7a1.6 1.6 0 0 0-1 2l3.2 9.6a1.6 1.6 0 0 0 1.7 1.1"/>') },
@@ -14,6 +17,7 @@ export const TABS = [
   { id: 'lexikon', name: 'Lexikon', bild: symbol('<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5v13"/>') },
 ];
 
+const HERZ = symbol('<path d="M12 19.5S4.5 15 4.5 9.6A4 4 0 0 1 12 7.7a4 4 0 0 1 7.5 1.9C19.5 15 12 19.5 12 19.5z"/>');
 const STERN = symbol('<path d="m12 3.8 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>');
 
 function kategorieName(s, kategorien) {
@@ -48,20 +52,20 @@ const lohntSich = (s) => s.schwierigkeit <= 2 && s.effekt >= 4;
 
 export function uebersicht({ skills, kategorien }) {
   const gewaehlt = kategorien.some((k) => k.id === zustand.kategorie) ? zustand.kategorie : 'alle';
-  const liste = sortiert(skills.filter((s) => (gewaehlt === 'alle' || s.kategorie === gewaehlt) && (!zustand.lohnt || lohntSich(s))));
+  const liste = sortiert(skills.filter((s) => (gewaehlt === 'alle' || s.kategorie === gewaehlt) && (!zustand.lohnt || lohntSich(s)) && (!zustand.nurFavoriten || zustand.favoriten.includes(s.id))));
   const chips = [{ id: 'alle', name: 'Alle' }, ...kategorien].map((k) =>
     `<button type="button" class="chip" data-kategorie="${sicher(k.id)}" aria-pressed="${k.id === gewaehlt}">${sicher(k.name)}</button>`).join('');
   return `<header class="kopf"><h1 tabindex="-1">Skills</h1>
-      <button type="button" class="rund" data-einstellungen aria-label="Einstellungen">${ZAHNRAD}</button></header>
+      <span class="kopf-knoepfe"><a class="rund" href="#/profil" aria-label="Profil, Rang ${sicher(rang().name)}">${zeichen('klein-zeichen')}</a><button type="button" class="rund" data-einstellungen aria-label="Einstellungen">${ZAHNRAD}</button></span></header>
     ${erinnerung(skills)}
     <div class="chips" role="group" aria-label="Kategorie">${chips}</div>
     <div class="segment" role="group" aria-label="Sortierung">${sortierKnopf('schwierigkeit', 'Schwierigkeit')}${sortierKnopf('effekt', 'Effekt')}</div>
-    <div class="lohnt"><button type="button" class="chip" data-lohnt aria-pressed="${zustand.lohnt}">${STERN}Lohnt sich</button>
+    <div class="lohnt"><button type="button" class="chip" data-lohnt aria-pressed="${zustand.lohnt}">${STERN}Lohnt sich</button><button type="button" class="chip" data-nurfavoriten aria-pressed="${zustand.nurFavoriten}">${HERZ}Favoriten</button>
       ${zustand.lohnt ? '<p class="neben">Leicht und eindrucksvoll: Schwierigkeit bis 2, Effekt ab 4.</p>' : ''}</div>
     <ul class="karten">${liste.map((s) => `<li><a class="karte" href="#/skill/${sicher(s.id)}">
       <span class="karte-kopf"><strong>${sicher(s.name)}</strong>${istEntwurf(s) ? entwurf() : ''}</span>
-      <span class="neben">${kategorieName(s, kategorien)}${standKurz(s.id)}</span>${wertungen(s)}</a></li>`).join('')
-      || `<li class="leer">${zustand.lohnt ? 'In dieser Kategorie ist gerade nichts leicht und zugleich eindrucksvoll. Wähle „Alle“ oder schalte „Lohnt sich“ aus.' : 'In dieser Kategorie gibt es noch keine Skills.'}</li>`}</ul>`;
+      <span class="neben">${kategorieName(s, kategorien)}${s.nurVideo ? ' · Video' : ''}${standKurz(s.id)}</span>${wertungen(s)}</a></li>`).join('')
+      || `<li class="leer">${zustand.nurFavoriten ? 'Hier ist noch kein Favorit. Öffne einen Skill und tippe auf das Herz.' : zustand.lohnt ? 'In dieser Kategorie ist gerade nichts leicht und zugleich eindrucksvoll. Wähle „Alle“ oder schalte „Lohnt sich“ aus.' : 'In dieser Kategorie gibt es noch keine Skills.'}</li>`}</ul>`;
 }
 
 function medium(m) {
@@ -80,25 +84,29 @@ export function detail(skill, { skills, kategorien, stufen, uebergaenge }) {
   const medien = skill.medien ?? [];
   const zeige = (typ) => medien.filter((m) => m.typ === typ).map(medium).join('');
   const vor = (skill.voraussetzungen ?? []).map((id) => skills.find((s) => s.id === id)).filter(Boolean);
-  const links = (skill.tutorials ?? []).filter((t) => /^https?:\/\//.test(t.url));
+  const links = (skill.tutorials ?? []).filter((t) => /^https?:\/\//.test(t.url) && !videoVon(t.url));
+  const lieb = zustand.favoriten.includes(skill.id);
   return `<article class="detail">
     ${herkunft() ?? zurueck('#/skills', 'Skills')}
-    <h1 tabindex="-1">${sicher(skill.name)}</h1>
+    <div class="titel"><h1 tabindex="-1">${sicher(skill.name)}</h1><button type="button" class="rund herz" data-favorit="${sicher(skill.id)}" aria-pressed="${lieb}" aria-label="Favorit">${HERZ}</button></div>
     <p class="neben">${kategorieName(skill, kategorien)}</p>
     <p class="vorspann">${textMitLinks(skill.kurz)}</p>
     ${vor.length ? `<section class="braucht"><h2>Das brauchst du dafür</h2><div class="verweise">${vor.map((s) => `<a class="chip" href="${sicher(ziel(`skill/${s.id}`))}">${sicher(s.name)}${PFEIL}</a>`).join('')}</div></section>` : ''}
     <section class="flaeche">${wertungen(skill)}${skill.geprueft?.wertung ? '' : entwurf('Wertung: Entwurf, bitte prüfen')}</section>
     ${standBereich(skill.id, stufen)}
+    ${skill.nurVideo ? videoBereich(skill) : ''}
     ${zeige('infografik')}
-    <section class="flaeche">${handSchalter('hand-detail')}</section>
+    ${skill.nurVideo ? '' : `<section class="flaeche">${handSchalter('hand-detail')}</section>`}
     ${skill.linkshaenderHinweis && zustand.linkshaender ? `<p class="hinweis">${text(skill.linkshaenderHinweis)}${skill.geprueft?.erklaerung ? '' : ` ${entwurf()}`}</p>` : ''}
-    <section><h2>So funktioniert’s</h2>${skill.geprueft?.erklaerung ? '' : entwurf('Alle Texte: Entwurf, bitte prüfen')}
+    <section><h2>${skill.nurVideo ? 'Worum es geht' : 'So funktioniert’s'}</h2>${skill.geprueft?.erklaerung ? '' : entwurf('Alle Texte: Entwurf, bitte prüfen')}
       <p>${textMitLinks(skill.erklaerung)}</p></section>
-    <section><h2>Schritte</h2><ol class="schritte">${skill.schritte.map((s) => `<li>${textMitLinks(s)}</li>`).join('')}</ol></section>
+    ${skill.schritte.length ? `<section><h2>Schritte</h2><ol class="schritte">${skill.schritte.map((s) => `<li>${textMitLinks(s)}</li>`).join('')}</ol></section>`
+      : '<p class="hinweis">Diesen Trick lernst du hier mit dem Video. Eine geschriebene Anleitung fehlt noch.</p>'}
+    ${skill.nurVideo ? '' : videoBereich(skill)}
     ${uebergangsListe(skill, uebergaenge)}
     <section class="klappen">
-      ${klappe('Typische Fehler', (skill.fehler ?? []).map((f) => `<div class="fehler"><b>${text(f.fehler)}</b><p>${textMitLinks(f.tipp)}</p></div>`).join('') || leer('Noch keine Fehler eingetragen.'))}
-      ${klappe('Tutorials', links.map((t) => `<a class="zeile" href="${sicher(t.url)}" target="_blank" rel="noopener noreferrer">${sicher(t.titel)}${PFEIL}</a>`).join('') || leer('Noch kein Tutorial eingetragen.'))}
+      ${(skill.fehler ?? []).length || !skill.nurVideo ? klappe('Typische Fehler', (skill.fehler ?? []).map((f) => `<div class="fehler"><b>${text(f.fehler)}</b><p>${textMitLinks(f.tipp)}</p></div>`).join('') || leer('Noch keine Fehler eingetragen.')) : ''}
+      ${links.length || !(skill.tutorials ?? []).length ? klappe('Mehr im Netz', links.map((t) => `<a class="zeile" href="${sicher(t.url)}" target="_blank" rel="noopener noreferrer">${sicher(t.titel)}${PFEIL}</a>`).join('') || leer('Noch kein Tutorial eingetragen.')) : ''}
       ${klappe('Eigene Bilder und Clips', zeige('bild') + zeige('clip') || leer('Hier ist Platz für deine Bilder und Clips.'))}
     </section>
     <p><a class="knopf" href="#/hilfe/skill/${sicher(skill.id)}">Etwas klappt nicht?</a></p></article>`;
@@ -112,5 +120,5 @@ export function einstellungen(sicherungsMeldung) {
   return `<header class="blatt-kopf"><h2 id="einstellungen-titel">Einstellungen</h2><button type="button" class="text-knopf" data-schliessen>Fertig</button></header>
     <section class="flaeche">${handSchalter('hand-einstellung')}</section>
     ${sicherungBereich(sicherungsMeldung)}
-    <p class="neben">Einstellungen, Lernstand, Kombos und gemerkte Fehler bleiben nur in diesem Browser. Wenn du die Browserdaten löschst, gehen sie verloren. Eine Sicherung schützt davor.</p>`;
+    <p class="neben">Profil, Lernstand, Kombos und gemerkte Fehler bleiben nur in diesem Browser. Wenn du die Browserdaten löschst, gehen sie verloren. Eine Sicherung schützt davor.</p>`;
 }

@@ -1,9 +1,9 @@
 // Offline-Nutzung: zuerst das Netz (damit Änderungen sofort ankommen),
 // bei fehlendem oder langsamem Netz die gespeicherte Fassung.
-const CACHE = 'cardistry-6';
+const CACHE = 'cardistry-7';
 const GRUNDLAGE = ['./', 'css/app.css', 'js/app.js', 'js/ansichten.js', 'js/bausteine.js', 'js/hilfe.js', 'js/uebergang.js', 'js/lexikon.js', 'js/kombos.js', 'js/plan.js', 'js/sicherung.js', 'js/lernen.js', 'js/fehler.js',
-  'js/text.js', 'js/speicher.js',
-  'data/skills.json', 'data/kategorien.json', 'data/lernstufen.json', 'data/fehlerhilfe.json', 'data/uebergaenge.json', 'data/lexikon.json', 'data/kombos.json', 'manifest.webmanifest',
+  'js/text.js', 'js/speicher.js', 'js/video.js', 'js/punkte.js', 'js/profil.js',
+  'data/skills.json', 'data/kategorien.json', 'data/lernstufen.json', 'data/fehlerhilfe.json', 'data/uebergaenge.json', 'data/lexikon.json', 'data/kombos.json', 'data/raenge.json', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {

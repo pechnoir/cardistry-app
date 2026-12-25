@@ -35,7 +35,16 @@
         "tipp": "Das Deck liegt zu tief. Schiebe es etwas weiter zu den Fingern."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Mechanic’s Grip lernen",
+        "url": "https://www.youtube.com/watch?v=Zf4Dpcam5as"
+      },
+      {
+        "titel": "Cardistry für Anfänger: die Griffe",
+        "url": "https://www.youtube.com/watch?v=L_uAGtsY-hQ"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -84,7 +93,16 @@
         "tipp": "Halte das Deck mit den Fingerspitzen und lass etwas Luft zur Handfläche."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Biddle Grip Tutorial",
+        "url": "https://www.youtube.com/watch?v=76vEVt69Gm4"
+      },
+      {
+        "titel": "Biddle Grip: The Essentials",
+        "url": "https://www.youtube.com/watch?v=igYYzgpTIus"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -131,7 +149,16 @@
         "tipp": "Hebe das Päckchen erst sauber an, bevor du es drehst."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Swing Cut: the Classics",
+        "url": "https://www.youtube.com/watch?v=-hvHFx9J2IU"
+      },
+      {
+        "titel": "Swing Cut",
+        "url": "https://www.youtube.com/watch?v=CGmlxPmGXRo"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -184,7 +211,20 @@
         "tipp": "Lockere den Daumen langsamer und ziele auf die Mitte."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Einhändig abheben lernen: Charlier Cut (Deutsch)",
+        "url": "https://www.youtube.com/watch?v=IXlbmtHdHcs"
+      },
+      {
+        "titel": "Charlier Cut: the Classics",
+        "url": "https://www.youtube.com/watch?v=43DQqBDSkow"
+      },
+      {
+        "titel": "Charlier Cut mit Tipps für kleine Hände",
+        "url": "https://www.youtube.com/watch?v=M4coyiaMcag"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -231,7 +271,16 @@
         "tipp": "Lass die Karten in die gekrümmten Finger gleiten und klopfe die Kanten zwischendurch gerade."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Overhand Shuffle lernen",
+        "url": "https://www.youtube.com/watch?v=TS4zJ1iy3bI"
+      },
+      {
+        "titel": "Overhand Shuffle aus mehreren Blickwinkeln",
+        "url": "https://www.youtube.com/watch?v=wqNegZgQahg"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -277,7 +326,16 @@
         "tipp": "Richte beide Hälften gerade aus und schiebe mit gleichem Druck."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Table Riffle Shuffle",
+        "url": "https://www.youtube.com/watch?v=KvLE_MCNOe4"
+      },
+      {
+        "titel": "Table Riffle Shuffle Tutorial",
+        "url": "https://www.youtube.com/watch?v=F7mL4NTwm1w"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -332,7 +390,16 @@
         "tipp": "Übe mit wenig Spannung und biege das Deck danach sanft in die Gegenrichtung."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Cardistry Basics: Riffle Shuffle und Bridge",
+        "url": "https://www.youtube.com/watch?v=IMl9xirU81E"
+      },
+      {
+        "titel": "Riffle mit Bridge in unter 5 Minuten",
+        "url": "https://www.youtube.com/watch?v=-OrImUKNyFg"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -385,7 +452,16 @@
         "tipp": "Bewege den ganzen Unterarm und nicht nur das Handgelenk."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Ribbon Spread für Anfänger (Deutsch)",
+        "url": "https://www.youtube.com/watch?v=g6KUE9nrQUg"
+      },
+      {
+        "titel": "Ribbon Spread einfach erklärt",
+        "url": "https://www.youtube.com/watch?v=GhXxtp27Qhc"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -439,7 +515,16 @@
         "tipp": "Prüfe, ob das Deck sauber und trocken ist. Abgenutzte Karten fächern schlechter."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Thumb Fan und Pressure Fan",
+        "url": "https://www.youtube.com/watch?v=AVdkFSCKwsU"
+      },
+      {
+        "titel": "Cardistry Bootcamp: Thumb Fan",
+        "url": "https://www.youtube.com/watch?v=XFIQk2LiKD0"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -494,7 +579,16 @@
         "tipp": "Drücke bis zum Schluss gleichmäßig weiter."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Card Spring auf 5 Arten",
+        "url": "https://www.youtube.com/watch?v=QEc2PQvscFI"
+      },
+      {
+        "titel": "Card Spring: Schritt für Schritt",
+        "url": "https://www.youtube.com/watch?v=-kKytmSVydU"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -545,7 +639,16 @@
         "tipp": "Prüfe, ob beide Hälften gleich dick und die Kartenkanten sauber sind."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Cardistry Basics: Faro Shuffle",
+        "url": "https://www.youtube.com/watch?v=p5IIQXiRIa8"
+      },
+      {
+        "titel": "Faro Shuffle Tutorial",
+        "url": "https://www.youtube.com/watch?v=bMx0mGRx6v0"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -601,7 +704,16 @@
         "tipp": "Öffne die Finger langsamer und halte die Daumen ruhig."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Cardistry Bootcamp: Cascade",
+        "url": "https://www.youtube.com/watch?v=H0uZAZ537kI"
+      },
+      {
+        "titel": "Card Cascade Tutorial",
+        "url": "https://www.youtube.com/watch?v=hk2K4ZKL55g"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -651,7 +763,16 @@
         "tipp": "Beginne mit weniger Abstand und krümme die unteren Finger."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "The Dribble: the Classics",
+        "url": "https://www.youtube.com/watch?v=ZLIQcpGLqlc"
+      },
+      {
+        "titel": "Cardistry Bootcamp: Dribble",
+        "url": "https://www.youtube.com/watch?v=TpJhxz-z17g"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -703,12 +824,16 @@
     ],
     "tutorials": [
       {
-        "titel": "52Kards: Ribbon Spread and Flip (Englisch)",
-        "url": "https://shop.52kards.com/blogs/tutorials/ribbon-spread"
+        "titel": "Ribbon Spread und Turnover (Deutsch)",
+        "url": "https://www.youtube.com/watch?v=WWnXK087_Gg"
       },
       {
-        "titel": "YouTube: Ribbon-Spread Turnover, Full Tutorial (Englisch)",
+        "titel": "Ribbon Spread Turnover: ausführlich",
         "url": "https://www.youtube.com/watch?v=8SNyCL64o60"
+      },
+      {
+        "titel": "52Kards: Ribbon Spread and Flip (Englisch)",
+        "url": "https://shop.52kards.com/blogs/tutorials/ribbon-spread"
       }
     ],
     "medien": [
@@ -760,7 +885,16 @@
         "tipp": "Drehe beide Hände gegeneinander, nicht nur eine."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Cardistry Basics: Pressure Fan",
+        "url": "https://www.youtube.com/watch?v=H3BVU2Z76G0"
+      },
+      {
+        "titel": "Pressure Fan",
+        "url": "https://www.youtube.com/watch?v=WIsbh3I7LRE"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -811,7 +945,16 @@
         "tipp": "Übe mit weniger Karten und steigere dich langsam."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "One-Handed Fan: the Classics",
+        "url": "https://www.youtube.com/watch?v=7Ld1yztVSRA"
+      },
+      {
+        "titel": "Cardistry Basics: einhändige Fächer",
+        "url": "https://www.youtube.com/watch?v=6Pe54QTQfoM"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -860,7 +1003,16 @@
         "tipp": "Achte schon beim Faro darauf, dass sich die Karten einzeln abwechseln."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Giant Fan für Anfänger",
+        "url": "https://www.youtube.com/watch?v=bGDND25qhSw"
+      },
+      {
+        "titel": "Giant Card Fan",
+        "url": "https://www.youtube.com/watch?v=rSwTc81f3CE"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -911,7 +1063,16 @@
         "tipp": "Ziehe langsamer und drücke weniger."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "The Arm Spread",
+        "url": "https://www.youtube.com/watch?v=ePfVvfPatDU"
+      },
+      {
+        "titel": "Arm Spread und Toss",
+        "url": "https://www.youtube.com/watch?v=R0VCeHzPfSs"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -962,7 +1123,12 @@
         "tipp": "Halte beide Hände nah beieinander und lass den Daumen als Drehpunkt liegen."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "52Kards: Running Cuts am Tisch, eine verwandte Fassung (Englisch)",
+        "url": "https://52kards.com/video/tabled-running-cuts/"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -1011,7 +1177,12 @@
         "tipp": "Ein halbes Deck ist leichter, bietet aber weniger Halt. Übe über einem weichen Untergrund."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Double Charlier Cut",
+        "url": "https://www.youtube.com/watch?v=uN1ZnICdI4U"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -1061,7 +1232,16 @@
         "tipp": "Lass die Päckchen aus geringer Höhe fallen und krümme die Finger als Wand."
       }
     ],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Hindu Shuffle Tutorial",
+        "url": "https://www.youtube.com/watch?v=ImnoH6JUiwA"
+      },
+      {
+        "titel": "Hindu Shuffle aus mehreren Blickwinkeln",
+        "url": "https://www.youtube.com/watch?v=SwBbNr017Gc"
+      }
+    ],
     "medien": [
       {
         "typ": "infografik",
@@ -1071,5 +1251,1998 @@
         "geprueft": false
       }
     ]
+  },
+  {
+    "id": "riffle-fan",
+    "name": "Riffle Fan",
+    "auch": [
+      "Riffel-Fächer"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karten schnurren einzeln heraus und bilden einen Fächer.",
+    "erklaerung": "Du verbindest das Lösen aus dem [[dribble]] mit der Drehung aus dem [[pressure-fan]]. Das Geräusch und das gleichmäßige Aufgehen machen ihn so beliebt.",
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand von oben im [[biddle-grip]].",
+      "Krümme den {linken} Zeigefinger und setze die untere Ecke des Decks daran an. Der {linke} Daumen liegt locker darauf. Das ist der Drehpunkt.",
+      "Biege das Deck leicht, wie beim [[dribble]].",
+      "Lass die Karten nacheinander von den {rechten} Fingerspitzen abrollen. Führe die Hand dabei in einem Bogen um den Drehpunkt.",
+      "Halte den Druck leicht und gleichmäßig. Der {rechte} Unterarm zeigt etwas nach oben.",
+      "Schließe den Fächer in der Gegenrichtung."
+    ],
+    "voraussetzungen": [
+      "biddle-grip",
+      "dribble",
+      "pressure-fan"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karten kommen in Klumpen.",
+        "tipp": "Übe zuerst einen ruhigen [[dribble]] und drücke dann genauso leicht."
+      },
+      {
+        "fehler": "Der Fächer stoppt kurz vor dem Ende.",
+        "tipp": "Hebe den Ellenbogen der oberen Hand etwas an."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Riffle Fan Tutorial",
+        "url": "https://www.youtube.com/watch?v=EcIJI_jSBuE"
+      },
+      {
+        "titel": "Riffle Fan Tutorial, Mr Magic",
+        "url": "https://www.youtube.com/watch?v=Dbnt1mnsqpU"
+      },
+      {
+        "titel": "WonderHowTo: Riffle Fan (Englisch)",
+        "url": "https://card-tricks.wonderhowto.com/how-to/perform-riffle-fan-card-flourish-271772"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/riffle-fan.svg",
+        "dateiLinkshaender": "media/skizzen/riffle-fan-links.svg",
+        "beschreibung": "Die Karten lösen sich einzeln und drehen sich um die untere Ecke.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "reverse-fan",
+    "name": "Reverse Fan",
+    "auch": [
+      "Rückwärtsfächer",
+      "Blank Fan"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 2,
+    "effekt": 3,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Fächer in die andere Richtung.",
+    "erklaerung": "Er funktioniert wie der [[thumb-fan]], nur spiegelverkehrt. Bei vielen Decks zeigen die Karten dann leere Ecken statt der Werte.",
+    "schritte": [
+      "Beginne mit der {linken} Hand im [[mechanics-grip]] und schiebe das Deck hoch, bis du es am unteren Ende hältst.",
+      "Lege den {rechten} Daumen an die obere {rechte} Ecke.",
+      "Schiebe den Daumen in einem weiten Bogen nach {links} und dann nach unten.",
+      "Halte den Druck leicht. Der {linke} Daumen bleibt der Drehpunkt.",
+      "Schließe den Fächer und öffne ihn gleich danach als [[thumb-fan]]. So entsteht ein schöner Wechsel."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip",
+      "thumb-fan"
+    ],
+    "fehler": [
+      {
+        "fehler": "Der Fächer öffnet nur ein Stück.",
+        "tipp": "Setze wirklich an der Ecke an und lockere den Griff unten."
+      },
+      {
+        "fehler": "Der Fächer hat Lücken.",
+        "tipp": "Drücke weniger und bewege den Daumen langsamer."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Reverse Fan",
+        "url": "https://www.youtube.com/watch?v=KOLTZYTnFq0"
+      },
+      {
+        "titel": "Blank Fan",
+        "url": "https://www.youtube.com/watch?v=LB-xWUzGD2w"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/reverse-fan.svg",
+        "dateiLinkshaender": "media/skizzen/reverse-fan-links.svg",
+        "beschreibung": "Der Daumen schiebt diesmal nach {links}.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "double-fan",
+    "name": "Double Fan",
+    "auch": [
+      "Doppelfächer",
+      "Zwei Fächer"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "In jeder Hand öffnet sich ein Fächer.",
+    "erklaerung": "Jede Hand macht mit einem halben Deck einen [[one-hand-fan]]. Am schönsten wirkt es, wenn beide gleichzeitig aufgehen.",
+    "schritte": [
+      "Teile das Deck. In jeder Hand liegt eine Hälfte wie im [[mechanics-grip]].",
+      "Schiebe beide Hälften hoch, bis du sie nur noch am unteren Ende hältst.",
+      "Setze beide Daumen nahe der unteren Ecken an.",
+      "Öffne beide Fächer gleichzeitig, wie beim [[one-hand-fan]].",
+      "Halte kurz still. Diese Pause macht den Effekt.",
+      "Schließe beide Fächer und lege die Hälften zusammen."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip",
+      "one-hand-fan"
+    ],
+    "fehler": [
+      {
+        "fehler": "Ein Fächer bleibt kleiner.",
+        "tipp": "Übe die schwächere Hand allein."
+      },
+      {
+        "fehler": "Karten fallen heraus.",
+        "tipp": "Beginne mit je zehn Karten."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Vorübung: One-Handed Fan",
+        "url": "https://www.youtube.com/watch?v=7Ld1yztVSRA"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/double-fan.svg",
+        "dateiLinkshaender": "media/skizzen/double-fan-links.svg",
+        "beschreibung": "Zwei Fächer öffnen sich spiegelbildlich.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "one-hand-close",
+    "name": "One-Hand Close",
+    "auch": [
+      "Fächer einhändig schließen"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 2,
+    "effekt": 3,
+    "startHinweis": "Dafür muss schon ein Fächer offen sein. Setze davor zum Beispiel den [[thumb-fan]] oder den [[riffle-fan]].",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein offener Fächer klappt mit einer Hand zu.",
+    "erklaerung": "Ein sauberer Schluss lässt jeden Fächer besser aussehen. Du brauchst einen offenen Fächer, zum Beispiel vom [[thumb-fan]].",
+    "schritte": [
+      "Halte den offenen Fächer unten in der {linken} Hand.",
+      "Strecke den Zeigefinger und lege ihn hinten an die äußere Kante der äußersten Karte.",
+      "Schiebe diese Karte in einem Bogen zur anderen Seite. Sie nimmt die nächsten mit.",
+      "Hilf mit dem Mittelfinger nach, sobald der Zeigefinger am Ende ist.",
+      "Halte den Daumen als Drehpunkt ruhig, bis alle Karten übereinanderliegen.",
+      "Lass das Deck in den [[mechanics-grip]] sinken."
+    ],
+    "voraussetzungen": [
+      "thumb-fan",
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Der Finger erreicht die äußerste Karte nicht.",
+        "tipp": "Öffne den Fächer etwas kleiner."
+      },
+      {
+        "fehler": "Das Deck ist danach schief.",
+        "tipp": "Lockere den Daumen nicht zu früh."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Cardistry Basics: Thumb Fan einhändig schließen",
+        "url": "https://www.youtube.com/watch?v=qli0D7nbulE"
+      },
+      {
+        "titel": "Einhändig schließen, ab Minute 7:38",
+        "url": "https://www.youtube.com/watch?v=AVdkFSCKwsU&t=458"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/one-hand-close.svg",
+        "dateiLinkshaender": "media/skizzen/one-hand-close-links.svg",
+        "beschreibung": "Der Zeigefinger schiebt die äußerste Karte zurück.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "hand-spread",
+    "name": "Hand Spread",
+    "auch": [
+      "Spread zwischen den Händen"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 1,
+    "effekt": 2,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karten breiten sich zwischen beiden Händen aus.",
+    "erklaerung": "Der einfachste Spread. Er ist auch eine gute Vorübung für den [[ribbon-spread]], weil du das gleichmäßige Schieben lernst.",
+    "schritte": [
+      "Halte das Deck locker im [[mechanics-grip]].",
+      "Schiebe mit dem {linken} Daumen die oberen Karten nach {rechts}.",
+      "Nimm sie mit der {rechten} Hand auf: Daumen oben, Finger darunter.",
+      "Schiebe weiter und ziehe die Hände dabei langsam auseinander.",
+      "Stütze das Band von unten mit den Fingern beider Hände.",
+      "Schiebe die Hände wieder zusammen und mach das Deck bündig."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karten kommen in Blöcken.",
+        "tipp": "Schiebe mit weniger Druck und in kleinen Bewegungen."
+      },
+      {
+        "fehler": "Das Band fällt in der Mitte.",
+        "tipp": "Ziehe die Hände weniger weit auseinander."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Karten in den Händen ausbreiten",
+        "url": "https://www.youtube.com/watch?v=RKsRnC0Ar2M"
+      },
+      {
+        "titel": "Intro to Card Magic: Spreading Cards",
+        "url": "https://www.youtube.com/watch?v=WXLUxew44B8"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/hand-spread.svg",
+        "dateiLinkshaender": "media/skizzen/hand-spread-links.svg",
+        "beschreibung": "Beide Hände stützen das Band von unten.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "arm-spread-catch",
+    "name": "Arm Spread Catch",
+    "auch": [
+      "Vom Arm fangen"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "startHinweis": "Dafür müssen die Karten schon auf dem Arm liegen. Setze davor den [[arm-spread]].",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karten fliegen vom Arm und landen in einer Hand.",
+    "erklaerung": "Nach dem [[arm-spread]] gibst du dem ganzen Band einen kleinen Schwung nach oben. Für einen Moment schwebt es, und du sammelst es mit einer Bewegung ein.",
+    "schritte": [
+      "Mache einen kurzen, gleichmäßigen [[arm-spread]]. Beginne mit einem halben Deck.",
+      "Halte die {rechte} Hand am Ellenbogen bereit. Daumen und Finger bilden ein offenes C.",
+      "Senke den {linken} Arm minimal ab und hebe ihn dann weich an. Das Band löst sich als Ganzes.",
+      "Zieh den {linken} Arm nach unten weg, während die Karten schweben.",
+      "Fahre mit der {rechten} Hand waagerecht durch das Band, vom Ellenbogen in Richtung Finger.",
+      "Schließe die Hand um die Karten und lege sie in den [[mechanics-grip]]."
+    ],
+    "voraussetzungen": [
+      "arm-spread",
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karten fliegen auseinander.",
+        "tipp": "Hebe den Arm weicher und nicht so hoch."
+      },
+      {
+        "fehler": "Du erwischst nur die Hälfte.",
+        "tipp": "Starte mit der Fanghand schon, wenn sich die Karten lösen."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Arm Spread und Toss",
+        "url": "https://www.youtube.com/watch?v=R0VCeHzPfSs"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/arm-spread-catch.svg",
+        "dateiLinkshaender": "media/skizzen/arm-spread-catch-links.svg",
+        "beschreibung": "Die Fanghand fährt am schwebenden Band entlang.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "boomerang",
+    "name": "Boomerang",
+    "auch": [
+      "Bumerang-Karte",
+      "Boomerang Toss"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 2,
+    "effekt": 5,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine Karte fliegt weg und kommt zu dir zurück.",
+    "erklaerung": "Die Karte braucht viel Drehung und einen Wurf nach oben. Am höchsten Punkt bleibt sie fast stehen und gleitet dann zurück. Nimm alte Karten und wirf nie in Richtung von Gesichtern.",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand im [[mechanics-grip]] und nimm eine Karte in die {rechte} Hand.",
+      "Halte die Karte an einer Ecke: Daumen oben, Mittelfinger unten. Der Zeigefinger liegt an der Kante nahe der Ecke.",
+      "Klappe das Handgelenk nach innen.",
+      "Öffne es schnell und lass die Karte los. Der Zeigefinger gibt ihr die Drehung. Der Arm bleibt fast ruhig.",
+      "Wirf zuerst gerade nach oben, bis die Karte ruhig rotiert.",
+      "Neige die Karte dann etwas nach hinten und wirf schräg nach oben vor dich. Fange sie, wenn sie zurückkommt."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karte flattert.",
+        "tipp": "Gib mehr Drehung aus dem Handgelenk und weniger Kraft aus dem Arm."
+      },
+      {
+        "fehler": "Sie kommt nicht zurück.",
+        "tipp": "Wirf steiler nach oben und halte die Karte leicht nach hinten geneigt."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Karte wie einen Bumerang werfen",
+        "url": "https://www.youtube.com/watch?v=OP0AwI6t9_Y"
+      },
+      {
+        "titel": "Einfacher Bumerang-Wurf",
+        "url": "https://www.youtube.com/watch?v=57BSeSHN5OU"
+      },
+      {
+        "titel": "December Boys: Kartenwürfe (Englisch)",
+        "url": "https://decemberboys.com.ua/en/tutorials/card-throwings/"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/boomerang.svg",
+        "dateiLinkshaender": "media/skizzen/boomerang-links.svg",
+        "beschreibung": "Viel Drehung und ein Wurf schräg nach oben bringen die Karte zurück.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "card-throw",
+    "name": "Card Throw",
+    "auch": [
+      "Karte werfen",
+      "Kartenwurf"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine Karte fliegt flach und schnell zum Ziel.",
+    "erklaerung": "Die Drehung hält die Karte stabil, nicht die Kraft. Karten können verletzen: Wirf nie auf Menschen oder Tiere, nimm alte Karten und achte auf Zerbrechliches.",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand im [[mechanics-grip]] und nimm eine Karte in die {rechte} Hand.",
+      "Klemme sie zwischen Daumen und Mittelfinger. Der Zeigefinger liegt an der nahen Ecke.",
+      "Halte die Karte waagerecht und klappe das Handgelenk nach innen.",
+      "Strecke den Unterarm nach vorne und öffne das Handgelenk erst ganz am Ende.",
+      "Lass los, wenn die Hand auf das Ziel zeigt.",
+      "Beginne mit zwei Metern Abstand und einem weichen Ziel, zum Beispiel einem Kissen."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karte flattert zu Boden.",
+        "tipp": "Mehr Handgelenk, weniger Arm."
+      },
+      {
+        "fehler": "Sie fliegt zur Seite.",
+        "tipp": "Achte darauf, wohin die Hand beim Loslassen zeigt."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Karten werfen für Anfänger",
+        "url": "https://www.youtube.com/watch?v=6HHkI3CFJok"
+      },
+      {
+        "titel": "How to Throw a Playing Card",
+        "url": "https://www.youtube.com/watch?v=anUJxtNufbU"
+      },
+      {
+        "titel": "Art of Manliness: How to Throw a Playing Card (Englisch)",
+        "url": "https://www.artofmanliness.com/skills/how-to/how-to-throw-a-playing-card/"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/card-throw.svg",
+        "dateiLinkshaender": "media/skizzen/card-throw-links.svg",
+        "beschreibung": "Das Handgelenk gibt die Drehung, der Unterarm die Richtung.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "packet-toss",
+    "name": "Packet Toss",
+    "auch": [
+      "Päckchenwurf"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 2,
+    "effekt": 3,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchen fliegt geschlossen von Hand zu Hand.",
+    "erklaerung": "Das ist die Grundlage für viele Würfe. Wichtig ist, dass das Päckchen flach bleibt und sich nicht öffnet.",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand im [[mechanics-grip]].",
+      "Hebe mit der {rechten} Hand etwa die Hälfte im [[biddle-grip]] ab.",
+      "Halte beide Hände nah beieinander, nur eine Handbreit Abstand.",
+      "Wirf das Päckchen mit einer kleinen Bewegung flach nach {links}. Öffne Daumen und Finger gleichzeitig.",
+      "Fange es auf der unteren Hälfte und bremse mit den Fingern an den langen Kanten.",
+      "Vergrößere den Abstand erst nach zehn sauberen Würfen."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip",
+      "biddle-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Das Päckchen geht auf.",
+        "tipp": "Lass Daumen und Finger gleichzeitig los."
+      },
+      {
+        "fehler": "Es landet schief.",
+        "tipp": "Verkürze den Abstand und wirf flacher."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Top 3 Packet Tosses",
+        "url": "https://www.youtube.com/watch?v=yoSXqOtJo9E"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/packet-toss.svg",
+        "dateiLinkshaender": "media/skizzen/packet-toss-links.svg",
+        "beschreibung": "Das Päckchen fliegt flach und geschlossen.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "deck-flip",
+    "name": "Deck Flip",
+    "auch": [
+      "Deck-Salto"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Das ganze Deck dreht sich in der Luft und landet in derselben Hand.",
+    "erklaerung": "Das Deck macht eine halbe Drehung und bleibt dabei geschlossen. Übe mit den Karten in der Schachtel oder mit einem Gummiband, bis die Drehung sitzt.",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand im [[mechanics-grip]] und mach alle Kanten bündig.",
+      "Geh leicht in die Knie und senke die Hand ein Stück.",
+      "Hebe die Hand weich an und lass den Daumen los. Die Finger geben der langen Kante einen kleinen Schubs.",
+      "Das Deck dreht sich einmal um die lange Achse, bis die andere Seite oben ist.",
+      "Fange es flach und schließe sofort Daumen und Finger.",
+      "Steigere erst die Sauberkeit, dann die Höhe."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Karten fliegen heraus.",
+        "tipp": "Übe mit Gummiband und wirf niedriger."
+      },
+      {
+        "fehler": "Das Deck dreht zu weit.",
+        "tipp": "Gib weniger Schubs mit den Fingern."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Deck Flip für Anfänger",
+        "url": "https://www.youtube.com/watch?v=IN01_n7z4J0"
+      },
+      {
+        "titel": "Deck Flip: Fehler beheben",
+        "url": "https://www.youtube.com/watch?v=jCmbI12wXHY"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/deck-flip.svg",
+        "dateiLinkshaender": "media/skizzen/deck-flip-links.svg",
+        "beschreibung": "Eine halbe Drehung um die lange Achse.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "isolation",
+    "name": "Card Isolation",
+    "auch": [
+      "Isolation",
+      "Schwebende Karte",
+      "Isolations"
+    ],
+    "kategorie": "einzelkarten",
+    "schwierigkeit": 3,
+    "effekt": 5,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karte scheint in der Luft zu stehen, während sich die Hand bewegt.",
+    "erklaerung": "Zuerst übst du nur die Grundidee: Die Karte bleibt an ihrem Platz, die Hand wandert um sie herum. Viele Isolations bestehen aus zwei Bausteinen, dem Verschieben und dem Drehen.",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand im [[mechanics-grip]] und nimm eine Karte in die {rechte} Hand.",
+      "Klemme sie an der langen Kante: Zeigefinger und kleiner Finger oben, Mittel- und Ringfinger darunter. Der Daumen ist frei.",
+      "Stell dich vor einen Spiegel und suche hinter der Karte einen festen Punkt.",
+      "Bewege die Hand langsam nach {rechts} und schiebe die Karte mit dem Daumen genauso weit nach {links}. Die Karte soll am Punkt bleiben.",
+      "Übe dasselbe mit einer Drehung: Das Handgelenk dreht sich, die Finger drehen die Karte zurück.",
+      "Verbinde beides erst, wenn die Karte im Spiegel ruhig steht."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karte wandert mit der Hand.",
+        "tipp": "Nimm einen festen Punkt hinter der Karte und werde langsamer."
+      },
+      {
+        "fehler": "Die Karte rutscht heraus.",
+        "tipp": "Klemme sie fester zwischen den äußeren und den mittleren Fingern."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Isolations mit Anna DeGuzman",
+        "url": "https://www.youtube.com/watch?v=97sVq6xLO8E"
+      },
+      {
+        "titel": "Kardify: Rotation Isolation (Englisch)",
+        "url": "https://www.kardify.com/2016/03/school-of-cardistry-isolation-rotation.html"
+      },
+      {
+        "titel": "Kardify: Palm Shift Isolation (Englisch)",
+        "url": "https://www.kardify.com/2016/03/school-of-cardistry-isolation-palm.html"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/isolation.svg",
+        "dateiLinkshaender": "media/skizzen/isolation-links.svg",
+        "beschreibung": "Die Karte bleibt am festen Punkt, die Hand wandert.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "pirouette",
+    "name": "Pirouette",
+    "auch": [
+      "Karte auf dem Finger drehen",
+      "Finger Spin"
+    ],
+    "kategorie": "einzelkarten",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine Karte dreht sich auf deiner Fingerspitze.",
+    "erklaerung": "Wie ein Basketball auf dem Finger, nur leiser. Entscheidend sind die Mitte der Karte und ein ruhiger Finger.",
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand im [[mechanics-grip]] und lege eine Karte auf den gestreckten {rechten} Zeigefinger.",
+      "Schiebe die Karte, bis sie genau in der Mitte ausbalanciert ist.",
+      "Greife mit {linkem} Daumen und Zeigefinger eine Ecke der Karte. Das Deck bleibt dabei in der Hand.",
+      "Gib der Ecke einen waagerechten Schubs, damit sich die Karte dreht.",
+      "Halte den Finger senkrecht und gleiche kleine Schwankungen mit der Hand aus.",
+      "Fange die Karte auf dem Deck, bevor sie langsamer wird."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Karte kippt sofort.",
+        "tipp": "Suche die Mitte genauer, bevor du Schwung gibst."
+      },
+      {
+        "fehler": "Sie dreht nur kurz.",
+        "tipp": "Schubse waagerecht an der Ecke, nicht nach oben."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Pirouette von Dan and Dave",
+        "url": "https://www.youtube.com/watch?v=IZGKuEPNq0w"
+      },
+      {
+        "titel": "Pirouette Tutorial",
+        "url": "https://www.youtube.com/watch?v=itvja0M0qTs"
+      },
+      {
+        "titel": "Vanishing Inc.: Pirouette (Englisch)",
+        "url": "https://vanishingincmagic.com/card-magic-basics/pirouette"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/pirouette.svg",
+        "dateiLinkshaender": "media/skizzen/pirouette-links.svg",
+        "beschreibung": "Die Karte liegt genau in der Mitte auf dem Finger.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "wash",
+    "name": "Wash Shuffle",
+    "auch": [
+      "Waschen",
+      "Scramble"
+    ],
+    "kategorie": "shuffles",
+    "schwierigkeit": 1,
+    "effekt": 1,
+    "start": "mechanics-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Alle Karten werden auf dem Tisch durcheinandergerührt.",
+    "erklaerung": "Sieht einfach aus und mischt sehr gut. Außerdem ist es ein guter Weg, neue Karten zu lockern.",
+    "schritte": [
+      "Halte das Deck im [[mechanics-grip]] und breite es verdeckt auf einer weichen Unterlage aus.",
+      "Lege beide Hände flach auf die Karten.",
+      "Bewege sie in großen Kreisen. Die Karten sollen übereinandergleiten.",
+      "Rühre etwa 30 Sekunden.",
+      "Schiebe die Karten von allen Seiten zusammen.",
+      "Stelle sie auf eine lange Kante und klopfe sie gerade."
+    ],
+    "voraussetzungen": [
+      "mechanics-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Karten knicken.",
+        "tipp": "Drücke weniger und nimm eine weiche Unterlage."
+      },
+      {
+        "fehler": "Einzelne Karten liegen verkehrt herum.",
+        "tipp": "Breite sie am Anfang alle verdeckt aus und rühre flach."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Table Wash Shuffle",
+        "url": "https://www.youtube.com/watch?v=R-cdr7oBS7c"
+      },
+      {
+        "titel": "Den Deck-Wash lernen",
+        "url": "https://www.youtube.com/watch?v=FIaHHVenZ0o"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/wash.svg",
+        "dateiLinkshaender": "media/skizzen/wash-links.svg",
+        "beschreibung": "Beide Hände rühren in großen Kreisen.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "strip-shuffle",
+    "name": "Strip Shuffle",
+    "auch": [
+      "Strip Cut",
+      "Abziehen"
+    ],
+    "kategorie": "shuffles",
+    "schwierigkeit": 2,
+    "effekt": 2,
+    "start": "biddle-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Kleine Päckchen werden auf dem Tisch von oben abgezogen.",
+    "erklaerung": "Man sieht ihn oft am Kartentisch zwischen zwei [[riffle-tisch|Riffle Shuffles]]. Er ordnet kleine Päckchen in umgekehrter Reihenfolge neu.",
+    "schritte": [
+      "Lege das Deck quer vor dich auf den Tisch. Die {rechte} Hand hält es von oben an den kurzen Kanten, ähnlich wie im [[biddle-grip]].",
+      "Fasse mit {linkem} Daumen und Mittelfinger ein kleines Päckchen oben auf dem Deck.",
+      "Ziehe das übrige Deck mit der {rechten} Hand nach {rechts} heraus.",
+      "Lass das Päckchen auf den Tisch fallen.",
+      "Bringe das Deck wieder darüber und nimm das nächste Päckchen ab.",
+      "Wiederhole das, bis alle Karten liegen, und mach die Kanten bündig."
+    ],
+    "voraussetzungen": [
+      "biddle-grip",
+      "riffle-tisch"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Päckchen sind zu groß.",
+        "tipp": "Fasse nur die obersten Karten."
+      },
+      {
+        "fehler": "Der Stapel wird schief.",
+        "tipp": "Lass die Päckchen aus geringer Höhe fallen."
+      }
+    ],
+    "tutorials": [
+      {
+        "titel": "Strip Cutting",
+        "url": "https://www.youtube.com/watch?v=ml6dLPeQCIU"
+      },
+      {
+        "titel": "Strip Shuffle über die Schulter gefilmt",
+        "url": "https://www.youtube.com/watch?v=DGSeJxF0d4U"
+      }
+    ],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/strip-shuffle.svg",
+        "dateiLinkshaender": "media/skizzen/strip-shuffle-links.svg",
+        "beschreibung": "Oben bleibt ein Päckchen, das Deck gleitet heraus.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "triple-cut",
+    "name": "Triple Cut",
+    "auch": [
+      "Dreifach abheben"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 1,
+    "effekt": 1,
+    "start": "biddle-grip",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Drei Päckchen auf dem Tisch, neu gestapelt.",
+    "erklaerung": "Ein ruhiger Cut für den Tisch und ein guter Einstieg, um das Deck in gleich große Päckchen zu teilen.",
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand im [[biddle-grip]] über dem Tisch.",
+      "Lege das untere Drittel {rechts} ab.",
+      "Lege das nächste Drittel in die Mitte.",
+      "Lege den Rest {links} daneben.",
+      "Staple die Päckchen neu: zuerst das {rechte} auf das mittlere, dann beide auf das {linke}.",
+      "Mach alle Kanten bündig."
+    ],
+    "voraussetzungen": [
+      "biddle-grip"
+    ],
+    "fehler": [
+      {
+        "fehler": "Die Päckchen sind ungleich.",
+        "tipp": "Teile langsamer und vergleiche die Höhe."
+      },
+      {
+        "fehler": "Beim Stapeln verrutscht etwas.",
+        "tipp": "Klopfe jedes Päckchen kurz gerade."
+      }
+    ],
+    "tutorials": [],
+    "medien": [
+      {
+        "typ": "infografik",
+        "datei": "media/skizzen/triple-cut.svg",
+        "dateiLinkshaender": "media/skizzen/triple-cut-links.svg",
+        "beschreibung": "Drei gleich hohe Päckchen nebeneinander.",
+        "geprueft": false
+      }
+    ]
+  },
+  {
+    "id": "spin-doctor",
+    "name": "Spin Doctor",
+    "auch": [
+      "5 Packet Display"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchen dreht sich vom Deck, und die Karten strahlen in alle Richtungen.",
+    "erklaerung": "Die bekannte Fassung stammt von Nikolaj Pedersen. Was erst wie Chaos aussieht, endet in einem geordneten Bild aus mehreren Päckchen. Sicher sitzen sollten vorher der [[swing-cut]] und der [[charlier-cut]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut",
+      "charlier-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Spin Doctor von Nikolaj Pedersen",
+        "url": "https://www.youtube.com/watch?v=jxlbE5sHG44"
+      },
+      {
+        "titel": "Spin Doctor, 5 Packet Display",
+        "url": "https://www.youtube.com/watch?v=Z23xx1xpPNM"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "sybil-cut",
+    "name": "Sybil Cut",
+    "auch": [
+      "Sybil",
+      "Five Faces of Sybil"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Der berühmte Cut mit fünf sichtbaren Päckchen.",
+    "erklaerung": "Chris Kenner veröffentlichte ihn 1992 als „The Five Faces of Sybil“. Viele zweihändige Cuts bauen darauf auf. Lerne vorher den [[swing-cut]] und den [[biddle-grip]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut",
+      "biddle-grip"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "5 Faces of Sybil: Tutorial",
+        "url": "https://www.youtube.com/watch?v=JEpSTR7rgfg"
+      },
+      {
+        "titel": "Sybil Cut für Anfänger",
+        "url": "https://www.youtube.com/watch?v=6ErBID1mJi8"
+      },
+      {
+        "titel": "Sybil: Fehler beheben",
+        "url": "https://www.youtube.com/watch?v=fhYmlGNqBHs"
+      },
+      {
+        "titel": "52Kards: Sybil Cut (Englisch)",
+        "url": "https://shop.52kards.com/blogs/tutorials/card-tricks-sybil-cut-tutorial"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "revolution-cut",
+    "name": "Revolution Cut",
+    "auch": [
+      "Umdrehungs-Cut"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein einhändiger Cut, bei dem sich das obere Päckchen zusätzlich dreht.",
+    "erklaerung": "Er beginnt wie der [[charlier-cut]]. Das obere Päckchen dreht sich um weitere 180 Grad, bevor sich das Deck schließt.",
+    "schritte": [],
+    "voraussetzungen": [
+      "charlier-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Learn the Revolution Cut",
+        "url": "https://www.youtube.com/watch?v=4r5czOWilV8"
+      },
+      {
+        "titel": "Revolution Cut Tutorial",
+        "url": "https://www.youtube.com/watch?v=TbZndaatJA8"
+      },
+      {
+        "titel": "52Kards: One-Handed Revolution Cut (Englisch)",
+        "url": "https://shop.52kards.com/blogs/tutorials/card-tricks-one-handed-revolution-cut"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "scissor-cut",
+    "name": "Scissor Cut",
+    "auch": [
+      "Scheren-Cut"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 3,
+    "effekt": 3,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein einhändiger Cut, der sich wie eine Schere öffnet.",
+    "erklaerung": "Er beginnt meist im [[straddle-grip]] und ist ein guter nächster Schritt nach dem [[charlier-cut]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "charlier-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Cardistry Bootcamp: Scissor Cut",
+        "url": "https://www.youtube.com/watch?v=z9YkyM0hG3M"
+      },
+      {
+        "titel": "Cardistry Basics: Scissor Cut",
+        "url": "https://www.youtube.com/watch?v=so6hJH3ev0A"
+      },
+      {
+        "titel": "Kardify: Scissor Cut (Englisch)",
+        "url": "https://www.kardify.com/2016/05/school-of-cardistry-scissor-cut.html"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "shovel-cut",
+    "name": "Shovel Cut",
+    "auch": [
+      "Schaufel-Cut"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 3,
+    "effekt": 3,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein weiterer einhändiger Cut für Einsteiger.",
+    "erklaerung": "Er wird oft zusammen mit dem [[charlier-cut]] und dem [[revolution-cut]] gezeigt.",
+    "schritte": [],
+    "voraussetzungen": [
+      "charlier-cut",
+      "revolution-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Drei einhändige Cuts, auch Shovel Cut",
+        "url": "https://www.youtube.com/watch?v=dNAkNsbxMcI"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "swivel-cut",
+    "name": "Swivel Cut",
+    "auch": [
+      "Dreh-Cut"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 2,
+    "effekt": 3,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Cut, bei dem sich ein Päckchen zwischen den Fingern dreht.",
+    "erklaerung": "Er gehört zu den Grundlagen vieler zweihändiger Cuts und passt gut nach dem [[swing-cut]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Swivel Cut für Anfänger",
+        "url": "https://www.youtube.com/watch?v=lsxUUL0_TG4"
+      },
+      {
+        "titel": "Swivel Cut Tutorial",
+        "url": "https://www.youtube.com/watch?v=irLVyuI0z8c"
+      },
+      {
+        "titel": "52Kards: Swivel Cut (Englisch)",
+        "url": "https://52kards.com/video/swivel-cut/"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "kalush-cut",
+    "name": "Kalush’s Cut",
+    "auch": [
+      "Kalush Cut"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Cut mit mehreren Päckchen, der sich scheinbar umstülpt.",
+    "erklaerung": "Bill Kalush veröffentlichte ihn 1982. Er gilt als eine der Ideen hinter dem [[sybil-cut]]. Übe vorher den [[swing-cut]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Kalush Cut Tutorial",
+        "url": "https://www.youtube.com/watch?v=EzjpW19aT9Y"
+      },
+      {
+        "titel": "Kalush Cut: kurze Fassung",
+        "url": "https://www.youtube.com/watch?v=5OFajhSVxpQ"
+      },
+      {
+        "titel": "December Boys: Kalush Cut (Englisch)",
+        "url": "https://decemberboys.com.ua/en/tutorials/kalush-cut"
+      },
+      {
+        "titel": "Vanishing Inc.: Kalush’s Cut (Englisch)",
+        "url": "https://vanishingincmagic.com/card-magic-basics/kalushs-cut"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "werm",
+    "name": "Werm",
+    "auch": [
+      "The Werm"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Drei Päckchen winden sich umeinander wie ein Wurm.",
+    "erklaerung": "Dan und Dave Buck veröffentlichten ihn 2004. Er beginnt im [[z-grip]] und gilt als gute Übung dafür. Der [[swing-cut]] sollte vorher sitzen.",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "The Werm für Anfänger",
+        "url": "https://www.youtube.com/watch?v=zjSKQ4f84Wc"
+      },
+      {
+        "titel": "The Werm: The System 11",
+        "url": "https://www.youtube.com/watch?v=ipmzvjrywvk"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "pandora",
+    "name": "Pandora",
+    "auch": [],
+    "kategorie": "cuts",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein zweihändiger Cut mit mehreren Päckchen.",
+    "erklaerung": "Der Cut stammt von Dan und Dave Buck und ist etwas für alle, denen der [[sybil-cut]] schon leichtfällt.",
+    "schritte": [],
+    "voraussetzungen": [
+      "sybil-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Pandora: The Trilogy 3",
+        "url": "https://www.youtube.com/watch?v=h_bAzNkghpU"
+      },
+      {
+        "titel": "Pandora Schritt für Schritt",
+        "url": "https://www.youtube.com/watch?v=nHimXiGDQWE"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "anaconda",
+    "name": "Anaconda",
+    "auch": [
+      "Anaconda Dribble"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein extrem langer Strom aus fallenden Karten.",
+    "erklaerung": "Der Move stammt von Bone Ho und ist die große Fassung vom [[dribble]]. Erst wenn der ruhig und gleichmäßig läuft, lohnt sich der Schritt hierher.",
+    "schritte": [],
+    "voraussetzungen": [
+      "dribble"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Anaconda Dribble Tutorial",
+        "url": "https://www.youtube.com/watch?v=XkFsVIWkgEY"
+      },
+      {
+        "titel": "Anaconda ausführlich",
+        "url": "https://www.youtube.com/watch?v=1SwWPqJh_cc"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "molecule-cut",
+    "name": "Molecule Cut",
+    "auch": [
+      "Molecule"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein schwerer Cut mit vielen Päckchen.",
+    "erklaerung": "Er ist durch Dan und Dave Buck bekannt geworden und etwas für Fortgeschrittene. Der [[sybil-cut]] ist die Mindestvoraussetzung.",
+    "schritte": [],
+    "voraussetzungen": [
+      "sybil-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Molecule: The System 15",
+        "url": "https://www.youtube.com/watch?v=znVs7DNVZ8c"
+      },
+      {
+        "titel": "Molecule Cut Tutorial",
+        "url": "https://www.youtube.com/watch?v=j4EWA8j2dQo"
+      },
+      {
+        "titel": "52Kards: Molecule Cut (Englisch)",
+        "url": "https://52kards.com/video/tutorial-molecule-cut-dan-and-dave/"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "smear-fan",
+    "name": "Smear Fan",
+    "auch": [],
+    "kategorie": "flourishes",
+    "schwierigkeit": 3,
+    "effekt": 3,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Fächer, der mit einem Wisch aufgeht.",
+    "erklaerung": "Eine weitere Fächerart. Drehpunkt und leichter Druck sind dieselben wie beim [[thumb-fan]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "thumb-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "3 Fächer in 8 Minuten, Smear Fan ab 5:12",
+        "url": "https://www.youtube.com/watch?v=c1U-iVJmWfo&t=312"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "lepaul-spread",
+    "name": "LePaul Spread",
+    "auch": [
+      "S-Spread"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karten spannen sich als Band frei zwischen den Händen.",
+    "erklaerung": "Bekannt ist auch die S-förmige Fassung von Dan Buck. Das gleichmäßige Lösen kennst du vom [[card-spring]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "card-spring"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "LePaul S-Spread von Dan Buck",
+        "url": "https://www.youtube.com/watch?v=Xs1mG2hCfio"
+      },
+      {
+        "titel": "LePaul Spread: Schritt für Schritt",
+        "url": "https://www.youtube.com/watch?v=DdFdtjQYFik"
+      },
+      {
+        "titel": "December Boys: LePaul S-Spread mit Dan Buck (Englisch)",
+        "url": "https://decemberboys.com.ua/en/tutorials/lepaul-spread"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "hot-shot-cut",
+    "name": "Hot Shot Cut",
+    "auch": [
+      "Hot Shot"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 3,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine Karte schießt drehend aus dem Deck, und du fängst sie.",
+    "erklaerung": "Der Trick wird Daryl zugeschrieben und wurde durch David Blaine bekannt. Zuerst muss das Teilen des Decks sicher sitzen, zum Beispiel mit dem [[swing-cut]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Hot Shot Tutorial, 52Kards",
+        "url": "https://www.youtube.com/watch?v=J22J0DwBJv4"
+      },
+      {
+        "titel": "Hot Shot Cut, einfache Fassung",
+        "url": "https://www.youtube.com/watch?v=cb_fbmKFK5c"
+      },
+      {
+        "titel": "52Kards: Hot Shot Cut (Englisch)",
+        "url": "https://shop.52kards.com/blogs/tutorials/hot-shot-cut"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "flick",
+    "name": "Flick",
+    "auch": [
+      "Karte schnipsen"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 2,
+    "effekt": 3,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine Karte schnellt aus den Fingern nach oben und kommt zurück.",
+    "erklaerung": "Viel Drehung mit wenig Aufwand. Eine gute Ergänzung zum [[boomerang]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "boomerang"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Karten schnipsen: Flick Tutorial",
+        "url": "https://www.youtube.com/watch?v=JpkGLxQm_R4"
+      },
+      {
+        "titel": "Kardify: School of Cardistry, Flick (Englisch)",
+        "url": "https://www.kardify.com/2016/04/school-of-cardistry-flick-tutorial.html"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "back-drop",
+    "name": "Back Drop",
+    "auch": [
+      "Backdrop"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Kartenwurf von Hand zu Hand, bekannt durch Kevin Ho.",
+    "erklaerung": "Die Drehung aus dem [[boomerang]] hilft dir auch hier.",
+    "schritte": [],
+    "voraussetzungen": [
+      "boomerang"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Backdrop: Grundlagen",
+        "url": "https://www.youtube.com/watch?v=lK6PSRcBAbU"
+      },
+      {
+        "titel": "Backdrop von Kevin Ho",
+        "url": "https://www.youtube.com/watch?v=ioscrhBhToU"
+      },
+      {
+        "titel": "December Boys: Kartenwürfe (Englisch)",
+        "url": "https://decemberboys.com.ua/en/tutorials/card-throwings/"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "flicker-shot",
+    "name": "Flicker Shot",
+    "auch": [
+      "Behind the Back Boomerang"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine Karte fliegt von Hand zu Hand, in der schweren Fassung hinter dem Rücken.",
+    "erklaerung": "Der Wurf stammt von Huron Low von Virtuoso. Der [[boomerang]] sollte vorher zuverlässig zurückkommen.",
+    "schritte": [],
+    "voraussetzungen": [
+      "boomerang"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Flicker Shot Tutorial",
+        "url": "https://www.youtube.com/watch?v=ETKhA3qb5cM"
+      },
+      {
+        "titel": "Flicker Shot von Virtuoso",
+        "url": "https://www.youtube.com/watch?v=ktq2Ta41-ds"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "crazy-aerial",
+    "name": "Crazy Aerial",
+    "auch": [
+      "Aerial Flourish"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchen fliegt hoch, dreht sich einmal ganz und landet wieder in der Hand.",
+    "erklaerung": "Etwas für später. Übe Werfen und Fangen zuerst mit dem [[packet-toss]] und dem [[deck-flip]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "packet-toss",
+      "deck-flip"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Crazy Aerial Tutorial, 52Kards",
+        "url": "https://www.youtube.com/watch?v=XJmCvcxr9pI"
+      },
+      {
+        "titel": "52Kards: Aerial Card Flourish (Englisch)",
+        "url": "https://shop.52kards.com/blogs/tutorials/crazy-aerial-card-flourish-tutorial-hd"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "ferris-twirl",
+    "name": "Ferris, Twirl und Buck Shot",
+    "auch": [
+      "Ferris",
+      "Twirl",
+      "Buck Shot",
+      "Card Twirl"
+    ],
+    "kategorie": "einzelkarten",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Drei Moves mit einer einzigen Karte, die zusammen eine Kombo bilden.",
+    "erklaerung": "Dave Buck zeigt sie in einem gemeinsamen Tutorial, das als leicht eingestuft ist. Ein schöner Einstieg neben der [[pirouette]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "pirouette"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Ferris, Twirl, Buck Shot mit Dave Buck",
+        "url": "https://www.youtube.com/watch?v=lLNzv0tkPbA"
+      },
+      {
+        "titel": "Ferris einzeln erklärt",
+        "url": "https://www.youtube.com/watch?v=vdWJSq-GXE8"
+      },
+      {
+        "titel": "December Boys: Ferris, Twirl, Buck Shot mit Dave Buck (Englisch)",
+        "url": "https://decemberboys.com.ua/en/tutorials/ferris-twirl-buckshot"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "one-hand-shuffle",
+    "name": "One-Hand Shuffle",
+    "auch": [
+      "Einhändig mischen"
+    ],
+    "kategorie": "shuffles",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Das Deck teilt und mischt sich in einer Hand.",
+    "erklaerung": "Daumen und kleiner Finger halten die eine Hälfte, die übrigen Finger die andere. Das Riffeln kennst du vom [[riffle-bridge]], hier fehlt nur die zweite Hand.",
+    "schritte": [],
+    "voraussetzungen": [
+      "riffle-bridge"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Mit einer Hand mischen",
+        "url": "https://www.youtube.com/watch?v=89UrYEFTQNw"
+      },
+      {
+        "titel": "One-Handed Shuffle Tutorial",
+        "url": "https://www.youtube.com/watch?v=X2rQz5LQddw"
+      },
+      {
+        "titel": "Rebel Magic: Mischtechniken (Englisch)",
+        "url": "https://rebelmagic.com/?p=946"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "friffle",
+    "name": "Friffle",
+    "auch": [],
+    "kategorie": "shuffles",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein kunstvolles Mischen aus der Cardistry.",
+    "erklaerung": "Er wird oft zusammen mit dem [[faro-shuffle]] und dem [[cascade]] gezeigt. Beide solltest du vorher sicher können.",
+    "schritte": [],
+    "voraussetzungen": [
+      "faro-shuffle",
+      "cascade"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Friffle Tutorial",
+        "url": "https://www.youtube.com/watch?v=w11bdymmB00"
+      },
+      {
+        "titel": "Faro, Friffle und Cascade",
+        "url": "https://www.youtube.com/watch?v=sBfU6MS5-vY"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "faro-fan",
+    "name": "Faro Fan",
+    "auch": [],
+    "kategorie": "flourishes",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Fächer aus zwei verzahnten Hälften.",
+    "erklaerung": "Ohne sauberen [[faro-shuffle]] geht es hier nicht. Verwandt ist der [[giant-fan]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "faro-shuffle",
+      "giant-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Faro Fan Tutorial",
+        "url": "https://www.youtube.com/watch?v=3XQN7oNigMY"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "s-fan",
+    "name": "S-Fan",
+    "auch": [
+      "S Fan"
+    ],
+    "kategorie": "flourishes",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Zwei Fächer verbinden sich zu einem geschwungenen S.",
+    "erklaerung": "Das Fächern selbst kennst du vom [[thumb-fan]]. Hier kommen zwei Fächer in einer Form zusammen.",
+    "schritte": [],
+    "voraussetzungen": [
+      "thumb-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "The S Fan",
+        "url": "https://www.youtube.com/watch?v=AnwXGjs9NGQ"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "under-pressure",
+    "name": "Under Pressure",
+    "auch": [],
+    "kategorie": "flourishes",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Fächer, dessen Karten umeinander kreisen.",
+    "erklaerung": "Die Grundlage ist der [[pressure-fan]]. Der sollte ohne Lücken aufgehen.",
+    "schritte": [],
+    "voraussetzungen": [
+      "pressure-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Under Pressure und Pressure Fan",
+        "url": "https://www.youtube.com/watch?v=MoEZUNV9DWY"
+      },
+      {
+        "titel": "Under Pressure Tutorial",
+        "url": "https://www.youtube.com/watch?v=a-RitCsJEJw"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "tumblr-cut",
+    "name": "Tumblr Cut",
+    "auch": [],
+    "kategorie": "cuts",
+    "schwierigkeit": 2,
+    "effekt": 3,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein zweihändiger Cut für Einsteiger.",
+    "erklaerung": "Ein guter nächster Schritt, wenn der [[swing-cut]] sitzt.",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Cardistry für Anfänger: Tumblr Cut",
+        "url": "https://www.youtube.com/watch?v=-LDTI5Nu1A0"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "tornado-cut",
+    "name": "Tornado Cut",
+    "auch": [
+      "Tornado"
+    ],
+    "kategorie": "cuts",
+    "schwierigkeit": 3,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein zweihändiger Cut mit viel Drehung.",
+    "erklaerung": "Der Cut wird Ashford Kneitel zugeschrieben. Übe vorher den [[swing-cut]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "swing-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Cardistry für Anfänger: Tornado Cut",
+        "url": "https://www.youtube.com/watch?v=xcz0KAOPs0g"
+      },
+      {
+        "titel": "Virtuoso: 5 Tipps zum Tornado Cut",
+        "url": "https://www.youtube.com/watch?v=lj3WIinGHKI"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "spider-cut",
+    "name": "Spider Cut",
+    "auch": [],
+    "kategorie": "cuts",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine Abwandlung vom [[werm]].",
+    "erklaerung": "Lerne zuerst den [[werm]]. Danach fällt dir diese Fassung leichter.",
+    "schritte": [],
+    "voraussetzungen": [
+      "werm"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Spider Cut Tutorial",
+        "url": "https://www.youtube.com/watch?v=SLtkhERny0U"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "kryptonite",
+    "name": "Kryptonite",
+    "auch": [],
+    "kategorie": "cuts",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein einhändiger Cut von Dan und Dave Buck.",
+    "erklaerung": "Er gilt als mittelschwer. Der [[charlier-cut]] und der [[revolution-cut]] sind gute Vorübungen.",
+    "schritte": [],
+    "voraussetzungen": [
+      "charlier-cut",
+      "revolution-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Kryptonite: Fehler beheben",
+        "url": "https://www.youtube.com/watch?v=hn-GCqp2e4c"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "jackson-five",
+    "name": "Jackson Five",
+    "auch": [],
+    "kategorie": "cuts",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein langer Ablauf von Dan und Dave Buck.",
+    "erklaerung": "Ein Ziel für Fortgeschrittene. Der [[sybil-cut]] sollte vorher im Schlaf klappen.",
+    "schritte": [],
+    "voraussetzungen": [
+      "sybil-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Jackson Five: The Trilogy 4",
+        "url": "https://www.youtube.com/watch?v=ZiXHXkkwkYA"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "fountain-toss",
+    "name": "Fountain Toss",
+    "auch": [
+      "Biddle Flick Toss"
+    ],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchenwurf aus dem [[biddle-grip]].",
+    "erklaerung": "Übe zuerst den [[packet-toss]]. Die Ausgangshaltung ist der [[biddle-grip]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "packet-toss",
+      "biddle-grip"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Fountain Toss Tutorial",
+        "url": "https://www.youtube.com/watch?v=_5onWlkfSls"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "flying-packet",
+    "name": "Flying Packet",
+    "auch": [],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchen überschlägt sich in der Luft.",
+    "erklaerung": "Das Werfen kennst du vom [[packet-toss]], das Drehen vom [[deck-flip]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "packet-toss",
+      "deck-flip"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Flying Packet Flourish",
+        "url": "https://www.youtube.com/watch?v=sKiPNfzFbZU"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "packet-muscle-pass",
+    "name": "Packet Muscle Pass",
+    "auch": [],
+    "kategorie": "wuerfe",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein ganzes Päckchen springt aus der Handfläche nach oben.",
+    "erklaerung": "Viel Druck auf kleinem Raum. Fang erst damit an, wenn der [[packet-toss]] sicher landet.",
+    "schritte": [],
+    "voraussetzungen": [
+      "packet-toss"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Cardistry für Anfänger: Packet Muscle Pass",
+        "url": "https://www.youtube.com/watch?v=juBlvKlK4-o"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "around-the-world",
+    "name": "Around the World",
+    "auch": [],
+    "kategorie": "einzelkarten",
+    "schwierigkeit": 2,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine einzelne Karte wandert um deine Finger.",
+    "erklaerung": "Ein Twirl für Einsteiger. Er passt gut neben die [[pirouette]].",
+    "schritte": [],
+    "voraussetzungen": [
+      "pirouette"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Cardistry für Anfänger: Around the World",
+        "url": "https://www.youtube.com/watch?v=GCYLJOr7Md4"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "snake-charmer",
+    "name": "Snake Charmer",
+    "auch": [],
+    "kategorie": "einzelkarten",
+    "schwierigkeit": 3,
+    "effekt": 4,
+    "nurVideo": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Move von Kevin Ho.",
+    "erklaerung": "Sieh ihn dir an, wenn du dich an der [[isolation]] schon versucht hast.",
+    "schritte": [],
+    "voraussetzungen": [
+      "isolation"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Snake Charmer von Kevin Ho",
+        "url": "https://www.youtube.com/watch?v=-sQFQEIuiTA"
+      }
+    ],
+    "medien": []
   }
 ]

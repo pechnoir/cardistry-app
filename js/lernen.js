@@ -5,6 +5,8 @@ import { PFEIL, leer } from './bausteine.js';
 import { fehlerListe } from './hilfe.js';
 import { planBereich, wiederDran, vergissVorher } from './plan.js';
 import { sicherungBereich } from './sicherung.js';
+import { trageSkill } from './punkte.js';
+import { profilKarte } from './profil.js';
 
 const STATUS = [['will', 'Will ich'], ['uebe', 'Übe ich'], ['kann', 'Kann ich']];
 const STUFEN = 4;
@@ -23,7 +25,10 @@ export function setzeStatus(id, status) {
 }
 
 export const setzeStufe = (id, stufe) => setze(id, { stufe, abstand: undefined });
-export const heuteGeuebt = (id) => setze(id, { geuebt: new Date().toISOString() });
+export function heuteGeuebt(id) {
+  setze(id, { geuebt: new Date().toISOString() });
+  trageSkill(id);
+}
 
 export function standKurz(id) {
   const s = stand(id);
@@ -61,10 +66,8 @@ export function ueben({ skills, stufen, ursachen }, sicherungsMeldung) {
   const gruppe = (titel, liste) => (liste.length ? `<section><h2>${titel}</h2><ul class="karten">${liste.map(zeile).join('')}</ul></section>` : '');
   const [uebe, will] = [mit('uebe'), mit('will')];
   const inhalt = gruppe('Übe ich', uebe) + gruppe('Will ich lernen', will) + gruppe('Kann ich', kann);
-  const anteil = skills.length ? (kann.length / skills.length) * 100 : 0;
   return `<header class="kopf"><h1 tabindex="-1">Üben</h1></header><div class="abschnitte">
-    <section class="flaeche"><p><strong>${kann.length} von ${skills.length}</strong> Skills kannst du schon.</p>
-      <div class="fortschritt" aria-hidden="true"><i style="width:${anteil}%"></i></div></section>
+    <section>${profilKarte()}</section>
     ${planBereich({ skills, ursachen })}
     ${inhalt || `<section>${leer('Öffne einen Skill und wähle unter „Mein Stand“, wie weit du bist. Dann erscheint er hier.')}<a class="knopf" href="#/skills">Skill aussuchen</a></section>`}
     ${fehlerListe(ursachen)}

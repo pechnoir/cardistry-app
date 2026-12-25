@@ -9,7 +9,8 @@ Alle Skills stehen in `data/skills.json`. Auf GitHub öffnest du die Datei, tipp
 | Feld | Bedeutung |
 |---|---|
 | `id` | Kurzname ohne Leerzeichen, später nicht mehr ändern |
-| `kategorie` | `fundamentals`, `flourishes`, `cuts` oder `shuffles` |
+| `kategorie` | `fundamentals`, `flourishes`, `cuts`, `shuffles`, `wuerfe` oder `einzelkarten` |
+| `nurVideo` | `true`, wenn es nur ein Video und noch keine geschriebenen Schritte gibt |
 | `gruppe` | Freiwillig, zum Beispiel `Riffle` |
 | `schwierigkeit`, `effekt` | Zahl von 1 bis 5 |
 | `geprueft` | Auf `true` setzen, wenn du Wertung oder Erklärung geprüft hast. Dann verschwindet „Entwurf“. |
@@ -56,13 +57,17 @@ Bei Kombos sucht die App den Weg zwischen zwei Skills selbst. Dafür stehen in `
 
 Sie stehen in `data/kombos.json`. `art` ist `klassiker` (weit verbreitete Verbindung) oder `vorschlag` (eigene Idee). `skills` nennt die `id` der Skills in der richtigen Reihenfolge.
 
-### Tutorial eintragen
+### Videos und Tutorials eintragen
 
 ```json
 "tutorials": [
-  { "titel": "Name des Videos", "url": "https://..." }
+  { "titel": "Name des Videos", "url": "https://www.youtube.com/watch?v=..." }
 ]
 ```
+
+YouTube-Videos laufen direkt in der App. Das erste steht groß oben, die anderen darunter. Mit `&t=90` am Ende startet das Video bei Sekunde 90. Andere Seiten erscheinen als Link unter „Mehr im Netz“. Von YouTube wird erst etwas geladen, wenn man auf das Video tippt.
+
+Hast du die Videos eines Tricks angesehen, setze bei `geprueft` zusätzlich `"videos": true`.
 
 ### Eigene Bilder und Clips
 
@@ -93,11 +98,15 @@ Die vier Stufen bei „Übe ich“ stehen in `data/lernstufen.json`. Du kannst d
 
 ### Wiederholungsplan
 
-Im Tab „Üben“ kommen höchstens drei Skills pro Tag dran. „Klappt“ verlängert die Pause bis zum nächsten Mal (1, 2, 4, 7, 14, 30 Tage), „Hakt noch“ setzt sie auf einen Tag zurück. Die Zahlen stehen oben in `js/plan.js`.
+Im Tab „Üben“ kommen höchstens so viele Skills pro Tag dran, wie im Profil als Tagesziel steht (am Anfang drei). „Klappt“ verlängert die Pause bis zum nächsten Mal (1, 2, 4, 7, 14, 30 Tage), „Hakt noch“ setzt sie auf einen Tag zurück. Die Zahlen stehen oben in `js/plan.js`.
+
+### Punkte und Rang
+
+Die Ränge stehen in `data/raenge.json`: `ab` ist die nötige Punktzahl. Wie viele Punkte es wofür gibt, steht oben in `js/punkte.js`. Wenn du das änderst, passe auch den Text „So bekommst du Punkte“ in `js/profil.js` an.
 
 ### Sicherung
 
-„Fortschritt sichern“ speichert Lernstand, Kombos und gemerkte Fehler als Datei. „Sicherung laden“ ersetzt damit den Stand auf dem Gerät.
+„Fortschritt sichern“ speichert Profil, Punkte, Lernstand, Kombos und gemerkte Fehler als Datei. „Sicherung laden“ ersetzt damit den Stand auf dem Gerät.
 
 ## Für den PC
 

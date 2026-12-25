@@ -23,6 +23,7 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
 svg { width: 24px; height: 24px; flex: none; }
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+h1:focus-visible { outline: none; }
 .neben { color: var(--neben); font-size: 15px; }
 .leer { color: var(--neben); }
 
@@ -240,3 +241,68 @@ p.unter { margin-top: 2px; }
 .blatt .flaeche + .flaeche { margin-top: 14px; }
 a.leise, label.leise { display: inline-flex; align-items: center; }
 .blatt p.unter { margin-top: 12px; }
+
+/* Videos */
+.buehne { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 20px; background: var(--flaeche); }
+.buehne iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vorhang { display: grid; place-content: center; justify-items: center; gap: 6px; width: 100%; height: 100%; padding: 16px 20px; text-align: center; transition: background .2s; }
+.vorhang:active { background: var(--flaeche-2); }
+.vorhang:focus-visible { outline-offset: -4px; border-radius: 20px; }
+.vorhang small { color: var(--neben); font-size: 14px; }
+.spielknopf { display: grid; place-items: center; width: 60px; height: 60px; margin-bottom: 4px; border-radius: 50%; background: var(--orange); color: #000; }
+.spielknopf svg { width: 32px; height: 32px; }
+.video-leiste { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin: 8px 0; }
+.leise[aria-pressed=true] { background: var(--orange); color: #000; }
+.videoliste { margin-bottom: 14px; }
+.videoliste .auswahl { width: 100%; text-align: left; }
+.videoliste [aria-pressed=true], .videoliste [aria-pressed=true] svg { color: var(--orange); }
+.videos > .entwurf { margin: 12px 0 0 !important; }
+
+/* Profil und Punkte */
+.kopf-knoepfe { display: flex; gap: 10px; }
+.titel { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+.titel h1 { min-width: 0; padding-top: 2px; }
+.titel .rund { flex: none; }
+.herz[aria-pressed=true] svg, .lohnt [data-nurfavoriten][aria-pressed=true] svg { fill: currentColor; }
+.zeichen { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 50%; background: var(--orange); color: #000; font-size: 26px; line-height: 1; }
+.zeichen.gross { width: 68px; height: 68px; font-size: 38px; }
+.zeichen.klein-zeichen { width: 30px; height: 30px; font-size: 18px; }
+.profil-karte { display: block; transition: background .2s; }
+.profil-karte:active { background: var(--flaeche-2); }
+.profil-kopf { display: flex; align-items: center; gap: 16px; }
+.profil-kopf > :nth-child(2) { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.profil-kopf strong { display: block; font-size: 20px; line-height: 1.25; }
+.profil-kopf small, .xp-text span { color: var(--neben); font-size: 15px; }
+.profil-kopf > svg { width: 18px; height: 18px; color: var(--neben); }
+.xp { height: 10px; margin-top: 18px; overflow: hidden; border-radius: 5px; background: #48484a; }
+.xp i { display: block; height: 100%; border-radius: 5px; background: var(--orange); }
+.xp-text { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 14px; margin-top: 8px; font-size: 15px; }
+.kennzahlen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.kennzahlen .flaeche { padding: 14px 6px; text-align: center; }
+.kennzahlen b { display: block; font-size: 26px; line-height: 1.2; }
+.kennzahlen small { display: block; color: var(--neben); font-size: 13px; line-height: 1.3; }
+.woche { display: grid; grid-template-columns: repeat(7, 1fr); padding: 16px 8px; text-align: center; color: var(--neben); font-size: 12px; }
+.woche i { display: grid; place-items: center; width: 30px; height: 30px; margin: 0 auto 6px; border-radius: 50%; background: var(--flaeche-2); }
+.woche .da i, .abzeichen .da i { background: var(--orange); color: #000; }
+.woche svg, .abzeichen svg { width: 18px; height: 18px; }
+.profil { max-width: 680px; }
+.bereich + .bereich, .leer + .bereich { margin-top: 12px; }
+.bereich p { display: flex; justify-content: space-between; gap: 12px; }
+.bereich .verweise { margin-top: 14px; }
+.profil .chip { display: inline-flex; align-items: center; }
+.bereich .chip { background: var(--flaeche-2); }
+.abzeichen { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.abzeichen li { padding: 16px; }
+.abzeichen i { display: grid; place-items: center; width: 36px; height: 36px; margin-bottom: 10px; border-radius: 50%; background: var(--flaeche-2); color: var(--neben); }
+.abzeichen b, .abzeichen small { display: block; line-height: 1.35; overflow-wrap: anywhere; }
+.abzeichen b { hyphens: auto; }
+.abzeichen small { margin-top: 4px; color: var(--neben); font-size: 14px; }
+.punkte-liste { display: grid; gap: 12px; margin-bottom: 14px; }
+.wahl { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.wahl button { display: grid; place-items: center; min-height: 48px; padding: 0; border: 2px solid transparent; border-radius: 14px; background: var(--flaeche); font-size: 24px; }
+.wahl [aria-pressed=true] { border-color: var(--text); }
+.wahl i { width: 26px; height: 26px; border-radius: 50%; }
+.ziel { display: flex; align-items: center; justify-content: space-between; border-radius: 14px; background: var(--flaeche); }
+.ziel .klein { font-size: 26px; line-height: 1; }
+#jubel { position: fixed; left: 50%; bottom: calc(var(--leiste) + 14px); z-index: 3; width: max-content; max-width: calc(100vw - 40px); padding: 10px 20px; border-radius: 22px; background: var(--orange); color: #000; font-weight: 600; text-align: center; opacity: 0; transform: translate(-50%, 12px); transition: opacity .25s, transform .25s; pointer-events: none; }
+#jubel.sichtbar { opacity: 1; transform: translate(-50%, 0); }

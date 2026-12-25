@@ -7,6 +7,9 @@ import { hilfe, deckBefunde } from './hilfe.js';
 import { ueben, setzeStatus, setzeStufe, heuteGeuebt } from './lernen.js';
 import { plan, bewerte, nimmZurueck } from './plan.js';
 import { sichere, pruefe, uebernimm, ladeFrage } from './sicherung.js';
+import { spieleAb, spiegle } from './video.js';
+import { setzePunkte, ergaenzeTagebuch, trageKombo, punkte, rang } from './punkte.js';
+import { profilSeite, profilBlatt, setzeProfil, setzeFarbe, zahl } from './profil.js';
 import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
 import { TABS, uebersicht, detail, meldung, einstellungen } from './ansichten.js';
 
@@ -32,7 +35,24 @@ async function ladeJson(datei) {
   }
 }
 
-function zeichne() {
+// Läuft gerade ein Video, bleibt es beim Auffrischen stehen. Nur der Rest wird neu gezeichnet.
+function zeigeDetail(html, auffrischen) {
+  const video = auffrischen && inhalt.querySelector('.videos iframe')?.closest('.videos');
+  const vorlage = document.createElement('template');
+  vorlage.innerHTML = html;
+  const platz = video && vorlage.content.querySelector('.videos');
+  if (!platz) {
+    inhalt.replaceChildren(vorlage.content);
+    return;
+  }
+  const neu = [...platz.parentElement.childNodes];
+  const stelle = neu.indexOf(platz);
+  for (const alt of [...video.parentElement.childNodes]) if (alt !== video) alt.remove();
+  video.before(...neu.slice(0, stelle));
+  video.after(...neu.slice(stelle + 1));
+}
+
+function zeichne(auffrischen = false) {
   gezeichnetAm = new Date().toDateString();
   const [weg, von] = location.hash.replace(/^#\/?/, '').split('/von/');
   const [bereich = 'skills', id, ...rest] = (weg || 'skills').split('/');
@@ -44,12 +64,12 @@ function zeichne() {
   }
   setzeOrt({ pfad: weg || 'skills', kette });
   const skill = bereich === 'skill' && daten?.skills.find((s) => s.id === id);
-  const tab = TABS.find((t) => t.id === (['skill', 'uebergang'].includes(bereich) ? 'skills' : bereich));
+  const tab = TABS.find((t) => t.id === ({ skill: 'skills', uebergang: 'skills', profil: 'ueben' }[bereich] ?? bereich));
   let titel = tab?.name ?? 'Nicht gefunden';
 
   if (ladefehler) inhalt.innerHTML = meldung('Das hat nicht geklappt', ladefehler);
   else if (skill) {
-    inhalt.innerHTML = detail(skill, daten);
+    zeigeDetail(detail(skill, daten), auffrischen);
     titel = skill.name;
   } else if (bereich === 'uebergang' && daten.uebergaenge.some((u) => u.id === id)) {
     const seite = uebergangsSeite(daten.uebergaenge.find((u) => u.id === id));
@@ -75,7 +95,10 @@ function zeichne() {
     inhalt.innerHTML = seite?.html ?? meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
     titel = seite?.titel ?? 'Nicht gefunden';
   } else if (bereich === 'ueben') inhalt.innerHTML = ueben(daten, sicherungsMeldung);
-  else if (bereich === 'skills') inhalt.innerHTML = uebersicht(daten);
+  else if (bereich === 'profil') {
+    inhalt.innerHTML = profilSeite(daten, sicherungsMeldung);
+    titel = 'Profil';
+  } else if (bereich === 'skills') inhalt.innerHTML = uebersicht(daten);
   else inhalt.innerHTML = meldung('Nicht gefunden', 'Diese Seite gibt es nicht.');
 
   document.title = `${titel} – Cardistry`;
@@ -123,11 +146,24 @@ function aktualisiere(fokus) {
   const offen = [...inhalt.querySelectorAll('details[open]')].map((d) => d.dataset.klappe);
   const chips = inhalt.querySelector('.chips')?.scrollLeft ?? 0;
   const hoehe = window.scrollY;
-  zeichne();
+  zeichne(true);
   for (const d of inhalt.querySelectorAll('details')) d.open = offen.includes(d.dataset.klappe);
   if (inhalt.querySelector('.chips')) inhalt.querySelector('.chips').scrollLeft = chips;
   window.scrollTo(0, hoehe);
   if (fokus) document.querySelector(fokus)?.focus({ preventScroll: true });
+}
+
+// Kurze Rückmeldung, wenn Punkte dazukommen.
+let jubelEnde;
+function juble(vorher) {
+  const jetzt = punkte();
+  if (jetzt <= vorher) return;
+  const [alt, neu] = [rang(vorher), rang(jetzt)];
+  const feld = document.getElementById('jubel');
+  feld.textContent = neu.nr > alt.nr ? `+${zahl(jetzt - vorher)} Punkte. Neuer Rang: ${neu.name}` : `+${zahl(jetzt - vorher)} Punkte`;
+  feld.classList.add('sichtbar');
+  clearTimeout(jubelEnde);
+  jubelEnde = setTimeout(() => feld.classList.remove('sichtbar'), neu.nr > alt.nr ? 4500 : 2200);
 }
 
 function aendereKombo(knopf) {
@@ -178,6 +214,7 @@ document.addEventListener('click', (e) => {
   }
   if ('zurueck' in ziel.dataset && !e.ctrlKey && !e.metaKey && !e.shiftKey) zurueckGetippt = true;
   const { kategorie, sortierung } = ziel.dataset;
+  const punkteVorher = punkte();
   if (kategorie) {
     merke({ kategorie });
     aktualisiere(`[data-kategorie="${CSS.escape(kategorie)}"]`);
@@ -191,6 +228,30 @@ document.addEventListener('click', (e) => {
   } else if ('lohnt' in ziel.dataset) {
     merke({ lohnt: !zustand.lohnt });
     aktualisiere('[data-lohnt]');
+  } else if ('nurfavoriten' in ziel.dataset) {
+    merke({ nurFavoriten: !zustand.nurFavoriten });
+    aktualisiere('[data-nurfavoriten]');
+  } else if (ziel.dataset.favorit) {
+    const { favorit } = ziel.dataset;
+    const dabei = zustand.favoriten.includes(favorit);
+    merke({ favoriten: dabei ? zustand.favoriten.filter((id) => id !== favorit) : [...zustand.favoriten, favorit] });
+    aktualisiere('[data-favorit]');
+  } else if (ziel.dataset.video) spieleAb(ziel);
+  else if ('spiegeln' in ziel.dataset) spiegle(ziel);
+  else if ('anpassen' in ziel.dataset) {
+    blatt.innerHTML = profilBlatt();
+    blatt.showModal();
+  } else if (ziel.dataset.symbol || ziel.dataset.farbe || ziel.dataset.ziel) {
+    const { symbol, farbe, ziel: schritt } = ziel.dataset;
+    if (schritt) merke({ ziel: Math.min(8, Math.max(1, zustand.ziel + Number(schritt))) });
+    else setzeProfil(symbol ? { symbol } : { farbe });
+    aktualisiere();
+    blatt.innerHTML = profilBlatt();
+    const wieder = symbol ? `[data-symbol="${symbol}"]` : farbe ? `[data-farbe="${farbe}"]` : `[data-ziel="${schritt}"]:enabled`;
+    (blatt.querySelector(wieder) ?? blatt.querySelector('[data-ziel]:enabled')).focus({ preventScroll: true });
+  } else if (ziel.dataset.kombogeuebt) {
+    trageKombo(kombos.finde(ziel.dataset.kombogeuebt));
+    aktualisiere('[data-kombogeuebt]');
   } else if (ziel.dataset.lexikonart) {
     merke({ lexikonArt: ziel.dataset.lexikonart });
     aktualisiere(`[data-lexikonart="${ziel.dataset.lexikonart}"]`);
@@ -230,6 +291,8 @@ document.addEventListener('click', (e) => {
     });
   } else if ('uebernehmen' in ziel.dataset) {
     uebernimm();
+    ergaenzeTagebuch();
+    setzeFarbe();
     blatt.close();
     sicherungsMeldung = 'Sicherung geladen.';
     aktualisiere('#sicherungsdatei');
@@ -247,16 +310,21 @@ document.addEventListener('click', (e) => {
     blatt.innerHTML = einstellungen();
     blatt.showModal();
   } else if ('schliessen' in ziel.dataset) blatt.close();
+  if (!('uebernehmen' in ziel.dataset)) juble(punkteVorher);
 });
 
 document.addEventListener('input', (e) => {
   if (e.target.id === 'komboname') kombos.benenne(e.target.closest('[data-kombo]').dataset.kombo, e.target.value);
+  if (e.target.id === 'profilname') {
+    setzeProfil({ name: e.target.value });
+    zeichne();
+  }
   if (e.target.id !== 'suche') return;
   suche = e.target.value;
   document.getElementById('treffer').innerHTML = trefferListe(daten, suche);
 });
 document.addEventListener('keydown', (e) => {
-  if (['suche', 'komboname'].includes(e.target.id) && e.key === 'Enter') e.target.blur(); // blendet die Handy-Tastatur aus
+  if (['suche', 'komboname', 'profilname'].includes(e.target.id) && e.key === 'Enter') e.target.blur(); // blendet die Handy-Tastatur aus
 });
 
 function zeigeSicherung(meldung, fokus) {
@@ -288,12 +356,14 @@ document.addEventListener('change', async (e) => {
   document.getElementById(id)?.focus({ preventScroll: true });
 });
 
+setzeFarbe();
 try {
   history.scrollRestoration = 'manual';
-  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge, lexikon, vorlagen] = await Promise.all(
-    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge', 'lexikon', 'kombos'].map((name) => ladeJson(`data/${name}.json`)));
+  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge, lexikon, vorlagen, raenge] = await Promise.all(
+    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge', 'lexikon', 'kombos', 'raenge'].map((name) => ladeJson(`data/${name}.json`)));
   daten = { skills, kategorien, stufen, uebergaenge, lexikon, vorlagen, ...fehlerhilfe };
   setzeEintraege(skills, lexikon);
+  setzePunkte({ skills, raenge });
 } catch (fehler) {
   ladefehler = fehler.message;
 }
@@ -301,7 +371,7 @@ addEventListener('hashchange', wechsle);
 wechsle();
 // Die App bleibt am Handy oft tagelang offen. Am neuen Tag den Plan auffrischen.
 document.addEventListener('visibilitychange', () => {
-  const tippt = ['suche', 'komboname'].includes(document.activeElement?.id);
+  const tippt = ['suche', 'komboname', 'profilname'].includes(document.activeElement?.id);
   if (!document.hidden && !tippt && gezeichnetAm !== new Date().toDateString()) aktualisiere();
 });
 

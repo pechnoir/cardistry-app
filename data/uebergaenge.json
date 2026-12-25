@@ -650,5 +650,331 @@
       }
     ],
     "achtung": "Lege die Hälfte ruhig ab. Ein sauberes Ende wirkt mehr als Tempo."
+  },
+  {
+    "id": "wash-zu-mechanics-grip",
+    "von": "wash",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die verteilten Karten werden wieder ein Deck.",
+    "schritte": [
+      {
+        "text": "Schiebe alle Karten zu einem Stapel zusammen.",
+        "linke": "Steht als Wand auf der {linken} Seite.",
+        "rechte": "Schiebt von der {rechten} Seite dagegen.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Klopfe die Kanten gerade.",
+        "linke": "Führt die {linke} Seite.",
+        "rechte": "Führt die {rechte} Seite.",
+        "halt": "Die Unterlage und beide Hände"
+      },
+      {
+        "text": "Hebe das Deck an.",
+        "linke": "Hält den Stapel unten ruhig.",
+        "rechte": "Greift von oben im [[biddle-grip]].",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege es in die andere Hand.",
+        "linke": "Nimmt das Deck im [[mechanics-grip]] auf.",
+        "rechte": "Lässt erst los, wenn es sicher liegt.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Stehen Karten über, klopfe noch einmal, bevor du anhebst."
+  },
+  {
+    "id": "strip-shuffle-zu-mechanics-grip",
+    "von": "strip-shuffle",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Der Stapel kommt vom Tisch in die Hand.",
+    "schritte": [
+      {
+        "text": "Schiebe alle Karten zu einem Stapel zusammen.",
+        "linke": "Steht als Wand auf der {linken} Seite.",
+        "rechte": "Schiebt von der {rechten} Seite dagegen.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Klopfe die Kanten gerade.",
+        "linke": "Führt die {linke} Seite.",
+        "rechte": "Führt die {rechte} Seite.",
+        "halt": "Die Unterlage und beide Hände"
+      },
+      {
+        "text": "Hebe das Deck an.",
+        "linke": "Hält den Stapel unten ruhig.",
+        "rechte": "Greift von oben im [[biddle-grip]].",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege es in die andere Hand.",
+        "linke": "Nimmt das Deck im [[mechanics-grip]] auf.",
+        "rechte": "Lässt erst los, wenn es sicher liegt.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Stehen Karten über, klopfe noch einmal, bevor du anhebst."
+  },
+  {
+    "id": "triple-cut-zu-mechanics-grip",
+    "von": "triple-cut",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Der neue Stapel kommt vom Tisch in die Hand.",
+    "schritte": [
+      {
+        "text": "Schiebe alle Karten zu einem Stapel zusammen.",
+        "linke": "Steht als Wand auf der {linken} Seite.",
+        "rechte": "Schiebt von der {rechten} Seite dagegen.",
+        "halt": "Die Unterlage"
+      },
+      {
+        "text": "Klopfe die Kanten gerade.",
+        "linke": "Führt die {linke} Seite.",
+        "rechte": "Führt die {rechte} Seite.",
+        "halt": "Die Unterlage und beide Hände"
+      },
+      {
+        "text": "Hebe das Deck an.",
+        "linke": "Hält den Stapel unten ruhig.",
+        "rechte": "Greift von oben im [[biddle-grip]].",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege es in die andere Hand.",
+        "linke": "Nimmt das Deck im [[mechanics-grip]] auf.",
+        "rechte": "Lässt erst los, wenn es sicher liegt.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Stehen Karten über, klopfe noch einmal, bevor du anhebst."
+  },
+  {
+    "id": "thumb-fan-zu-one-hand-close",
+    "von": "thumb-fan",
+    "nach": "one-hand-close",
+    "geprueft": false,
+    "kurz": "Der Fächer bleibt offen, und eine Hand übernimmt allein.",
+    "schritte": [
+      {
+        "text": "Halte den fertigen Fächer kurz still.",
+        "linke": "Hält den Drehpunkt unten.",
+        "rechte": "Stützt den Fächer am äußeren Rand.",
+        "halt": "{Linke} Hand am Drehpunkt"
+      },
+      {
+        "text": "Prüfe, ob der Daumen unten fest liegt. Nimm dann die andere Hand weg.",
+        "linke": "Hält den Fächer allein: Daumen vorne, Finger hinten.",
+        "rechte": "Löst sich langsam.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Strecke den Zeigefinger zur äußersten Karte. Jetzt beginnt der [[one-hand-close]].",
+        "linke": "Legt den Zeigefinger hinten an die äußere Kante.",
+        "rechte": "Bleibt als Sicherung darunter.",
+        "halt": "{Linker} Daumen und die übrigen Finger"
+      }
+    ],
+    "achtung": "Je kleiner der Fächer, desto leichter erreichst du die äußerste Karte."
+  },
+  {
+    "id": "riffle-fan-zu-one-hand-close",
+    "von": "riffle-fan",
+    "nach": "one-hand-close",
+    "geprueft": false,
+    "kurz": "Der Fächer bleibt offen, und eine Hand übernimmt allein.",
+    "schritte": [
+      {
+        "text": "Halte den fertigen Fächer kurz still.",
+        "linke": "Hält den Drehpunkt unten.",
+        "rechte": "Stützt den Fächer am äußeren Rand.",
+        "halt": "{Linke} Hand am Drehpunkt"
+      },
+      {
+        "text": "Prüfe, ob der Daumen unten fest liegt. Nimm dann die andere Hand weg.",
+        "linke": "Hält den Fächer allein: Daumen vorne, Finger hinten.",
+        "rechte": "Löst sich langsam.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Strecke den Zeigefinger zur äußersten Karte. Jetzt beginnt der [[one-hand-close]].",
+        "linke": "Legt den Zeigefinger hinten an die äußere Kante.",
+        "rechte": "Bleibt als Sicherung darunter.",
+        "halt": "{Linker} Daumen und die übrigen Finger"
+      }
+    ],
+    "achtung": "Je kleiner der Fächer, desto leichter erreichst du die äußerste Karte."
+  },
+  {
+    "id": "pressure-fan-zu-one-hand-close",
+    "von": "pressure-fan",
+    "nach": "one-hand-close",
+    "geprueft": false,
+    "kurz": "Der Fächer bleibt offen, und eine Hand übernimmt allein.",
+    "schritte": [
+      {
+        "text": "Halte den fertigen Fächer kurz still.",
+        "linke": "Hält den Drehpunkt unten.",
+        "rechte": "Stützt den Fächer am äußeren Rand.",
+        "halt": "{Linke} Hand am Drehpunkt"
+      },
+      {
+        "text": "Prüfe, ob der Daumen unten fest liegt. Nimm dann die andere Hand weg.",
+        "linke": "Hält den Fächer allein: Daumen vorne, Finger hinten.",
+        "rechte": "Löst sich langsam.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Strecke den Zeigefinger zur äußersten Karte. Jetzt beginnt der [[one-hand-close]].",
+        "linke": "Legt den Zeigefinger hinten an die äußere Kante.",
+        "rechte": "Bleibt als Sicherung darunter.",
+        "halt": "{Linker} Daumen und die übrigen Finger"
+      }
+    ],
+    "achtung": "Je kleiner der Fächer, desto leichter erreichst du die äußerste Karte."
+  },
+  {
+    "id": "one-hand-fan-zu-one-hand-close",
+    "von": "one-hand-fan",
+    "nach": "one-hand-close",
+    "geprueft": false,
+    "kurz": "Der Fächer bleibt offen, und eine Hand übernimmt allein.",
+    "schritte": [
+      {
+        "text": "Halte den fertigen Fächer kurz still.",
+        "linke": "Hält den Drehpunkt unten.",
+        "rechte": "Stützt den Fächer am äußeren Rand.",
+        "halt": "{Linke} Hand am Drehpunkt"
+      },
+      {
+        "text": "Prüfe, ob der Daumen unten fest liegt. Nimm dann die andere Hand weg.",
+        "linke": "Hält den Fächer allein: Daumen vorne, Finger hinten.",
+        "rechte": "Löst sich langsam.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Strecke den Zeigefinger zur äußersten Karte. Jetzt beginnt der [[one-hand-close]].",
+        "linke": "Legt den Zeigefinger hinten an die äußere Kante.",
+        "rechte": "Bleibt als Sicherung darunter.",
+        "halt": "{Linker} Daumen und die übrigen Finger"
+      }
+    ],
+    "achtung": "Je kleiner der Fächer, desto leichter erreichst du die äußerste Karte."
+  },
+  {
+    "id": "reverse-fan-zu-one-hand-close",
+    "von": "reverse-fan",
+    "nach": "one-hand-close",
+    "geprueft": false,
+    "kurz": "Der Fächer bleibt offen, und eine Hand übernimmt allein.",
+    "schritte": [
+      {
+        "text": "Halte den fertigen Fächer kurz still.",
+        "linke": "Hält den Drehpunkt unten.",
+        "rechte": "Stützt den Fächer am äußeren Rand.",
+        "halt": "{Linke} Hand am Drehpunkt"
+      },
+      {
+        "text": "Prüfe, ob der Daumen unten fest liegt. Nimm dann die andere Hand weg.",
+        "linke": "Hält den Fächer allein: Daumen vorne, Finger hinten.",
+        "rechte": "Löst sich langsam.",
+        "halt": "{Linke} Hand"
+      },
+      {
+        "text": "Strecke den Zeigefinger zur äußersten Karte. Jetzt beginnt der [[one-hand-close]].",
+        "linke": "Legt den Zeigefinger hinten an die äußere Kante.",
+        "rechte": "Bleibt als Sicherung darunter.",
+        "halt": "{Linker} Daumen und die übrigen Finger"
+      }
+    ],
+    "achtung": "Je kleiner der Fächer, desto leichter erreichst du die äußerste Karte."
+  },
+  {
+    "id": "arm-spread-zu-arm-spread-catch",
+    "von": "arm-spread",
+    "nach": "arm-spread-catch",
+    "geprueft": false,
+    "kurz": "Der Arm bleibt still, die andere Hand geht auf Fangposition.",
+    "schritte": [
+      {
+        "text": "Beende das Band kurz vor dem Ellenbogen.",
+        "linke": "Bleibt waagerecht, die Handfläche zeigt nach oben.",
+        "rechte": "Löst sich vorsichtig vom letzten Ende des Bandes.",
+        "halt": "{Linker} Unterarm"
+      },
+      {
+        "text": "Lass das Band einen Moment ruhen.",
+        "linke": "Bleibt ganz still.",
+        "rechte": "Öffnet sich zu einem C.",
+        "halt": "{Linker} Unterarm"
+      },
+      {
+        "text": "Geh auf Fangposition. Jetzt beginnt der [[arm-spread-catch]].",
+        "linke": "Macht sich für den kleinen Schwung bereit.",
+        "rechte": "Wartet knapp über dem Ellenbogen.",
+        "halt": "{Linker} Unterarm"
+      }
+    ],
+    "achtung": "Übe über einem Bett. Dann musst du heruntergefallene Karten nicht vom Boden sammeln."
+  },
+  {
+    "id": "mechanics-grip-zu-double-fan",
+    "von": "mechanics-grip",
+    "nach": "double-fan",
+    "geprueft": false,
+    "kurz": "Jede Hand bekommt eine Hälfte.",
+    "schritte": [
+      {
+        "text": "Hebe die obere Hälfte ab.",
+        "linke": "Hält die untere Hälfte im [[mechanics-grip]].",
+        "rechte": "Greift von oben wie im [[biddle-grip]] und nimmt die obere Hälfte.",
+        "halt": "Jede Hand hält ihre Hälfte"
+      },
+      {
+        "text": "Drehe die zweite Hälfte in die Handfläche.",
+        "linke": "Stützt kurz mit den Fingerspitzen.",
+        "rechte": "Dreht die Handfläche nach oben und lässt die Hälfte hineinsinken.",
+        "halt": "{Linke} Finger, bis der neue Griff sitzt"
+      },
+      {
+        "text": "Schiebe beide Hälften hoch. Jetzt beginnt der [[double-fan]].",
+        "linke": "Hält ihre Hälfte nur noch am unteren Ende.",
+        "rechte": "Macht dasselbe spiegelbildlich.",
+        "halt": "Jede Hand hält ihre Hälfte"
+      }
+    ],
+    "achtung": "Zeigen beide Bildseiten zu dir, sehen beide Fächer gleich aus."
+  },
+  {
+    "id": "double-fan-zu-mechanics-grip",
+    "von": "double-fan",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Zwei Fächer werden wieder ein Deck.",
+    "schritte": [
+      {
+        "text": "Schließe beide Fächer.",
+        "linke": "Schließt ihren Fächer mit den Fingern.",
+        "rechte": "Macht dasselbe.",
+        "halt": "Jede Hand hält ihre Hälfte"
+      },
+      {
+        "text": "Greife eine Hälfte von oben.",
+        "linke": "Lässt ihre Hälfte in den [[mechanics-grip]] sinken.",
+        "rechte": "Fasst ihre Hälfte an den kurzen Kanten wie im [[biddle-grip]].",
+        "halt": "Jede Hand hält ihre Hälfte"
+      },
+      {
+        "text": "Lege beide Hälften zusammen und mach sie bündig.",
+        "linke": "Nimmt das ganze Deck auf.",
+        "rechte": "Legt ihre Hälfte ab und lässt los.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Schließe zuerst die schwächere Hand. Danach hilft dir die andere."
   }
 ]

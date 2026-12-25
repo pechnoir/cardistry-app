@@ -321,6 +321,79 @@ const extra = {
     z.finger(200, 226); z.finger(318, 226); z.pfeil(370, 150, 378, 196, 370, 238); z.text(392, 200, 'zurück', 'start');
     z.text(250, 286, 'Rest des Decks');
   },
+  'riffle-fan'(z) {
+    for (let i = 0; i < 9; i++) z.faecher(200, 232, 70, 140, -62 + i * 11);
+    for (let i = 0; i < 5; i++) z.bogen(300 + i * 5, 60 + i * 5, 352 + i * 4, 96 + i * 4, 356 + i * 3, 156 + i * 3, i % 2 ? '#AEAEB2' : HELL, 3);
+    z.finger(200, 222); z.text(200, 288, 'Drehpunkt an der Ecke');
+    z.finger(298, 54); z.pfeil(110, 72, 190, 8, 270, 40); z.text(400, 60, 'Finger lösen', 'middle');
+  },
+  'reverse-fan'(z) {
+    for (let i = 12; i >= 0; i--) z.faecher(240, 222, 76, 140, -66 + i * 11);
+    z.finger(240, 212); z.text(240, 286, 'Drehpunkt'); z.pfeil(368, 100, 240, 10, 108, 104); z.text(240, 34, 'Daumen schiebt zurück');
+  },
+  'double-fan'(z) {
+    for (const x of [122, 358]) { for (let i = 0; i < 9; i++) z.faecher(x, 214, 52, 112, -56 + i * 14); z.finger(x, 206); }
+    z.text(240, 40, 'beide gleichzeitig'); z.text(122, 270, 'eine Hand'); z.text(358, 270, 'andere Hand');
+  },
+  'one-hand-close'(z) {
+    for (let i = 0; i < 9; i++) z.faecher(240, 226, 76, 140, -20 + i * 9);
+    z.finger(240, 214); z.text(240, 288, 'Daumen bleibt liegen'); z.finger(146, 104);
+    z.pfeil(166, 66, 250, 14, 344, 72); z.text(116, 90, 'Zeigefinger', 'end');
+  },
+  'hand-spread'(z) {
+    for (let i = 0; i < 15; i++) z.karte(100 + i * 20, 130 + Math.abs(i - 7) * 2, 72, 108, (i - 7) * 1.5, i % 2 ? '#D1D1D6' : '#E5E5EA');
+    z.finger(92, 120); z.finger(388, 120); z.text(92, 46, 'Daumen'); z.text(388, 46, 'Daumen');
+    z.bogen(60, 214, 110, 236, 190, 218, ORANGE, 8); z.bogen(290, 218, 370, 236, 420, 214, ORANGE, 8); z.text(240, 270, 'Finger stützen von unten');
+  },
+  'arm-spread-catch'(z) {
+    for (let i = 0; i < 12; i++) z.karte(110 + i * 22, 118 + (i % 3) * 4, 62, 7, i % 2 ? 6 : -4, i % 2 ? '#AEAEB2' : undefined);
+    z.karte(230, 214, 340, 34, 0, '#48484A'); z.pfeil(230, 192, 230, 168, 230, 150);
+    z.bogen(410, 88, 456, 120, 410, 152, ORANGE, 10); z.pfeil(392, 62, 260, 30, 118, 62);
+    z.text(250, 32, 'Fanghand fährt durch'); z.text(230, 266, 'Arm gibt weichen Schwung');
+  },
+  'boomerang'(z) {
+    z.pfeil(110, 226, 250, 60, 372, 66); z.pfeil(390, 88, 300, 170, 158, 236);
+    z.karte(110, 218, 58, 82, 24); z.karte(250, 112, 58, 82, 60); z.karte(390, 70, 58, 82, 100); z.karte(290, 184, 58, 82, 150);
+    z.finger(92, 254); z.text(120, 120, 'viel Drehung'); z.text(330, 262, 'gleitet zurück');
+  },
+  'card-throw'(z) {
+    z.karte(110, 168, 58, 82, 60); z.karte(220, 146, 58, 82, 95); z.karte(320, 132, 58, 82, 130);
+    z.finger(76, 184); z.finger(96, 150, 9); z.pfeil(130, 90, 240, 60, 366, 96);
+    z.bogen(430, 60, 452, 130, 430, 200, '#AEAEB2', 10); z.text(400, 246, 'weiches Ziel'); z.text(120, 262, 'Handgelenk dreht'); z.text(236, 50, 'flach und drehend');
+  },
+  'packet-toss'(z) {
+    for (let i = 0; i < 4; i++) z.karte(362, 96 + i * 7, 120, 5); for (let i = 0; i < 4; i++) z.karte(240, 76 + i * 7, 120, 5, 0, '#D1D1D6');
+    for (let i = 0; i < 4; i++) z.karte(118, 186 + i * 7, 120, 5, 0, '#AEAEB2');
+    z.pfeil(330, 58, 230, 14, 126, 82); z.bogen(52, 176, 60, 226, 118, 224, ORANGE, 8); z.bogen(184, 176, 176, 226, 118, 224, ORANGE, 8);
+    z.text(240, 134, 'bleibt flach'); z.text(362, 160, 'Wurfhand'); z.text(118, 266, 'Fanghand');
+  },
+  'deck-flip'(z) {
+    z.karte(120, 206, 130, 26); z.karte(180, 120, 130, 26, -60); z.karte(300, 120, 130, 26, 60, '#AEAEB2'); z.karte(360, 206, 130, 26, 0, '#AEAEB2');
+    z.pfeil(120, 160, 240, -50, 362, 158); z.text(120, 262, 'Start'); z.text(360, 262, 'andere Seite oben');
+  },
+  'isolation'(z) {
+    z.karte(240, 140, 92, 132); z.finger(240, 140, 8); z.text(240, 46, 'Karte bleibt am Punkt');
+    z.bogen(120, 200, 170, 240, 216, 214, ORANGE, 9); z.bogen(264, 214, 310, 240, 360, 200, '#8E8E93', 9);
+    z.pfeil(150, 262, 240, 282, 330, 262); z.text(84, 236, 'Hand'); z.text(404, 236, 'Hand');
+  },
+  'pirouette'(z) {
+    z.bogen(110, 130, 240, 84, 370, 130, HELL, 4); z.bogen(110, 130, 240, 176, 370, 130, HELL, 4);
+    z.karte(240, 130, 190, 12); z.bogen(240, 144, 240, 200, 240, 262, ORANGE, 18);
+    z.pfeil(140, 72, 240, 36, 336, 70); z.text(240, 34, 'waagerecht anschubsen'); z.text(268, 230, 'Finger senkrecht', 'start');
+  },
+  'wash'(z) {
+    [[120, 110, 20], [180, 170, -30], [240, 100, 70], [300, 176, 10], [350, 110, -50], [230, 190, 40], [160, 90, -70], [310, 90, 25], [380, 180, 80], [100, 180, 55]].forEach(([x, y, w], i) => z.karte(x, y, 58, 82, w, i % 2 ? '#AEAEB2' : undefined));
+    z.finger(160, 140, 20); z.finger(320, 140, 20); z.pfeil(130, 96, 170, 50, 214, 96); z.pfeil(350, 96, 310, 50, 266, 96); z.text(240, 278, 'große, flache Kreise');
+  },
+  'strip-shuffle'(z) {
+    for (let i = 0; i < 6; i++) z.karte(286, 140 + i * 9, 190, 6, 0, '#AEAEB2'); for (let i = 0; i < 2; i++) z.karte(200, 112 + i * 9, 190, 6);
+    z.finger(96, 116); z.finger(200, 92); z.text(170, 62, 'Päckchen festhalten'); z.pfeil(340, 214, 390, 214, 440, 214); z.text(320, 256, 'Deck herausziehen');
+    z.bogen(40, 200, 150, 200, 260, 200, '#636366', 4);
+  },
+  'triple-cut'(z) {
+    for (const [x, t] of [[100, '3'], [240, '2'], [380, '1']]) { for (let i = 0; i < 6; i++) z.karte(x, 190 - i * 9, 104, 6, 0, i % 2 ? '#AEAEB2' : undefined); z.text(x, 238, t); }
+    z.bogen(30, 200, 240, 200, 450, 200, '#636366', 4); z.pfeil(376, 122, 310, 76, 250, 122); z.pfeil(230, 122, 164, 76, 106, 122); z.text(240, 50, 'von Seite zu Seite stapeln'); z.text(240, 276, 'in dieser Reihenfolge ablegen');
+  },
   'ue-faro-1'(z) { verzahnt(z, 240, 140, 170, 56); for (const x of [190, 290]) { z.finger(x, 90); z.finger(x, 192); } z.text(240, 254, 'ein Drittel überlappt'); },
   'ue-faro-2'(z) {
     verzahnt(z, 240, 140, 170, 56); z.pfeil(60, 150, 50, 120, 60, 88); z.pfeil(420, 150, 430, 120, 420, 88);

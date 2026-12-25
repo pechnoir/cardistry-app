@@ -1,12 +1,12 @@
 // Fortschritt als Datei sichern und wieder laden.
-import { zustand, merke, bereinige, vorTagen } from './speicher.js';
+import { zustand, merke, bereinige, vorTagen, tagName } from './speicher.js';
 import { sicher } from './text.js';
 
 let geladen = null; // geprüfte Sicherung, die auf die Bestätigung wartet
 
 export async function sichere() {
   const datum = new Date();
-  const tag = `${datum.getFullYear()}-${String(datum.getMonth() + 1).padStart(2, '0')}-${String(datum.getDate()).padStart(2, '0')}`;
+  const tag = tagName(datum);
   const inhalt = JSON.stringify({ app: 'cardistry', version: 1, datum: datum.toISOString(), daten: zustand }, null, 2);
   const datei = new File([inhalt], `cardistry-sicherung-${tag}.json`, { type: 'application/json' });
   // Am Handy das Teilen-Menü ("In Dateien sichern"), sonst ein normaler Download.
