@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 const ORANGE = '#FF9F0A', HELL = '#F5F5F7';
 
-function zeichnung(links, B = 480, H = 300) {
+function zeichnung(links, B = 480, H = 300, schrift = 19) {
   const X = (x) => (links ? B - x : x);
   const W = (w) => (links ? -w : w);
   const teile = [];
@@ -27,8 +27,16 @@ function zeichnung(links, B = 480, H = 300) {
     bogen(x1, y1, xk, yk, x2, y2, farbe = HELL, dicke = 3) {
       teile.push(`<path d="M${X(x1)} ${y1}Q${X(xk)} ${yk} ${X(x2)} ${y2}" fill="none" stroke="${farbe}" stroke-width="${dicke}" stroke-linecap="round"/>`);
     },
+    // Finger als dicker Strich: orange arbeitet, grau hält nur.
+    glied(x1, y1, xk, yk, x2, y2, arbeitet) {
+      const d = `M${X(x1)} ${y1}Q${X(xk)} ${yk} ${X(x2)} ${y2}`;
+      teile.push(`<path d="${d}" fill="none" stroke="#141416" stroke-width="24" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${arbeitet ? ORANGE : '#8E8E93'}" stroke-width="18" stroke-linecap="round"/>`);
+    },
+    hand(x, y, b, h, wort = '') {
+      teile.push(`<rect x="${X(x) - b / 2}" y="${y - h / 2}" width="${b}" height="${h}" rx="16" fill="#5C4630"/><text x="${X(x)}" y="${y + 6}" text-anchor="middle">${wort}</text>`);
+    },
   };
-  return { api, svg: () => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${B} ${H}" width="${B}" height="${H}"><defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="${ORANGE}"/></marker></defs><rect width="${B}" height="${H}" fill="#141416"/><g font-family="-apple-system,system-ui,sans-serif" font-size="19" fill="${HELL}">${teile.join('')}</g></svg>\n` };
+  return { api, svg: () => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${B} ${H}" width="${B}" height="${H}"><defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="${ORANGE}"/></marker></defs><rect width="${B}" height="${H}" fill="#141416"/><g font-family="-apple-system,system-ui,sans-serif" font-size="${schrift}" fill="${HELL}">${teile.join('')}</g></svg>\n` };
 }
 
 const skizzen = {
@@ -55,12 +63,12 @@ const skizzen = {
   },
   'charlier-cut'(z) {
     // Blick auf die kurzen Kanten: zwei Päckchen in einer Hand.
-    z.karte(250, 92, 170, 26, 0); z.karte(236, 172, 170, 26, 42, '#AEAEB2');
+    z.karte(250, 92, 170, 26, 0); z.karte(262, 156, 170, 26, -30, '#AEAEB2');
     z.finger(154, 92); z.text(132, 98, 'Daumen', 'end');
     z.finger(346, 92); z.text(366, 98, 'Finger', 'start');
-    z.pfeil(322, 246, 344, 190, 304, 152);
-    z.finger(306, 262); z.text(286, 274, 'Zeigefinger schiebt', 'end');
-    z.text(250, 58, 'obere Hälfte'); z.text(132, 176, 'untere Hälfte', 'end');
+    z.pfeil(168, 200, 146, 160, 164, 122);
+    z.finger(206, 214); z.text(206, 256, 'Zeigefinger schiebt');
+    z.text(250, 58, 'obere Hälfte'); z.text(352, 186, 'untere Hälfte', 'start');
   },
   'overhand-shuffle'(z) {
     for (let i = 0; i < 7; i++) z.karte(322 + i * 5, 104, 13, 130, 0);
@@ -455,5 +463,289 @@ for (const [id, male] of Object.entries(extra)) {
     const z = zeichnung(links);
     male(z.api);
     fs.writeFileSync(new URL(`../media/skizzen/${id}${links ? '-links' : ''}.svg`, import.meta.url), z.svg());
+  }
+}
+
+// Bilder zwischen den Schritten (360 x 230). Name: s-<Trick>-<Schritt>.
+// Orange = dieser Finger arbeitet, grau = hält nur, braun = Handfläche.
+const DUNKEL = '#AEAEB2', WEISS = '#E5E5EA';
+const stapel = (z, n, x1, y1, xk, yk, x2, y2, d = 6) => { for (let i = 0; i < n; i++) z.bogen(x1, y1 + i * d, xk, yk + i * d, x2, y2 + i * d, i % 2 ? DUNKEL : HELL, 4); };
+function nachInnen(z, wort = 'Mitte zur Handfläche') {
+  z.hand(180, 30, 200, 36, 'Handfläche');
+  stapel(z, 5, 76, 134, 180, 48, 284, 134);
+  z.glied(92, 40, 40, 74, 64, 142, 1); z.glied(268, 40, 320, 74, 296, 142, 1);
+  z.pfeil(12, 146, 22, 146, 32, 146); z.pfeil(348, 146, 338, 146, 328, 146);
+  z.text(46, 184, 'Daumen'); z.text(316, 184, 'Finger');
+  z.pfeil(180, 176, 180, 160, 180, 134); z.text(180, 214, wort);
+}
+const luftgriff = (z, daumen = 0, finger = 0) => { // Blick auf die kurze Kante, Hand darunter
+  z.hand(184, 204, 200, 34, 'Handfläche');
+  z.glied(92, 194, 48, 140, 80, 74, daumen); z.glied(276, 194, 320, 140, 288, 74, finger);
+  z.text(44, 50, 'Daumen'); z.text(318, 50, 'Finger');
+};
+const wurfgriff = (z) => {
+  z.karte(140, 120, 150, 104, -12);
+  z.glied(330, 150, 270, 110, 206, 130, 0); z.glied(316, 70, 262, 44, 214, 60, 1);
+  z.text(262, 178, 'Daumen oben,'); z.text(262, 200, 'Mittelfinger unten'); z.text(250, 30, 'Zeigefinger an der Kante');
+};
+const daumenbogen = (z, dreh) => {
+  for (let i = 0; i < 9; i++) z.faecher(180, 196, 58, 112, dreh * (-60 + i * 11));
+  z.glied(180, 226, 180, 210, 180, 186, 0);
+  z.pfeil(180 - dreh * 118, 118, 180 - dreh * 60, 26, 180 + dreh * 74, 60);
+};
+const schritte = {
+  'biddle-grip-5'(z) {
+    z.hand(180, 30, 210, 34, 'Handfläche'); z.karte(180, 150, 210, 30);
+    z.glied(88, 40, 40, 84, 64, 152, 0); z.glied(272, 40, 320, 84, 296, 152, 0);
+    z.glied(210, 58, 244, 92, 196, 124, 1);
+    z.text(176, 96, 'Zeigefinger', 'end'); z.text(66, 194, 'Daumen'); z.text(286, 194, 'Mittel-/Ringfinger'); z.text(180, 220, 'von der Seite');
+  },
+  'fingerspitzengriff-5'(z) {
+    luftgriff(z); z.karte(184, 84, 176, 34); z.pfeil(184, 146, 184, 160, 184, 178); z.pfeil(184, 140, 184, 130, 184, 112);
+    z.text(200, 144, 'hier bleibt', 'start'); z.text(200, 164, 'Platz', 'start');
+  },
+  'z-grip-2'(z) {
+    z.karte(180, 142, 210, 20, 0, DUNKEL); z.karte(180, 164, 210, 20, 0, DUNKEL); z.karte(184, 106, 210, 20, 12);
+    z.glied(48, 24, 34, 60, 72, 86, 1); z.glied(326, 40, 342, 100, 294, 138, 0);
+    z.pfeil(50, 146, 42, 126, 50, 106); z.text(98, 40, 'Mittelfinger hebt', 'start'); z.text(180, 208, 'Daumen hält hinten = Drehpunkt'); z.text(24, 184, 'vorne', 'start'); z.text(336, 184, 'hinten', 'end');
+  },
+  'z-grip-4'(z) {
+    z.karte(180, 58, 210, 20); z.karte(176, 112, 210, 20, -12, DUNKEL); z.karte(180, 160, 210, 20, 0, DUNKEL);
+    z.glied(38, 60, 34, 110, 68, 132, 0); z.glied(326, 40, 346, 80, 288, 92, 1);
+    z.pfeil(318, 160, 328, 140, 320, 116); z.text(180, 30, 'erstes Drittel, schon gedreht'); z.text(180, 208, 'Daumen hebt, Zeigefinger hält vorne'); z.text(24, 184, 'vorne', 'start'); z.text(336, 184, 'hinten', 'end');
+  },
+  'z-grip-5'(z) {
+    z.karte(180, 118, 76, 116, 0, DUNKEL); z.karte(204, 112, 76, 116, 34, '#C7C7CC'); z.karte(164, 104, 76, 116, -30);
+    z.text(180, 26, 'von oben'); z.text(62, 80, 'oberes'); z.text(300, 80, 'mittleres'); z.text(180, 212, 'unteres Drittel');
+  },
+  'pinky-break-3'(z) {
+    z.karte(180, 146, 210, 28, 0, DUNKEL); z.karte(178, 102, 210, 28, -8);
+    z.glied(322, 30, 346, 70, 288, 84, 1); z.pfeil(316, 146, 326, 124, 316, 108);
+    z.text(300, 36, 'Daumen hebt hinten', 'end'); z.text(180, 200, 'nur ein kleiner Spalt'); z.text(24, 180, 'vorne', 'start'); z.text(336, 180, 'hinten', 'end');
+  },
+  'pinky-break-4'(z) {
+    z.hand(170, 208, 230, 30, 'Handfläche');
+    z.karte(160, 146, 190, 28, 0, DUNKEL); z.karte(158, 104, 190, 28, -6);
+    z.glied(276, 200, 318, 150, 256, 122, 1); z.text(180, 40, 'Kuppe des kleinen Fingers'); z.bogen(270, 50, 296, 80, 268, 108, ORANGE, 2);
+  },
+  'swing-cut-2'(z) {
+    z.karte(180, 128, 100, 146);
+    z.glied(196, 14, 200, 30, 196, 56, 0); z.glied(150, 14, 140, 30, 144, 56, 1); z.glied(180, 226, 180, 214, 180, 200, 0);
+    z.pfeil(126, 84, 96, 74, 68, 82); z.text(120, 38, 'Zeigefinger', 'end'); z.text(246, 38, 'Mittelfinger', 'start'); z.text(204, 220, 'Daumen', 'start');
+  },
+  'swing-cut-4'(z) {
+    z.karte(226, 118, 92, 136, 0, DUNKEL); z.karte(164, 130, 92, 136, -42);
+    z.glied(206, 226, 206, 212, 206, 190, 0); z.pfeil(214, 34, 146, 10, 78, 50);
+    z.text(228, 206, 'Daumen', 'start'); z.text(228, 224, 'bleibt stehen', 'start'); z.text(66, 200, 'obere Hälfte');
+  },
+  'swing-cut-5'(z) {
+    z.karte(150, 128, 92, 136, -24); z.karte(300, 112, 80, 124, 0, DUNKEL);
+    z.glied(30, 196, 44, 160, 88, 144, 1); z.glied(66, 22, 90, 34, 118, 56, 1);
+    z.text(36, 222, 'Daumen', 'start'); z.text(92, 22, 'Zeigefinger', 'start'); z.text(300, 206, 'Rest folgt');
+  },
+  'charlier-cut-1'(z) { luftgriff(z); z.karte(184, 84, 176, 36); z.text(184, 142, 'Luft zur Handfläche'); },
+  'charlier-cut-3'(z) {
+    luftgriff(z, 1); z.karte(184, 72, 176, 18); z.karte(202, 128, 176, 18, -28, DUNKEL);
+    z.pfeil(116, 96, 100, 118, 108, 144); z.text(184, 28, 'Daumen lässt nach');
+  },
+  'charlier-cut-4'(z) {
+    z.glied(208, 200, 150, 192, 140, 150, 1); luftgriff(z); z.karte(184, 72, 176, 18); z.karte(196, 114, 176, 18, -16, DUNKEL);
+    z.pfeil(104, 132, 96, 116, 104, 98); z.text(184, 28, 'Zeigefinger schiebt von unten');
+  },
+  'charlier-cut-5'(z) {
+    luftgriff(z); z.karte(188, 68, 176, 18, 8, DUNKEL); z.karte(204, 130, 172, 18, -26);
+    z.pfeil(116, 104, 100, 122, 108, 150); z.text(184, 28, 'obere Hälfte fällt');
+  },
+  'overhand-shuffle-3'(z) {
+    for (let i = 0; i < 6; i++) z.karte(234 + i * 6, 82, 14, 116, 0);
+    z.hand(110, 206, 170, 30, 'Handfläche'); z.karte(168, 136, 14, 112, -14, DUNKEL);
+    z.glied(60, 194, 84, 118, 150, 96, 1); z.pfeil(214, 34, 186, 40, 172, 62);
+    z.text(70, 76, 'Daumen'); z.text(270, 168, 'Rest geht hoch'); z.pfeil(300, 204, 300, 194, 300, 182);
+  },
+  'riffle-tisch-3'(z) {
+    z.karte(180, 178, 300, 5, 0, '#48484A'); stapel(z, 5, 40, 150, 170, 150, 226, 96);
+    z.glied(276, 140, 262, 120, 232, 120, 1); z.glied(110, 60, 100, 90, 112, 128, 0);
+    z.pfeil(258, 88, 262, 70, 256, 52); z.text(276, 164, 'Daumen hebt'); z.text(112, 44, 'Finger drücken leicht'); z.text(180, 212, 'von der Seite, eine Hälfte');
+  },
+  'riffle-bridge-3'(z) {
+    z.hand(180, 30, 200, 36, 'Handfläche'); stapel(z, 5, 76, 90, 180, 172, 284, 90);
+    z.glied(92, 40, 44, 54, 62, 100, 1); z.glied(268, 40, 316, 54, 298, 100, 0); z.glied(180, 62, 180, 90, 180, 118, 1);
+    z.pfeil(180, 168, 180, 176, 180, 190); z.text(46, 142, 'Daumen'); z.text(314, 142, 'Finger'); z.text(198, 76, 'Zeigefinger', 'start'); z.text(180, 220, 'Mitte von der Handfläche weg');
+  },
+  'riffle-bridge-4'(z) {
+    stapel(z, 4, 20, 90, 110, 140, 166, 60); stapel(z, 4, 340, 90, 250, 140, 194, 60);
+    z.glied(140, 14, 128, 30, 158, 54, 1); z.glied(220, 14, 232, 30, 202, 54, 1);
+    for (let i = 0; i < 4; i++) z.karte(i % 2 ? 214 : 146, 176 - i * 8, 110, 5, 0, i % 2 ? DUNKEL : WEISS);
+    z.pfeil(180, 84, 180, 104, 180, 128); z.text(100, 30, 'Daumen', 'end'); z.text(260, 30, 'Daumen', 'start'); z.text(180, 212, 'links, rechts, links, rechts');
+  },
+  'riffle-bridge-6'(z) { bruecke(z, 40); },
+  'cascade-4'(z) { bruecke(z, 4); },
+  'cascade-5'(z) {
+    stapel(z, 4, 70, 126, 180, 10, 290, 126); z.bogen(76, 168, 180, 110, 284, 168, DUNKEL, 4); z.bogen(82, 186, 180, 166, 278, 186, DUNKEL, 4);
+    z.glied(150, 20, 156, 34, 164, 58, 0); z.glied(210, 20, 204, 34, 196, 58, 0);
+    z.glied(20, 212, 30, 180, 56, 156, 1); z.glied(340, 212, 330, 180, 304, 156, 1);
+    z.pfeil(180, 100, 180, 116, 180, 130); z.text(180, 218, 'Finger öffnen sich langsam'); z.text(234, 30, 'Daumen halten', 'start');
+  },
+  'ribbon-spread-3'(z) {
+    z.karte(180, 170, 320, 5, 0, '#48484A'); for (let i = 0; i < 8; i++) z.karte(150 + i * 8, 160 - i * 9, 170, 6, 0, i % 2 ? DUNKEL : WEISS);
+    z.pfeil(104, 66, 150, 58, 196, 66); z.text(150, 40, 'oben etwas weiter'); z.text(180, 208, 'Kanten wie eine kleine Treppe');
+  },
+  'ribbon-spread-4'(z) {
+    z.karte(180, 178, 320, 5, 0, '#48484A'); for (let i = 0; i < 9; i++) z.karte(90 + i * 15, 166 - i * 1.5, 90, 5, -4, i % 2 ? DUNKEL : WEISS);
+    z.karte(250, 128, 100, 34); z.hand(262, 36, 130, 32, 'Handfläche'); z.glied(214, 48, 170, 80, 190, 138, 1); z.glied(316, 48, 344, 80, 310, 130, 0);
+    z.pfeil(268, 86, 290, 82, 300, 82); z.text(156, 92, 'Zeigefinger', 'end'); z.text(180, 214, 'er lässt Karte für Karte liegen');
+  },
+  'ribbon-turnover-2'(z) {
+    z.karte(180, 178, 320, 5, 0, '#48484A'); for (let i = 1; i < 9; i++) z.karte(90 + i * 26, 160, 88, 5, 10, i % 2 ? DUNKEL : WEISS);
+    z.karte(98, 142, 88, 5, 26, WEISS); z.glied(16, 206, 24, 170, 60, 146, 1); z.pfeil(50, 104, 58, 82, 82, 70); z.text(96, 62, 'erste Karte aufrichten', 'start'); z.text(180, 214, 'Finger darunter');
+  },
+  'ribbon-turnover-4'(z) {
+    z.karte(180, 178, 320, 5, 0, '#48484A'); for (let i = 0; i < 4; i++) { z.karte(56 + i * 24, 164, 80, 5, -10, DUNKEL); z.karte(236 + i * 24, 164, 80, 5, 10); }
+    [-60, -80, -100, -120].forEach((w, i) => z.karte(150 + i * 14, 134, 78, 5, w, i % 2 ? DUNKEL : WEISS));
+    z.glied(96, 26, 116, 44, 152, 82, 1); z.pfeil(194, 74, 228, 70, 262, 92); z.text(180, 214, 'Finger begleitet die Welle oben');
+  },
+  'thumb-fan-1'(z) {
+    z.karte(180, 100, 92, 132); z.hand(180, 206, 170, 34, 'Handfläche');
+    z.glied(104, 194, 100, 156, 146, 148, 0); z.glied(256, 194, 262, 156, 216, 150, 0);
+    z.text(92, 132, 'Daumen', 'end'); z.text(268, 132, 'Finger', 'start'); z.text(180, 24, 'oben ist alles frei');
+  },
+  'thumb-fan-4'(z) { daumenbogen(z, 1); z.glied(330, 30, 306, 40, 278, 80, 1); z.text(180, 22, 'Daumen schiebt'); z.text(92, 220, 'Drehpunkt'); },
+  'reverse-fan-3'(z) { daumenbogen(z, -1); z.glied(30, 30, 54, 40, 82, 80, 1); z.text(180, 22, 'Daumen schiebt'); z.text(268, 220, 'Drehpunkt'); },
+  'pressure-fan-2'(z) {
+    z.glied(290, 218, 250, 190, 200, 140, 0); z.karte(180, 96, 92, 140); z.glied(80, 218, 110, 184, 166, 150, 1); z.glied(180, 6, 180, 18, 180, 34, 0);
+    z.text(16, 150, 'Daumen', 'start'); z.text(16, 170, 'oben', 'start'); z.text(344, 150, 'Finger', 'end'); z.text(344, 170, 'darunter', 'end'); z.text(210, 20, 'andere Hand', 'start');
+  },
+  'pressure-fan-3'(z) {
+    z.hand(214, 30, 190, 34, 'Handfläche'); stapel(z, 5, 70, 134, 170, 40, 292, 146);
+    z.glied(300, 42, 342, 90, 302, 150, 1); z.glied(130, 214, 150, 180, 158, 128, 0); z.glied(20, 90, 34, 96, 62, 124, 0);
+    z.pfeil(338, 158, 336, 176, 322, 192); z.text(36, 72, 'Daumen'); z.text(118, 204, 'Zeigefinger', 'end'); z.text(118, 222, 'darunter', 'end'); z.text(168, 218, 'Mitte zur Handfläche', 'start');
+  },
+  'pressure-fan-4'(z) {
+    for (let i = 0; i < 9; i++) z.faecher(150, 200, 56, 118, -52 + i * 12);
+    z.glied(70, 226, 100, 214, 144, 188, 0); z.glied(330, 96, 306, 106, 268, 126, 1); z.pfeil(172, 50, 246, 52, 288, 84); z.text(330, 76, 'Finger'); z.text(330, 150, 'lassen los', 'end' ); z.text(196, 220, 'Drehpunkt', 'start');
+  },
+  'riffle-fan-2'(z) {
+    z.karte(196, 88, 92, 130, 14); z.glied(330, 206, 210, 212, 172, 152, 1); z.glied(50, 200, 100, 174, 158, 136, 0);
+    z.text(20, 150, 'Daumen', 'start'); z.text(344, 150, 'Zeigefinger', 'end'); z.text(344, 170, 'gekrümmt', 'end');
+  },
+  'riffle-fan-3'(z) { nachInnen(z); },
+  'card-spring-2'(z) { nachInnen(z); },
+  'card-spring-4'(z) {
+    z.hand(180, 26, 200, 34, 'Handfläche'); stapel(z, 4, 76, 112, 180, 26, 284, 112);
+    z.glied(92, 36, 40, 66, 64, 122, 0); z.glied(268, 36, 320, 66, 298, 126, 1);
+    z.karte(190, 146, 190, 5, -5); z.karte(176, 172, 190, 5, 4, DUNKEL); z.pfeil(324, 140, 332, 154, 322, 170);
+    z.text(46, 160, 'Daumen'); z.text(46, 180, 'hält'); z.text(180, 214, 'äußerste Karte springt zuerst');
+  },
+  'dribble-3'(z) { nachInnen(z); },
+  'dribble-4'(z) {
+    z.hand(180, 24, 200, 32, 'Handfläche'); stapel(z, 3, 76, 100, 180, 40, 284, 100);
+    z.glied(92, 32, 40, 60, 62, 108, 1); z.glied(268, 32, 320, 60, 298, 108, 1);
+    [130, 148, 166].forEach((y, i) => z.karte(180, y, 190, 5, i % 2 ? 3 : -3, i % 2 ? DUNKEL : WEISS));
+    z.hand(180, 206, 220, 32, 'andere Handfläche'); z.pfeil(318, 136, 318, 150, 318, 172); z.text(10, 142, 'unterste', 'start'); z.text(10, 162, 'zuerst', 'start');
+  },
+  'one-hand-fan-2'(z) {
+    for (const x of [200, 218, 236]) z.glied(x + 44, 218, x + 36, 176, x - 16, 140, 0);
+    z.karte(180, 100, 92, 138); z.glied(110, 226, 120, 190, 160, 154, 1);
+    z.text(16, 140, 'Daumen', 'start'); z.text(16, 160, 'vorne', 'start'); z.text(344, 130, 'Finger', 'end'); z.text(344, 150, 'dahinter', 'end');
+  },
+  'one-hand-fan-4'(z) {
+    for (let i = 0; i < 8; i++) z.faecher(170, 190, 56, 118, -30 + i * 11);
+    z.glied(96, 220, 130, 200, 196, 176, 1); z.pfeil(214, 160, 250, 152, 280, 172); z.pfeil(272, 210, 226, 224, 176, 212);
+    z.text(20, 172, 'Daumen', 'start'); z.text(344, 202, 'Finger', 'end'); z.text(344, 222, 'dahinter', 'end');
+  },
+  'one-hand-close-2'(z) {
+    for (let i = 0; i < 8; i++) z.faecher(170, 196, 56, 118, -40 + i * 13);
+    z.glied(170, 226, 280, 210, 304, 128, 1); z.text(170, 38, 'Zeigefinger an die Außenkante'); z.bogen(290, 48, 320, 70, 312, 108, ORANGE, 2);
+  },
+  'one-hand-close-3'(z) {
+    for (let i = 0; i < 4; i++) z.faecher(170, 196, 56, 118, -40 + i * 12);
+    z.glied(190, 226, 240, 190, 224, 106, 1); z.pfeil(310, 124, 300, 60, 226, 50); z.text(170, 34, 'schiebt alle mit'); z.glied(110, 226, 130, 212, 164, 186, 0); z.text(10, 184, 'Daumen', 'start'); z.text(10, 204, 'hält', 'start');
+  },
+  'giant-fan-1'(z) {
+    z.karte(180, 78, 84, 112); z.karte(180, 150, 84, 112, 0, DUNKEL); for (let i = 0; i < 5; i++) z.karte(180, 98 + i * 9, 84, 4, 0, i % 2 ? DUNKEL : WEISS);
+    z.bogen(236, 94, 250, 116, 236, 138, ORANGE, 3); z.text(256, 112, 'ein Drittel', 'start'); z.text(256, 132, 'verzahnt', 'start'); z.text(126, 60, 'obere Hälfte', 'end'); z.text(126, 190, 'untere Hälfte', 'end');
+  },
+  'faro-shuffle-4'(z) {
+    z.karte(100, 116, 136, 88); z.karte(260, 116, 136, 88, 0, DUNKEL);
+    z.glied(150, 14, 150, 40, 172, 66, 1); z.glied(210, 14, 210, 40, 188, 66, 1);
+    z.glied(80, 210, 80, 190, 80, 164, 0); z.glied(280, 210, 280, 190, 280, 164, 0); z.glied(80, 22, 80, 40, 80, 68, 0); z.glied(280, 22, 280, 40, 280, 68, 0);
+    z.text(180, 192, 'kurze Kanten'); z.text(180, 212, 'bündig'); z.bogen(180, 176, 180, 160, 180, 130, ORANGE, 2);
+  },
+  'faro-shuffle-5'(z) {
+    z.karte(106, 116, 136, 88, 6); z.karte(256, 116, 136, 88, -6, DUNKEL);
+    z.pfeil(60, 52, 100, 40, 146, 52); z.pfeil(304, 52, 264, 40, 218, 52); z.bogen(170, 62, 182, 48, 194, 62, ORANGE, 6);
+    z.text(180, 26, 'nur diese Ecke'); z.text(180, 204, 'hier bleibt noch ein Spalt');
+  },
+  'hindu-shuffle-3'(z) {
+    z.karte(184, 100, 100, 146, 0, DUNKEL); z.karte(180, 94, 100, 146);
+    z.glied(60, 84, 92, 80, 128, 74, 1); z.glied(306, 84, 270, 80, 234, 74, 1);
+    z.glied(100, 190, 112, 172, 134, 150, 0); z.glied(264, 190, 252, 172, 232, 150, 0);
+    z.text(60, 50, 'Daumen'); z.text(300, 50, 'Mittelfinger'); z.text(180, 218, 'andere Hand hält das hintere Ende');
+  },
+  'hindu-shuffle-4'(z) {
+    z.karte(180, 144, 92, 126, 0, DUNKEL); z.karte(180, 82, 92, 126);
+    z.glied(70, 70, 100, 68, 132, 62, 1); z.glied(290, 70, 260, 68, 228, 62, 1); z.pfeil(300, 126, 302, 156, 300, 190); z.text(288, 166, 'zu dir', 'end' );
+    z.text(116, 190, 'Rest', 'end'); z.text(70, 38, 'Päckchen bleibt');
+  },
+  'strip-shuffle-3'(z) {
+    z.karte(214, 124, 150, 96, 0, DUNKEL); z.karte(140, 116, 150, 96);
+    z.glied(110, 206, 112, 190, 118, 160, 1); z.glied(110, 22, 112, 40, 118, 70, 1); z.pfeil(300, 124, 318, 124, 340, 124);
+    z.text(134, 34, 'Mittelfinger', 'start'); z.text(134, 206, 'Daumen', 'start'); z.text(304, 200, 'Rest heraus');
+  },
+  'arm-spread-catch-5'(z) {
+    for (let i = 0; i < 9; i++) z.karte(70 + i * 22, 96 + (i % 2 ? 4 : -4), 60, 5, i % 2 ? 6 : -6, i % 2 ? DUNKEL : WEISS);
+    z.glied(340, 54, 300, 52, 284, 70, 1); z.glied(340, 146, 300, 146, 284, 122, 1); z.pfeil(256, 146, 190, 156, 120, 146); z.text(316, 30, 'offenes C'); z.karte(170, 196, 320, 20, 0, '#4A3B2C'); z.text(170, 176, 'Arm ist schon tiefer');
+  },
+  'boomerang-2'(z) { wurfgriff(z); },
+  'boomerang-3'(z) {
+    z.bogen(236, 196, 244, 160, 236, 124, '#5C4630', 38); z.bogen(236, 122, 224, 82, 172, 84, '#5C4630', 32); z.karte(110, 90, 82, 58, 8);
+    z.pfeil(300, 90, 270, 36, 196, 44); z.text(262, 176, 'Unterarm', 'start'); z.text(202, 90, 'Hand'); z.text(180, 24, 'von oben gesehen'); z.text(20, 222, 'Handfläche zum Unterarm', 'start');
+  },
+  'deck-flip-3'(z) {
+    z.hand(180, 206, 200, 32, 'Handfläche'); z.karte(184, 122, 130, 26, -28);
+    z.glied(96, 194, 40, 168, 50, 118, 0); z.glied(266, 194, 306, 160, 262, 118, 1); z.pfeil(268, 84, 236, 46, 170, 58);
+    z.text(12, 90, 'Daumen offen', 'start'); z.text(286, 72, 'Finger', 'start'); z.text(286, 92, 'schubsen', 'start'); z.text(180, 26, 'Blick auf die kurze Kante');
+  },
+  'isolation-2'(z) {
+    z.glied(340, 92, 300, 92, 200, 98, 0); z.glied(340, 128, 300, 128, 200, 126, 0); z.karte(150, 112, 170, 110);
+    z.glied(340, 50, 280, 40, 206, 72, 1); z.glied(340, 170, 280, 180, 206, 152, 1);
+    z.text(200, 28, 'Zeigefinger oben'); z.text(200, 212, 'kleiner Finger oben');
+  },
+  'isolation-4'(z) {
+    z.karte(180, 100, 90, 126); z.pfeil(70, 190, 180, 204, 290, 190); z.text(180, 222, 'Hand'); z.pfeil(236, 100, 200, 100, 150, 100); z.glied(330, 130, 300, 100, 254, 100, 1);
+    z.text(300, 70, 'Daumen'); z.text(180, 24, 'Karte bleibt am Punkt');
+  },
+  'pirouette-3'(z) {
+    z.karte(190, 104, 130, 92); z.glied(190, 226, 190, 190, 190, 112, 0); z.glied(20, 60, 60, 50, 122, 62, 1); z.glied(26, 116, 70, 116, 126, 78, 1);
+    z.pfeil(140, 36, 200, 14, 262, 40); z.text(210, 184, 'Zeigefinger', 'start'); z.text(210, 204, 'unter der Mitte', 'start'); z.text(16, 156, 'Daumen und', 'start'); z.text(16, 176, 'Zeigefinger', 'start');
+  },
+  'hand-spread-3'(z) {
+    for (let i = 0; i < 9; i++) z.karte(90 + i * 22, 100 - i, 64, 96, -14 + i * 3.5, i % 2 ? '#D1D1D6' : WEISS);
+    z.glied(24, 190, 50, 130, 104, 112, 1); z.glied(336, 190, 312, 130, 258, 110, 1); z.pfeil(120, 176, 180, 190, 240, 176); z.text(180, 26, 'Daumen oben'); z.text(180, 216, 'Finger stützen von unten');
+  },
+  'rosetta-shuffle-3'(z) {
+    for (let i = 0; i < 9; i++) z.karte(180, 112, 74, 108, i * 20, i % 2 ? '#D1D1D6' : WEISS);
+    [[180, 74], [214, 100], [202, 142], [158, 142], [146, 100]].forEach(([x, y]) => z.finger(x, y, 11));
+    z.pfeil(258, 60, 290, 112, 256, 166); z.pfeil(102, 166, 70, 112, 104, 60); z.text(180, 218, 'alle Fingerspitzen drehen mit');
+  },
+  'triple-cut-5'(z) {
+    z.karte(70, 122, 72, 104, 0, DUNKEL); z.karte(180, 122, 72, 104); z.karte(290, 122, 72, 104);
+    z.pfeil(290, 60, 236, 26, 188, 58); z.pfeil(172, 184, 122, 222, 76, 186); z.text(290, 34, '1.'); z.text(180, 216, '2.');
+  },
+};
+function bruecke(z, hoch) { // Brücke: Mitte oben bei den Daumen, Handflächen außen an den Enden
+  stapel(z, 5, 84, 146, 180, hoch, 276, 146);
+  z.hand(34, 156, 34, 100); z.hand(326, 156, 34, 100);
+  z.glied(44, 198, 60, 204, 78, 184, 1); z.glied(316, 198, 300, 204, 282, 184, 1);
+  const y = (146 + hoch) / 2;
+  z.glied(120, y - 38, 146, y - 36, 168, y - 12, 0); z.glied(240, y - 38, 214, y - 36, 192, y - 12, 0);
+  z.pfeil(66, 96, 60, 112, 64, 136); z.pfeil(294, 96, 300, 112, 296, 136); z.pfeil(180, 168, 180, 156, 180, y + 42);
+  z.text(100, y - 34, 'Daumen', 'end'); z.text(180, 194, 'Mitte nach oben'); z.text(180, 218, 'Enden nach unten');
+}
+for (const [id, male] of Object.entries(schritte)) {
+  for (const links of [false, true]) {
+    const z = zeichnung(links, 360, 230, 16);
+    male(z.api);
+    fs.writeFileSync(new URL(`../media/skizzen/s-${id}${links ? '-links' : ''}.svg`, import.meta.url), z.svg());
   }
 }

@@ -1,6 +1,6 @@
 // Offline-Nutzung: zuerst das Netz (damit Änderungen sofort ankommen),
 // bei fehlendem oder langsamem Netz die gespeicherte Fassung.
-const CACHE = 'cardistry-11';
+const CACHE = 'cardistry-12';
 const GRUNDLAGE = ['./', 'css/app.css', 'js/app.js', 'js/ansichten.js', 'js/bausteine.js', 'js/hilfe.js', 'js/uebergang.js', 'js/lexikon.js', 'js/kombos.js', 'js/plan.js', 'js/sicherung.js', 'js/lernen.js', 'js/fehler.js',
   'js/text.js', 'js/suche.js', 'js/pfad.js', 'js/lernzeit.js', 'js/runde.js', 'js/staerken.js', 'js/wischen.js', 'js/speicher.js', 'js/video.js', 'js/punkte.js', 'js/profil.js',
   'data/skills.json', 'data/kategorien.json', 'data/lernstufen.json', 'data/fehlerhilfe.json', 'data/uebergaenge.json', 'data/lexikon.json', 'data/kombos.json', 'data/raenge.json', 'data/lernpfad.json', 'manifest.webmanifest',
@@ -15,10 +15,10 @@ self.addEventListener('install', (e) => {
     const { ursachen } = await (await cache.match('data/fehlerhilfe.json')).json();
     const uebergaenge = await (await cache.match('data/uebergaenge.json')).json();
     const bilder = [...uebergaenge.flatMap((u) => u.schritte.map((s) => s.bild).filter(Boolean)),
-      ...skills.flatMap((s) => s.medien ?? []), ...ursachen.flatMap((u) => Object.values(u.bilder ?? {}))]
+      ...skills.flatMap((s) => [...(s.medien ?? []), ...Object.values(s.schrittbilder ?? {})]), ...ursachen.flatMap((u) => Object.values(u.bilder ?? {}))]
       .filter((m) => m.typ !== 'clip')
       .flatMap((m) => [m.datei, m.dateiLinkshaender]).filter(Boolean);
-    await Promise.allSettled(bilder.map((b) => cache.add(b)));
+    await Promise.allSettled([...new Set(bilder)].map((b) => cache.add(b)));
     await self.skipWaiting();
   })());
 });

@@ -53,7 +53,12 @@ for (const s of skills) {
     if (!['bild', 'infografik', 'clip'].includes(m.typ)) melde(s, `unbekannter Medientyp "${m.typ}"`);
     for (const d of [m.datei, m.dateiLinkshaender].filter(Boolean)) pruefeDatei(s, d);
   }
-  const texte = [s.kurz, s.erklaerung, ...s.schritte, ...(s.fehler ?? []).flatMap((f) => [f.fehler, f.tipp]),
+  for (const [nr, b] of Object.entries(s.schrittbilder ?? {})) {
+    if (!s.schritte[nr - 1]) melde(s, `schrittbilder: Schritt ${nr} gibt es nicht`);
+    if (!b.beschreibung) melde(s, `schrittbilder: Schritt ${nr} braucht eine beschreibung`);
+    for (const d of [b.datei, b.dateiLinkshaender].filter(Boolean)) pruefeDatei(s, d);
+  }
+  const texte = [...Object.values(s.schrittbilder ?? {}).map((b) => b.beschreibung), s.kurz, s.erklaerung, ...s.schritte, ...(s.fehler ?? []).flatMap((f) => [f.fehler, f.tipp]),
     ...(s.medien ?? []).map((m) => m.beschreibung)];
   for (const t of texte) pruefeText(s, t);
   for (const t of [s.kurz, s.erklaerung, ...s.schritte, ...(s.fehler ?? []).map((f) => f.tipp)]) {

@@ -118,7 +118,7 @@ const ARTEN = [['alle', 'Alle'], ['klassiker', 'Klassiker'], ['vorschlag', 'Zum 
 
 export function komboListe({ vorlagen, skills }) {
   const eigene = zustand.kombos.map((k) => mitWertung(k, skills));
-  const reihe = (liste) => sortiere(liste, zustand.komboSortierung, zustand.komboAbsteigend);
+  const reihe = (liste) => sortiere(liste, zustand.komboSortierung, zustand.komboAbsteigend, komboZeit);
   if (suchen.kombos.trim()) {
     const liste = sucheIn([...eigene, ...reihe(vorlagen)], suchen.kombos, (k) => ({ name: k.name, auch: k.skills.map(eintragName).join(' '), sonst: text(k.kurz) }));
     return liste.length ? `${anzahl(liste.length, 'Kombo', 'Kombos')}${karten(liste)}` : nichts;

@@ -82,6 +82,13 @@
       "Lege den Zeigefinger leicht gekrümmt oben auf das Deck.",
       "Hebe das Deck an und nimm die {linke} Hand weg."
     ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-biddle-grip-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-biddle-grip-5-links.svg",
+        "beschreibung": "Der Zeigefinger ist gekrümmt und berührt das Deck nur mit der Kuppe. Daumen, Mittel- und Ringfinger tragen das Gewicht."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -268,6 +275,13 @@
       "Stütze die kurzen Kanten leicht mit Zeigefinger und kleinem Finger.",
       "Prüfe den Platz: Zwischen Deck und Handfläche sollte mindestens ein Finger passen."
     ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-fingerspitzengriff-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-fingerspitzengriff-5-links.svg",
+        "beschreibung": "Das Deck liegt nur an den Fingerspitzen. Zwischen Deck und Handfläche bleibt Luft."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -327,6 +341,23 @@
       "Drehe auch dieses Päckchen, bis alle drei im Zickzack liegen.",
       "Halte kurz still und schau, ob alle drei Päckchen etwa gleich dick sind."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-z-grip-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-z-grip-2-links.svg",
+        "beschreibung": "Der Mittelfinger hebt vorne an. Der Daumen hält hinten nur dagegen und lässt nicht los."
+      },
+      "4": {
+        "datei": "media/skizzen/s-z-grip-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-z-grip-4-links.svg",
+        "beschreibung": "Jetzt ist es umgekehrt: Der Daumen hebt hinten, der Zeigefinger hält vorne."
+      },
+      "5": {
+        "datei": "media/skizzen/s-z-grip-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-z-grip-5-links.svg",
+        "beschreibung": "Von oben: Das obere und das mittlere Päckchen zeigen in verschiedene Richtungen. So entsteht das Z."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip",
       "biddle-grip"
@@ -388,6 +419,18 @@
       "Lass die Karten wieder ab. Nur die weiche Haut der Fingerkuppe bleibt dazwischen.",
       "Nimm die {rechte} Hand weg. Von vorne sieht das Deck geschlossen aus."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-pinky-break-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-pinky-break-3-links.svg",
+        "beschreibung": "Nur der Daumen hebt an, und nur ein kleines Stück. Mittel- und Ringfinger halten das Deck vorne geschlossen."
+      },
+      "4": {
+        "datei": "media/skizzen/s-pinky-break-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-pinky-break-4-links.svg",
+        "beschreibung": "Der kleine Finger kommt von der Seite und legt nur seine Kuppe in den Spalt."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip",
       "biddle-grip"
@@ -475,6 +518,23 @@
       "Nimm das Päckchen zwischen {linken} Daumen und Zeigefinger auf und lass es in den [[mechanics-grip]] sinken.",
       "Lege die restlichen Karten aus der {rechten} Hand obendrauf."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-swing-cut-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-swing-cut-2-links.svg",
+        "beschreibung": "Nur der Zeigefinger hebt an. Der Mittelfinger hält vorne die unteren Karten, der Daumen hält hinten beide Teile."
+      },
+      "4": {
+        "datei": "media/skizzen/s-swing-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-swing-cut-4-links.svg",
+        "beschreibung": "Der Zeigefinger schiebt die obere Hälfte zur Seite. Der Daumen bleibt an der hinteren Kante stehen."
+      },
+      "5": {
+        "datei": "media/skizzen/s-swing-cut-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-swing-cut-5-links.svg",
+        "beschreibung": "{Linker} Daumen und Zeigefinger fassen zu. Erst wenn sie halten, lässt die {rechte} Hand los."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip",
       "biddle-grip"
@@ -535,6 +595,28 @@
       "Schiebe weiter, bis die obere Hälfte an ihr vorbei nach unten fällt.",
       "Nimm den Zeigefinger weg und schließe beide Hälften."
     ],
+    "schrittbilder": {
+      "1": {
+        "datei": "media/skizzen/s-charlier-cut-1.svg",
+        "dateiLinkshaender": "media/skizzen/s-charlier-cut-1-links.svg",
+        "beschreibung": "Blick auf die kurze Kante: Daumen und Finger halten nur die Seiten. Die Handfläche berührt das Deck nicht."
+      },
+      "3": {
+        "datei": "media/skizzen/s-charlier-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-charlier-cut-3-links.svg",
+        "beschreibung": "Nur der Daumen gibt nach. Mittel- und Ringfinger bleiben am Platz, dort kippt die untere Hälfte wie an einem Scharnier."
+      },
+      "4": {
+        "datei": "media/skizzen/s-charlier-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-charlier-cut-4-links.svg",
+        "beschreibung": "Der Zeigefinger krümmt sich unter die untere Hälfte und streckt sich dann. Der Daumen macht etwas Platz."
+      },
+      "5": {
+        "datei": "media/skizzen/s-charlier-cut-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-charlier-cut-5-links.svg",
+        "beschreibung": "Die untere Hälfte ist jetzt oben und lehnt am Daumen. Die andere Hälfte fällt zur Handfläche."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -606,6 +688,13 @@
       "Ziehe das nächste Päckchen auf das vorherige.",
       "Wiederhole das, bis alle Karten in der {linken} Hand liegen."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-overhand-shuffle-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-overhand-shuffle-3-links.svg",
+        "beschreibung": "Der Daumen drückt leicht auf die äußerste Fläche und hält ein paar Karten fest. Die übrigen Finger bilden unten die Ablage."
+      }
+    },
     "voraussetzungen": [],
     "fehler": [
       {
@@ -662,6 +751,13 @@
       "Lass die Karten von beiden Daumen langsam und abwechselnd fallen.",
       "Schiebe die verzahnten Hälften vorsichtig zusammen."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-riffle-tisch-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-riffle-tisch-3-links.svg",
+        "beschreibung": "Von der Seite: Der Daumen zieht die Ecke nach oben. Die übrigen Finger halten die Hälfte auf dem Tisch."
+      }
+    },
     "voraussetzungen": [],
     "fehler": [
       {
@@ -715,12 +811,29 @@
     "schritte": [
       "Halte in jeder Hand eine Hälfte: Daumen an der einen kurzen Kante, Mittel- und Ringfinger an der anderen.",
       "Stütze die Rückseite jeder Hälfte mit dem gekrümmten Zeigefinger.",
-      "Biege beide Hälften leicht und bringe die Daumenseiten dicht zusammen.",
+      "Drücke mit den Zeigefingern von hinten auf die Mitte. Sie wölbt sich nach außen, also von der Handfläche weg. Bringe dann die Daumenseiten dicht zusammen.",
       "Lass die Karten von beiden Daumen abwechselnd fallen, bis sie sich etwas überlappen.",
       "Lege beide Daumen oben auf die verzahnte Stelle. Die Finger stützen die Karten von unten.",
-      "Biege die äußeren Enden nach unten, bis ein Bogen entsteht.",
+      "Biege die äußeren Enden nach unten, bis ein Bogen entsteht. Die Mitte wölbt sich nach oben zu den Daumen.",
       "Lockere den Druck der Finger langsam. Die Karten fallen flach zusammen."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-riffle-bridge-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-riffle-bridge-3-links.svg",
+        "beschreibung": "Der Zeigefinger drückt die Mitte von der Handfläche weg. Der Daumen zieht sein Ende dabei etwas zurück, die Finger halten das andere Ende."
+      },
+      "4": {
+        "datei": "media/skizzen/s-riffle-bridge-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-riffle-bridge-4-links.svg",
+        "beschreibung": "Nur die Daumen geben nach, Karte für Karte. Zeigefinger und übrige Finger halten die Spannung."
+      },
+      "6": {
+        "datei": "media/skizzen/s-riffle-bridge-6.svg",
+        "dateiLinkshaender": "media/skizzen/s-riffle-bridge-6-links.svg",
+        "beschreibung": "Die Handflächen liegen außen an den Enden. Die Finger führen die Enden nach unten, die Daumen halten die Mitte oben."
+      }
+    },
     "voraussetzungen": [
       "riffle-tisch"
     ],
@@ -784,6 +897,18 @@
       "Drücke leicht nach unten und bewege die Hand gerade nach {rechts}.",
       "Lass die Karten dabei nacheinander unter dem Zeigefinger herausgleiten."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-ribbon-spread-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-ribbon-spread-3-links.svg",
+        "beschreibung": "Von der Seite: Die oberen Karten liegen etwas weiter in Zugrichtung als die unteren."
+      },
+      "4": {
+        "datei": "media/skizzen/s-ribbon-spread-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-ribbon-spread-4-links.svg",
+        "beschreibung": "Der Zeigefinger liegt an der Seite, von der du wegziehst. Er lässt immer nur die unterste Karte los."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip"
     ],
@@ -847,6 +972,18 @@
       "Halte den Druck gleichmäßig. Der {linke} Daumen bleibt der Drehpunkt.",
       "Schließe den Fächer in der Gegenrichtung."
     ],
+    "schrittbilder": {
+      "1": {
+        "datei": "media/skizzen/s-thumb-fan-1.svg",
+        "dateiLinkshaender": "media/skizzen/s-thumb-fan-1-links.svg",
+        "beschreibung": "Daumen und Finger klemmen nur das unterste Stück. Je mehr Karte oben frei ist, desto größer wird der Fächer."
+      },
+      "4": {
+        "datei": "media/skizzen/s-thumb-fan-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-thumb-fan-4-links.svg",
+        "beschreibung": "Der {rechte} Daumen wandert außen herum. Der {linke} Daumen hält unten still."
+      }
+    },
     "linkshaenderHinweis": "Gespiegelt zeigt der Fächer bei vielen Standard-Decks leere Ecken statt der Kartenwerte. Das liegt am Aufdruck, nicht an deiner Technik. Decks mit Werten in allen vier Ecken lösen das.",
     "voraussetzungen": [
       "mechanics-grip"
@@ -906,12 +1043,24 @@
     "erklaerung": "Du spannst das Deck zwischen Daumen und Fingern. Dann lässt du die Karten einzeln von den Fingern in die andere Hand springen. Das Biegen und langsame Lösen kennst du schon vom [[riffle-bridge]].",
     "schritte": [
       "Halte das Deck mit der {rechten} Hand ähnlich wie im [[biddle-grip]]: Daumen an der einen kurzen Kante, Mittel- und Ringfinger an der anderen.",
-      "Drücke die Enden zusammen, sodass sich die Mitte zu deiner Handfläche wölbt.",
+      "Drücke die Enden zusammen, sodass sich die Mitte nach innen wölbt, also zur Handfläche.",
       "Halte die {linke} Hand geöffnet etwa eine Handbreit davor.",
       "Erhöhe den Druck langsam, bis sich die Karten nacheinander von den Fingern lösen.",
       "Fange sie mit der {linken} Hand und bremse sie mit den Fingern.",
       "Vergrößere den Abstand erst, wenn der Strom gleichmäßig ist."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-card-spring-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-card-spring-2-links.svg",
+        "beschreibung": "Daumen und Finger drücken aufeinander zu. Die Mitte kommt der Handfläche entgegen, die Enden zeigen zur Fanghand."
+      },
+      "4": {
+        "datei": "media/skizzen/s-card-spring-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-card-spring-4-links.svg",
+        "beschreibung": "Der Daumen hält. Die Karten rutschen von den Kuppen der Finger, die äußerste zuerst."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip",
       "riffle-bridge"
@@ -978,6 +1127,18 @@
       "Gib dort etwas Druck nach. Die Verzahnung läuft dann zur anderen Ecke weiter.",
       "Schiebe die Hälften nur ein Stück ineinander und halte sie dort."
     ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-faro-shuffle-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-faro-shuffle-4-links.svg",
+        "beschreibung": "Die Zeigefinger liegen außen über der Stelle, an der sich die Hälften berühren. Sie halten beide auf gleicher Höhe."
+      },
+      "5": {
+        "datei": "media/skizzen/s-faro-shuffle-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-faro-shuffle-5-links.svg",
+        "beschreibung": "Nur eine Ecke bekommt Druck. An der anderen Ecke darf noch ein kleiner Spalt sein."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -1035,11 +1196,23 @@
       "Verzahne zwei Hälften, zum Beispiel mit dem [[riffle-bridge|Riffle in der Hand]] oder dem [[faro-shuffle]].",
       "Lege beide Daumen oben auf die verzahnte Stelle.",
       "Schiebe die Finger unter die äußeren kurzen Enden.",
-      "Biege die Enden nach unten, bis ein deutlicher Bogen entsteht.",
+      "Biege die Enden nach unten, bis ein deutlicher Bogen entsteht. Die Mitte wölbt sich nach oben zu den Daumen.",
       "Halte die Mitte mit den Daumen und öffne die Finger langsam.",
       "Lass die Karten von unten nach oben nacheinander in die Finger fallen.",
       "Schiebe die Hälften zusammen und klopfe das Deck gerade."
     ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-cascade-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-cascade-4-links.svg",
+        "beschreibung": "Wie bei der Bridge, nur höher: Die Finger führen die Enden nach unten und etwas nach innen. Die Daumen halten die Mitte oben."
+      },
+      "5": {
+        "datei": "media/skizzen/s-cascade-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-cascade-5-links.svg",
+        "beschreibung": "Die Daumen bleiben fest auf der Mitte. Nur die Finger öffnen sich, dann lösen sich die untersten Karten zuerst."
+      }
+    },
     "voraussetzungen": [
       "riffle-bridge"
     ],
@@ -1098,11 +1271,23 @@
     "schritte": [
       "Halte das Deck mit der {rechten} Hand im [[biddle-grip]].",
       "Halte die {linke} Hand geöffnet etwa eine Handbreit darunter.",
-      "Drücke die kurzen Kanten leicht zusammen, bis sich das Deck ein wenig wölbt.",
+      "Drücke die kurzen Kanten leicht zusammen, bis sich das Deck ein wenig nach innen wölbt, also zur {rechten} Handfläche.",
       "Lockere die Finger langsam. Die unteren Karten fallen zuerst.",
       "Fange die Karten auf. Die Finger der {linken} Hand bilden dabei eine Wand.",
       "Schließe die {linke} Hand zum [[mechanics-grip]]."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-dribble-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-dribble-3-links.svg",
+        "beschreibung": "Daumen und Finger drücken die Enden leicht zusammen. Die Mitte kommt der Handfläche entgegen, die Enden zeigen nach unten."
+      },
+      "4": {
+        "datei": "media/skizzen/s-dribble-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-dribble-4-links.svg",
+        "beschreibung": "Daumen und Finger geben gleichmäßig nach. Die unterste Karte löst sich zuerst."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip",
       "mechanics-grip"
@@ -1168,6 +1353,18 @@
       "Begleite die Welle mit dem Finger an den oberen Kanten bis zum {rechten} Ende.",
       "Für den Rückweg beginnst du am {rechten} Ende."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-ribbon-turnover-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-ribbon-turnover-2-links.svg",
+        "beschreibung": "Nur die Fingerspitze geht unter die Kante der ersten Karte und hebt sie an."
+      },
+      "4": {
+        "datei": "media/skizzen/s-ribbon-turnover-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-ribbon-turnover-4-links.svg",
+        "beschreibung": "Der Finger liegt jetzt oben auf der Kante und wandert mit. Er schiebt nicht, er begleitet nur."
+      }
+    },
     "voraussetzungen": [
       "ribbon-spread"
     ],
@@ -1226,11 +1423,28 @@
     "schritte": [
       "Halte das Deck mit der {rechten} Hand im [[biddle-grip]].",
       "Lege das untere Ende in die {linke} Hand: Daumen oben, Finger darunter. Hier ist der Drehpunkt.",
-      "Biege das Deck mit der {rechten} Hand leicht über die {linken} Finger.",
+      "Biege das Deck mit der {rechten} Hand leicht über die {linken} Finger. Die Mitte wölbt sich nach innen, also zur {rechten} Handfläche.",
       "Drehe die {rechte} Hand in einem Bogen {im Uhrzeigersinn} um den Drehpunkt. Die {linke} Hand dreht sich etwas dagegen.",
       "Lass die Karten dabei nacheinander von den {rechten} Fingern gleiten.",
       "Schließe den Fächer in der Gegenrichtung."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-pressure-fan-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-pressure-fan-2-links.svg",
+        "beschreibung": "Der {linke} Daumen drückt von oben auf die Ecke, die {linken} Finger halten von unten dagegen."
+      },
+      "3": {
+        "datei": "media/skizzen/s-pressure-fan-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-pressure-fan-3-links.svg",
+        "beschreibung": "Die {rechten} Finger drücken ihr Ende nach unten. Der {linke} Zeigefinger liegt unter dem Deck, darüber biegt es sich."
+      },
+      "4": {
+        "datei": "media/skizzen/s-pressure-fan-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-pressure-fan-4-links.svg",
+        "beschreibung": "Die {rechten} Fingerspitzen geben beim Drehen nach und lassen eine Karte nach der anderen liegen."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip",
       "thumb-fan"
@@ -1292,6 +1506,18 @@
       "Halte die Karten am unteren Ende zusammen, bis der Fächer offen ist.",
       "Schließe ihn, indem du die äußerste Karte mit den Fingern zurückschiebst. Am Anfang darf die andere Hand helfen."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-one-hand-fan-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-one-hand-fan-2-links.svg",
+        "beschreibung": "Der Daumen liegt vorne nahe der Ecke. Die übrigen Finger liegen flach hinter den Karten."
+      },
+      "4": {
+        "datei": "media/skizzen/s-one-hand-fan-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-one-hand-fan-4-links.svg",
+        "beschreibung": "Daumen und Finger bewegen sich gegeneinander, als würdest du mit den Fingern schnippen: Daumen nach {rechts}, Finger zurück zur Handfläche."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip",
       "thumb-fan"
@@ -1351,6 +1577,18 @@
       "Schiebe in einem großen, ruhigen Bogen nach {rechts}, wie beim [[thumb-fan]].",
       "Schließe den Fächer langsam wieder, bevor du die Hälften zusammenschiebst."
     ],
+    "schrittbilder": {
+      "1": {
+        "datei": "media/skizzen/s-giant-fan-1.svg",
+        "dateiLinkshaender": "media/skizzen/s-giant-fan-1-links.svg",
+        "beschreibung": "Die Hälften stecken nur zu etwa einem Drittel ineinander. So wird der Block fast doppelt so lang."
+      },
+      "5": {
+        "datei": "media/skizzen/s-thumb-fan-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-thumb-fan-4-links.svg",
+        "beschreibung": "Der Weg ist derselbe wie bei einem kleinen Fächer, nur viel größer. Der {linke} Daumen hält unten still."
+      }
+    },
     "voraussetzungen": [
       "faro-shuffle",
       "thumb-fan"
@@ -1411,6 +1649,13 @@
       "Halte den Arm still, bis das Band ruhig liegt.",
       "Schiebe das Band vom Ellenbogen zurück in die {linke} Hand und schließe sie zum [[mechanics-grip]]."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-ribbon-spread-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-ribbon-spread-3-links.svg",
+        "beschreibung": "Die Treppe sorgt dafür, dass sich die Karten einzeln lösen. Auf dem Arm zeigt sie in Zugrichtung."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip",
       "ribbon-spread",
@@ -1472,6 +1717,13 @@
       "Wiederhole das im gleichen Takt.",
       "Lege den letzten Rest obendrauf und halte das Deck im [[mechanics-grip]]."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-swing-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-swing-cut-4-links.svg",
+        "beschreibung": "Das Bild zeigt den ersten kleinen Schwung. Der Daumen bleibt dabei der Drehpunkt."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip",
       "swing-cut",
@@ -1528,6 +1780,23 @@
       "Lass beide oberen Päckchen gleichzeitig fallen.",
       "Schließe beide Hände und lege die Hälften wieder zusammen."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-charlier-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-charlier-cut-3-links.svg",
+        "beschreibung": "Das Bild zeigt eine Hand, die andere macht dasselbe gespiegelt. Nur der Daumen gibt nach."
+      },
+      "4": {
+        "datei": "media/skizzen/s-charlier-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-charlier-cut-4-links.svg",
+        "beschreibung": "Der Zeigefinger krümmt sich unter das untere Päckchen und streckt sich dann. In beiden Händen gleichzeitig."
+      },
+      "5": {
+        "datei": "media/skizzen/s-charlier-cut-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-charlier-cut-5-links.svg",
+        "beschreibung": "Das obere Päckchen fällt zur Handfläche. Warte, bis beide Hände so weit sind."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip",
       "charlier-cut"
@@ -1584,6 +1853,18 @@
       "Bringe das Deck wieder nach vorne und nimm das nächste Päckchen oben ab.",
       "Wiederhole das, bis alle Karten in der {linken} Hand liegen."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-hindu-shuffle-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-hindu-shuffle-3-links.svg",
+        "beschreibung": "{Linker} Daumen und Mittelfinger fassen nur die obersten Karten. Die {rechte} Hand hält das hintere Ende."
+      },
+      "4": {
+        "datei": "media/skizzen/s-hindu-shuffle-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-hindu-shuffle-4-links.svg",
+        "beschreibung": "Daumen und Mittelfinger halten still. Nur die {rechte} Hand bewegt sich und zieht den Rest zu dir."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip",
       "overhand-shuffle"
@@ -1639,11 +1920,23 @@
     "schritte": [
       "Halte das Deck mit der {rechten} Hand von oben im [[biddle-grip]].",
       "Krümme den {linken} Zeigefinger und setze die untere Ecke des Decks daran an. Der {linke} Daumen liegt locker darauf. Das ist der Drehpunkt.",
-      "Biege das Deck leicht, wie beim [[dribble]].",
+      "Biege das Deck leicht nach innen, also zur {rechten} Handfläche, wie beim [[dribble]].",
       "Lass die Karten nacheinander von den {rechten} Fingerspitzen abrollen. Führe die Hand dabei in einem Bogen um den Drehpunkt.",
       "Halte den Druck leicht und gleichmäßig. Der {rechte} Unterarm zeigt etwas nach oben.",
       "Schließe den Fächer in der Gegenrichtung."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-riffle-fan-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-riffle-fan-2-links.svg",
+        "beschreibung": "Der gekrümmte Zeigefinger ist die Stütze. Der Daumen liegt nur locker darauf."
+      },
+      "3": {
+        "datei": "media/skizzen/s-riffle-fan-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-riffle-fan-3-links.svg",
+        "beschreibung": "Daumen und Finger drücken die Enden leicht zusammen. Die Mitte kommt der Handfläche entgegen."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip",
       "dribble",
@@ -1709,6 +2002,13 @@
       "Halte den Druck leicht. Der {linke} Daumen bleibt der Drehpunkt.",
       "Schließe den Fächer und öffne ihn gleich danach als [[thumb-fan]]. So entsteht ein schöner Wechsel."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-reverse-fan-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-reverse-fan-3-links.svg",
+        "beschreibung": "Alles läuft andersherum: Der {rechte} Daumen wandert nach {links}. Der {linke} Daumen hält unten still."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip",
       "thumb-fan"
@@ -1768,6 +2068,13 @@
       "Halte kurz still. Diese Pause macht den Effekt.",
       "Schließe beide Fächer und lege die Hälften zusammen."
     ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-one-hand-fan-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-one-hand-fan-4-links.svg",
+        "beschreibung": "Das Bild zeigt die {linke} Hand, die andere macht dasselbe gespiegelt. Daumen und Finger bewegen sich gegeneinander."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip",
       "one-hand-fan"
@@ -1824,6 +2131,18 @@
       "Halte den Daumen als Drehpunkt ruhig, bis alle Karten übereinanderliegen.",
       "Lass das Deck in den [[mechanics-grip]] sinken."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-one-hand-close-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-one-hand-close-2-links.svg",
+        "beschreibung": "Der Zeigefinger streckt sich außen um den Fächer herum bis zur letzten Karte."
+      },
+      "3": {
+        "datei": "media/skizzen/s-one-hand-close-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-one-hand-close-3-links.svg",
+        "beschreibung": "Der Zeigefinger schiebt die äußerste Karte, sie nimmt die anderen mit. Der Daumen hält unten nur fest."
+      }
+    },
     "voraussetzungen": [
       "thumb-fan",
       "mechanics-grip"
@@ -1884,6 +2203,13 @@
       "Stütze das Band von unten mit den Fingern beider Hände.",
       "Schiebe die Hände wieder zusammen und mach das Deck bündig."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-hand-spread-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-hand-spread-3-links.svg",
+        "beschreibung": "Die Daumen liegen oben und schieben. Die übrigen Finger liegen darunter und tragen das Band."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -1943,6 +2269,13 @@
       "Fahre mit der {rechten} Hand waagerecht durch das Band, vom Ellenbogen in Richtung Finger.",
       "Schließe die Hand um die Karten und lege sie in den [[mechanics-grip]]."
     ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-arm-spread-catch-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-arm-spread-catch-5-links.svg",
+        "beschreibung": "Daumen und Finger bleiben offen wie ein C und schließen sich erst, wenn die Karten in der Hand sind."
+      }
+    },
     "voraussetzungen": [
       "arm-spread",
       "mechanics-grip"
@@ -1995,11 +2328,23 @@
     "schritte": [
       "Halte das Deck mit der {linken} Hand im [[mechanics-grip]] und nimm eine Karte in die {rechte} Hand.",
       "Halte die Karte an einer Ecke: Daumen oben, Mittelfinger unten. Der Zeigefinger liegt an der Kante nahe der Ecke.",
-      "Klappe das Handgelenk nach innen.",
+      "Klappe das Handgelenk nach innen, also die Handfläche in Richtung Unterarm.",
       "Öffne es schnell und lass die Karte los. Der Zeigefinger gibt ihr die Drehung. Der Arm bleibt fast ruhig.",
       "Wirf zuerst gerade nach oben, bis die Karte ruhig rotiert.",
       "Neige die Karte dann etwas nach hinten und wirf schräg nach oben vor dich. Fange sie, wenn sie zurückkommt."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-boomerang-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-boomerang-2-links.svg",
+        "beschreibung": "Daumen und Mittelfinger klemmen nur die Ecke. Der Zeigefinger liegt an der Kante, er dreht die Karte später an."
+      },
+      "3": {
+        "datei": "media/skizzen/s-boomerang-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-boomerang-3-links.svg",
+        "beschreibung": "Von oben: Der Unterarm bleibt still. Nur die Hand klappt ein."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -2059,11 +2404,23 @@
     "schritte": [
       "Halte das Deck mit der {linken} Hand im [[mechanics-grip]] und nimm eine Karte in die {rechte} Hand.",
       "Klemme sie zwischen Daumen und Mittelfinger. Der Zeigefinger liegt an der nahen Ecke.",
-      "Halte die Karte waagerecht und klappe das Handgelenk nach innen.",
+      "Halte die Karte waagerecht und klappe das Handgelenk nach innen, also die Handfläche in Richtung Unterarm.",
       "Strecke den Unterarm nach vorne und öffne das Handgelenk erst ganz am Ende.",
       "Lass los, wenn die Hand auf das Ziel zeigt.",
       "Beginne mit zwei Metern Abstand und einem weichen Ziel, zum Beispiel einem Kissen."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-boomerang-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-boomerang-2-links.svg",
+        "beschreibung": "Daumen und Mittelfinger klemmen die Karte. Der Zeigefinger liegt an der Kante und gibt ihr später die Drehung."
+      },
+      "3": {
+        "datei": "media/skizzen/s-boomerang-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-boomerang-3-links.svg",
+        "beschreibung": "Von oben: Erst klappt nur die Hand ein. Der Unterarm kommt im nächsten Schritt dazu."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -2183,6 +2540,13 @@
       "Fange es flach und schließe sofort Daumen und Finger.",
       "Steigere erst die Sauberkeit, dann die Höhe."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-deck-flip-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-deck-flip-3-links.svg",
+        "beschreibung": "Der Daumen geht auf und macht den Weg frei. Mittel- und Ringfinger schubsen die lange Kante nach oben."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -2244,6 +2608,18 @@
       "Übe dasselbe mit einer Drehung: Das Handgelenk dreht sich, die Finger drehen die Karte zurück.",
       "Verbinde beides erst, wenn die Karte im Spiegel ruhig steht."
     ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-isolation-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-isolation-2-links.svg",
+        "beschreibung": "Zeigefinger und kleiner Finger liegen auf der Karte, Mittel- und Ringfinger dahinter. So klemmt sie ohne Daumen."
+      },
+      "4": {
+        "datei": "media/skizzen/s-isolation-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-isolation-4-links.svg",
+        "beschreibung": "Hand und Karte bewegen sich gegeneinander: Der Daumen schiebt genau so weit zurück, wie die Hand wandert."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -2308,6 +2684,13 @@
       "Halte den Finger senkrecht und gleiche kleine Schwankungen mit der Hand aus.",
       "Fange die Karte auf dem Deck, bevor sie langsamer wird."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-pirouette-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-pirouette-3-links.svg",
+        "beschreibung": "Daumen und Zeigefinger fassen nur die Ecke. Der andere Zeigefinger steht genau unter der Mitte."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],
@@ -2430,6 +2813,13 @@
       "Bringe das Deck wieder darüber und nimm das nächste Päckchen ab.",
       "Wiederhole das, bis alle Karten liegen, und mach die Kanten bündig."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-strip-shuffle-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-strip-shuffle-3-links.svg",
+        "beschreibung": "{Linker} Daumen und Mittelfinger halten das Päckchen fest. Die {rechte} Hand zieht den Rest darunter heraus."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip",
       "riffle-tisch"
@@ -2485,6 +2875,13 @@
       "Staple die Päckchen neu: zuerst das {rechte} auf das mittlere, dann beide auf das {linke}.",
       "Mach alle Kanten bündig."
     ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-triple-cut-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-triple-cut-5-links.svg",
+        "beschreibung": "Erst wandert das {rechte} Päckchen auf das mittlere, dann beide zusammen auf das {linke}."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip"
     ],
@@ -3820,6 +4217,13 @@
       "Schiebe beide Blüten flach ineinander, bis sie sich gut überlappen.",
       "Schiebe die Karten von allen Seiten zusammen und richte das Deck mit [[squaring|Squaring]] aus."
     ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-rosetta-shuffle-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-rosetta-shuffle-3-links.svg",
+        "beschreibung": "Alle fünf Fingerspitzen bleiben auf den Karten. Nur die Hand dreht sich."
+      }
+    },
     "voraussetzungen": [
       "squaring"
     ],

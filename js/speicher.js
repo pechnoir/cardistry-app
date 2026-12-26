@@ -51,8 +51,8 @@ export function bereinige(roh) {
   const neu = JSON.parse(JSON.stringify(STANDARD));
   for (const k of ['linkshaender', 'absteigend', 'lohnt', 'nurFavoriten', 'komboAbsteigend']) neu[k] = roh[k] === true;
   if (istId(roh.kategorie)) neu.kategorie = roh.kategorie;
-  if (roh.sortierung === 'effekt') neu.sortierung = 'effekt';
-  if (roh.komboSortierung === 'effekt') neu.komboSortierung = 'effekt';
+  if (['effekt', 'lernzeit'].includes(roh.sortierung)) neu.sortierung = roh.sortierung;
+  if (['effekt', 'lernzeit'].includes(roh.komboSortierung)) neu.komboSortierung = roh.komboSortierung;
   if (['klassiker', 'vorschlag'].includes(roh.komboArt)) neu.komboArt = roh.komboArt;
   if (['griff', 'begriff', 'skill'].includes(roh.lexikonArt)) neu.lexikonArt = roh.lexikonArt;
   neu.lernen = paare(roh.lernen, (s) => ({

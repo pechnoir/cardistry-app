@@ -100,19 +100,22 @@ export const wertungen = (s) =>
   `<div class="wertungen">${wertung('Schwierigkeit', s.schwierigkeit)}${wertung('Effekt', s.effekt)}</div>`;
 
 // Bei Gleichstand: erst das andere Kriterium zu deinen Gunsten, dann der Name.
-export const sortiere = (liste, nach, absteigend) => [...liste].sort((a, b) =>
-  (a[nach] - b[nach]) * (absteigend ? -1 : 1)
-  || (nach === 'effekt' ? a.schwierigkeit - b.schwierigkeit : b.effekt - a.effekt)
+// Bei der Lernzeit zählt die Mitte zwischen "von" und "bis". Kombos geben ihre eigene Berechnung mit.
+export function sortiere(liste, nach, absteigend, zeit = (s) => s.lernzeit) {
+  const wert = new Map(liste.map((s) => [s, nach === 'lernzeit' ? zeit(s)[0] + zeit(s)[1] : s[nach]]));
+  return [...liste].sort((a, b) => (wert.get(a) - wert.get(b)) * (absteigend ? -1 : 1)
+  || (nach !== 'schwierigkeit' ? a.schwierigkeit - b.schwierigkeit : b.effekt - a.effekt)
   || a.name.localeCompare(b.name, 'de'));
+}
 
-// Umschalter "Schwierigkeit | Effekt". feld ist "sortierung" (Skills) oder "kombosortierung".
+// Umschalter "Schwierigkeit | Effekt | Lernzeit". feld ist "sortierung" (Skills) oder "kombosortierung".
 export function sortierung(feld, aktuell, absteigend) {
   const knopf = (id, name) => {
     const aktiv = aktuell === id;
-    return `<button type="button" data-${feld}="${id}" aria-pressed="${aktiv}" aria-label="Nach ${name} sortieren${aktiv ? `, ${absteigend ? 'hoch' : 'niedrig'} zuerst` : ''}">
+    return `<button type="button" data-${feld}="${id}" aria-pressed="${aktiv}" aria-label="Nach ${name} sortieren${aktiv ? `, ${id === 'lernzeit' ? (absteigend ? 'lang' : 'kurz') : (absteigend ? 'hoch' : 'niedrig')} zuerst` : ''}">
     ${name}<span aria-hidden="true">${aktiv ? (absteigend ? ' ↓' : ' ↑') : ''}</span></button>`;
   };
-  return `<div class="segment" role="group" aria-label="Sortierung">${knopf('schwierigkeit', 'Schwierigkeit')}${knopf('effekt', 'Effekt')}</div>`;
+  return `<div class="segment sortierung" role="group" aria-label="Sortierung">${knopf('schwierigkeit', 'Schwierigkeit')}${knopf('effekt', 'Effekt')}${knopf('lernzeit', 'Lernzeit')}</div>`;
 }
 
 export const entwurf = (wort = 'Entwurf') => `<span class="entwurf">${wort}</span>`;

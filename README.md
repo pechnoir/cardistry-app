@@ -72,6 +72,16 @@ YouTube-Videos laufen direkt in der App. Das erste steht groß oben, die anderen
 
 Hast du die Videos eines Tricks angesehen, setze bei `geprueft` zusätzlich `"videos": true`.
 
+### Bilder zwischen den Schritten
+
+Sie stehen im Skill bei `schrittbilder`. Die Zahl ist der Schritt, unter dem das Bild erscheint:
+
+```json
+"schrittbilder": { "3": { "datei": "media/eigene/schritt-3.jpg", "beschreibung": "Was welcher Finger tut", "spiegeln": true } }
+```
+
+Fügst du einen Schritt dazwischen ein, passe die Zahlen an. Die mitgelieferten Skizzen beginnen mit `s-` und werden in `tools/skizzen.mjs` gezeichnet: Orange arbeitet, Grau hält nur, Braun ist die Handfläche.
+
 ### Eigene Bilder und Clips
 
 Lade die Datei in `media/eigene/` hoch und ergänze sie bei `medien`:

@@ -86,6 +86,13 @@ function medium(m) {
   return `<figure>${bild}<figcaption>${beschreibung}${unangepasst ? ' <em>Zeigt die Rechtshänder-Fassung.</em>' : ''}${m.geprueft === false ? ` ${entwurf('Skizze: Entwurf')}` : ''}</figcaption></figure>`;
 }
 
+// Kleine Skizze direkt unter einem Schritt.
+function schrittbild(b) {
+  if (!b) return '';
+  const { datei, klasse, unangepasst } = bildFassung(b);
+  return `<figure><img src="${sicher(datei)}"${klasse} alt="" width="360" height="230" loading="lazy"><figcaption>${text(b.beschreibung)}${unangepasst ? ' <em>Zeigt die Rechtshänder-Fassung.</em>' : ''}</figcaption></figure>`;
+}
+
 const klappe = (titel, inhalt) =>
   `<details class="klappe" data-klappe="${titel}"><summary>${titel}${PFEIL}</summary><div class="klappe-inhalt">${inhalt}</div></details>`;
 
@@ -107,9 +114,9 @@ export function detail(skill, { skills, kategorien, stufen, uebergaenge, vorlage
     ${zeige('infografik')}
     ${skill.nurVideo ? '' : `<section class="flaeche">${handSchalter('hand-detail')}</section>`}
     ${skill.linkshaenderHinweis && zustand.linkshaender ? `<p class="hinweis">${text(skill.linkshaenderHinweis)}${skill.geprueft?.erklaerung ? '' : ` ${entwurf()}`}</p>` : ''}
-    <section><h2>${skill.nurVideo ? 'Worum es geht' : 'So funktioniert’s'}</h2>${skill.geprueft?.erklaerung ? '' : entwurf('Alle Texte: Entwurf, bitte prüfen')}
+    <section><h2>${skill.nurVideo ? 'Worum es geht' : 'So funktioniert’s'}</h2>${skill.geprueft?.erklaerung ? '' : entwurf(`Alle Texte${skill.schrittbilder ? ' und Bilder' : ''}: Entwurf, bitte prüfen`)}
       <p>${textMitLinks(skill.erklaerung)}</p></section>
-    ${skill.schritte.length ? `<section><h2>Schritte</h2><ol class="schritte">${skill.schritte.map((s) => `<li>${textMitLinks(s)}</li>`).join('')}</ol></section>`
+    ${skill.schritte.length ? `<section><h2>Schritte</h2>${skill.schrittbilder ? '<p class="neben legende">In den Bildern: <b>Orange</b> arbeitet, Grau hält nur.</p>' : ''}<ol class="schritte">${skill.schritte.map((s, i) => `<li>${textMitLinks(s)}${schrittbild(skill.schrittbilder?.[i + 1])}</li>`).join('')}</ol></section>`
       : '<p class="hinweis">Diesen Trick lernst du hier mit dem Video. Eine geschriebene Anleitung fehlt noch.</p>'}
     ${skill.nurVideo ? '' : videoBereich(skill)}
     ${uebergangsListe(skill, uebergaenge)}

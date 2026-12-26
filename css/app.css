@@ -374,3 +374,13 @@ main { touch-action: pan-y pinch-zoom; }
 .lernzeit svg { flex: none; width: 18px; height: 18px; color: var(--orange); }
 .lernzeit b { color: var(--text); }
 .zeit-text { margin: 6px 0 12px; font-size: 14px; }
+
+/* Sortierung mit drei Feldern, Bilder zwischen den Schritten */
+.segment.sortierung { grid-template-columns: auto auto auto; }
+.segment.sortierung button { padding: 0 6px; white-space: nowrap; }
+.legende { margin: -4px 0 18px; }
+.legende b { color: var(--orange); font-weight: 600; }
+.schritte figure { margin: 14px 0 10px -48px; }
+.schritte figure img { border-radius: 16px; }
+@media (max-width: 350px) { .segment.sortierung button { font-size: 14px; padding: 0 2px; } }
+@media (min-width: 700px) { .schritte figure { margin-left: 0; max-width: 440px; } }
