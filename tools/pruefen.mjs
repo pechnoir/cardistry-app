@@ -44,6 +44,7 @@ for (const s of skills) {
   }
   if (s.nurVideo && !s.tutorials?.length) melde(s, 'ein Video-Trick braucht mindestens einen Eintrag bei tutorials');
   if (!s.nurVideo && !s.schritte.length) melde(s, 'hat keine Schritte. Schreibe welche oder setze "nurVideo": true');
+  if (s.uebungsweg && !(s.nurVideo && s.schritte.length)) melde(s, 'uebungsweg braucht nurVideo und Schritte');
   if (s.startHinweis) pruefeText(s, s.startHinweis);
   for (const v of s.voraussetzungen ?? []) if (!ids.has(v)) melde(s, `Voraussetzung "${v}" gibt es nicht`);
   for (const t of s.tutorials ?? []) if (!/^https?:\/\//.test(t.url)) melde(s, 'Tutorial-Link muss mit https:// beginnen');

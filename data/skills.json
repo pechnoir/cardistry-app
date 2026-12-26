@@ -482,7 +482,25 @@
     },
     "kurz": "Ein Päckchen an der Ecke halten, damit es sich drehen kann.",
     "erklaerung": "Dieser Griff ist die Vorbereitung für Cuts, bei denen sich Päckchen drehen. Der [[biddle-grip]] sollte vorher sitzen.",
-    "schritte": [],
+    "schritte": [
+      "Halte ein Päckchen mit der {rechten} Hand im [[biddle-grip]].",
+      "Fasse mit der {linken} Hand nur eine Ecke: Daumen oben, Mittelfinger genau darunter.",
+      "Lass die {rechte} Hand los. Das Päckchen bleibt waagerecht zwischen den zwei Fingerkuppen.",
+      "Tippe mit dem {rechten} Zeigefinger die gegenüberliegende Ecke an, bis sich das Päckchen dreht.",
+      "Fange es nach einer halben Drehung mit der {rechten} Hand auf."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-corner-grip-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-corner-grip-2-links.svg",
+        "beschreibung": "Daumen und Mittelfinger liegen genau übereinander. Nur so entsteht ein ruhiger Drehpunkt."
+      },
+      "4": {
+        "datei": "media/skizzen/s-corner-grip-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-corner-grip-4-links.svg",
+        "beschreibung": "Zwei Finger halten die Ecke, ein Finger der anderen Hand tippt an. Das Päckchen dreht sich flach wie eine Tür."
+      }
+    },
     "voraussetzungen": [
       "biddle-grip"
     ],
@@ -2917,13 +2935,28 @@
     "effekt": 5,
     "lernzeit": [240, 600],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Päckchen dreht sich vom Deck, und die Karten strahlen in alle Richtungen.",
     "erklaerung": "Die bekannte Fassung stammt von Nikolaj Pedersen. Was erst wie Chaos aussieht, endet in einem geordneten Bild aus mehreren Päckchen. Sicher sitzen sollten vorher der [[swing-cut]] und der [[charlier-cut]].",
-    "schritte": [],
+    "schritte": [
+      "Teile das Deck mit einem [[swing-cut]] in zwei Hälften, eine in jeder Hand.",
+      "Teile jede Hälfte noch einmal und halte beide Teile mit verschiedenen Fingern einer Hand. Übe jede Hand einzeln.",
+      "Halte ein kleines Päckchen zwischen beiden Händen und drehe es langsam an einer Ecke.",
+      "Stelle das Zielbild ohne Tempo nach. Lege dafür notfalls jedes Päckchen einzeln in die Finger.",
+      "Schließe ein Päckchen nach dem anderen, bis das Deck wieder zusammen ist.",
+      "Halte das Video beim Zielbild an und vergleiche, welcher Finger welches Päckchen hält."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-spin-doctor-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-spin-doctor-4-links.svg",
+        "beschreibung": "Das ungefähre Zielbild: fünf Päckchen auf verschiedenen Höhen. Keins liegt flach auf einem anderen."
+      }
+    },
     "voraussetzungen": [
       "swing-cut",
       "charlier-cut"
@@ -2955,13 +2988,33 @@
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Der berühmte Cut mit fünf sichtbaren Päckchen.",
     "erklaerung": "Chris Kenner veröffentlichte ihn 1992 als „The Five Faces of Sybil“. Viele zweihändige Cuts bauen darauf auf. Lerne vorher den [[swing-cut]] und den [[biddle-grip]].",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand im [[biddle-grip]].",
+      "Teile es wie beim [[z-grip]] in drei Päckchen und halte sie kurz ruhig.",
+      "Übergib der {linken} Hand zuerst das unterste Päckchen, danach ein zweites. Halte beide getrennt.",
+      "Ziehe die Hände langsam auseinander, bis die Päckchen eine Reihe bilden.",
+      "Schließe sie von außen nach innen und ende im [[mechanics-grip]].",
+      "Halte das Video beim Zielbild an und vergleiche jeden Finger. Übe erst dann flüssig."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-z-grip-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-z-grip-5-links.svg",
+        "beschreibung": "Von oben: Erst drei Päckchen sicher halten, dann kommen die nächsten dazu."
+      },
+      "4": {
+        "datei": "media/skizzen/s-sybil-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-sybil-cut-4-links.svg",
+        "beschreibung": "Das ungefähre Zielbild: Beide Hände halten zusammen fünf Päckchen in einer Reihe."
+      }
+    },
     "voraussetzungen": [
       "swing-cut",
       "biddle-grip"
@@ -3000,13 +3053,32 @@
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein einhändiger Cut, bei dem sich das obere Päckchen zusätzlich dreht.",
     "erklaerung": "Er beginnt wie der [[charlier-cut]]. Das obere Päckchen dreht sich um weitere 180 Grad, bevor sich das Deck schließt.",
-    "schritte": [],
+    "schritte": [
+      "Beginne wie beim [[charlier-cut]] und lass die untere Hälfte in die Handfläche fallen.",
+      "Schiebe die untere Hälfte mit dem Zeigefinger hoch und halte an, kurz bevor die obere Hälfte fällt.",
+      "Drehe die obere Hälfte mit der anderen Hand flach um 180 Grad. So lernst du zuerst den Weg.",
+      "Lass die Hilfe Stück für Stück weg, bis die Finger die Drehung allein schaffen.",
+      "Nimm den Zeigefinger zügig aus dem Weg, damit die gedrehte Hälfte in die Hand fallen kann."
+    ],
+    "schrittbilder": {
+      "1": {
+        "datei": "media/skizzen/s-charlier-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-charlier-cut-3-links.svg",
+        "beschreibung": "Der Anfang ist gleich: Nur der Daumen gibt nach, die untere Hälfte fällt zur Handfläche."
+      },
+      "3": {
+        "datei": "media/skizzen/s-revolution-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-revolution-cut-3-links.svg",
+        "beschreibung": "Von oben: Die obere Hälfte dreht sich flach über der unteren. Vorne und hinten sind danach vertauscht."
+      }
+    },
     "voraussetzungen": [
       "charlier-cut"
     ],
@@ -3038,13 +3110,27 @@
     "effekt": 3,
     "lernzeit": [120, 300],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein einhändiger Cut, der sich wie eine Schere öffnet.",
     "erklaerung": "Er beginnt meist im [[straddle-grip]] und ist ein guter nächster Schritt nach dem [[charlier-cut]].",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck mit einer Hand im [[straddle-grip]] und schiebe es etwas Richtung Fingerspitzen, wie beim [[charlier-cut]].",
+      "Öffne das Deck mit der anderen Hand wie eine Schere: Die Hälften bleiben an einer Ecke zusammen.",
+      "Halte die offene Form nur mit einer Hand. Zähle bis drei.",
+      "Führe die eine Hälfte langsam an der anderen vorbei. Beide sollen sich dabei kaum berühren.",
+      "Schließe das Deck. Lass die zweite Hand erst weg, wenn der Weg sitzt."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-scissor-cut-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-scissor-cut-2-links.svg",
+        "beschreibung": "Von oben: Beide Hälften hängen nur noch an einer Ecke zusammen, wie die Klingen einer Schere."
+      }
+    },
     "voraussetzungen": [
       "charlier-cut",
       "straddle-grip"
@@ -3077,13 +3163,27 @@
     "effekt": 3,
     "lernzeit": [120, 300],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein weiterer einhändiger Cut für Einsteiger.",
     "erklaerung": "Er wird oft zusammen mit dem [[charlier-cut]] und dem [[revolution-cut]] gezeigt.",
-    "schritte": [],
+    "schritte": [
+      "Beginne mit einem langsamen [[charlier-cut]] und achte darauf, wie der Zeigefinger die untere Hälfte bewegt.",
+      "Teile das Deck in zwei Hälften und nimm die andere Hand zu Hilfe.",
+      "Klappe die untere Hälfte nach unten, bis sie fast senkrecht hängt. Die obere bleibt flach.",
+      "Halte die Form mit einer Hand. Führe dann die hängende Hälfte an der oberen vorbei.",
+      "Schließe das Deck. Klappt es ruhig, vergleiche es mit dem [[revolution-cut]]: Hier klappt die Hälfte, dort dreht sie sich flach."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-shovel-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-shovel-cut-3-links.svg",
+        "beschreibung": "Von der Seite: Die Hälften stehen im 90-Grad-Winkel. Der Punkt zeigt, wo sie sich berühren."
+      }
+    },
     "voraussetzungen": [
       "charlier-cut",
       "revolution-cut"
@@ -3108,13 +3208,27 @@
     "effekt": 3,
     "lernzeit": [30, 60],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Cut, bei dem sich ein Päckchen zwischen den Fingern dreht.",
     "erklaerung": "Er gehört zu den Grundlagen vieler zweihändiger Cuts und passt gut nach dem [[swing-cut]].",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck mit einer Hand von oben an den kurzen Kanten, wie vor einem [[swing-cut]].",
+      "Hebe etwa die Hälfte der Karten ein kleines Stück an.",
+      "Schwenke dieses Päckchen zur Seite heraus. Eine Stelle an der hinteren Kante bleibt der Drehpunkt.",
+      "Fasse es mit der anderen Hand, sobald es weit genug heraussteht.",
+      "Lege die restlichen Karten darauf und mach das Deck bündig."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-swivel-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-swivel-cut-3-links.svg",
+        "beschreibung": "Von oben: Ein Punkt nahe der hinteren Kante bleibt stehen, vorne schwenkt das Päckchen heraus."
+      }
+    },
     "voraussetzungen": [
       "swing-cut"
     ],
@@ -3146,13 +3260,27 @@
     "effekt": 4,
     "lernzeit": [120, 300],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Cut mit mehreren Päckchen, der sich scheinbar umstülpt.",
     "erklaerung": "Bill Kalush veröffentlichte ihn 1982. Er gilt als eine der Ideen hinter dem [[sybil-cut]]. Übe vorher den [[swing-cut]].",
-    "schritte": [],
+    "schritte": [
+      "Teile das Deck mit einem [[swing-cut]] und halte eine Hälfte in jeder Hand.",
+      "Nimm von einer Hälfte noch ein Päckchen ab, sodass du drei hast.",
+      "Bilde eine Reihe aus drei Päckchen. Das mittlere liegt verkehrt herum.",
+      "Drehe das mittlere Päckchen beim Schließen wieder zurück.",
+      "Prüfe am Ende: Liegen alle Karten in derselben Richtung?"
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-kalush-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-kalush-cut-3-links.svg",
+        "beschreibung": "Das ungefähre Zielbild: Das mittlere Päckchen zeigt die andere Seite. Daher wirkt es wie umgestülpt."
+      }
+    },
     "voraussetzungen": [
       "swing-cut"
     ],
@@ -3188,13 +3316,33 @@
     "effekt": 4,
     "lernzeit": [120, 300],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Drei Päckchen winden sich umeinander wie ein Wurm.",
     "erklaerung": "Dan und Dave Buck veröffentlichten ihn 2004. Er beginnt im [[z-grip]] und gilt als gute Übung dafür. Der [[swing-cut]] sollte vorher sitzen.",
-    "schritte": [],
+    "schritte": [
+      "Beginne im [[z-grip]] mit drei gleich dicken Päckchen.",
+      "Drehe die Hand so, dass die Päckchen nach unten zeigen. Halte sie dabei nur mit wenigen Fingern.",
+      "Nimm mit der anderen Hand ein äußeres Päckchen und teile es, wie du es vom [[swing-cut]] kennst.",
+      "Ziehe die Hände auseinander, bis eine Kette entsteht. Die Ecken berühren sich.",
+      "Lass die Kette in kleinen Wellen wandern. Bewege immer nur eine Hand.",
+      "Schließe von außen nach innen und vergleiche dein Zielbild mit dem Video."
+    ],
+    "schrittbilder": {
+      "1": {
+        "datei": "media/skizzen/s-z-grip-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-z-grip-5-links.svg",
+        "beschreibung": "Von oben: der Startgriff. Alle drei Päckchen sollten etwa gleich dick sein."
+      },
+      "4": {
+        "datei": "media/skizzen/s-werm-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-werm-4-links.svg",
+        "beschreibung": "Das ungefähre Zielbild: Die Päckchen hängen Ecke an Ecke als geschwungene Kette."
+      }
+    },
     "voraussetzungen": [
       "swing-cut",
       "z-grip"
@@ -3221,13 +3369,27 @@
     "effekt": 4,
     "lernzeit": [300, 720],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein zweihändiger Cut mit mehreren Päckchen.",
     "erklaerung": "Der Cut stammt von Dan und Dave Buck und ist etwas für alle, denen der [[sybil-cut]] schon leichtfällt.",
-    "schritte": [],
+    "schritte": [
+      "Wiederhole den [[sybil-cut]] dreimal ruhig und ohne Pause.",
+      "Halte dann in einer Hand zwei Päckchen getrennt und bewege nur eins davon.",
+      "Gib der anderen Hand ebenfalls zwei Päckchen und wiederhole das.",
+      "Stelle das Zwischenbild nach. Achte darauf, dass kein Päckchen ein anderes verdeckt.",
+      "Lerne den Ablauf in kleinen Stücken: Video anhalten, Bild nachstellen, erst dann weiter."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-pandora-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-pandora-4-links.svg",
+        "beschreibung": "Ein Zwischenbild aus dem Ablauf: Jede Hand hält eigene Päckchen, alle mit Abstand."
+      }
+    },
     "voraussetzungen": [
       "sybil-cut"
     ],
@@ -3255,13 +3417,33 @@
     "effekt": 5,
     "lernzeit": [300, 900],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein extrem langer Strom aus fallenden Karten.",
     "erklaerung": "Der Move stammt von Bone Ho und ist die große Fassung vom [[dribble]]. Erst wenn der ruhig und gleichmäßig läuft, lohnt sich der Schritt hierher.",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck im [[mechanics-grip]] und mach es bündig.",
+      "Schiebe das Deck etwas schräg, sodass jede Karte ein kleines Stück weiter liegt.",
+      "Beginne einen langsamen [[dribble]] mit nur einer Handbreit Abstand.",
+      "Bewege beide Hände langsam auseinander, während die Karten fallen. Oben gibst du gleichmäßig nach.",
+      "Folge mit der unteren Hand dem Strom und fange ihn weich auf.",
+      "Mach den Weg erst länger, wenn der Strom ohne Lücken bleibt."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-anaconda-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-anaconda-2-links.svg",
+        "beschreibung": "Von der Seite: Die Karten liegen wie eine schräge Treppe. So lösen sie sich später leichter einzeln."
+      },
+      "4": {
+        "datei": "media/skizzen/s-anaconda-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-anaconda-4-links.svg",
+        "beschreibung": "Beide Hände gehen auseinander. Die obere gibt gleichmäßig Karten ab, die untere geht mit ihnen nach unten."
+      }
+    },
     "voraussetzungen": [
       "dribble"
     ],
@@ -3289,13 +3471,28 @@
     "effekt": 5,
     "lernzeit": [900, 1800],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein schwerer Cut mit vielen Päckchen.",
     "erklaerung": "Er ist durch Dan und Dave Buck bekannt geworden und etwas für Fortgeschrittene. Der [[sybil-cut]] ist die Mindestvoraussetzung.",
-    "schritte": [],
+    "schritte": [
+      "Wiederhole den [[sybil-cut]], bis du jedes Päckchen einzeln bewegen kannst.",
+      "Teile das Deck in zwei Hälften und halte in jeder Hand eine.",
+      "Teile eine Hälfte noch einmal und halte die zwei Teile mit verschiedenen Fingern.",
+      "Bilde mit drei Päckchen das Zwischenbild und halte es ruhig.",
+      "Nimm erst danach weitere Päckchen dazu, immer eins pro Übungstag.",
+      "Lerne den Rest in kleinen Stücken mit dem Video. Halte bei jedem neuen Päckchen an."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-molecule-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-molecule-cut-4-links.svg",
+        "beschreibung": "Ein Zwischenbild aus dem Ablauf: Die Päckchen lehnen schräg aneinander."
+      }
+    },
     "voraussetzungen": [
       "sybil-cut"
     ],
@@ -3325,13 +3522,27 @@
     "effekt": 3,
     "lernzeit": [120, 360],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Fächer, der mit einem Wisch aufgeht.",
     "erklaerung": "Eine weitere Fächerart. Drehpunkt und leichter Druck sind dieselben wie beim [[thumb-fan]].",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck unten zwischen Daumen und Fingern, wie beim [[thumb-fan]].",
+      "Lege die Finger der anderen Hand flach an die obere Ecke, nicht nur die Kuppe.",
+      "Wische in einem weiten Bogen. Der Druck bleibt leicht und überall gleich.",
+      "Schau nach, wo Karten zusammenkleben. Dort war der Druck zu stark.",
+      "Schließe den Fächer in der Gegenrichtung."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-smear-fan-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-smear-fan-3-links.svg",
+        "beschreibung": "Der Daumen unten hält still. Die flachen Finger wischen in einem Zug darüber."
+      }
+    },
     "voraussetzungen": [
       "thumb-fan"
     ],
@@ -3361,7 +3572,26 @@
     },
     "kurz": "Die Karten spannen sich als Band frei zwischen den Händen.",
     "erklaerung": "Bekannt ist auch die S-förmige Fassung von Dan Buck. Das gleichmäßige Lösen kennst du vom [[card-spring]].",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck mit der {rechten} Hand an den kurzen Kanten, wie vor einem [[card-spring]].",
+      "Halte die {linke} Hand offen direkt daneben. Beide Handflächen zeigen zueinander.",
+      "Drücke die Enden zusammen, sodass sich die Mitte nach innen wölbt, also zur {rechten} Handfläche.",
+      "Lass die ersten Karten in die {linken} Finger gleiten und halte sie fest. Ziehe dann beide Hände gleichmäßig auseinander, während die nächsten Karten folgen.",
+      "Höre auf, solange sich die Karten noch überlappen. Halte beide Enden und das Band waagerecht.",
+      "Schiebe die Hände wieder zusammen und mach das Deck bündig."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-lepaul-spread-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-lepaul-spread-3-links.svg",
+        "beschreibung": "Daumen und Finger drücken aufeinander zu. Die Mitte wölbt sich nach innen, also zur Handfläche der gebenden Hand."
+      },
+      "4": {
+        "datei": "media/skizzen/s-lepaul-spread-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-lepaul-spread-4-links.svg",
+        "beschreibung": "Beide Hände halten ihr Ende fest. Dazwischen überlappen sich die Karten wie Dachziegel."
+      }
+    },
     "voraussetzungen": [
       "card-spring"
     ],
@@ -3393,13 +3623,33 @@
     "effekt": 5,
     "lernzeit": [120, 360],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Eine Karte schießt drehend aus dem Deck, und du fängst sie.",
     "erklaerung": "Der Trick wird Daryl zugeschrieben und wurde durch David Blaine bekannt. Zuerst muss das Teilen des Decks sicher sitzen, zum Beispiel mit dem [[swing-cut]].",
-    "schritte": [],
+    "schritte": [
+      "Teile das Deck mit einem [[swing-cut]] in zwei Hälften und halte beide mit einer Hand leicht geöffnet.",
+      "Stecke mit der anderen Hand eine Karte dazwischen. So lernst du zuerst nur den Schuss.",
+      "Drücke die Karte mit einem Finger leicht gegen eine Hälfte, bis du Spannung spürst.",
+      "Schließe die Hälften und lass den Finger dabei abrutschen. Die Karte schnellt heraus.",
+      "Fange sie mit der freien Hand. Halte die Hand zuerst ganz nah daran.",
+      "Schau im Video nach, welcher Finger schießt. Das ist je nach Fassung verschieden."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-hot-shot-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-hot-shot-cut-3-links.svg",
+        "beschreibung": "Von der Seite: Die beiden Hälften bilden ein V, die Karte steht dazwischen. Ein Finger drückt sie an."
+      },
+      "5": {
+        "datei": "media/skizzen/s-hot-shot-cut-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-hot-shot-cut-5-links.svg",
+        "beschreibung": "Die Karte dreht sich flach und fliegt in einem kleinen Bogen. Die Fanghand wartet schon offen."
+      }
+    },
     "voraussetzungen": [
       "swing-cut"
     ],
@@ -3431,13 +3681,27 @@
     "effekt": 3,
     "lernzeit": [45, 120],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Eine Karte schnellt aus den Fingern nach oben und kommt zurück.",
     "erklaerung": "Viel Drehung mit wenig Aufwand. Eine gute Ergänzung zum [[boomerang]].",
-    "schritte": [],
+    "schritte": [
+      "Nimm eine einzelne, gerade Karte. Halte das Handgelenk locker wie beim [[boomerang]].",
+      "Halte die Karte in der Mitte locker zwischen zwei Fingern und schnipse mit einem anderen Finger an eine Ecke.",
+      "Achte nur auf die Drehung. Die Karte soll flach wie ein Rad rotieren, ohne zu flattern.",
+      "Hebe die Hand beim Schnipsen minimal an und öffne die Finger. Die Karte steigt ein Stück.",
+      "Fange sie an derselben Stelle wieder. Steigere die Höhe erst nach zehn sicheren Versuchen."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-flick-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-flick-2-links.svg",
+        "beschreibung": "Der Punkt ist die lockere Mitte zwischen zwei Fingern. Ein anderer Finger schnipst an der Ecke vorbei."
+      }
+    },
     "voraussetzungen": [
       "boomerang"
     ],
@@ -3465,13 +3729,27 @@
     "effekt": 4,
     "lernzeit": [120, 300],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Kartenwurf von Hand zu Hand, bekannt durch Kevin Ho.",
     "erklaerung": "Die Drehung aus dem [[boomerang]] hilft dir auch hier.",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck in einer Hand und nimm eine Karte in die andere.",
+      "Halte die Hand mit der Karte schräg über dem Deck, nur eine Handbreit entfernt.",
+      "Lass die Karte mit etwas Drehung los, wie du es vom [[boomerang]] kennst, nur viel sanfter.",
+      "Fange sie flach auf dem Deck und bremse mit den Fingern.",
+      "Vergrößere den Abstand langsam. Wie die Karte aus den Fingern rollt, zeigt dir das Video."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-back-drop-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-back-drop-3-links.svg",
+        "beschreibung": "Die Karte fliegt einen kurzen Weg nach unten und dreht sich dabei flach. Die untere Hand bleibt ruhig."
+      }
+    },
     "voraussetzungen": [
       "boomerang"
     ],
@@ -3503,13 +3781,27 @@
     "effekt": 5,
     "lernzeit": [300, 900],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Eine Karte fliegt von Hand zu Hand, in der schweren Fassung hinter dem Rücken.",
     "erklaerung": "Der Wurf stammt von Huron Low von Virtuoso. Der [[boomerang]] sollte vorher zuverlässig zurückkommen.",
-    "schritte": [],
+    "schritte": [
+      "Wiederhole den [[boomerang]], bis die Karte ruhig rotiert.",
+      "Wirf eine Karte flach von einer Hand in die andere, zuerst nur eine Unterarmlänge weit.",
+      "Vergrößere den Abstand, bis die Fanghand die Karte ohne Greifbewegung bekommt.",
+      "Übe das auf beiden Seiten. Die Fanghand bleibt offen und bewegt sich kaum.",
+      "Erst jetzt kommt die schwere Fassung: Wirf mit viel Platz in einem Bogen hinter dem Rücken."
+    ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-flicker-shot-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-flicker-shot-5-links.svg",
+        "beschreibung": "Von oben: Die schwere Fassung. Die Karte fliegt in einem Bogen hinter dir von einer Hand zur anderen."
+      }
+    },
     "voraussetzungen": [
       "boomerang"
     ],
@@ -3537,13 +3829,33 @@
     "effekt": 5,
     "lernzeit": [900, 2400],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Päckchen fliegt hoch, dreht sich einmal ganz und landet wieder in der Hand.",
     "erklaerung": "Etwas für später. Übe Werfen und Fangen zuerst mit dem [[packet-toss]] und dem [[deck-flip]].",
-    "schritte": [],
+    "schritte": [
+      "Wärme dich mit zehn ruhigen Wiederholungen vom [[packet-toss]] auf.",
+      "Halte zwei Hälften in einer Hand, geöffnet wie ein V.",
+      "Wirf nur eine Hälfte ein kleines Stück hoch, noch ohne Drehung. Fange sie auf der anderen.",
+      "Gib dem Päckchen eine Drehung mit, wie beim [[deck-flip]]. Steigere dich bis zu einer ganzen Umdrehung.",
+      "Übe über einem Bett oder Sofa. Nimm weniger Karten, wenn das Päckchen zerfällt.",
+      "Erst wenn das sicher ist, kommt das Fächern der anderen Hand dazu, wie im Video."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-crazy-aerial-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-crazy-aerial-2-links.svg",
+        "beschreibung": "Von der Seite: Eine Hand hält zwei Hälften wie ein offenes V. Nur eine davon fliegt."
+      },
+      "4": {
+        "datei": "media/skizzen/s-crazy-aerial-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-crazy-aerial-4-links.svg",
+        "beschreibung": "Das Päckchen dreht sich einmal ganz und landet flach. Die andere Hälfte dient als Landeplatz."
+      }
+    },
     "voraussetzungen": [
       "packet-toss",
       "deck-flip"
@@ -3575,13 +3887,27 @@
     "effekt": 4,
     "lernzeit": [60, 120],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Drei Moves mit einer einzigen Karte, die zusammen eine Kombo bilden.",
     "erklaerung": "Dave Buck zeigt sie in einem gemeinsamen Tutorial, das als leicht eingestuft ist. Ein schöner Einstieg neben der [[pirouette]].",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck ruhig in einer Hand und nimm eine einzelne Karte in die andere.",
+      "Balanciere sie kurz wie bei der [[pirouette]], damit du ein Gefühl für die Mitte bekommst.",
+      "Halte die Karte an zwei gegenüberliegenden Ecken und drehe sie langsam um diese Achse.",
+      "Übe zuerst nur den Ferris mit dem zweiten Video. Nimm erst danach Twirl und Buck Shot dazu.",
+      "Verbinde alle drei langsam. Zwischen zwei Moves darf die Karte kurz auf dem Deck liegen."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-ferris-twirl-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-ferris-twirl-3-links.svg",
+        "beschreibung": "Daumen und Mittelfinger halten zwei gegenüberliegende Ecken. Die dünne Linie ist die Achse."
+      }
+    },
     "voraussetzungen": [
       "pirouette"
     ],
@@ -3613,13 +3939,33 @@
     "effekt": 5,
     "lernzeit": [1200, 3000],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Das Deck teilt und mischt sich in einer Hand.",
     "erklaerung": "Daumen und kleiner Finger halten die eine Hälfte, die übrigen Finger die andere. Das Riffeln kennst du vom [[riffle-bridge]], hier fehlt nur die zweite Hand.",
-    "schritte": [],
+    "schritte": [
+      "Beginne mit einem halben Deck. Die Verzahnung kennst du vom [[riffle-bridge]].",
+      "Lege zwei gleich dicke Hälften nebeneinander in eine Hand. Die langen Kanten zeigen zueinander.",
+      "Halte beide sicher: Daumen und kleiner Finger die eine, die übrigen Finger die andere Hälfte. Die Griffe unterscheiden sich je nach Fassung.",
+      "Bringe zwei Ecken zusammen und drücke leicht, bis die ersten Karten ineinandergreifen.",
+      "Lockere den Druck etwas, damit sich die Verzahnung fortsetzt. Hilf am Anfang mit der anderen Hand.",
+      "Schiebe die Hälften zusammen und mach das Deck bündig."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-one-hand-shuffle-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-one-hand-shuffle-2-links.svg",
+        "beschreibung": "Zwei Hälften nebeneinander in einer Hand. Der Zeigefinger hält oben den Abstand."
+      },
+      "4": {
+        "datei": "media/skizzen/s-one-hand-shuffle-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-one-hand-shuffle-4-links.svg",
+        "beschreibung": "Zuerst berühren sich nur zwei Ecken. Oben bleibt ein Spalt, bis die Karten greifen."
+      }
+    },
     "voraussetzungen": [
       "riffle-bridge"
     ],
@@ -3649,13 +3995,28 @@
     "effekt": 4,
     "lernzeit": [240, 600],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein kunstvolles Mischen aus der Cardistry.",
     "erklaerung": "Er wird oft zusammen mit dem [[faro-shuffle]] und dem [[cascade]] gezeigt. Beide solltest du vorher sicher können.",
-    "schritte": [],
+    "schritte": [
+      "Mache einen sauberen [[faro-shuffle]] und schiebe die Hälften nur ein Stück ineinander.",
+      "Spanne die Karten wie beim [[cascade]] und lass sie einmal ganz normal fallen.",
+      "Lockere die Verzahnung, bis die Karten leicht gleiten.",
+      "Verdrehe beide Hände langsam gegeneinander, während die Karten fallen.",
+      "Fange sie mit der unteren Hand und mach das Deck bündig.",
+      "Der genaue Winkel der Hände entscheidet. Schau ihn dir im Video an."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-friffle-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-friffle-4-links.svg",
+        "beschreibung": "Die Karten fallen nicht gerade, sondern versetzt wie eine Wendeltreppe."
+      }
+    },
     "voraussetzungen": [
       "faro-shuffle",
       "cascade"
@@ -3688,7 +4049,26 @@
     },
     "kurz": "Ein Fächer aus zwei verzahnten Hälften.",
     "erklaerung": "Ohne sauberen [[faro-shuffle]] geht es hier nicht. Verwandt ist der [[giant-fan]].",
-    "schritte": [],
+    "schritte": [
+      "Mache einen [[faro-shuffle]] und schiebe die Hälften nur etwa ein Drittel ineinander.",
+      "Prüfe, ob alles gerade steht und fest sitzt.",
+      "Halte den langen Block unten zwischen {linkem} Daumen und {linken} Fingern, wie beim [[giant-fan]].",
+      "Öffne ihn mit der {rechten} Hand in einem großen Bogen nach {rechts}. Lass dir viel Zeit.",
+      "Halte den Fächer kurz still, damit man das Muster sieht.",
+      "Schließe ihn langsam und schiebe dann erst die Hälften zusammen."
+    ],
+    "schrittbilder": {
+      "1": {
+        "datei": "media/skizzen/s-giant-fan-1.svg",
+        "dateiLinkshaender": "media/skizzen/s-giant-fan-1-links.svg",
+        "beschreibung": "Die Hälften stecken nur zu etwa einem Drittel ineinander. Das Muster entsteht, weil sich lange und kurze Teile abwechseln."
+      },
+      "4": {
+        "datei": "media/skizzen/s-faro-fan-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-faro-fan-4-links.svg",
+        "beschreibung": "Der Drehpunkt liegt ganz unten. Die obere Hälfte bildet den großen Ring, die untere den kleinen."
+      }
+    },
     "voraussetzungen": [
       "faro-shuffle",
       "giant-fan"
@@ -3713,13 +4093,27 @@
     "effekt": 5,
     "lernzeit": [300, 720],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Zwei Fächer verbinden sich zu einem geschwungenen S.",
     "erklaerung": "Das Fächern selbst kennst du vom [[thumb-fan]]. Hier kommen zwei Fächer in einer Form zusammen.",
-    "schritte": [],
+    "schritte": [
+      "Öffne einen sauberen [[thumb-fan]] mit dem ganzen Deck.",
+      "Schließe ihn wieder und öffne ihn dann nur mit der oberen Hälfte.",
+      "Fächere danach nur die andere Hälfte, diesmal in die Gegenrichtung.",
+      "Verbinde beide: Ein Teil öffnet sich in die eine Richtung, der andere in die Gegenrichtung.",
+      "Halte die Mitte zusammen. Reißt die Verbindung, mach beide Fächer kleiner."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-s-fan-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-s-fan-4-links.svg",
+        "beschreibung": "Zwei Fächer mit entgegengesetzter Richtung. Treffen sie sich in der Mitte, entsteht das S."
+      }
+    },
     "voraussetzungen": [
       "thumb-fan"
     ],
@@ -3741,13 +4135,32 @@
     "effekt": 5,
     "lernzeit": [300, 720],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Fächer, dessen Karten umeinander kreisen.",
     "erklaerung": "Die Grundlage ist der [[pressure-fan]]. Der sollte ohne Lücken aufgehen.",
-    "schritte": [],
+    "schritte": [
+      "Öffne dreimal hintereinander einen gleichmäßigen [[pressure-fan]].",
+      "Wiederhole das kleiner und mit weniger Druck. Die Biegung bleibt gleich: Die Mitte wölbt sich nach innen, zur Handfläche der drehenden Hand.",
+      "Drehe am Ende nicht zurück, sondern führe die Bewegung weiter.",
+      "Lass vorne neue Karten kommen, während sich hinten die ersten schließen.",
+      "Beginne klein und langsam. Größer wird der Fächer erst, wenn nichts mehr stockt."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-pressure-fan-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-pressure-fan-3-links.svg",
+        "beschreibung": "Die Biegung kennst du schon: Die Mitte wölbt sich zur Handfläche der drehenden Hand."
+      },
+      "4": {
+        "datei": "media/skizzen/s-under-pressure-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-under-pressure-4-links.svg",
+        "beschreibung": "Während vorne neue Karten aufgehen, schließen sich hinten die ersten. So scheint der Fächer zu kreisen."
+      }
+    },
     "voraussetzungen": [
       "pressure-fan"
     ],
@@ -3773,13 +4186,27 @@
     "effekt": 3,
     "lernzeit": [60, 120],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein zweihändiger Cut für Einsteiger.",
     "erklaerung": "Ein guter nächster Schritt, wenn der [[swing-cut]] sitzt.",
-    "schritte": [],
+    "schritte": [
+      "Teile das Deck mit einem [[swing-cut]] und halte eine Hälfte in jeder Hand.",
+      "Nimm von einer Hälfte noch ein Päckchen ab, sodass du drei hast.",
+      "Stelle das Zielbild nach: zwei Päckchen oben, eins darunter.",
+      "Drehe das untere Päckchen langsam zwischen den Händen nach oben.",
+      "Schließe das Deck und wiederhole alles in einem ruhigen Takt."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-tumblr-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-tumblr-cut-3-links.svg",
+        "beschreibung": "Das ungefähre Zielbild: Zwei Päckchen stehen oben, eins liegt darunter und dreht sich."
+      }
+    },
     "voraussetzungen": [
       "swing-cut"
     ],
@@ -3803,13 +4230,27 @@
     "effekt": 5,
     "lernzeit": [120, 360],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein zweihändiger Cut mit viel Drehung.",
     "erklaerung": "Der Cut wird Ashford Kneitel zugeschrieben. Übe vorher den [[swing-cut]].",
-    "schritte": [],
+    "schritte": [
+      "Teile das Deck mit einem [[swing-cut]] und halte in jeder Hand eine Hälfte.",
+      "Bilde drei Päckchen. Eine Hand hält zwei davon getrennt.",
+      "Stelle die Päckchen in eine Reihe. Beide Hände halten je ein Ende.",
+      "Drehe beide Handgelenke gemeinsam, sodass die ganze Reihe kreist.",
+      "Schließe erst, wenn die Drehung fertig ist. Der genaue Griffwechsel ist schwer zu sehen, spiele das Video dafür langsam ab."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-tornado-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-tornado-cut-3-links.svg",
+        "beschreibung": "Das ungefähre Zielbild: drei Päckchen in einer Reihe. Die ganze Reihe dreht sich, nicht nur ein Päckchen."
+      }
+    },
     "voraussetzungen": [
       "swing-cut"
     ],
@@ -3835,13 +4276,27 @@
     "effekt": 4,
     "lernzeit": [120, 360],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Eine Abwandlung vom [[werm]].",
     "erklaerung": "Lerne zuerst den [[werm]]. Danach fällt dir diese Fassung leichter.",
-    "schritte": [],
+    "schritte": [
+      "Wiederhole den [[werm]] langsam bis zur ersten geöffneten Form.",
+      "Halte drei Päckchen, die sich nur an den Ecken berühren.",
+      "Stelle das Zickzack nach: Die äußeren Päckchen liegen flach, das mittlere steht dazwischen.",
+      "Bewege nun ein äußeres Päckchen über die Mitte, dann das andere.",
+      "Schließe das Deck und vergleiche den Weg der Päckchen mit dem Video."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-spider-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-spider-cut-3-links.svg",
+        "beschreibung": "Das ungefähre Zielbild: Das mittlere Päckchen steht aufrecht, die äußeren liegen flach."
+      }
+    },
     "voraussetzungen": [
       "werm"
     ],
@@ -3863,13 +4318,27 @@
     "effekt": 5,
     "lernzeit": [300, 720],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein einhändiger Cut von Dan und Dave Buck.",
     "erklaerung": "Er gilt als mittelschwer. Der [[charlier-cut]] und der [[revolution-cut]] sind gute Vorübungen.",
-    "schritte": [],
+    "schritte": [
+      "Mache einen langsamen [[charlier-cut]] und halte in der Mitte an.",
+      "Mache danach einen langsamen [[revolution-cut]] und halte ebenfalls in der Mitte an.",
+      "Öffne das Deck in einer Hand wie ein Buch und halte es so. Die andere Hand darf helfen.",
+      "Klappe eine Hälfte langsam zur anderen Seite, ohne dass Karten herausrutschen.",
+      "Das Video in der App behandelt vor allem Fehler. Nutze es, wenn die Grundform steht."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-kryptonite-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-kryptonite-3-links.svg",
+        "beschreibung": "Von der Seite: Die Hälften stehen offen wie ein Buch. Diese Form musst du ruhig halten können."
+      }
+    },
     "voraussetzungen": [
       "charlier-cut",
       "revolution-cut"
@@ -3892,13 +4361,28 @@
     "effekt": 5,
     "lernzeit": [900, 1800],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein langer Ablauf von Dan und Dave Buck.",
     "erklaerung": "Ein Ziel für Fortgeschrittene. Der [[sybil-cut]] sollte vorher im Schlaf klappen.",
-    "schritte": [],
+    "schritte": [
+      "Wiederhole den [[sybil-cut]] fünfmal ohne Fehler.",
+      "Halte in jeder Hand zwei Päckchen getrennt. Bewege sie abwechselnd auf und zu.",
+      "Lege ein fünftes Päckchen dazu und halte alles ruhig.",
+      "Stelle das Zwischenbild nach. Lege die Päckchen am Anfang einzeln in die Finger.",
+      "Teile das Video in kurze Stücke. Lerne pro Übungstag nur eins davon.",
+      "Verbinde zwei Stücke erst, wenn beide einzeln sitzen."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-jackson-five-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-jackson-five-4-links.svg",
+        "beschreibung": "Ein Zwischenbild aus dem Ablauf: fünf Päckchen auf beide Hände verteilt, manche zeigen die andere Seite."
+      }
+    },
     "voraussetzungen": [
       "sybil-cut"
     ],
@@ -3922,13 +4406,27 @@
     "effekt": 4,
     "lernzeit": [120, 360],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Päckchenwurf aus dem [[biddle-grip]].",
     "erklaerung": "Übe zuerst den [[packet-toss]]. Die Ausgangshaltung ist der [[biddle-grip]].",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck in einer Hand und nimm die obere Hälfte mit der anderen im [[biddle-grip]] ab.",
+      "Mache ein paar flache Würfe wie beim [[packet-toss]], damit das Päckchen zusammenbleibt.",
+      "Lass den Daumen einen Moment früher los als die Finger. Das Päckchen kippt dadurch.",
+      "Fange es mit offener Handfläche und schließe sofort die Finger.",
+      "Beginne mit einem Viertel des Decks und wenig Abstand."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-fountain-toss-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-fountain-toss-3-links.svg",
+        "beschreibung": "Eine Seite löst sich etwas früher. Dadurch kippt das Päckchen auf dem Weg zur anderen Hand."
+      }
+    },
     "voraussetzungen": [
       "packet-toss",
       "biddle-grip"
@@ -3951,13 +4449,27 @@
     "effekt": 4,
     "lernzeit": [120, 360],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Päckchen überschlägt sich in der Luft.",
     "erklaerung": "Das Werfen kennst du vom [[packet-toss]], das Drehen vom [[deck-flip]].",
-    "schritte": [],
+    "schritte": [
+      "Mache ein paar flache Würfe wie beim [[packet-toss]].",
+      "Drehe dann das ganze Deck wie beim [[deck-flip]] in einer Hand.",
+      "Wirf nun ein Päckchen von einer Hand zur anderen und gib ihm die Drehung mit.",
+      "Lande es flach auf der zweiten Hälfte. Daumen und Finger schließen sofort.",
+      "Zähle die Drehungen: Immer gleich viele sind besser als möglichst viele."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-flying-packet-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-flying-packet-3-links.svg",
+        "beschreibung": "Das Päckchen überschlägt sich auf dem Weg einmal. Am höchsten Punkt steht es fast senkrecht."
+      }
+    },
     "voraussetzungen": [
       "packet-toss",
       "deck-flip"
@@ -3980,13 +4492,32 @@
     "effekt": 5,
     "lernzeit": [600, 1500],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein ganzes Päckchen springt aus der Handfläche nach oben.",
     "erklaerung": "Viel Druck auf kleinem Raum. Fang erst damit an, wenn der [[packet-toss]] sicher landet.",
-    "schritte": [],
+    "schritte": [
+      "Wärme die Hand auf und beginne mit nur etwa zehn Karten. Mach eine Pause, sobald etwas wehtut.",
+      "Klemme das Päckchen quer zwischen Daumenballen und die Finger.",
+      "Drücke von beiden Seiten langsam stärker, bis das Päckchen fast wegrutscht.",
+      "Lass es aus der Spannung springen. Die andere Hand wartet nah darüber, wie beim [[packet-toss]].",
+      "Steigere zuerst die Genauigkeit, dann den Abstand und zuletzt die Kartenzahl."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-packet-muscle-pass-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-packet-muscle-pass-2-links.svg",
+        "beschreibung": "Der Daumenballen drückt gegen die Finger. Das Päckchen klemmt dazwischen, die Handfläche darunter bleibt frei."
+      },
+      "4": {
+        "datei": "media/skizzen/s-packet-muscle-pass-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-packet-muscle-pass-4-links.svg",
+        "beschreibung": "Das Päckchen springt aus der Spannung, nicht aus einem Wurf. Die Hand bleibt ruhig."
+      }
+    },
     "voraussetzungen": [
       "packet-toss"
     ],
@@ -4008,13 +4539,27 @@
     "effekt": 4,
     "lernzeit": [60, 180],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Eine einzelne Karte wandert um deine Finger.",
     "erklaerung": "Ein Twirl für Einsteiger. Er passt gut neben die [[pirouette]].",
-    "schritte": [],
+    "schritte": [
+      "Nimm eine einzelne Karte und spüre wie bei der [[pirouette]], wo ihre Mitte liegt.",
+      "Klemme sie locker zwischen Daumen und Zeigefinger.",
+      "Gib sie von Finger zu Finger weiter, zuerst mit Pause nach jedem Schritt.",
+      "Drehe das Handgelenk leicht mit, damit die Karte nicht anstößt.",
+      "Verbinde die Schritte zu einer Runde. Welche Finger die Karte übernehmen, siehst du im Video."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-around-the-world-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-around-the-world-3-links.svg",
+        "beschreibung": "Vereinfacht: Die Karte wandert von einer Seite der Hand über die Finger zur anderen."
+      }
+    },
     "voraussetzungen": [
       "pirouette"
     ],
@@ -4036,13 +4581,27 @@
     "effekt": 4,
     "lernzeit": [120, 360],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein Move von Kevin Ho.",
     "erklaerung": "Sieh ihn dir an, wenn du dich an der [[isolation]] schon versucht hast.",
-    "schritte": [],
+    "schritte": [
+      "Mache die [[isolation]] ein paar Mal langsam vor dem Spiegel.",
+      "Teile das Deck in drei Päckchen und halte sie mit beiden Händen getrennt.",
+      "Merke dir, wohin jedes Päckchen zeigt. Bewege dann nur eins davon.",
+      "Verfolge im Video zuerst nur ein einziges Päckchen vom Anfang bis zum Ende.",
+      "Mach dasselbe mit den anderen und setze erst dann alles zusammen."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-snake-charmer-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-snake-charmer-3-links.svg",
+        "beschreibung": "Die Pfeile zeigen, wohin jedes Päckchen ausgerichtet ist. Solche Pfeile nutzt auch das Video."
+      }
+    },
     "voraussetzungen": [
       "isolation"
     ],
@@ -4072,7 +4631,31 @@
     },
     "kurz": "Sieht nach wildem Abheben aus, aber keine Karte wechselt ihren Platz.",
     "erklaerung": "Du legst mehrere Päckchen so um, dass am Ende alles wieder in der alten Reihenfolge liegt. Übe zuerst den [[swing-cut]], denn du brauchst dieselbe leichte Hand beim Abheben.",
-    "schritte": [],
+    "schritte": [
+      "Merke dir die oberste und die unterste Karte. Halte das Deck mit der {rechten} Hand von oben an den kurzen Kanten, wie vor einem [[swing-cut]].",
+      "Ziehe mit der {linken} Hand das unterste Drittel heraus und lass es in die {linke} Handfläche sinken.",
+      "Gehe mit der {linken} Hand wieder unter das Deck. Nimm das nächste Drittel von unten ab, sodass es auf dem ersten liegt.",
+      "Lege den Rest obendrauf.",
+      "Prüfe es: Oben und unten liegen dieselben Karten wie am Anfang.",
+      "Übe den Takt, bis es wie echtes Abheben aussieht. Die Videos zeigen auffälligere Fassungen."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-false-cut-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-false-cut-2-links.svg",
+        "beschreibung": "Teil 3 ist das unterste Drittel. {Linker} Daumen und Finger ziehen es an den langen Kanten heraus."
+      },
+      "3": {
+        "datei": "media/skizzen/s-false-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-false-cut-3-links.svg",
+        "beschreibung": "Teil 2 landet auf Teil 3. Das ist dieselbe Reihenfolge wie vorher."
+      },
+      "4": {
+        "datei": "media/skizzen/s-false-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-false-cut-4-links.svg",
+        "beschreibung": "Teil 1 kommt zuletzt oben drauf. Von oben gezählt liegt wieder 1, 2, 3."
+      }
+    },
     "voraussetzungen": [
       "swing-cut"
     ],
@@ -4104,13 +4687,27 @@
     "effekt": 4,
     "lernzeit": [60, 120],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Die Päckchen bilden zwischen deinen Händen ein Viereck.",
     "erklaerung": "Ein Cut mit einer Figur zum Herzeigen. Halte kurz still, wenn sie steht, das macht die Wirkung aus. Der [[swing-cut]] hilft beim Aufteilen.",
-    "schritte": [],
+    "schritte": [
+      "Teile das Deck mit einem [[swing-cut]] und halte in jeder Hand eine Hälfte.",
+      "Teile jede Hälfte noch einmal. Jetzt hast du vier Päckchen.",
+      "Öffne in jeder Hand die zwei Päckchen zu einem 90-Grad-Winkel, wie eine Ecke.",
+      "Bringe beide Ecken zusammen, bis ein Viereck entsteht.",
+      "Halte kurz still, dann klappe die Päckchen nacheinander zu."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-square-display-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-square-display-4-links.svg",
+        "beschreibung": "Blick auf die Kanten: Jede Hand hält eine Ecke des Vierecks. Die Mitte bleibt leer."
+      }
+    },
     "voraussetzungen": [
       "swing-cut"
     ],
@@ -4134,13 +4731,27 @@
     "effekt": 4,
     "lernzeit": [60, 120],
     "nurVideo": true,
+    "uebungsweg": true,
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
     "kurz": "Ein zweihändiger Cut, den du ohne Pause wiederholen kannst.",
     "erklaerung": "Das Ende ist wieder der Anfang. Dadurch wirkt schon eine einzige gelernte Bewegung wie eine lange Folge. Lerne vorher den [[swing-cut]].",
-    "schritte": [],
+    "schritte": [
+      "Teile das Deck mit einem [[swing-cut]] und halte in jeder Hand eine Hälfte.",
+      "Lege die eine Hälfte auf die andere und nimm sofort die untere wieder heraus.",
+      "Führe die Hälften im Kreis umeinander, bis du wieder am Anfang bist.",
+      "Wiederhole die Runde dreimal ohne Pause. Der Takt ist wichtiger als das Tempo.",
+      "Nimm jetzt die Drehungen aus dem Video dazu, eine nach der anderen."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-endless-cut-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-endless-cut-3-links.svg",
+        "beschreibung": "Jede Hälfte wandert im Kreis. Wo die Bewegung endet, beginnt sie von vorne."
+      }
+    },
     "voraussetzungen": [
       "swing-cut"
     ],
@@ -4170,7 +4781,26 @@
     },
     "kurz": "Sieht aus wie Mischen, doch die Reihenfolge bleibt gleich.",
     "erklaerung": "Es gibt viele Arten davon. Beginne mit einer leichten und übe sie, bis sie genauso aussieht wie dein [[overhand-shuffle]].",
-    "schritte": [],
+    "schritte": [
+      "Merke dir die oberste und die unterste Karte. Halte das Deck mit der {rechten} Hand am hinteren Ende.",
+      "Ziehe mit der {linken} Hand ein kleines Päckchen von unten heraus und lass es in die {linke} Handfläche fallen.",
+      "Ziehe das nächste Päckchen wieder von unten heraus.",
+      "Lass es immer oben auf den Stapel in der {linken} Hand fallen. Wiederhole das, bis alle Karten dort liegen.",
+      "Prüfe es: Oben und unten liegen dieselben Karten wie am Anfang.",
+      "Übe, bis der Takt so locker ist wie beim [[overhand-shuffle]]. Die Videos zeigen andere Arten."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-false-shuffle-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-false-shuffle-2-links.svg",
+        "beschreibung": "Wichtig ist nur eins: Das Päckchen kommt von unten, nicht von oben."
+      },
+      "4": {
+        "datei": "media/skizzen/s-false-shuffle-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-false-shuffle-4-links.svg",
+        "beschreibung": "Jedes neue Päckchen kommt oben auf den Stapel in der Hand. So bleibt die Reihenfolge gleich."
+      }
+    },
     "voraussetzungen": [
       "overhand-shuffle"
     ],
@@ -4270,7 +4900,25 @@
     },
     "kurz": "Eine Karte dreht sich flach oben auf dem Deck.",
     "erklaerung": "Du brauchst nur eine Hand und einen kleinen Schubs. Das Deck hältst du dabei ruhig im [[mechanics-grip]].",
-    "schritte": [],
+    "schritte": [
+      "Halte das Deck mit der {linken} Hand locker im [[mechanics-grip]]. Die Oberseite ist waagerecht.",
+      "Biege eine Karte ganz leicht und lege sie so auf das Deck, dass sie nur in der Mitte aufliegt.",
+      "Schiebe sie, bis sie genau mittig liegt.",
+      "Schnipse mit einem {rechten} Finger flach gegen eine Ecke. Drücke dabei nicht nach unten.",
+      "Klappt das, versuche den Schubs mit einem Finger der {linken} Hand."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-card-spin-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-card-spin-2-links.svg",
+        "beschreibung": "Von der Seite: Die Ränder schweben ein kleines Stück über dem Deck. So reibt fast nichts."
+      },
+      "4": {
+        "datei": "media/skizzen/s-card-spin-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-card-spin-4-links.svg",
+        "beschreibung": "Der Punkt ist die Mitte, um die sich die Karte dreht. Der Finger streift die Ecke nur von der Seite."
+      }
+    },
     "voraussetzungen": [
       "mechanics-grip"
     ],

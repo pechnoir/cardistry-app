@@ -112,11 +112,11 @@ export function detail(skill, { skills, kategorien, stufen, uebergaenge, vorlage
     ${standBereich(skill.id, stufen)}
     ${skill.nurVideo ? videoBereich(skill) : ''}
     ${zeige('infografik')}
-    ${skill.nurVideo ? '' : `<section class="flaeche">${handSchalter('hand-detail')}</section>`}
+    ${!skill.schritte.length ? '' : `<section class="flaeche">${handSchalter('hand-detail')}</section>`}
     ${skill.linkshaenderHinweis && zustand.linkshaender ? `<p class="hinweis">${text(skill.linkshaenderHinweis)}${skill.geprueft?.erklaerung ? '' : ` ${entwurf()}`}</p>` : ''}
     <section><h2>${skill.nurVideo ? 'Worum es geht' : 'So funktioniert’s'}</h2>${skill.geprueft?.erklaerung ? '' : entwurf(`Alle Texte${skill.schrittbilder ? ' und Bilder' : ''}: Entwurf, bitte prüfen`)}
       <p>${textMitLinks(skill.erklaerung)}</p></section>
-    ${skill.schritte.length ? `<section><h2>Schritte</h2>${skill.schrittbilder ? '<p class="neben legende">In den Bildern: <b>Orange</b> arbeitet, Grau hält nur.</p>' : ''}<ol class="schritte">${skill.schritte.map((s, i) => `<li>${textMitLinks(s)}${schrittbild(skill.schrittbilder?.[i + 1])}</li>`).join('')}</ol></section>`
+    ${skill.schritte.length ? `<section><h2>${skill.uebungsweg ? 'Übungsweg zum Video' : 'Schritte'}</h2>${skill.uebungsweg ? '<p class="hinweis weg">Diese Schritte bringen dich zur Grundform. Die genaue Fingerfolge zeigt dir das Video oben.</p>' : ''}${skill.schrittbilder ? '<p class="neben legende">In den Bildern: <b>Orange</b> arbeitet, Grau hält nur.</p>' : ''}<ol class="schritte">${skill.schritte.map((s, i) => `<li>${textMitLinks(s)}${schrittbild(skill.schrittbilder?.[i + 1])}</li>`).join('')}</ol></section>`
       : '<p class="hinweis">Diesen Trick lernst du hier mit dem Video. Eine geschriebene Anleitung fehlt noch.</p>'}
     ${skill.nurVideo ? '' : videoBereich(skill)}
     ${uebergangsListe(skill, uebergaenge)}

@@ -384,3 +384,4 @@ main { touch-action: pan-y pinch-zoom; }
 .schritte figure img { border-radius: 16px; }
 @media (max-width: 350px) { .segment.sortierung button { font-size: 14px; padding: 0 2px; } }
 @media (min-width: 700px) { .schritte figure { margin-left: 0; max-width: 440px; } }
+.hinweis.weg { margin-bottom: 16px; }

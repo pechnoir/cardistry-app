@@ -10,7 +10,8 @@ Alle Skills stehen in `data/skills.json`. Auf GitHub öffnest du die Datei, tipp
 |---|---|
 | `id` | Kurzname ohne Leerzeichen, später nicht mehr ändern |
 | `kategorie` | `fundamentals`, `flourishes`, `cuts`, `shuffles`, `wuerfe` oder `einzelkarten` |
-| `nurVideo` | `true`, wenn es nur ein Video und noch keine geschriebenen Schritte gibt |
+| `nurVideo` | `true`, wenn das Video die Hauptanleitung ist. Es steht dann ganz oben, die Schritte folgen darunter |
+| `uebungsweg` | `true`, wenn die Schritte nur zur Grundform führen und die genaue Fingerfolge aus dem Video kommt. Entferne es, sobald du die Schritte vollständig gemacht hast |
 | `gruppe` | Freiwillig, zum Beispiel `Riffle` |
 | `schwierigkeit`, `effekt` | Zahl von 1 bis 5 |
 | `lernzeit` | Geschätzte Übungszeit in Minuten, von und bis, zum Beispiel `[30, 60]`. Gemeint ist die Zeit, bis der Trick zum ersten Mal sauber klappt. Kombos und Lernpfad rechnet die App daraus selbst aus. |
