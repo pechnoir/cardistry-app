@@ -1,5 +1,6 @@
 import { sicher } from './text.js';
 import { zustand } from './speicher.js';
+import { zeitZeile, inTagen } from './lernzeit.js';
 import { text, textMitLinks, ziel, herkunft, symbol, PFEIL, ZAHNRAD, wertungen, sortiere, sortierung, entwurf, istEntwurf, leer, zurueck, bildFassung } from './bausteine.js';
 import { uebergangsListe } from './uebergang.js';
 import { standKurz, standBereich } from './lernen.js';
@@ -37,7 +38,7 @@ const lohntSich = (s) => s.schwierigkeit <= 2 && s.effekt >= 4;
 
 const skillKarte = (s, kategorien) => `<li><a class="karte" href="#/skill/${sicher(s.id)}">
       <span class="karte-kopf"><strong>${sicher(s.name)}</strong>${istEntwurf(s) ? entwurf() : ''}</span>
-      <span class="neben">${kategorieName(s, kategorien)}${s.nurVideo ? ' · Video' : ''}${standKurz(s.id)}</span>${wertungen(s)}</a></li>`;
+      <span class="neben">${kategorieName(s, kategorien)}${s.nurVideo ? ' · Video' : ''}${standKurz(s.id)}</span>${wertungen(s)}${zeitZeile(s.lernzeit)}</a></li>`;
 
 // Beim Suchen zählen die Filter nicht, damit man nichts übersieht.
 export function skillListe({ skills, kategorien }) {
@@ -100,7 +101,7 @@ export function detail(skill, { skills, kategorien, stufen, uebergaenge, vorlage
     <p class="neben">${kategorieName(skill, kategorien)}</p>
     <p class="vorspann">${textMitLinks(skill.kurz)}</p>
     ${vor.length ? `<section class="braucht"><h2>Das brauchst du dafür</h2><div class="verweise">${vor.map((s) => `<a class="chip" href="${sicher(ziel(`skill/${s.id}`))}">${sicher(s.name)}${PFEIL}</a>`).join('')}</div></section>` : ''}
-    <section class="flaeche">${wertungen(skill)}${skill.geprueft?.wertung ? '' : entwurf('Wertung: Entwurf, bitte prüfen')}</section>
+    <section class="flaeche">${wertungen(skill)}${zeitZeile(skill.lernzeit)}${skill.lernzeit ? `<p class="neben zeit-text">Reine Übungszeit, bis es zum ersten Mal sauber klappt${vor.length ? ', wenn du die Grundlagen kannst' : ''}. ${inTagen(skill.lernzeit)}</p>` : ''}${skill.geprueft?.wertung ? '' : entwurf('Wertung und Zeit: Entwurf, bitte prüfen')}</section>
     ${standBereich(skill.id, stufen)}
     ${skill.nurVideo ? videoBereich(skill) : ''}
     ${zeige('infografik')}

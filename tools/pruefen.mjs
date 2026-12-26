@@ -38,6 +38,7 @@ for (const s of skills) {
   for (const w of ['schwierigkeit', 'effekt']) {
     if (!Number.isInteger(s[w]) || s[w] < 1 || s[w] > 5) melde(s, `${w} muss 1 bis 5 sein`);
   }
+  if (!(s.lernzeit?.length === 2 && s.lernzeit.every(Number.isInteger) && s.lernzeit[0] >= 5 && s.lernzeit[0] <= s.lernzeit[1])) melde(s, 'lernzeit braucht zwei ganze Zahlen in Minuten, zum Beispiel [30, 60]');
   for (const g of [s.start, s.ende].filter(Boolean)) {
     if (skills.find((x) => x.id === g)?.kategorie !== 'fundamentals') melde(s, `start und ende müssen ein Griff sein, "${g}" passt nicht`);
   }

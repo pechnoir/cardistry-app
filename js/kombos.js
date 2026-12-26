@@ -1,6 +1,7 @@
 // Kombos: Skills zu Abläufen aneinanderreihen. Gespeichert wird nach jeder Änderung.
 import { sicher } from './text.js';
 import { zustand, merke } from './speicher.js';
+import { zeitZeile, komboZeit, fehlende, verbinden, summe, dauer } from './lernzeit.js';
 import { text, textMitLinks, eintragName, symbol, PFEIL, entwurf, leer, zurueck, ziel, herkunft, wertungen, sortiere, sortierung } from './bausteine.js';
 import { standKurz } from './lernen.js';
 import { komboHeute } from './punkte.js';
@@ -103,9 +104,10 @@ export function mitWertung(k, skills) {
   return { ...k, schwierigkeit: hoechste('schwierigkeit'), effekt: hoechste('effekt') };
 }
 
+const FUER_DICH = 'Lernzeit für dich';
 const karte = (k) => `<li><a class="karte" href="#/kombos/${k.art ? 'vorlage/' : ''}${sicher(k.id)}">
     <span class="karte-kopf"><strong>${anzeigeName(k)}</strong>${k.art && !k.geprueft ? entwurf() : ''}</span>
-    <span class="neben">${ablaufText(k) || 'Noch leer'}</span>${k.skills.length ? wertungen(k) : ''}</a></li>`;
+    <span class="neben">${ablaufText(k) || 'Noch leer'}</span>${k.skills.length ? wertungen(k) + zeitZeile(komboZeit(k), FUER_DICH) : ''}</a></li>`;
 const karten = (liste) => `<ul class="karten">${liste.map(karte).join('')}</ul>`;
 
 // Für die Seite eines Skills: alle fertigen Kombos, in denen er vorkommt.
@@ -143,13 +145,20 @@ export function komboSeite(k, daten, istVorlage) {
   return `<article class="detail">${herkunft() ?? zurueck('#/kombos', 'Kombos')}
     <h1 tabindex="-1">${anzeigeName(k)}</h1>
     ${istVorlage ? `<p class="vorspann">${sicher(k.kurz)}</p>${k.geprueft ? '' : entwurf('Entwurf, bitte prüfen')}` : ''}
-    ${k.skills.length ? `<section class="flaeche">${wertungen(mitWertung(k, daten.skills))}${istVorlage ? '' : '<p class="neben wertung-text">Geschätzt: So schwer wie dein schwerster Trick, so eindrucksvoll wie dein stärkster.</p>'}</section>
+    ${k.skills.length ? `<section class="flaeche">${wertungen(mitWertung(k, daten.skills))}${komboZeitText(mitWertung(k, daten.skills))}${istVorlage ? '' : '<p class="neben wertung-text">Geschätzt: So schwer wie dein schwerster Trick, so eindrucksvoll wie dein stärkster.</p>'}</section>
     <p class="neben">${k.skills.length === 1 ? '1 Skill' : `${k.skills.length} Skills`}, davon ${kann} als „Kann ich“ markiert</p>
     <ol class="ablauf">${k.skills.map((id, i) => `<li>${i ? wegAnzeige(k.skills[i - 1], id, daten) : ''}
       ${bekannt(id) ? `<a class="auswahl flaeche-link" href="${sicher(ziel(`skill/${id}`))}"><b class="nummer">${i + 1}</b><span><strong>${sicher(eintragName(id))}</strong>${standKurz(id)}</span>${PFEIL}</a>`
         : `<p class="flaeche">${i + 1}. Dieser Skill ist nicht mehr vorhanden.</p>`}</li>`).join('')}</ol>`
       : `<section>${leer('Noch keine Skills in dieser Kombo.')}</section>`}
     <p class="aktionen">${istVorlage ? `<button type="button" class="knopf" data-vorlage="${sicher(k.id)}">Zu meinen Kombos</button><button type="button" class="leise" data-geschafft="${sicher(k.id)}" aria-pressed="${komboGeschafft(k.id)}">${komboGeschafft(k.id) ? '✓ Geschafft' : 'Geschafft'}</button>` : `${k.skills.length > 1 ? `<button type="button" class="knopf" data-kombogeuebt="${sicher(k.id)}"${komboHeute(k.id) ? ' aria-disabled="true"' : ''}>${komboHeute(k.id) ? '✓ Heute geübt' : 'Heute geübt'}</button>` : ''}<a class="leise" href="#/kombos/${sicher(k.id)}/bearbeiten">Bearbeiten</a>`}</p></article>`;
+}
+
+function komboZeitText(k) {
+  const fehlen = fehlende(k.skills);
+  const dazu = verbinden(k);
+  const teile = [fehlen.length && `${fehlen.length === 1 ? 'Ein Skill fehlt' : `${fehlen.length} Skills samt Grundlagen fehlen`} dir noch: ${dauer(summe(fehlen))}`, dazu[1] && `Alles flüssig verbinden: ${dauer(dazu)}`].filter(Boolean);
+  return `${zeitZeile(komboZeit(k), FUER_DICH)}${teile.length ? `<p class="neben zeit-text">${teile.join('<br>')}</p>` : ''}`;
 }
 
 export function hinzuListe({ skills, kategorien }) {

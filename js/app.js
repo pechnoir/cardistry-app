@@ -11,6 +11,7 @@ import { sichere, pruefe, uebernimm, ladeFrage } from './sicherung.js';
 import { spieleAb, spiegle } from './video.js';
 import { setzePunkte, ergaenzeTagebuch, trageKombo, punkte, rang } from './punkte.js';
 import { setzePfade, pfadSeite, fertigeEtappen } from './pfad.js';
+import { setzeLernzeiten } from './lernzeit.js';
 import * as runden from './runde.js';
 import { wischen } from './wischen.js';
 import { profilSeite, profilBlatt, setzeProfil, setzeFarbe, zahl } from './profil.js';
@@ -427,6 +428,7 @@ try {
   setzeEintraege(skills, lexikon);
   setzePunkte({ skills, raenge });
   setzePfade(lernpfad);
+  setzeLernzeiten(skills);
   runden.setzeRundenDaten(daten);
 } catch (fehler) {
   ladefehler = fehler.message;

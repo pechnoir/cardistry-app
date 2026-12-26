@@ -13,6 +13,7 @@ Alle Skills stehen in `data/skills.json`. Auf GitHub öffnest du die Datei, tipp
 | `nurVideo` | `true`, wenn es nur ein Video und noch keine geschriebenen Schritte gibt |
 | `gruppe` | Freiwillig, zum Beispiel `Riffle` |
 | `schwierigkeit`, `effekt` | Zahl von 1 bis 5 |
+| `lernzeit` | Geschätzte Übungszeit in Minuten, von und bis, zum Beispiel `[30, 60]`. Gemeint ist die Zeit, bis der Trick zum ersten Mal sauber klappt. Kombos und Lernpfad rechnet die App daraus selbst aus. |
 | `geprueft` | Auf `true` setzen, wenn du Wertung oder Erklärung geprüft hast. Dann verschwindet „Entwurf“. |
 | `voraussetzungen` | Die `id` anderer Skills |
 

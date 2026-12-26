@@ -1,8 +1,8 @@
 // Offline-Nutzung: zuerst das Netz (damit Änderungen sofort ankommen),
 // bei fehlendem oder langsamem Netz die gespeicherte Fassung.
-const CACHE = 'cardistry-10';
+const CACHE = 'cardistry-11';
 const GRUNDLAGE = ['./', 'css/app.css', 'js/app.js', 'js/ansichten.js', 'js/bausteine.js', 'js/hilfe.js', 'js/uebergang.js', 'js/lexikon.js', 'js/kombos.js', 'js/plan.js', 'js/sicherung.js', 'js/lernen.js', 'js/fehler.js',
-  'js/text.js', 'js/suche.js', 'js/pfad.js', 'js/runde.js', 'js/staerken.js', 'js/wischen.js', 'js/speicher.js', 'js/video.js', 'js/punkte.js', 'js/profil.js',
+  'js/text.js', 'js/suche.js', 'js/pfad.js', 'js/lernzeit.js', 'js/runde.js', 'js/staerken.js', 'js/wischen.js', 'js/speicher.js', 'js/video.js', 'js/punkte.js', 'js/profil.js',
   'data/skills.json', 'data/kategorien.json', 'data/lernstufen.json', 'data/fehlerhilfe.json', 'data/uebergaenge.json', 'data/lexikon.json', 'data/kombos.json', 'data/raenge.json', 'data/lernpfad.json', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 

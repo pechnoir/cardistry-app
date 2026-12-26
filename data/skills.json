@@ -9,6 +9,7 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 1,
     "effekt": 1,
+    "lernzeit": [5, 10],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -64,6 +65,7 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 1,
     "effekt": 1,
+    "lernzeit": [5, 10],
     "start": "biddle-grip",
     "ende": "biddle-grip",
     "geprueft": {
@@ -124,6 +126,7 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 1,
     "effekt": 1,
+    "lernzeit": [5, 10],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -181,6 +184,7 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 1,
     "effekt": 1,
+    "lernzeit": [5, 10],
     "start": "straddle-grip",
     "ende": "straddle-grip",
     "geprueft": {
@@ -244,6 +248,7 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 1,
     "effekt": 1,
+    "lernzeit": [10, 20],
     "start": "fingerspitzengriff",
     "ende": "fingerspitzengriff",
     "formen": [
@@ -305,6 +310,7 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 2,
     "effekt": 2,
+    "lernzeit": [30, 60],
     "start": "mechanics-grip",
     "ende": "z-grip",
     "geprueft": {
@@ -365,6 +371,7 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 2,
     "effekt": 1,
+    "lernzeit": [20, 45],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -424,6 +431,7 @@
     "kategorie": "fundamentals",
     "schwierigkeit": 2,
     "effekt": 2,
+    "lernzeit": [20, 45],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -450,6 +458,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 1,
     "effekt": 2,
+    "lernzeit": [15, 30],
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -509,6 +518,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 2,
     "effekt": 3,
+    "lernzeit": [60, 180],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -579,6 +589,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 1,
     "effekt": 1,
+    "lernzeit": [10, 20],
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -637,6 +648,7 @@
     "gruppe": "Riffle",
     "schwierigkeit": 2,
     "effekt": 2,
+    "lernzeit": [30, 60],
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -692,6 +704,7 @@
     "gruppe": "Riffle",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 300],
     "ende": "mechanics-grip",
     "geprueft": {
       "wertung": false,
@@ -755,6 +768,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [45, 120],
     "start": "biddle-grip",
     "geprueft": {
       "wertung": false,
@@ -816,6 +830,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [60, 180],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -880,6 +895,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [300, 900],
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -945,6 +961,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 4,
     "effekt": 3,
+    "lernzeit": [300, 900],
     "start": "mechanics-grip",
     "geprueft": {
       "wertung": false,
@@ -1005,6 +1022,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 3,
     "effekt": 5,
+    "lernzeit": [60, 180],
     "ende": "mechanics-grip",
     "startHinweis": "Der Cascade beginnt mit verzahnten Karten. Setze davor den [[faro-shuffle]] oder den [[riffle-bridge]].",
     "geprueft": {
@@ -1068,6 +1086,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 1,
     "effekt": 3,
+    "lernzeit": [20, 45],
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1133,6 +1152,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 2,
     "effekt": 5,
+    "lernzeit": [20, 60],
     "startHinweis": "Dafür müssen die Karten ausgebreitet auf dem Tisch liegen. Setze davor den [[ribbon-spread]].",
     "geprueft": {
       "wertung": false,
@@ -1194,6 +1214,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 360],
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1254,6 +1275,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 360],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1313,6 +1335,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [60, 120],
     "startHinweis": "Der Giant Fan braucht zwei verzahnte Hälften. Setze davor den [[faro-shuffle]].",
     "geprueft": {
       "wertung": false,
@@ -1371,6 +1394,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 300],
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1431,6 +1455,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 2,
     "effekt": 3,
+    "lernzeit": [30, 60],
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1488,6 +1513,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 300],
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -1541,6 +1567,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 2,
     "effekt": 2,
+    "lernzeit": [20, 45],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1600,6 +1627,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [300, 720],
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1665,6 +1693,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 2,
     "effekt": 3,
+    "lernzeit": [60, 120],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1724,6 +1753,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [300, 600],
     "geprueft": {
       "wertung": false,
       "erklaerung": false
@@ -1777,6 +1807,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 2,
     "effekt": 3,
+    "lernzeit": [45, 120],
     "startHinweis": "Dafür muss schon ein Fächer offen sein. Setze davor zum Beispiel den [[thumb-fan]] oder den [[riffle-fan]].",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1836,6 +1867,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 1,
     "effekt": 2,
+    "lernzeit": [10, 20],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1894,6 +1926,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [300, 900],
     "startHinweis": "Dafür müssen die Karten schon auf dem Arm liegen. Setze davor den [[arm-spread]].",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -1950,6 +1983,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 2,
     "effekt": 5,
+    "lernzeit": [45, 120],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -2013,6 +2047,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [45, 120],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -2075,6 +2110,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 2,
     "effekt": 3,
+    "lernzeit": [30, 90],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -2130,6 +2166,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [45, 120],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -2190,6 +2227,7 @@
     "kategorie": "einzelkarten",
     "schwierigkeit": 3,
     "effekt": 5,
+    "lernzeit": [120, 360],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -2253,6 +2291,7 @@
     "kategorie": "einzelkarten",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [60, 180],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "geprueft": {
@@ -2316,6 +2355,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 1,
     "effekt": 1,
+    "lernzeit": [5, 10],
     "start": "mechanics-grip",
     "geprueft": {
       "wertung": false,
@@ -2374,6 +2414,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 2,
     "effekt": 2,
+    "lernzeit": [20, 45],
     "start": "biddle-grip",
     "geprueft": {
       "wertung": false,
@@ -2428,6 +2469,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 1,
     "effekt": 1,
+    "lernzeit": [5, 10],
     "start": "biddle-grip",
     "geprueft": {
       "wertung": false,
@@ -2476,6 +2518,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [240, 600],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2511,6 +2554,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 4,
     "effekt": 4,
+    "lernzeit": [240, 600],
     "start": "biddle-grip",
     "ende": "mechanics-grip",
     "nurVideo": true,
@@ -2555,6 +2599,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 300],
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
     "nurVideo": true,
@@ -2594,6 +2639,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 3,
     "effekt": 3,
+    "lernzeit": [120, 300],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2632,6 +2678,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 3,
     "effekt": 3,
+    "lernzeit": [120, 300],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2662,6 +2709,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 2,
     "effekt": 3,
+    "lernzeit": [30, 60],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2699,6 +2747,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 300],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2740,6 +2789,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 300],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2772,6 +2822,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 4,
     "effekt": 4,
+    "lernzeit": [300, 720],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2805,6 +2856,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [300, 900],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2838,6 +2890,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 5,
     "effekt": 5,
+    "lernzeit": [900, 1800],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2873,6 +2926,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 3,
     "effekt": 3,
+    "lernzeit": [120, 360],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2902,6 +2956,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 4,
+    "lernzeit": [300, 900],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2939,6 +2994,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 3,
     "effekt": 5,
+    "lernzeit": [120, 360],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -2976,6 +3032,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 2,
     "effekt": 3,
+    "lernzeit": [45, 120],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3009,6 +3066,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 300],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3046,6 +3104,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [300, 900],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3079,6 +3138,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 5,
     "effekt": 5,
+    "lernzeit": [900, 2400],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3116,6 +3176,7 @@
     "kategorie": "einzelkarten",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [60, 120],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3153,6 +3214,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 5,
     "effekt": 5,
+    "lernzeit": [1200, 3000],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3188,6 +3250,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 4,
     "effekt": 4,
+    "lernzeit": [240, 600],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3220,6 +3283,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [180, 480],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3250,6 +3314,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [300, 720],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3277,6 +3342,7 @@
     "kategorie": "flourishes",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [300, 720],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3308,6 +3374,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 2,
     "effekt": 3,
+    "lernzeit": [60, 120],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3337,6 +3404,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 3,
     "effekt": 5,
+    "lernzeit": [120, 360],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3368,6 +3436,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 360],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3395,6 +3464,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [300, 720],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3423,6 +3493,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 5,
     "effekt": 5,
+    "lernzeit": [900, 1800],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3452,6 +3523,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 360],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3480,6 +3552,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 360],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3508,6 +3581,7 @@
     "kategorie": "wuerfe",
     "schwierigkeit": 4,
     "effekt": 5,
+    "lernzeit": [600, 1500],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3535,6 +3609,7 @@
     "kategorie": "einzelkarten",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [60, 180],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3562,6 +3637,7 @@
     "kategorie": "einzelkarten",
     "schwierigkeit": 3,
     "effekt": 4,
+    "lernzeit": [120, 360],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3591,6 +3667,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [30, 90],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3628,6 +3705,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [60, 120],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3657,6 +3735,7 @@
     "kategorie": "cuts",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [60, 120],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3686,6 +3765,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [30, 90],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,
@@ -3724,6 +3804,7 @@
     "kategorie": "shuffles",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [20, 45],
     "startHinweis": "Lege das Deck auf eine weiche Unterlage und teile es dort in zwei Hälften.",
     "geprueft": {
       "wertung": false,
@@ -3777,6 +3858,7 @@
     "kategorie": "einzelkarten",
     "schwierigkeit": 2,
     "effekt": 4,
+    "lernzeit": [30, 90],
     "nurVideo": true,
     "geprueft": {
       "wertung": false,

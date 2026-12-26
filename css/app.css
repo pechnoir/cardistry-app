@@ -368,3 +368,9 @@ main { touch-action: pan-y pinch-zoom; }
 .runden-start { margin-bottom: 28px !important; }
 .runden-start .knopf { margin-top: 0; }
 .profil > .klappe.allein { margin-top: 0; }
+
+/* Lernzeit */
+.lernzeit { display: flex; align-items: center; gap: 8px; margin-top: 14px; color: var(--neben); font-size: 15px; line-height: 1.35; }
+.lernzeit svg { flex: none; width: 18px; height: 18px; color: var(--orange); }
+.lernzeit b { color: var(--text); }
+.zeit-text { margin: 6px 0 12px; font-size: 14px; }
