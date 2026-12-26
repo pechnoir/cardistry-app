@@ -19,6 +19,11 @@ const STANDARD = {
   geschafft: [], // fertige Kombos, die sitzen (ids aus kombos.json)
   runde: 10, ton: true, // Übungsrunde: Minuten und Signal
   tagebuch: null, // je Tag: { skill-id oder "kombo-…": Punkte }, siehe punkte.js
+  notizen: {}, // je Skill ein eigener Text
+  schleifen: {}, // je Video: { von, bis } in Sekunden
+  quiz: { beste: 0, offen: [] }, // beste Runde und zuletzt falsch Geratenes
+  autoSchritt: 0, // Schrittmodus: Sekunden je Schritt, 0 = von Hand
+  tempo: 80, schlaege: 8, // Showmodus: Schläge pro Minute und pro Trick
   gesichert: null, // Zeitpunkt der letzten Sicherung
 };
 
@@ -90,6 +95,16 @@ export function bereinige(roh) {
       if (gut.length) neu.tagebuch[tag] = Object.fromEntries(gut);
     }
   }
+  for (const [id, t] of Object.entries(objekt(roh.notizen))) if (istId(id) && typeof t === 'string' && t.trim()) neu.notizen[id] = t.slice(0, 1000);
+  for (const [id, s] of Object.entries(objekt(roh.schleifen))) {
+    const { von, bis } = objekt(s);
+    if (/^[\w-]{11}$/.test(id) && Number.isFinite(von) && Number.isFinite(bis) && von >= 0 && bis > von && bis < 86400) neu.schleifen[id] = { von, bis };
+  }
+  const quiz = objekt(roh.quiz);
+  neu.quiz = { beste: ganz(quiz.beste, 0, 8) ?? 0, offen: Array.isArray(quiz.offen) ? [...new Set(quiz.offen.filter(istId))] : [] };
+  if ([15, 30, 60].includes(roh.autoSchritt)) neu.autoSchritt = roh.autoSchritt;
+  neu.tempo = ganz(roh.tempo, 40, 160) ?? 80;
+  if ([4, 16].includes(roh.schlaege)) neu.schlaege = roh.schlaege;
   neu.gesichert = zeit(roh.gesichert) ?? null;
   return neu;
 }

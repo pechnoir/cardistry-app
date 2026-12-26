@@ -8,7 +8,13 @@ import { hilfe, hilfeTreffer, deckBefunde } from './hilfe.js';
 import { ueben, setzeStatus, setzeStufe, heuteGeuebt } from './lernen.js';
 import { plan, bewerte, nimmZurueck } from './plan.js';
 import { sichere, pruefe, uebernimm, ladeFrage } from './sicherung.js';
-import { spieleAb, spiegle } from './video.js';
+import * as video from './video.js';
+import * as bild from './bewegung.js';
+import * as schritt from './schrittmodus.js';
+import * as baum from './baum.js';
+import * as quiz from './quiz.js';
+import * as wuerfel from './wuerfel.js';
+import * as show from './show.js';
 import { setzePunkte, ergaenzeTagebuch, trageKombo, punkte, rang } from './punkte.js';
 import { setzePfade, pfadSeite, fertigeEtappen } from './pfad.js';
 import { setzeLernzeiten } from './lernzeit.js';
@@ -17,6 +23,11 @@ import { wischen } from './wischen.js';
 import { profilSeite, profilBlatt, setzeProfil, setzeFarbe, zahl } from './profil.js';
 import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
 import { TABS, uebersicht, skillListe, detail, meldung, einstellungen } from './ansichten.js';
+
+// Eigenständige Seiten. Jede hat seite() und tat(), dazu nach Bedarf nach(), verlasse(), sichtbar() und groesse().
+const SEITEN = { schritt, baum, quiz, wuerfel, show };
+const TATEN = { ...SEITEN, video, bild };
+let offeneSeite = null;
 
 const inhalt = document.getElementById('inhalt');
 const tabs = document.getElementById('tabs');
@@ -56,6 +67,13 @@ function zeigeDetail(html, auffrischen) {
   video.after(...neu.slice(stelle + 1));
 }
 
+const app = { neu: () => zeigeNeu(), auffrischen: () => aktualisiere() };
+function zeigeNeu() {
+  zeichne();
+  window.scrollTo(0, 0);
+  inhalt.querySelector('h1')?.focus({ preventScroll: true });
+}
+
 function zeichne(auffrischen = false) {
   gezeichnetAm = new Date().toDateString();
   const [weg, von] = location.hash.replace(/^#\/?/, '').split('/von/');
@@ -68,11 +86,19 @@ function zeichne(auffrischen = false) {
   }
   setzeOrt({ pfad: weg || 'skills', kette });
   const skill = bereich === 'skill' && daten?.skills.find((s) => s.id === id);
-  const tab = TABS.find((t) => t.id === ({ skill: 'skills', uebergang: 'skills', pfad: 'ueben', runde: 'ueben' }[bereich] ?? bereich));
+  const tab = TABS.find((t) => t.id === ({ skill: 'skills', uebergang: 'skills', pfad: 'ueben', runde: 'ueben', schritt: 'skills', baum: 'ueben', quiz: 'ueben', wuerfel: 'kombos', show: 'kombos' }[bereich] ?? bereich));
   let titel = tab?.name ?? 'Nicht gefunden';
 
+  const eigene = daten && SEITEN[bereich]?.seite([id, ...rest].filter(Boolean), daten);
+  if (offeneSeite && offeneSeite !== (eigene && SEITEN[bereich])) offeneSeite.verlasse?.();
+  offeneSeite = eigene ? SEITEN[bereich] : null;
+  document.body.classList.toggle('vollbild', Boolean(offeneSeite?.vollbild));
+
   if (ladefehler) inhalt.innerHTML = meldung('Das hat nicht geklappt', ladefehler);
-  else if (skill) {
+  else if (eigene) {
+    inhalt.innerHTML = eigene.html;
+    titel = eigene.titel;
+  } else if (skill) {
     zeigeDetail(detail(skill, daten), auffrischen);
     titel = skill.name;
   } else if (bereich === 'uebergang' && daten.uebergaenge.some((u) => u.id === id)) {
@@ -116,6 +142,7 @@ function zeichne(auffrischen = false) {
   tabs.innerHTML = TABS.map((t) =>
     `<a href="#/${t.id}"${t === tab ? ' aria-current="page"' : ''}>${t.bild}<span>${t.kurz ?? t.name}</span>${t.id === 'ueben' && dran
       ? `<b class="marke" aria-hidden="true">${dran}</b><span class="nur-vorlesen">, heute ${dran} dran</span>` : ''}</a>`).join('');
+  offeneSeite?.nach?.(app);
 }
 
 function wechsle() {
@@ -262,8 +289,18 @@ document.addEventListener('click', (e) => {
     const dabei = zustand.favoriten.includes(favorit);
     merke({ favoriten: dabei ? zustand.favoriten.filter((id) => id !== favorit) : [...zustand.favoriten, favorit] });
     aktualisiere('[data-favorit]');
-  } else if (ziel.dataset.video) spieleAb(ziel);
-  else if ('spiegeln' in ziel.dataset) spiegle(ziel);
+  } else if (ziel.dataset.tat) {
+    const [bereich, was, wert] = ziel.dataset.tat.split(':');
+    const danach = TATEN[bereich].tat(was, wert, app, ziel);
+    if (danach && !danach.gehe) vorherige = location.hash; // Der Stammbaum merkt sich die Auswahl in der Adresse.
+    if (danach?.gehe) location.hash = danach.gehe;
+    else if (danach?.neu) zeigeNeu();
+    else if (danach) {
+      aktualisiere(danach.fokus);
+      if (danach.zeige) inhalt.querySelector(danach.zeige).scrollIntoView({ block: 'center', behavior: bild.ruhig() ? 'auto' : 'smooth' });
+    }
+  } else if (ziel.dataset.video) video.spieleAb(ziel);
+  else if ('spiegeln' in ziel.dataset) video.spiegle(ziel);
   else if ('anpassen' in ziel.dataset) {
     blatt.innerHTML = profilBlatt();
     blatt.showModal();
@@ -378,6 +415,10 @@ document.addEventListener('input', (e) => {
     setzeProfil({ name: e.target.value });
     zeichne();
   }
+  if (e.target.dataset.notiz) {
+    const { [e.target.dataset.notiz]: alt, ...rest } = zustand.notizen;
+    merke({ notizen: e.target.value.trim() ? { ...rest, [e.target.dataset.notiz]: e.target.value } : rest });
+  }
   const { suche } = e.target.dataset;
   if (!suche) return;
   suchen[suche] = e.target.value;
@@ -436,18 +477,26 @@ try {
 // Der Tab daneben, aber nur auf der Startseite eines Tabs.
 function nachbar(richtung) {
   if (!daten) return null;
+  if (offeneSeite === schritt) return schritt.nachbar(richtung) ? 'schritt' : null;
   const hier = TABS.findIndex((t) => `#/${t.id}` === (location.hash.replace(/^#?\/?$/, '#/skills')));
   return hier < 0 ? null : TABS[hier + richtung]?.id ?? null;
 }
 wischen(inhalt, { nachbar, gehe: (id, richtung) => {
+  if (id === 'schritt') {
+    schritt.blaettere(richtung);
+    zeigeNeu();
+    return;
+  }
   wischRichtung = richtung;
   location.hash = `#/${id}`;
 } });
+addEventListener('resize', () => offeneSeite?.groesse?.());
 addEventListener('hashchange', wechsle);
 wechsle();
 // Die App bleibt am Handy oft tagelang offen. Am neuen Tag den Plan auffrischen.
 document.addEventListener('visibilitychange', () => {
-  const tippt = ['suche', 'komboname', 'profilname'].includes(document.activeElement?.id);
+  offeneSeite?.sichtbar?.(!document.hidden);
+  const tippt = ['suche', 'komboname', 'profilname', 'notiz'].includes(document.activeElement?.id);
   if (!document.hidden && !tippt && gezeichnetAm !== new Date().toDateString()) aktualisiere();
 });
 

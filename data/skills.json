@@ -345,17 +345,20 @@
       "2": {
         "datei": "media/skizzen/s-z-grip-2.svg",
         "dateiLinkshaender": "media/skizzen/s-z-grip-2-links.svg",
-        "beschreibung": "Der Mittelfinger hebt vorne an. Der Daumen hält hinten nur dagegen und lässt nicht los."
+        "beschreibung": "Der Mittelfinger hebt vorne an. Der Daumen hält hinten nur dagegen und lässt nicht los.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-z-grip-4.svg",
         "dateiLinkshaender": "media/skizzen/s-z-grip-4-links.svg",
-        "beschreibung": "Jetzt ist es umgekehrt: Der Daumen hebt hinten, der Zeigefinger hält vorne."
+        "beschreibung": "Jetzt ist es umgekehrt: Der Daumen hebt hinten, der Zeigefinger hält vorne.",
+        "bewegt": true
       },
       "5": {
         "datei": "media/skizzen/s-z-grip-5.svg",
         "dateiLinkshaender": "media/skizzen/s-z-grip-5-links.svg",
-        "beschreibung": "Von oben: Das obere und das mittlere Päckchen zeigen in verschiedene Richtungen. So entsteht das Z."
+        "beschreibung": "Von oben: Das obere und das mittlere Päckchen zeigen in verschiedene Richtungen. So entsteht das Z.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -423,12 +426,14 @@
       "3": {
         "datei": "media/skizzen/s-pinky-break-3.svg",
         "dateiLinkshaender": "media/skizzen/s-pinky-break-3-links.svg",
-        "beschreibung": "Nur der Daumen hebt an, und nur ein kleines Stück. Mittel- und Ringfinger halten das Deck vorne geschlossen."
+        "beschreibung": "Nur der Daumen hebt an, und nur ein kleines Stück. Mittel- und Ringfinger halten das Deck vorne geschlossen.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-pinky-break-4.svg",
         "dateiLinkshaender": "media/skizzen/s-pinky-break-4-links.svg",
-        "beschreibung": "Der kleine Finger kommt von der Seite und legt nur seine Kuppe in den Spalt."
+        "beschreibung": "Der kleine Finger kommt von der Seite und legt nur seine Kuppe in den Spalt.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -498,7 +503,8 @@
       "4": {
         "datei": "media/skizzen/s-corner-grip-4.svg",
         "dateiLinkshaender": "media/skizzen/s-corner-grip-4-links.svg",
-        "beschreibung": "Zwei Finger halten die Ecke, ein Finger der anderen Hand tippt an. Das Päckchen dreht sich flach wie eine Tür."
+        "beschreibung": "Zwei Finger halten die Ecke, ein Finger der anderen Hand tippt an. Das Päckchen dreht sich flach wie eine Tür.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -545,12 +551,14 @@
       "4": {
         "datei": "media/skizzen/s-swing-cut-4.svg",
         "dateiLinkshaender": "media/skizzen/s-swing-cut-4-links.svg",
-        "beschreibung": "Der Zeigefinger schiebt die obere Hälfte zur Seite. Der Daumen bleibt an der hinteren Kante stehen."
+        "beschreibung": "Der Zeigefinger schiebt die obere Hälfte zur Seite. Der Daumen bleibt an der hinteren Kante stehen.",
+        "bewegt": true
       },
       "5": {
         "datei": "media/skizzen/s-swing-cut-5.svg",
         "dateiLinkshaender": "media/skizzen/s-swing-cut-5-links.svg",
-        "beschreibung": "{Linker} Daumen und Zeigefinger fassen zu. Erst wenn sie halten, lässt die {rechte} Hand los."
+        "beschreibung": "{Linker} Daumen und Zeigefinger fassen zu. Erst wenn sie halten, lässt die {rechte} Hand los.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -622,17 +630,20 @@
       "3": {
         "datei": "media/skizzen/s-charlier-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-charlier-cut-3-links.svg",
-        "beschreibung": "Nur der Daumen gibt nach. Mittel- und Ringfinger bleiben am Platz, dort kippt die untere Hälfte wie an einem Scharnier."
+        "beschreibung": "Nur der Daumen gibt nach. Mittel- und Ringfinger bleiben am Platz, dort kippt die untere Hälfte wie an einem Scharnier.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-charlier-cut-4.svg",
         "dateiLinkshaender": "media/skizzen/s-charlier-cut-4-links.svg",
-        "beschreibung": "Der Zeigefinger krümmt sich unter die untere Hälfte und streckt sich dann. Der Daumen macht etwas Platz."
+        "beschreibung": "Der Zeigefinger krümmt sich unter die untere Hälfte und streckt sich dann. Der Daumen macht etwas Platz.",
+        "bewegt": true
       },
       "5": {
         "datei": "media/skizzen/s-charlier-cut-5.svg",
         "dateiLinkshaender": "media/skizzen/s-charlier-cut-5-links.svg",
-        "beschreibung": "Die untere Hälfte ist jetzt oben und lehnt am Daumen. Die andere Hälfte fällt zur Handfläche."
+        "beschreibung": "Die untere Hälfte ist jetzt oben und lehnt am Daumen. Die andere Hälfte fällt zur Handfläche.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -710,7 +721,8 @@
       "3": {
         "datei": "media/skizzen/s-overhand-shuffle-3.svg",
         "dateiLinkshaender": "media/skizzen/s-overhand-shuffle-3-links.svg",
-        "beschreibung": "Der Daumen drückt leicht auf die äußerste Fläche und hält ein paar Karten fest. Die übrigen Finger bilden unten die Ablage."
+        "beschreibung": "Der Daumen drückt leicht auf die äußerste Fläche und hält ein paar Karten fest. Die übrigen Finger bilden unten die Ablage.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [],
@@ -773,7 +785,8 @@
       "3": {
         "datei": "media/skizzen/s-riffle-tisch-3.svg",
         "dateiLinkshaender": "media/skizzen/s-riffle-tisch-3-links.svg",
-        "beschreibung": "Von der Seite: Der Daumen zieht die Ecke nach oben. Die übrigen Finger halten die Hälfte auf dem Tisch."
+        "beschreibung": "Von der Seite: Der Daumen zieht die Ecke nach oben. Die übrigen Finger halten die Hälfte auf dem Tisch.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [],
@@ -839,17 +852,20 @@
       "3": {
         "datei": "media/skizzen/s-riffle-bridge-3.svg",
         "dateiLinkshaender": "media/skizzen/s-riffle-bridge-3-links.svg",
-        "beschreibung": "Der Zeigefinger drückt die Mitte von der Handfläche weg. Der Daumen zieht sein Ende dabei etwas zurück, die Finger halten das andere Ende."
+        "beschreibung": "Der Zeigefinger drückt die Mitte von der Handfläche weg. Der Daumen zieht sein Ende dabei etwas zurück, die Finger halten das andere Ende.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-riffle-bridge-4.svg",
         "dateiLinkshaender": "media/skizzen/s-riffle-bridge-4-links.svg",
-        "beschreibung": "Nur die Daumen geben nach, Karte für Karte. Zeigefinger und übrige Finger halten die Spannung."
+        "beschreibung": "Nur die Daumen geben nach, Karte für Karte. Zeigefinger und übrige Finger halten die Spannung.",
+        "bewegt": true
       },
       "6": {
         "datei": "media/skizzen/s-riffle-bridge-6.svg",
         "dateiLinkshaender": "media/skizzen/s-riffle-bridge-6-links.svg",
-        "beschreibung": "Die Handflächen liegen außen an den Enden. Die Finger führen die Enden nach unten, die Daumen halten die Mitte oben."
+        "beschreibung": "Die Handflächen liegen außen an den Enden. Die Finger führen die Enden nach unten, die Daumen halten die Mitte oben.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -919,12 +935,14 @@
       "3": {
         "datei": "media/skizzen/s-ribbon-spread-3.svg",
         "dateiLinkshaender": "media/skizzen/s-ribbon-spread-3-links.svg",
-        "beschreibung": "Von der Seite: Die oberen Karten liegen etwas weiter in Zugrichtung als die unteren."
+        "beschreibung": "Von der Seite: Die oberen Karten liegen etwas weiter in Zugrichtung als die unteren.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-ribbon-spread-4.svg",
         "dateiLinkshaender": "media/skizzen/s-ribbon-spread-4-links.svg",
-        "beschreibung": "Der Zeigefinger liegt an der Seite, von der du wegziehst. Er lässt immer nur die unterste Karte los."
+        "beschreibung": "Der Zeigefinger liegt an der Seite, von der du wegziehst. Er lässt immer nur die unterste Karte los.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -999,7 +1017,8 @@
       "4": {
         "datei": "media/skizzen/s-thumb-fan-4.svg",
         "dateiLinkshaender": "media/skizzen/s-thumb-fan-4-links.svg",
-        "beschreibung": "Der {rechte} Daumen wandert außen herum. Der {linke} Daumen hält unten still."
+        "beschreibung": "Der {rechte} Daumen wandert außen herum. Der {linke} Daumen hält unten still.",
+        "bewegt": true
       }
     },
     "linkshaenderHinweis": "Gespiegelt zeigt der Fächer bei vielen Standard-Decks leere Ecken statt der Kartenwerte. Das liegt am Aufdruck, nicht an deiner Technik. Decks mit Werten in allen vier Ecken lösen das.",
@@ -1071,12 +1090,14 @@
       "2": {
         "datei": "media/skizzen/s-card-spring-2.svg",
         "dateiLinkshaender": "media/skizzen/s-card-spring-2-links.svg",
-        "beschreibung": "Daumen und Finger drücken aufeinander zu. Die Mitte kommt der Handfläche entgegen, die Enden zeigen zur Fanghand."
+        "beschreibung": "Daumen und Finger drücken aufeinander zu. Die Mitte kommt der Handfläche entgegen, die Enden zeigen zur Fanghand.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-card-spring-4.svg",
         "dateiLinkshaender": "media/skizzen/s-card-spring-4-links.svg",
-        "beschreibung": "Der Daumen hält. Die Karten rutschen von den Kuppen der Finger, die äußerste zuerst."
+        "beschreibung": "Der Daumen hält. Die Karten rutschen von den Kuppen der Finger, die äußerste zuerst.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1149,12 +1170,14 @@
       "4": {
         "datei": "media/skizzen/s-faro-shuffle-4.svg",
         "dateiLinkshaender": "media/skizzen/s-faro-shuffle-4-links.svg",
-        "beschreibung": "Die Zeigefinger liegen außen über der Stelle, an der sich die Hälften berühren. Sie halten beide auf gleicher Höhe."
+        "beschreibung": "Die Zeigefinger liegen außen über der Stelle, an der sich die Hälften berühren. Sie halten beide auf gleicher Höhe.",
+        "bewegt": true
       },
       "5": {
         "datei": "media/skizzen/s-faro-shuffle-5.svg",
         "dateiLinkshaender": "media/skizzen/s-faro-shuffle-5-links.svg",
-        "beschreibung": "Nur eine Ecke bekommt Druck. An der anderen Ecke darf noch ein kleiner Spalt sein."
+        "beschreibung": "Nur eine Ecke bekommt Druck. An der anderen Ecke darf noch ein kleiner Spalt sein.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1223,12 +1246,14 @@
       "4": {
         "datei": "media/skizzen/s-cascade-4.svg",
         "dateiLinkshaender": "media/skizzen/s-cascade-4-links.svg",
-        "beschreibung": "Wie bei der Bridge, nur höher: Die Finger führen die Enden nach unten und etwas nach innen. Die Daumen halten die Mitte oben."
+        "beschreibung": "Wie bei der Bridge, nur höher: Die Finger führen die Enden nach unten und etwas nach innen. Die Daumen halten die Mitte oben.",
+        "bewegt": true
       },
       "5": {
         "datei": "media/skizzen/s-cascade-5.svg",
         "dateiLinkshaender": "media/skizzen/s-cascade-5-links.svg",
-        "beschreibung": "Die Daumen bleiben fest auf der Mitte. Nur die Finger öffnen sich, dann lösen sich die untersten Karten zuerst."
+        "beschreibung": "Die Daumen bleiben fest auf der Mitte. Nur die Finger öffnen sich, dann lösen sich die untersten Karten zuerst.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1298,12 +1323,14 @@
       "3": {
         "datei": "media/skizzen/s-dribble-3.svg",
         "dateiLinkshaender": "media/skizzen/s-dribble-3-links.svg",
-        "beschreibung": "Daumen und Finger drücken die Enden leicht zusammen. Die Mitte kommt der Handfläche entgegen, die Enden zeigen nach unten."
+        "beschreibung": "Daumen und Finger drücken die Enden leicht zusammen. Die Mitte kommt der Handfläche entgegen, die Enden zeigen nach unten.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-dribble-4.svg",
         "dateiLinkshaender": "media/skizzen/s-dribble-4-links.svg",
-        "beschreibung": "Daumen und Finger geben gleichmäßig nach. Die unterste Karte löst sich zuerst."
+        "beschreibung": "Daumen und Finger geben gleichmäßig nach. Die unterste Karte löst sich zuerst.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1375,7 +1402,8 @@
       "2": {
         "datei": "media/skizzen/s-ribbon-turnover-2.svg",
         "dateiLinkshaender": "media/skizzen/s-ribbon-turnover-2-links.svg",
-        "beschreibung": "Nur die Fingerspitze geht unter die Kante der ersten Karte und hebt sie an."
+        "beschreibung": "Nur die Fingerspitze geht unter die Kante der ersten Karte und hebt sie an.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-ribbon-turnover-4.svg",
@@ -1455,12 +1483,14 @@
       "3": {
         "datei": "media/skizzen/s-pressure-fan-3.svg",
         "dateiLinkshaender": "media/skizzen/s-pressure-fan-3-links.svg",
-        "beschreibung": "Die {rechten} Finger drücken ihr Ende nach unten. Der {linke} Zeigefinger liegt unter dem Deck, darüber biegt es sich."
+        "beschreibung": "Die {rechten} Finger drücken ihr Ende nach unten. Der {linke} Zeigefinger liegt unter dem Deck, darüber biegt es sich.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-pressure-fan-4.svg",
         "dateiLinkshaender": "media/skizzen/s-pressure-fan-4-links.svg",
-        "beschreibung": "Die {rechten} Fingerspitzen geben beim Drehen nach und lassen eine Karte nach der anderen liegen."
+        "beschreibung": "Die {rechten} Fingerspitzen geben beim Drehen nach und lassen eine Karte nach der anderen liegen.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1533,7 +1563,8 @@
       "4": {
         "datei": "media/skizzen/s-one-hand-fan-4.svg",
         "dateiLinkshaender": "media/skizzen/s-one-hand-fan-4-links.svg",
-        "beschreibung": "Daumen und Finger bewegen sich gegeneinander, als würdest du mit den Fingern schnippen: Daumen nach {rechts}, Finger zurück zur Handfläche."
+        "beschreibung": "Daumen und Finger bewegen sich gegeneinander, als würdest du mit den Fingern schnippen: Daumen nach {rechts}, Finger zurück zur Handfläche.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1604,7 +1635,8 @@
       "5": {
         "datei": "media/skizzen/s-thumb-fan-4.svg",
         "dateiLinkshaender": "media/skizzen/s-thumb-fan-4-links.svg",
-        "beschreibung": "Der Weg ist derselbe wie bei einem kleinen Fächer, nur viel größer. Der {linke} Daumen hält unten still."
+        "beschreibung": "Der Weg ist derselbe wie bei einem kleinen Fächer, nur viel größer. Der {linke} Daumen hält unten still.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1671,7 +1703,8 @@
       "3": {
         "datei": "media/skizzen/s-ribbon-spread-3.svg",
         "dateiLinkshaender": "media/skizzen/s-ribbon-spread-3-links.svg",
-        "beschreibung": "Die Treppe sorgt dafür, dass sich die Karten einzeln lösen. Auf dem Arm zeigt sie in Zugrichtung."
+        "beschreibung": "Die Treppe sorgt dafür, dass sich die Karten einzeln lösen. Auf dem Arm zeigt sie in Zugrichtung.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1739,7 +1772,8 @@
       "3": {
         "datei": "media/skizzen/s-swing-cut-4.svg",
         "dateiLinkshaender": "media/skizzen/s-swing-cut-4-links.svg",
-        "beschreibung": "Das Bild zeigt den ersten kleinen Schwung. Der Daumen bleibt dabei der Drehpunkt."
+        "beschreibung": "Das Bild zeigt den ersten kleinen Schwung. Der Daumen bleibt dabei der Drehpunkt.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1802,17 +1836,20 @@
       "3": {
         "datei": "media/skizzen/s-charlier-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-charlier-cut-3-links.svg",
-        "beschreibung": "Das Bild zeigt eine Hand, die andere macht dasselbe gespiegelt. Nur der Daumen gibt nach."
+        "beschreibung": "Das Bild zeigt eine Hand, die andere macht dasselbe gespiegelt. Nur der Daumen gibt nach.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-charlier-cut-4.svg",
         "dateiLinkshaender": "media/skizzen/s-charlier-cut-4-links.svg",
-        "beschreibung": "Der Zeigefinger krümmt sich unter das untere Päckchen und streckt sich dann. In beiden Händen gleichzeitig."
+        "beschreibung": "Der Zeigefinger krümmt sich unter das untere Päckchen und streckt sich dann. In beiden Händen gleichzeitig.",
+        "bewegt": true
       },
       "5": {
         "datei": "media/skizzen/s-charlier-cut-5.svg",
         "dateiLinkshaender": "media/skizzen/s-charlier-cut-5-links.svg",
-        "beschreibung": "Das obere Päckchen fällt zur Handfläche. Warte, bis beide Hände so weit sind."
+        "beschreibung": "Das obere Päckchen fällt zur Handfläche. Warte, bis beide Hände so weit sind.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1880,7 +1917,8 @@
       "4": {
         "datei": "media/skizzen/s-hindu-shuffle-4.svg",
         "dateiLinkshaender": "media/skizzen/s-hindu-shuffle-4-links.svg",
-        "beschreibung": "Daumen und Mittelfinger halten still. Nur die {rechte} Hand bewegt sich und zieht den Rest zu dir."
+        "beschreibung": "Daumen und Mittelfinger halten still. Nur die {rechte} Hand bewegt sich und zieht den Rest zu dir.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -1952,7 +1990,8 @@
       "3": {
         "datei": "media/skizzen/s-riffle-fan-3.svg",
         "dateiLinkshaender": "media/skizzen/s-riffle-fan-3-links.svg",
-        "beschreibung": "Daumen und Finger drücken die Enden leicht zusammen. Die Mitte kommt der Handfläche entgegen."
+        "beschreibung": "Daumen und Finger drücken die Enden leicht zusammen. Die Mitte kommt der Handfläche entgegen.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -2024,7 +2063,8 @@
       "3": {
         "datei": "media/skizzen/s-reverse-fan-3.svg",
         "dateiLinkshaender": "media/skizzen/s-reverse-fan-3-links.svg",
-        "beschreibung": "Alles läuft andersherum: Der {rechte} Daumen wandert nach {links}. Der {linke} Daumen hält unten still."
+        "beschreibung": "Alles läuft andersherum: Der {rechte} Daumen wandert nach {links}. Der {linke} Daumen hält unten still.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -2090,7 +2130,8 @@
       "4": {
         "datei": "media/skizzen/s-one-hand-fan-4.svg",
         "dateiLinkshaender": "media/skizzen/s-one-hand-fan-4-links.svg",
-        "beschreibung": "Das Bild zeigt die {linke} Hand, die andere macht dasselbe gespiegelt. Daumen und Finger bewegen sich gegeneinander."
+        "beschreibung": "Das Bild zeigt die {linke} Hand, die andere macht dasselbe gespiegelt. Daumen und Finger bewegen sich gegeneinander.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -2158,7 +2199,8 @@
       "3": {
         "datei": "media/skizzen/s-one-hand-close-3.svg",
         "dateiLinkshaender": "media/skizzen/s-one-hand-close-3-links.svg",
-        "beschreibung": "Der Zeigefinger schiebt die äußerste Karte, sie nimmt die anderen mit. Der Daumen hält unten nur fest."
+        "beschreibung": "Der Zeigefinger schiebt die äußerste Karte, sie nimmt die anderen mit. Der Daumen hält unten nur fest.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -2225,7 +2267,8 @@
       "3": {
         "datei": "media/skizzen/s-hand-spread-3.svg",
         "dateiLinkshaender": "media/skizzen/s-hand-spread-3-links.svg",
-        "beschreibung": "Die Daumen liegen oben und schieben. Die übrigen Finger liegen darunter und tragen das Band."
+        "beschreibung": "Die Daumen liegen oben und schieben. Die übrigen Finger liegen darunter und tragen das Band.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -2291,7 +2334,8 @@
       "5": {
         "datei": "media/skizzen/s-arm-spread-catch-5.svg",
         "dateiLinkshaender": "media/skizzen/s-arm-spread-catch-5-links.svg",
-        "beschreibung": "Daumen und Finger bleiben offen wie ein C und schließen sich erst, wenn die Karten in der Hand sind."
+        "beschreibung": "Daumen und Finger bleiben offen wie ein C und schließen sich erst, wenn die Karten in der Hand sind.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -2562,7 +2606,8 @@
       "3": {
         "datei": "media/skizzen/s-deck-flip-3.svg",
         "dateiLinkshaender": "media/skizzen/s-deck-flip-3-links.svg",
-        "beschreibung": "Der Daumen geht auf und macht den Weg frei. Mittel- und Ringfinger schubsen die lange Kante nach oben."
+        "beschreibung": "Der Daumen geht auf und macht den Weg frei. Mittel- und Ringfinger schubsen die lange Kante nach oben.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -2706,7 +2751,8 @@
       "3": {
         "datei": "media/skizzen/s-pirouette-3.svg",
         "dateiLinkshaender": "media/skizzen/s-pirouette-3-links.svg",
-        "beschreibung": "Daumen und Zeigefinger fassen nur die Ecke. Der andere Zeigefinger steht genau unter der Mitte."
+        "beschreibung": "Daumen und Zeigefinger fassen nur die Ecke. Der andere Zeigefinger steht genau unter der Mitte.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -2835,7 +2881,8 @@
       "3": {
         "datei": "media/skizzen/s-strip-shuffle-3.svg",
         "dateiLinkshaender": "media/skizzen/s-strip-shuffle-3-links.svg",
-        "beschreibung": "{Linker} Daumen und Mittelfinger halten das Päckchen fest. Die {rechte} Hand zieht den Rest darunter heraus."
+        "beschreibung": "{Linker} Daumen und Mittelfinger halten das Päckchen fest. Die {rechte} Hand zieht den Rest darunter heraus.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -2897,7 +2944,8 @@
       "5": {
         "datei": "media/skizzen/s-triple-cut-5.svg",
         "dateiLinkshaender": "media/skizzen/s-triple-cut-5-links.svg",
-        "beschreibung": "Erst wandert das {rechte} Päckchen auf das mittlere, dann beide zusammen auf das {linke}."
+        "beschreibung": "Erst wandert das {rechte} Päckchen auf das mittlere, dann beide zusammen auf das {linke}.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3007,7 +3055,8 @@
       "2": {
         "datei": "media/skizzen/s-z-grip-5.svg",
         "dateiLinkshaender": "media/skizzen/s-z-grip-5-links.svg",
-        "beschreibung": "Von oben: Erst drei Päckchen sicher halten, dann kommen die nächsten dazu."
+        "beschreibung": "Von oben: Erst drei Päckchen sicher halten, dann kommen die nächsten dazu.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-sybil-cut-4.svg",
@@ -3071,12 +3120,14 @@
       "1": {
         "datei": "media/skizzen/s-charlier-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-charlier-cut-3-links.svg",
-        "beschreibung": "Der Anfang ist gleich: Nur der Daumen gibt nach, die untere Hälfte fällt zur Handfläche."
+        "beschreibung": "Der Anfang ist gleich: Nur der Daumen gibt nach, die untere Hälfte fällt zur Handfläche.",
+        "bewegt": true
       },
       "3": {
         "datei": "media/skizzen/s-revolution-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-revolution-cut-3-links.svg",
-        "beschreibung": "Von oben: Die obere Hälfte dreht sich flach über der unteren. Vorne und hinten sind danach vertauscht."
+        "beschreibung": "Von oben: Die obere Hälfte dreht sich flach über der unteren. Vorne und hinten sind danach vertauscht.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3128,7 +3179,8 @@
       "2": {
         "datei": "media/skizzen/s-scissor-cut-2.svg",
         "dateiLinkshaender": "media/skizzen/s-scissor-cut-2-links.svg",
-        "beschreibung": "Von oben: Beide Hälften hängen nur noch an einer Ecke zusammen, wie die Klingen einer Schere."
+        "beschreibung": "Von oben: Beide Hälften hängen nur noch an einer Ecke zusammen, wie die Klingen einer Schere.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3181,7 +3233,8 @@
       "3": {
         "datei": "media/skizzen/s-shovel-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-shovel-cut-3-links.svg",
-        "beschreibung": "Von der Seite: Die Hälften stehen im 90-Grad-Winkel. Der Punkt zeigt, wo sie sich berühren."
+        "beschreibung": "Von der Seite: Die Hälften stehen im 90-Grad-Winkel. Der Punkt zeigt, wo sie sich berühren.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3226,7 +3279,8 @@
       "3": {
         "datei": "media/skizzen/s-swivel-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-swivel-cut-3-links.svg",
-        "beschreibung": "Von oben: Ein Punkt nahe der hinteren Kante bleibt stehen, vorne schwenkt das Päckchen heraus."
+        "beschreibung": "Von oben: Ein Punkt nahe der hinteren Kante bleibt stehen, vorne schwenkt das Päckchen heraus.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3278,7 +3332,8 @@
       "3": {
         "datei": "media/skizzen/s-kalush-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-kalush-cut-3-links.svg",
-        "beschreibung": "Das ungefähre Zielbild: Das mittlere Päckchen zeigt die andere Seite. Daher wirkt es wie umgestülpt."
+        "beschreibung": "Das ungefähre Zielbild: Das mittlere Päckchen zeigt die andere Seite. Daher wirkt es wie umgestülpt.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3335,7 +3390,8 @@
       "1": {
         "datei": "media/skizzen/s-z-grip-5.svg",
         "dateiLinkshaender": "media/skizzen/s-z-grip-5-links.svg",
-        "beschreibung": "Von oben: der Startgriff. Alle drei Päckchen sollten etwa gleich dick sein."
+        "beschreibung": "Von oben: der Startgriff. Alle drei Päckchen sollten etwa gleich dick sein.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-werm-4.svg",
@@ -3436,12 +3492,14 @@
       "2": {
         "datei": "media/skizzen/s-anaconda-2.svg",
         "dateiLinkshaender": "media/skizzen/s-anaconda-2-links.svg",
-        "beschreibung": "Von der Seite: Die Karten liegen wie eine schräge Treppe. So lösen sie sich später leichter einzeln."
+        "beschreibung": "Von der Seite: Die Karten liegen wie eine schräge Treppe. So lösen sie sich später leichter einzeln.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-anaconda-4.svg",
         "dateiLinkshaender": "media/skizzen/s-anaconda-4-links.svg",
-        "beschreibung": "Beide Hände gehen auseinander. Die obere gibt gleichmäßig Karten ab, die untere geht mit ihnen nach unten."
+        "beschreibung": "Beide Hände gehen auseinander. Die obere gibt gleichmäßig Karten ab, die untere geht mit ihnen nach unten.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3540,7 +3598,8 @@
       "3": {
         "datei": "media/skizzen/s-smear-fan-3.svg",
         "dateiLinkshaender": "media/skizzen/s-smear-fan-3-links.svg",
-        "beschreibung": "Der Daumen unten hält still. Die flachen Finger wischen in einem Zug darüber."
+        "beschreibung": "Der Daumen unten hält still. Die flachen Finger wischen in einem Zug darüber.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3584,12 +3643,14 @@
       "3": {
         "datei": "media/skizzen/s-lepaul-spread-3.svg",
         "dateiLinkshaender": "media/skizzen/s-lepaul-spread-3-links.svg",
-        "beschreibung": "Daumen und Finger drücken aufeinander zu. Die Mitte wölbt sich nach innen, also zur Handfläche der gebenden Hand."
+        "beschreibung": "Daumen und Finger drücken aufeinander zu. Die Mitte wölbt sich nach innen, also zur Handfläche der gebenden Hand.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-lepaul-spread-4.svg",
         "dateiLinkshaender": "media/skizzen/s-lepaul-spread-4-links.svg",
-        "beschreibung": "Beide Hände halten ihr Ende fest. Dazwischen überlappen sich die Karten wie Dachziegel."
+        "beschreibung": "Beide Hände halten ihr Ende fest. Dazwischen überlappen sich die Karten wie Dachziegel.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3642,12 +3703,14 @@
       "3": {
         "datei": "media/skizzen/s-hot-shot-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-hot-shot-cut-3-links.svg",
-        "beschreibung": "Von der Seite: Die beiden Hälften bilden ein V, die Karte steht dazwischen. Ein Finger drückt sie an."
+        "beschreibung": "Von der Seite: Die beiden Hälften bilden ein V, die Karte steht dazwischen. Ein Finger drückt sie an.",
+        "bewegt": true
       },
       "5": {
         "datei": "media/skizzen/s-hot-shot-cut-5.svg",
         "dateiLinkshaender": "media/skizzen/s-hot-shot-cut-5-links.svg",
-        "beschreibung": "Die Karte dreht sich flach und fliegt in einem kleinen Bogen. Die Fanghand wartet schon offen."
+        "beschreibung": "Die Karte dreht sich flach und fliegt in einem kleinen Bogen. Die Fanghand wartet schon offen.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3699,7 +3762,8 @@
       "2": {
         "datei": "media/skizzen/s-flick-2.svg",
         "dateiLinkshaender": "media/skizzen/s-flick-2-links.svg",
-        "beschreibung": "Der Punkt ist die lockere Mitte zwischen zwei Fingern. Ein anderer Finger schnipst an der Ecke vorbei."
+        "beschreibung": "Der Punkt ist die lockere Mitte zwischen zwei Fingern. Ein anderer Finger schnipst an der Ecke vorbei.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3747,7 +3811,8 @@
       "3": {
         "datei": "media/skizzen/s-back-drop-3.svg",
         "dateiLinkshaender": "media/skizzen/s-back-drop-3-links.svg",
-        "beschreibung": "Die Karte fliegt einen kurzen Weg nach unten und dreht sich dabei flach. Die untere Hand bleibt ruhig."
+        "beschreibung": "Die Karte fliegt einen kurzen Weg nach unten und dreht sich dabei flach. Die untere Hand bleibt ruhig.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3799,7 +3864,8 @@
       "5": {
         "datei": "media/skizzen/s-flicker-shot-5.svg",
         "dateiLinkshaender": "media/skizzen/s-flicker-shot-5-links.svg",
-        "beschreibung": "Von oben: Die schwere Fassung. Die Karte fliegt in einem Bogen hinter dir von einer Hand zur anderen."
+        "beschreibung": "Von oben: Die schwere Fassung. Die Karte fliegt in einem Bogen hinter dir von einer Hand zur anderen.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3848,12 +3914,14 @@
       "2": {
         "datei": "media/skizzen/s-crazy-aerial-2.svg",
         "dateiLinkshaender": "media/skizzen/s-crazy-aerial-2-links.svg",
-        "beschreibung": "Von der Seite: Eine Hand hält zwei Hälften wie ein offenes V. Nur eine davon fliegt."
+        "beschreibung": "Von der Seite: Eine Hand hält zwei Hälften wie ein offenes V. Nur eine davon fliegt.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-crazy-aerial-4.svg",
         "dateiLinkshaender": "media/skizzen/s-crazy-aerial-4-links.svg",
-        "beschreibung": "Das Päckchen dreht sich einmal ganz und landet flach. Die andere Hälfte dient als Landeplatz."
+        "beschreibung": "Das Päckchen dreht sich einmal ganz und landet flach. Die andere Hälfte dient als Landeplatz.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3905,7 +3973,8 @@
       "3": {
         "datei": "media/skizzen/s-ferris-twirl-3.svg",
         "dateiLinkshaender": "media/skizzen/s-ferris-twirl-3-links.svg",
-        "beschreibung": "Daumen und Mittelfinger halten zwei gegenüberliegende Ecken. Die dünne Linie ist die Achse."
+        "beschreibung": "Daumen und Mittelfinger halten zwei gegenüberliegende Ecken. Die dünne Linie ist die Achse.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -3963,7 +4032,8 @@
       "4": {
         "datei": "media/skizzen/s-one-hand-shuffle-4.svg",
         "dateiLinkshaender": "media/skizzen/s-one-hand-shuffle-4-links.svg",
-        "beschreibung": "Zuerst berühren sich nur zwei Ecken. Oben bleibt ein Spalt, bis die Karten greifen."
+        "beschreibung": "Zuerst berühren sich nur zwei Ecken. Oben bleibt ein Spalt, bis die Karten greifen.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4014,7 +4084,8 @@
       "4": {
         "datei": "media/skizzen/s-friffle-4.svg",
         "dateiLinkshaender": "media/skizzen/s-friffle-4-links.svg",
-        "beschreibung": "Die Karten fallen nicht gerade, sondern versetzt wie eine Wendeltreppe."
+        "beschreibung": "Die Karten fallen nicht gerade, sondern versetzt wie eine Wendeltreppe.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4066,7 +4137,8 @@
       "4": {
         "datei": "media/skizzen/s-faro-fan-4.svg",
         "dateiLinkshaender": "media/skizzen/s-faro-fan-4-links.svg",
-        "beschreibung": "Der Drehpunkt liegt ganz unten. Die obere Hälfte bildet den großen Ring, die untere den kleinen."
+        "beschreibung": "Der Drehpunkt liegt ganz unten. Die obere Hälfte bildet den großen Ring, die untere den kleinen.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4111,7 +4183,8 @@
       "4": {
         "datei": "media/skizzen/s-s-fan-4.svg",
         "dateiLinkshaender": "media/skizzen/s-s-fan-4-links.svg",
-        "beschreibung": "Zwei Fächer mit entgegengesetzter Richtung. Treffen sie sich in der Mitte, entsteht das S."
+        "beschreibung": "Zwei Fächer mit entgegengesetzter Richtung. Treffen sie sich in der Mitte, entsteht das S.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4153,12 +4226,14 @@
       "2": {
         "datei": "media/skizzen/s-pressure-fan-3.svg",
         "dateiLinkshaender": "media/skizzen/s-pressure-fan-3-links.svg",
-        "beschreibung": "Die Biegung kennst du schon: Die Mitte wölbt sich zur Handfläche der drehenden Hand."
+        "beschreibung": "Die Biegung kennst du schon: Die Mitte wölbt sich zur Handfläche der drehenden Hand.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-under-pressure-4.svg",
         "dateiLinkshaender": "media/skizzen/s-under-pressure-4-links.svg",
-        "beschreibung": "Während vorne neue Karten aufgehen, schließen sich hinten die ersten. So scheint der Fächer zu kreisen."
+        "beschreibung": "Während vorne neue Karten aufgehen, schließen sich hinten die ersten. So scheint der Fächer zu kreisen.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4248,7 +4323,8 @@
       "3": {
         "datei": "media/skizzen/s-tornado-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-tornado-cut-3-links.svg",
-        "beschreibung": "Das ungefähre Zielbild: drei Päckchen in einer Reihe. Die ganze Reihe dreht sich, nicht nur ein Päckchen."
+        "beschreibung": "Das ungefähre Zielbild: drei Päckchen in einer Reihe. Die ganze Reihe dreht sich, nicht nur ein Päckchen.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4336,7 +4412,8 @@
       "3": {
         "datei": "media/skizzen/s-kryptonite-3.svg",
         "dateiLinkshaender": "media/skizzen/s-kryptonite-3-links.svg",
-        "beschreibung": "Von der Seite: Die Hälften stehen offen wie ein Buch. Diese Form musst du ruhig halten können."
+        "beschreibung": "Von der Seite: Die Hälften stehen offen wie ein Buch. Diese Form musst du ruhig halten können.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4424,7 +4501,8 @@
       "3": {
         "datei": "media/skizzen/s-fountain-toss-3.svg",
         "dateiLinkshaender": "media/skizzen/s-fountain-toss-3-links.svg",
-        "beschreibung": "Eine Seite löst sich etwas früher. Dadurch kippt das Päckchen auf dem Weg zur anderen Hand."
+        "beschreibung": "Eine Seite löst sich etwas früher. Dadurch kippt das Päckchen auf dem Weg zur anderen Hand.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4467,7 +4545,8 @@
       "3": {
         "datei": "media/skizzen/s-flying-packet-3.svg",
         "dateiLinkshaender": "media/skizzen/s-flying-packet-3-links.svg",
-        "beschreibung": "Das Päckchen überschlägt sich auf dem Weg einmal. Am höchsten Punkt steht es fast senkrecht."
+        "beschreibung": "Das Päckchen überschlägt sich auf dem Weg einmal. Am höchsten Punkt steht es fast senkrecht.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4510,12 +4589,14 @@
       "2": {
         "datei": "media/skizzen/s-packet-muscle-pass-2.svg",
         "dateiLinkshaender": "media/skizzen/s-packet-muscle-pass-2-links.svg",
-        "beschreibung": "Der Daumenballen drückt gegen die Finger. Das Päckchen klemmt dazwischen, die Handfläche darunter bleibt frei."
+        "beschreibung": "Der Daumenballen drückt gegen die Finger. Das Päckchen klemmt dazwischen, die Handfläche darunter bleibt frei.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-packet-muscle-pass-4.svg",
         "dateiLinkshaender": "media/skizzen/s-packet-muscle-pass-4-links.svg",
-        "beschreibung": "Das Päckchen springt aus der Spannung, nicht aus einem Wurf. Die Hand bleibt ruhig."
+        "beschreibung": "Das Päckchen springt aus der Spannung, nicht aus einem Wurf. Die Hand bleibt ruhig.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4557,7 +4638,8 @@
       "3": {
         "datei": "media/skizzen/s-around-the-world-3.svg",
         "dateiLinkshaender": "media/skizzen/s-around-the-world-3-links.svg",
-        "beschreibung": "Vereinfacht: Die Karte wandert von einer Seite der Hand über die Finger zur anderen."
+        "beschreibung": "Vereinfacht: Die Karte wandert von einer Seite der Hand über die Finger zur anderen.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4643,17 +4725,20 @@
       "2": {
         "datei": "media/skizzen/s-false-cut-2.svg",
         "dateiLinkshaender": "media/skizzen/s-false-cut-2-links.svg",
-        "beschreibung": "Teil 3 ist das unterste Drittel. {Linker} Daumen und Finger ziehen es an den langen Kanten heraus."
+        "beschreibung": "Teil 3 ist das unterste Drittel. {Linker} Daumen und Finger ziehen es an den langen Kanten heraus.",
+        "bewegt": true
       },
       "3": {
         "datei": "media/skizzen/s-false-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-false-cut-3-links.svg",
-        "beschreibung": "Teil 2 landet auf Teil 3. Das ist dieselbe Reihenfolge wie vorher."
+        "beschreibung": "Teil 2 landet auf Teil 3. Das ist dieselbe Reihenfolge wie vorher.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-false-cut-4.svg",
         "dateiLinkshaender": "media/skizzen/s-false-cut-4-links.svg",
-        "beschreibung": "Teil 1 kommt zuletzt oben drauf. Von oben gezählt liegt wieder 1, 2, 3."
+        "beschreibung": "Teil 1 kommt zuletzt oben drauf. Von oben gezählt liegt wieder 1, 2, 3.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4705,7 +4790,8 @@
       "4": {
         "datei": "media/skizzen/s-square-display-4.svg",
         "dateiLinkshaender": "media/skizzen/s-square-display-4-links.svg",
-        "beschreibung": "Blick auf die Kanten: Jede Hand hält eine Ecke des Vierecks. Die Mitte bleibt leer."
+        "beschreibung": "Blick auf die Kanten: Jede Hand hält eine Ecke des Vierecks. Die Mitte bleibt leer.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4749,7 +4835,8 @@
       "3": {
         "datei": "media/skizzen/s-endless-cut-3.svg",
         "dateiLinkshaender": "media/skizzen/s-endless-cut-3-links.svg",
-        "beschreibung": "Jede Hälfte wandert im Kreis. Wo die Bewegung endet, beginnt sie von vorne."
+        "beschreibung": "Jede Hälfte wandert im Kreis. Wo die Bewegung endet, beginnt sie von vorne.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4793,12 +4880,14 @@
       "2": {
         "datei": "media/skizzen/s-false-shuffle-2.svg",
         "dateiLinkshaender": "media/skizzen/s-false-shuffle-2-links.svg",
-        "beschreibung": "Wichtig ist nur eins: Das Päckchen kommt von unten, nicht von oben."
+        "beschreibung": "Wichtig ist nur eins: Das Päckchen kommt von unten, nicht von oben.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-false-shuffle-4.svg",
         "dateiLinkshaender": "media/skizzen/s-false-shuffle-4-links.svg",
-        "beschreibung": "Jedes neue Päckchen kommt oben auf den Stapel in der Hand. So bleibt die Reihenfolge gleich."
+        "beschreibung": "Jedes neue Päckchen kommt oben auf den Stapel in der Hand. So bleibt die Reihenfolge gleich.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4851,7 +4940,8 @@
       "3": {
         "datei": "media/skizzen/s-rosetta-shuffle-3.svg",
         "dateiLinkshaender": "media/skizzen/s-rosetta-shuffle-3-links.svg",
-        "beschreibung": "Alle fünf Fingerspitzen bleiben auf den Karten. Nur die Hand dreht sich."
+        "beschreibung": "Alle fünf Fingerspitzen bleiben auf den Karten. Nur die Hand dreht sich.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
@@ -4911,12 +5001,14 @@
       "2": {
         "datei": "media/skizzen/s-card-spin-2.svg",
         "dateiLinkshaender": "media/skizzen/s-card-spin-2-links.svg",
-        "beschreibung": "Von der Seite: Die Ränder schweben ein kleines Stück über dem Deck. So reibt fast nichts."
+        "beschreibung": "Von der Seite: Die Ränder schweben ein kleines Stück über dem Deck. So reibt fast nichts.",
+        "bewegt": true
       },
       "4": {
         "datei": "media/skizzen/s-card-spin-4.svg",
         "dateiLinkshaender": "media/skizzen/s-card-spin-4-links.svg",
-        "beschreibung": "Der Punkt ist die Mitte, um die sich die Karte dreht. Der Finger streift die Ecke nur von der Seite."
+        "beschreibung": "Der Punkt ist die Mitte, um die sich die Karte dreht. Der Finger streift die Ecke nur von der Seite.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [

@@ -36,7 +36,7 @@ function zeichnung(links, B = 480, H = 300, schrift = 19) {
       teile.push(`<rect x="${X(x) - b / 2}" y="${y - h / 2}" width="${b}" height="${h}" rx="16" fill="#5C4630"/><text x="${X(x)}" y="${y + 6}" text-anchor="middle">${wort}</text>`);
     },
   };
-  return { api, svg: () => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${B} ${H}" width="${B}" height="${H}"><defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="${ORANGE}"/></marker></defs><rect width="${B}" height="${H}" fill="#141416"/><g font-family="-apple-system,system-ui,sans-serif" font-size="${schrift}" fill="${HELL}">${teile.join('')}</g></svg>\n` };
+  return { api, teile, svg: () => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${B} ${H}" width="${B}" height="${H}"><defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="${ORANGE}"/></marker></defs><rect width="${B}" height="${H}" fill="#141416"/><g font-family="-apple-system,system-ui,sans-serif" font-size="${schrift}" fill="${HELL}">${teile.join('')}</g></svg>\n` };
 }
 
 const skizzen = {
@@ -756,8 +756,8 @@ Object.assign(schritte, {
     z.text(140, 70, 'Daumen oben', 'start'); z.text(140, 184, 'Mittelfinger genau darunter', 'start'); z.text(180, 24, 'von der Seite');
   },
   'corner-grip-4'(z) {
-    z.karte(196, 124, 88, 128, -30, '#48484A'); z.karte(158, 112, 88, 128, 24); z.finger(142, 60, 13); z.glied(334, 206, 290, 214, 208, 176, 1);
-    z.pfeil(252, 150, 262, 110, 236, 78); z.text(110, 40, 'Drehpunkt', 'end'); z.text(344, 176, 'Finger tippt', 'end'); z.text(180, 220, 'flach drehen, nicht kippen');
+    z.karte(192, 81, 88, 128, -26, '#48484A'); z.karte(158, 112, 88, 128, 24); z.finger(142, 60, 13); z.glied(334, 206, 290, 214, 208, 176, 1);
+    z.pfeil(268, 96, 274, 136, 240, 160); z.text(110, 40, 'Drehpunkt', 'end'); z.text(344, 176, 'Finger tippt', 'end'); z.text(180, 220, 'flach drehen, nicht kippen');
   },
   'spin-doctor-4'(z) { kette(z, [[96, 130, -8], [160, 70, -40, 1], [186, 122, 14], [236, 54, 12], [270, 140, 24, 1]], 'fünf Päckchen, überall Luft'); },
   'sybil-cut-4'(z) { kette(z, [[62, 96, -8], [112, 124, 30, 1], [178, 94, -24], [242, 124, 28, 1], [300, 96, 6]], 'fünf Päckchen, jedes berührt das nächste'); },
@@ -766,12 +766,12 @@ Object.assign(schritte, {
     z.pfeil(84, 150, 62, 70, 142, 34); z.pfeil(276, 80, 300, 156, 220, 192); z.text(180, 20, 'von oben'); z.text(316, 40, 'obere Hälfte', 'end' ); z.text(180, 222, 'halbe Drehung = 180 Grad');
   },
   'scissor-cut-2'(z) {
-    z.hand(120, 204, 120, 34, 'Hand'); z.karte(148, 74, 132, 88, 8); z.karte(236, 146, 88, 124, 4, DUNKEL); z.finger(202, 102, 12);
-    z.pfeil(304, 60, 330, 110, 306, 160); z.text(300, 40, 'öffnet sich'); z.text(16, 30, 'von oben', 'start'); z.text(16, 144, 'Punkt =', 'start'); z.text(16, 164, 'Scharnier', 'start');
+    z.hand(284, 204, 120, 34, 'Hand'); z.karte(164, 142, 88, 128, -6, DUNKEL); z.karte(140, 72, 128, 88, 4); z.finger(192, 104, 12);
+    z.pfeil(56, 128, 52, 176, 96, 202); z.text(16, 218, 'öffnet sich', 'start'); z.text(344, 34, 'von oben', 'end'); z.text(344, 104, 'Punkt =', 'end'); z.text(344, 124, 'Scharnier', 'end');
   },
   'shovel-cut-3'(z) {
     z.karte(214, 74, 170, 24); z.karte(120, 134, 24, 112, 8, DUNKEL); z.glied(330, 200, 270, 180, 226, 100, 0); z.finger(130, 86, 11);
-    z.pfeil(60, 110, 50, 150, 74, 186); z.text(210, 40, 'obere Hälfte liegt flach'); z.text(180, 224, 'untere Hälfte hängt senkrecht');
+    z.pfeil(204, 112, 204, 168, 154, 184); z.text(210, 40, 'obere Hälfte liegt flach'); z.text(180, 224, 'untere Hälfte hängt senkrecht');
   },
   'swivel-cut-3'(z) {
     z.karte(162, 120, 88, 128, 0, DUNKEL); z.karte(202, 108, 88, 128, 34); z.finger(168, 172, 12);
@@ -894,10 +894,142 @@ Object.assign(schritte, {
   'card-spin-2'(z) { z.hand(180, 204, 190, 30, 'Handfläche'); z.karte(180, 156, 180, 34, 0, DUNKEL); z.bogen(92, 106, 180, 166, 268, 106, WEISS, 6); z.pfeil(180, 84, 180, 98, 180, 118); z.text(180, 40, 'Karte leicht gebogen:'); z.text(180, 62, 'sie berührt nur in der Mitte'); },
   'card-spin-4'(z) { z.karte(170, 122, 88, 128, 0, DUNKEL); z.karte(170, 118, 84, 122, 38); z.finger(170, 118, 8); z.glied(336, 64, 300, 60, 246, 78, 1); z.pfeil(250, 108, 252, 140, 224, 168); z.pfeil(90, 130, 86, 90, 122, 62); z.text(344, 38, 'Ecke schnipsen', 'end'); z.text(180, 222, 'flach schubsen, nicht drücken'); },
 });
+// Bewegungen: Die Teile laufen vom Anfang in die gezeichnete Lage (oder von dort weiter).
+// Nummern sind die Stellen der Teile in der Zeichnung. Winkel und Wege gelten für Rechtshänder.
+function bewegungen(teile, links) {
+  const m = links ? -1 : 1, X = (x) => (links ? 360 - x : x);
+  const zahl = (n) => Math.round(n * 100) / 100;
+  // Lage eines Teils, wieder zurückgerechnet auf Rechtshänder.
+  const lage = (i) => {
+    const t = teile[i].match(/translate\(([-\d.]+) ([-\d.]+)\)(?: rotate\(([-\d.]+)\))?/);
+    if (t) return [X(+t[1]), +t[2], m * (+t[3] || 0)];
+    const p = teile[i].match(/d="M([-\d.]+) ([-\d.]+)/) ?? teile[i].match(/cx="([-\d.]+)" cy="([-\d.]+)"/) ?? [0, 180, 115];
+    return [X(+p[1]), +p[2], 0];
+  };
+  const gib = (i, f, um, achse) => {
+    const [x, y] = um ?? lage(i);
+    const daten = { c: [X(x), y], ...(achse && { a: m * achse }), f: f.map(([t, dx = 0, dy = 0, w = 0, s = 1, o = 1]) => [t, m * dx, dy, m * w, s, o].map(zahl)) };
+    teile[i] = `<g data-b='${JSON.stringify(daten)}'>${teile[i]}</g>`;
+  };
+  const jede = (wer, f) => [].concat(wer).forEach(f);
+  const h = {
+    lage, gib, bis: (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i),
+    // von [dx, dy, Winkel, Streckung] in die gezeichnete Lage
+    von: (wer, start, { um, t = [0.12, 0.6], auf, achse } = {}) => jede(wer, (i) => gib(i, [[0, ...h.voll(start, auf)], [t[0], ...h.voll(start, auf)], ...(auf ? [[t[0] + 0.03, ...h.voll(start)]] : []), [t[1]], [1]], um, achse)),
+    nach: (wer, end, { um, t = [0.15, 0.65], achse } = {}) => jede(wer, (i) => gib(i, [[0], [t[0]], [t[1], ...h.voll(end)], [1, ...h.voll(end)]], um, achse)),
+    voll: ([dx = 0, dy = 0, w = 0, s = 1], auf) => [dx, dy, w, s, auf ? 0 : 1],
+    weg: (wer) => jede(wer, (i) => gib(i, [[0, 0, 0, 0, 1, 0], [1, 0, 0, 0, 1, 0]])),
+    // Fächer: alle Karten liegen zuerst auf der ersten. mit = Finger, die mit der letzten Karte gehen.
+    faecher(a, b, mit = []) {
+      const [x, y, w0] = lage(a);
+      const letzte = lage(b)[2];
+      for (let i = a; i <= b; i++) h.von(i, [0, 0, w0 - lage(i)[2]]);
+      jede(mit, (i) => h.von(i, [0, 0, w0 - letzte], { um: [x, y] }));
+    },
+    // Flach liegende Karten wölben sich in die gezeichnete Form.
+    biegen: (wer, start = 0.12, achse) => jede(wer, (i) => h.von(i, [0, 0, 0, start], { achse })),
+    // Karten starten alle dort, wo Karte "an" liegt.
+    aus: (wer, an, opt) => { const [x, y] = lage(an); jede(wer, (i) => { const [a, b] = lage(i); h.von(i, [x - a, y - b], opt); }); },
+    gleich: (wer, an) => { const x = lage(an)[0]; jede(wer, (i) => h.von(i, [x - lage(i)[0], 0])); },
+  };
+  return h;
+}
+const bewegt = {
+  'anaconda-2'(h) { h.gleich(h.bis(2, 9), 1); },
+  'anaconda-4'(h) { h.von(0, [0, 58]); h.von(15, [0, -58]); for (const i of h.bis(1, 14)) h.von(i, [0, (113 - h.lage(i)[1]) * 0.75]); },
+  'arm-spread-catch-5'(h) {
+    const xs = h.bis(0, 8).map((i) => h.lage(i)[0]);
+    h.nach([9, 10], [xs[0] - xs[8]], { t: [0.12, 0.7] });
+    xs.forEach((x, i) => { if (i) h.nach(i, [xs[0] - x], { t: [0.12 + 0.58 * ((xs[8] - x) / (xs[8] - xs[0])), 0.71] }); });
+  },
+  'around-the-world-3'(h) { h.weg([6, 7]); h.gib(5, [[0], [0.12], [0.36, 98, -58, 90], [0.6, 198, 0, 60], [1, 198, 0, 60]]); },
+  'back-drop-3'(h) { h.weg(2); h.gib(0, [[0], [0.15], [0.35, -97, 52, -66], [0.55, -182, 72, -116], [1, -182, 72, -116]]); },
+  'card-spin-2'(h) { h.von(2, [0, -30]); },
+  'card-spin-4'(h) { h.nach(3, [-12, 12], { t: [0.05, 0.15] }); h.nach(1, [0, 0, 360], { t: [0.12, 0.85] }); },
+  'card-spring-2'(h) { h.biegen(h.bis(1, 5)); h.von(6, [-9]); h.von(7, [9]); },
+  'card-spring-4'(h) { h.von(7, [0, -14], { t: [0.35, 0.6], auf: true }); h.von(8, [0, -34], { t: [0.12, 0.45], auf: true }); },
+  'cascade-4'(h) { h.biegen(h.bis(0, 4)); h.von([7, 8], [0, -10]); },
+  'cascade-5'(h) { h.von(5, [0, -36], { t: [0.12, 0.45], auf: true }); h.von(4, [0, -22], { t: [0.35, 0.65], auf: true }); h.von(8, [9, -3]); h.von(9, [-9, -3]); },
+  'charlier-cut-3'(h) { h.von(6, [0, 0, 27], { um: [280, 86] }); },
+  'charlier-cut-4'(h) { h.von(7, [0, 0, -13], { um: [281, 90] }); h.von(0, [-6, 26]); },
+  'charlier-cut-5'(h) { h.von(6, [0, 0, 22], { um: [283, 95] }); },
+  'corner-grip-4'(h) { h.von(1, [0, 0, h.lage(0)[2] - h.lage(1)[2]], { um: [142, 60] }); h.von(3, [66, -90]); },
+  'crazy-aerial-2'(h) { h.nach(1, [22, -34, 18]); },
+  'crazy-aerial-4'(h) { h.gib(2, [[0, 0, 92, -38], [0.12, 0, 92, -38], [0.36, 0, 0, 142], [0.6, 0, 92, 322], [1, 0, 92, 322]]); },
+  'deck-flip-3'(h) { h.gib(1, [[0, 0, 26, 28], [0.12, 0, 26, 28], [0.36, 0, -22, -62], [0.6, 0, 26, -152], [1, 0, 26, -152]]); },
+  'dribble-3'(h) { h.biegen(h.bis(1, 5)); h.von(6, [-9]); h.von(7, [9]); },
+  'dribble-4'(h) { h.von(8, [0, -44], { t: [0.1, 0.4], auf: true }); h.von(7, [0, -28], { t: [0.25, 0.55], auf: true }); h.von(6, [0, -14], { t: [0.4, 0.7], auf: true }); },
+  'endless-cut-3'(h) {
+    h.gib(0, [[0], [0.12], [0.4, 94, -46], [0.68, 188], [1, 188]]); h.gib(1, [[0], [0.12], [0.4, 94, -46], [0.68, 188], [1, 188]]);
+    h.gib(2, [[0], [0.12], [0.4, -94, 46], [0.68, -188], [1, -188]]); h.gib(3, [[0], [0.12], [0.4, -94, 46], [0.68, -188], [1, -188]]);
+  },
+  'false-cut-2'(h) { h.von([4, 5], [64, -26]); },
+  'false-cut-3'(h) { h.von([2, 3], [70, -28]); },
+  'false-cut-4'(h) { h.von([0, 1], [60, -34]); },
+  'false-shuffle-2'(h) { h.von(4, [76, -22]); },
+  'false-shuffle-4'(h) { h.von(2, [78, -30]); },
+  'faro-fan-4'(h) { h.faecher(0, 12); h.faecher(13, 25); },
+  'faro-shuffle-4'(h) { h.von([0, 2, 4, 6], [-22]); h.von([1, 3, 5, 7], [22]); },
+  'faro-shuffle-5'(h) { h.von(0, [-28]); h.von(1, [28]); },
+  'ferris-twirl-3'(h) { h.gib(0, [[0], [0.1], [0.45, 0, 0, 0, -1], [0.8], [1]], [178, 112], -59); },
+  'flick-2'(h) { h.nach(0, [0, 0, 360], { um: h.lage(1), t: [0.12, 0.85] }); },
+  'flicker-shot-5'(h) { h.gib(4, [[0, -122, 106, -180], [0.12, -122, 106, -180], [0.36], [0.6, 122, 106, 180], [1, 122, 106, 180]]); },
+  'flying-packet-3'(h) { h.weg([2, 3]); h.gib(1, [[0], [0.12], [0.36, 78, -68, -70], [0.5, 156, -16, -136], [0.6, 172, 19, -150], [1, 172, 19, -150]]); },
+  'fountain-toss-3'(h) { h.gib(2, [[0, -100, 58, 66], [0.12, -100, 58, 66], [0.36], [0.6, 96, 48, -24], [1, 96, 48, -24]]); },
+  'friffle-4'(h) { h.bis(0, 5).forEach((i) => { const [x, y, w] = h.lage(6), [a, b, c] = h.lage(i); h.von(i, [x - a, y - b, w - c], { t: [0.1 + i * 0.06, 0.4 + i * 0.06] }); }); },
+  'hand-spread-3'(h) { const [x, y, w] = h.lage(0); for (const i of h.bis(1, 8)) { const [a, b, c] = h.lage(i); h.von(i, [x - a, y - b, w - c]); } h.von(10, [x - h.lage(8)[0]]); },
+  'hindu-shuffle-4'(h) { h.von(0, [0, h.lage(1)[1] - h.lage(0)[1]]); },
+  'hot-shot-cut-3'(h) { h.nach(4, [-9, -28], { t: [0.2, 0.42] }); },
+  'hot-shot-cut-5'(h) { h.gib(2, [[0, -100, 78, -90], [0.12, -100, 78, -90], [0.36], [0.6, 113, 106, 130], [1, 113, 106, 130]]); },
+  'kalush-cut-3'(h) { for (const i of [2, 3]) h.gib(i, [[0, 0, 0, 0, -1], [0.12, 0, 0, 0, -1], [0.6], [1]]); },
+  'kryptonite-3'(h) { h.nach(1, [0, 0, 94], { um: [170, 162] }); },
+  'lepaul-spread-3'(h) { for (const i of h.bis(2, 6)) h.von(i, [0, 0, 0, 0.12], { achse: 90 }); h.von(7, [0, -8]); h.von(8, [0, 8]); },
+  'lepaul-spread-4'(h) { for (const i of h.bis(0, 12)) { const [x, , w] = h.lage(i); h.von(i, [(180 - x) * 0.85, 0, -w * 0.85]); } h.von(13, [(180 - h.lage(0)[0]) * 0.85]); h.von(14, [(180 - h.lage(12)[0]) * 0.85]); },
+  'one-hand-close-3'(h) { const [x, y, w] = h.lage(0), r = h.lage(3)[2] - w; for (const i of h.bis(1, 3)) h.nach(i, [0, 0, w - h.lage(i)[2]]); h.nach(4, [0, 0, -r], { um: [x, y] }); },
+  'one-hand-fan-4'(h) { h.faecher(0, 7); h.von(8, [-26, 8]); },
+  'one-hand-shuffle-4'(h) { h.von(0, [-20]); h.von(1, [20]); },
+  'overhand-shuffle-3'(h) { h.von(7, [66, -46, 14]); },
+  'packet-muscle-pass-2'(h) { h.von(2, [-10]); h.von(3, [10]); },
+  'packet-muscle-pass-4'(h) { h.von(2, [0, 62], { t: [0.3, 0.45] }); },
+  'pinky-break-3'(h) { h.von(1, [0, 8, 8], { um: [76, 116] }); h.von(2, [0, 24]); },
+  'pinky-break-4'(h) { h.von(3, [22, 6]); },
+  'pirouette-3'(h) { h.nach([2, 3], [-26], { t: [0.12, 0.25] }); h.nach(0, [0, 0, 360], { t: [0.14, 0.85] }); },
+  'pressure-fan-3'(h) { h.biegen(h.bis(1, 5)); },
+  'pressure-fan-4'(h) { h.faecher(0, 8, 10); },
+  'reverse-fan-3'(h) { h.faecher(0, 8, 11); },
+  'revolution-cut-3'(h) { const w = h.lage(1)[2]; h.gib(1, [[0, 0, 0, -w], [0.12, 0, 0, -w], [0.7, 0, 0, 180 - w], [1, 0, 0, 180 - w]]); },
+  'ribbon-spread-3'(h) { h.gleich(h.bis(2, 8), 1); },
+  'ribbon-spread-4'(h) { h.von([10, 11, 12, 13], [-140], { t: [0.12, 0.7] }); h.bis(1, 9).forEach((i, n) => h.von(i, [0, -4], { t: [0.12 + n * 0.062, 0.18 + n * 0.062], auf: true })); },
+  'ribbon-turnover-2'(h) { h.von(9, [0, 0, -16], { um: [150, 166] }); h.von(10, [0, 16]); },
+  'riffle-bridge-3'(h) { h.biegen(h.bis(1, 5)); h.von(8, [0, -24]); },
+  'riffle-bridge-4'(h) { h.bis(10, 13).forEach((i, n) => h.von(i, [0, -36], { t: [0.1 + n * 0.12, 0.3 + n * 0.12], auf: true })); },
+  'riffle-bridge-6'(h) { h.biegen(h.bis(0, 4)); h.von([7, 8], [0, -10]); },
+  'riffle-fan-3'(h) { h.biegen(h.bis(1, 5)); h.von(6, [-9]); h.von(7, [9]); },
+  'riffle-tisch-3'(h) { h.biegen(h.bis(1, 5)); h.von(6, [0, 46]); },
+  'rosetta-shuffle-3'(h) { h.faecher(0, 8); },
+  's-fan-4'(h) { h.faecher(0, 8); h.faecher(9, 17); },
+  'scissor-cut-2'(h) { h.von(1, [0, 0, 100], { um: h.lage(3) }); },
+  'shovel-cut-3'(h) { h.von(1, [0, 0, -98], { um: h.lage(3) }); },
+  'smear-fan-3'(h) { h.faecher(0, 9, [11, 12]); },
+  'square-display-4'(h) { h.von([0, 2, 4], [-26, -6]); h.von([1, 3, 5], [26, 6]); },
+  'strip-shuffle-3'(h) { h.von(0, [h.lage(1)[0] - h.lage(0)[0]]); },
+  'swing-cut-4'(h) { h.von(1, [0, 0, h.lage(0)[2] - h.lage(1)[2]], { um: h.lage(2).slice(0, 2).map((v, i) => (i ? 184 : v)) }); },
+  'swing-cut-5'(h) { const [x, y, w] = h.lage(0), [a, b] = h.lage(1); h.nach(1, [x - a, y - b, w]); },
+  'swivel-cut-3'(h) { h.von(1, [0, 0, h.lage(0)[2] - h.lage(1)[2]], { um: h.lage(2) }); },
+  'thumb-fan-4'(h) { h.faecher(0, 8, 11); },
+  'tornado-cut-3'(h) { h.nach(h.bis(0, 5), [0, 0, 180], { um: [180, 116], t: [0.12, 0.7] }); },
+  'triple-cut-5'(h) { h.gib(1, [[0], [0.42], [0.55, -56, -16], [0.68, -111], [1, -111]]); h.gib(2, [[0], [0.1], [0.23, -56, -16], [0.36, -111], [0.42, -111], [0.55, -167, -16], [0.68, -222], [1, -222]]); },
+  'under-pressure-4'(h) { const [, , a] = h.lage(0), b = h.lage(7)[2]; for (const i of h.bis(0, 7)) { const w = h.lage(i)[2]; h.gib(i, [[0, 0, 0, a - w], [0.1, 0, 0, a - w], [0.42], [0.52], [0.84, 0, 0, b - w], [1, 0, 0, b - w]]); } },
+  'z-grip-2'(h) { h.von(2, [0, 0, -11], { um: [289, 128] }); h.von(3, [0, 36]); },
+  'z-grip-4'(h) { h.von(1, [0, 0, 13], { um: [77, 134] }); h.von(4, [0, 40]); },
+  'z-grip-5'(h) { for (const i of [1, 2]) { const [x, y] = h.lage(0), [a, b, w] = h.lage(i); h.von(i, [x - a, y - b, -w], { t: i === 2 ? [0.1, 0.35] : [0.4, 0.65] }); } },
+};
+for (const id of Object.keys(bewegt)) if (!schritte[id]) throw new Error(`Bewegung ohne Zeichnung: ${id}`);
 for (const [id, male] of Object.entries(schritte)) {
   for (const links of [false, true]) {
     const z = zeichnung(links, 360, 230, 16);
     male(z.api);
+    bewegt[id]?.(bewegungen(z.teile, links));
     fs.writeFileSync(new URL(`../media/skizzen/s-${id}${links ? '-links' : ''}.svg`, import.meta.url), z.svg());
   }
 }

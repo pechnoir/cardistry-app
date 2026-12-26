@@ -6,6 +6,7 @@ import { plan, bewerte } from './plan.js';
 import { setzeStatus, heuteGeuebt } from './lernen.js';
 import { neuImPfad, pfadKombo } from './pfad.js';
 import { trageKombo, punkte } from './punkte.js';
+import { weckeTon, piepe, halteWach } from './geraet.js';
 
 export const DAUERN = [5, 10, 20];
 // Sekunden je Teil und wie viele Tricks wiederholt werden.
@@ -56,12 +57,7 @@ export function stelleZusammen(minuten, { skills, vorlagen }) {
 let runde = null; // läuft nur, solange die App offen ist
 let daten;
 let takt;
-let ton;
-let wach;
-export function setzeRundenDaten(d) {
-  daten = d;
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && runde?.ende) halteWach(true); });
-}
+export const setzeRundenDaten = (d) => { daten = d; };
 export const rundeOffen = () => Boolean(runde);
 export const laeuftRunde = () => Boolean(runde && !runde.fertig);
 
@@ -69,41 +65,6 @@ const kombo = (id) => zustand.kombos.find((k) => k.id === id) ?? daten.vorlagen.
 const name = (t) => (t.art === 'kombo' ? kombo(t.id)?.name.trim() || 'Kombo' : eintragName(t.id));
 const uhrzeit = (sek) => `${Math.floor(sek / 60)}:${String(sek % 60).padStart(2, '0')}`;
 const uebrig = () => Math.max(0, runde.ende ? runde.ende - Date.now() : runde.rest);
-
-function piepe() {
-  if (!zustand.ton || !ton) return;
-  try {
-    [0, 0.22].forEach((wann, i) => {
-      const [o, g] = [ton.createOscillator(), ton.createGain()];
-      o.frequency.value = i ? 880 : 660;
-      g.gain.setValueAtTime(0.0001, ton.currentTime + wann);
-      g.gain.exponentialRampToValueAtTime(0.25, ton.currentTime + wann + 0.02);
-      g.gain.exponentialRampToValueAtTime(0.0001, ton.currentTime + wann + 0.2);
-      o.connect(g).connect(ton.destination);
-      o.start(ton.currentTime + wann);
-      o.stop(ton.currentTime + wann + 0.22);
-    });
-  } catch {
-    // Ohne Ton geht es auch.
-  }
-}
-
-// Bildschirm anlassen, solange die Uhr läuft. Nicht jeder Browser kann das.
-async function halteWach(an) {
-  try {
-    if (!an) {
-      const alt = wach;
-      wach = null;
-      await alt?.release();
-    } else if (!wach && !document.hidden) {
-      wach = await navigator.wakeLock?.request('screen');
-      wach?.addEventListener('release', () => { wach = null; });
-      if (!runde?.ende) halteWach(false);
-    }
-  } catch {
-    wach = null;
-  }
-}
 
 function zeigeUhr() {
   const feld = document.getElementById('uhr');
@@ -117,7 +78,7 @@ function tick() {
   if (!uebrig()) {
     halteAn();
     runde.umgeschlagen = true;
-    piepe();
+    piepe([[660, 0], [880, 0.22]]);
     const hinweis = document.getElementById('runden-hinweis');
     if (hinweis) hinweis.textContent = 'Die Zeit ist um. Wie lief es?';
     document.querySelector('[data-rundepause]')?.remove();
@@ -155,12 +116,7 @@ function beginne(nr) {
 }
 
 export function starteRunde() {
-  try {
-    ton ??= new (window.AudioContext ?? window.webkitAudioContext)();
-    ton.resume();
-  } catch {
-    ton = null;
-  }
+  weckeTon();
   const teile = stelleZusammen(zustand.runde, daten);
   if (!teile.length) return;
   runde = { teile, ergebnisse: [], punkte: punkte() };

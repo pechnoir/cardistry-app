@@ -10,6 +10,7 @@ Alle Skills stehen in `data/skills.json`. Auf GitHub öffnest du die Datei, tipp
 |---|---|
 | `id` | Kurzname ohne Leerzeichen, später nicht mehr ändern |
 | `kategorie` | `fundamentals`, `flourishes`, `cuts`, `shuffles`, `wuerfe` oder `einzelkarten` |
+| `bewegt` | Steht bei einem Schrittbild auf `true`, wenn die Zeichnung einen Bewegungsablauf enthält (siehe „Bewegte Skizzen“) |
 | `nurVideo` | `true`, wenn das Video die Hauptanleitung ist. Es steht dann ganz oben, die Schritte folgen darunter |
 | `uebungsweg` | `true`, wenn die Schritte nur zur Grundform führen und die genaue Fingerfolge aus dem Video kommt. Entferne es, sobald du die Schritte vollständig gemacht hast |
 | `gruppe` | Freiwillig, zum Beispiel `Riffle` |
@@ -139,3 +140,19 @@ Die Ränge stehen in `data/raenge.json`: `ab` ist die nötige Punktzahl. Wie vie
 - App starten: `python3 -m http.server 8000`, dann `http://localhost:8000` öffnen
 - Inhalte prüfen: `node tools/pruefen.mjs`
 - Skizzen neu zeichnen: `node tools/skizzen.mjs`
+
+## Bewegte Skizzen
+
+Die Schrittbilder zeichnet `node tools/skizzen.mjs`. In derselben Datei legt der Abschnitt `bewegt` fest, welche Teile sich wie bewegen. Die Bewegungen sind genauso ein Entwurf wie die Bilder. Nach einer Änderung prüft `node tools/pruefen.mjs`, ob das Feld `bewegt` in `data/skills.json` dazu passt.
+
+## Eigene Seiten
+
+| Adresse | Was dort ist | Datei |
+| --- | --- | --- |
+| `#/schritt/swing-cut` | Übungsmodus, ein Schritt pro Bildschirm | `js/schrittmodus.js` |
+| `#/baum` | Stammbaum, aus dem Feld `voraussetzungen` berechnet | `js/baum.js` |
+| `#/quiz` | Griff-Quiz mit den großen Skizzen | `js/quiz.js` |
+| `#/wuerfel` | Kombo-Würfel, nutzt die Übergänge | `js/wuerfel.js` |
+| `#/show/…` | Showmodus für Kombos | `js/show.js` |
+
+Die Video-Schleife steckt in `js/video.js`. Sie lädt die Schnittstelle von YouTube erst, wenn du ein Video antippst.

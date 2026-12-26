@@ -44,6 +44,10 @@ for (const s of skills) {
   }
   if (s.nurVideo && !s.tutorials?.length) melde(s, 'ein Video-Trick braucht mindestens einen Eintrag bei tutorials');
   if (!s.nurVideo && !s.schritte.length) melde(s, 'hat keine Schritte. Schreibe welche oder setze "nurVideo": true');
+  for (const b of Object.values(s.schrittbilder ?? {})) {
+    const hat = fs.existsSync(new URL(b.datei, wurzel)) && fs.readFileSync(new URL(b.datei, wurzel), 'utf8').includes('data-b=');
+    if (hat !== Boolean(b.bewegt)) melde(s, `${b.datei}: "bewegt" passt nicht zur Zeichnung`);
+  }
   if (s.uebungsweg && !(s.nurVideo && s.schritte.length)) melde(s, 'uebungsweg braucht nurVideo und Schritte');
   if (s.startHinweis) pruefeText(s, s.startHinweis);
   for (const v of s.voraussetzungen ?? []) if (!ids.has(v)) melde(s, `Voraussetzung "${v}" gibt es nicht`);

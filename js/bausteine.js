@@ -66,13 +66,19 @@ export function ziel(pfad) {
   return adresse(pfad, schonDa < 0 ? kette : kette.slice(0, schonDa));
 }
 
+// Ändert die Adresse der Seite, ohne sie zu wechseln. Der Rückweg bleibt gleich.
+export function versetze(pfad) {
+  ort.pfad = pfad;
+  history.replaceState(history.state, '', adresse(pfad, ort.kette));
+}
+
 function ortsName(pfad) {
   const [art, id] = pfad.split('/');
   if (art === 'skill') return skillName(id);
   if (art === 'lexikon' && id) return eintragName(id);
   if (art === 'kombos') return (id && zustand.kombos.find((k) => k.id === id)?.name.trim()) || 'Kombo';
   if (art === 'uebergang') return 'Übergang';
-  return { hilfe: 'Fehlerhilfe', ueben: 'Üben', profil: 'Profil', pfad: 'Lernpfad', runde: 'Übungsrunde', lexikon: 'Lexikon' }[art] ?? 'Zurück';
+  return { hilfe: 'Fehlerhilfe', ueben: 'Üben', profil: 'Profil', pfad: 'Lernpfad', runde: 'Übungsrunde', schritt: 'Schritt für Schritt', baum: 'Stammbaum', quiz: 'Griff-Quiz', wuerfel: 'Würfel', show: 'Showmodus', lexikon: 'Lexikon' }[art] ?? 'Zurück';
 }
 
 // "Zurück zu ..." oder null, wenn man nicht über einen Link kam.
@@ -135,4 +141,11 @@ export function bildFassung(m) {
     klasse: links && !m.dateiLinkshaender && m.spiegeln ? ' class="gespiegelt"' : '',
     unangepasst: links && !m.dateiLinkshaender && !m.spiegeln,
   };
+}
+
+// Kleine Skizze direkt unter einem Schritt. Hat sie einen Bewegungsablauf, gibt es einen Knopf dafür.
+export function schrittbild(b) {
+  if (!b) return '';
+  const { datei, klasse, unangepasst } = bildFassung(b);
+  return `<figure${b.bewegt ? ' class="bewegt"' : ''}><img src="${sicher(datei)}"${klasse} alt="" width="360" height="230" loading="lazy">${b.bewegt ? '<button type="button" class="text-knopf" data-tat="bild:spiele">Bewegung zeigen</button>' : ''}<figcaption>${text(b.beschreibung)}${unangepasst ? ' <em>Zeigt die Rechtshänder-Fassung.</em>' : ''}</figcaption></figure>`;
 }

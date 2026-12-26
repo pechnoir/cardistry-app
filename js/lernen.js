@@ -1,7 +1,7 @@
 // Lernstand: "Will ich lernen", "Übe ich" mit vier Stufen, "Kann ich".
 import { sicher } from './text.js';
 import { zustand, merke, vorTagen } from './speicher.js';
-import { PFEIL, leer } from './bausteine.js';
+import { PFEIL, leer, ziel } from './bausteine.js';
 import { fehlerListe } from './hilfe.js';
 import { planBereich, wiederDran, vergissVorher } from './plan.js';
 import { sicherungBereich } from './sicherung.js';
@@ -69,6 +69,7 @@ export function ueben({ skills, stufen, ursachen }, sicherungsMeldung) {
   const inhalt = gruppe('Übe ich', uebe) + gruppe('Will ich lernen', will) + gruppe('Kann ich', kann);
   return `<header class="kopf"><h1 tabindex="-1">Üben</h1></header><div class="abschnitte">
     <section class="start">${rundenKarte()}${pfadKarte()}</section>
+    <section><h2>Entdecken</h2><ul class="liste">${[['baum', 'Stammbaum', 'Was führt wohin?'], ['quiz', 'Griff-Quiz', 'Erkennst du die Skizze?'], ['wuerfel', 'Kombo-Würfel', 'Eine Kombo zum Überraschen']].map(([id, name, klein]) => `<li><a class="auswahl" href="${ziel(id)}"><span>${name}<small>${klein}</small></span>${PFEIL}</a></li>`).join('')}</ul></section>
     ${planBereich({ skills, ursachen })}
     ${inhalt || `<section>${leer('Öffne einen Skill und wähle unter „Mein Stand“, wie weit du bist. Dann erscheint er hier.')}<a class="knopf" href="#/skills">Skill aussuchen</a></section>`}
     ${fehlerListe(ursachen)}

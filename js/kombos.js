@@ -136,6 +136,7 @@ export function kombosSeite(daten) {
   return `<header class="kopf"><h1 tabindex="-1">Kombos</h1>
       <button type="button" class="rund" data-neuekombo aria-label="Neue Kombo">${PLUS}</button></header>
     ${suchfeld('kombos', 'Kombos')}
+    <a class="auswahl flaeche-link wuerfel-link" href="#/wuerfel"><span><strong>Kombo-Würfel</strong><small>Lass dir eine Kombo zusammenstellen</small></span>${PFEIL}</a>
     <div id="treffer">${komboListe(daten)}</div>`;
 }
 
@@ -151,6 +152,7 @@ export function komboSeite(k, daten, istVorlage) {
       ${bekannt(id) ? `<a class="auswahl flaeche-link" href="${sicher(ziel(`skill/${id}`))}"><b class="nummer">${i + 1}</b><span><strong>${sicher(eintragName(id))}</strong>${standKurz(id)}</span>${PFEIL}</a>`
         : `<p class="flaeche">${i + 1}. Dieser Skill ist nicht mehr vorhanden.</p>`}</li>`).join('')}</ol>`
       : `<section>${leer('Noch keine Skills in dieser Kombo.')}</section>`}
+    ${k.skills.some(bekannt) ? `<p><a class="text-link" href="${sicher(ziel(`show/${istVorlage ? 'vorlage/' : ''}${k.id}`))}">Im Showmodus vorführen${PFEIL}</a></p>` : ''}
     <p class="aktionen">${istVorlage ? `<button type="button" class="knopf" data-vorlage="${sicher(k.id)}">Zu meinen Kombos</button><button type="button" class="leise" data-geschafft="${sicher(k.id)}" aria-pressed="${komboGeschafft(k.id)}">${komboGeschafft(k.id) ? '✓ Geschafft' : 'Geschafft'}</button>` : `${k.skills.length > 1 ? `<button type="button" class="knopf" data-kombogeuebt="${sicher(k.id)}"${komboHeute(k.id) ? ' aria-disabled="true"' : ''}>${komboHeute(k.id) ? '✓ Heute geübt' : 'Heute geübt'}</button>` : ''}<a class="leise" href="#/kombos/${sicher(k.id)}/bearbeiten">Bearbeiten</a>`}</p></article>`;
 }
 

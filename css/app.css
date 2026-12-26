@@ -385,3 +385,96 @@ main { touch-action: pan-y pinch-zoom; }
 @media (max-width: 350px) { .segment.sortierung button { font-size: 14px; padding: 0 2px; } }
 @media (min-width: 700px) { .schritte figure { margin-left: 0; max-width: 440px; } }
 .hinweis.weg { margin-bottom: 16px; }
+
+/* Eigene Seiten: Schrittmodus, Showmodus, Quiz, Würfel, Stammbaum */
+.segment.vier { grid-template-columns: repeat(4, 1fr); }
+.detail > p > .text-link svg, .baum-karte svg { width: 18px; height: 18px; }
+.vollbild .tabs { display: none; }
+.vollbild main { padding-bottom: calc(env(safe-area-inset-bottom) + 110px); }
+.fussleiste { position: fixed; inset: auto 0 0; z-index: 2; display: flex; justify-content: center; gap: 12px; padding: 12px var(--rand) calc(env(safe-area-inset-bottom) + 14px); background: rgb(0 0 0 / .92); }
+.fussleiste > button { flex: 1; justify-content: center; max-width: 320px; min-height: 56px; margin: 0; padding: 0 12px; border-radius: 28px; font-size: 17px; }
+.fussleiste > :disabled { color: #636366; cursor: default; }
+.modus h1 small { color: var(--neben); font-size: 20px; font-weight: 500; letter-spacing: 0; }
+.schritt-balken { display: flex; gap: 6px; max-width: 680px; margin: 14px 0 24px; }
+.schritt-balken i { position: relative; flex: 1; height: 5px; border-radius: 3px; overflow: hidden; background: var(--flaeche-2); }
+.schritt-balken .voll, .schritt-balken .jetzt::after { background: var(--orange); }
+.schritt-balken .jetzt::after { content: ''; position: absolute; inset: 0; transform-origin: left; animation: fuellen var(--dauer) linear both; }
+@keyframes fuellen { from { transform: scaleX(0); } }
+.schritt-gross { max-width: 680px; }
+.schritt-gross > p { font-size: 23px; line-height: 1.45; }
+.schritt-gross figure { margin-top: 20px; }
+.auto { max-width: 680px; }
+.auto .segment { max-width: none; margin: 8px 0 0; }
+.notiz-zeigen, .notiz textarea { white-space: pre-wrap; overflow-wrap: anywhere; }
+.notiz textarea { height: auto; min-height: 96px; margin: 12px 0 6px; padding: 14px 18px; resize: vertical; line-height: 1.5; }
+
+figure svg.laeuft { display: block; width: 100%; height: auto; border-radius: 20px; background: #141416; }
+.schritte figure svg.laeuft { border-radius: 16px; }
+figure img[hidden] { display: none; }
+figure > .text-knopf { padding: 0 2px; font-size: 15px; }
+figure > .text-knopf + figcaption { margin-top: 0; }
+
+.schleife { max-width: 680px; margin-top: 12px; }
+.schleife[hidden] { display: none; }
+.schleife h3 { margin: 0 0 10px; font-size: 17px; }
+.schleife .neben + h3 { margin-top: 18px; }
+.schleife .segment { margin-top: 0; }
+.schleife-knoepfe { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+.schleife-knoepfe .leise { flex: 1; min-width: 130px; }
+
+.wuerfel-wahl { max-width: 680px; margin-top: 24px; }
+.wuerfel-wahl .segment { max-width: none; margin: 0 0 10px; }
+.wuerfel-link { max-width: 680px; margin-bottom: 28px; }
+.gewuerfelt .auswahl { justify-content: flex-start; }
+.gewuerfelt.rollt li { animation: wuerfeln .4s ease-out both; }
+.gewuerfelt.rollt li:nth-child(2) { animation-delay: .07s; }
+.gewuerfelt.rollt li:nth-child(3) { animation-delay: .14s; }
+.gewuerfelt.rollt li:nth-child(4) { animation-delay: .21s; }
+.gewuerfelt.rollt li:nth-child(5) { animation-delay: .28s; }
+@keyframes wuerfeln { from { opacity: 0; transform: translateY(-14px) rotateX(70deg); } }
+.aktionen .knopf svg { margin-right: 8px; }
+
+.show-liste li { display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 8px 20px; }
+.modus .show-liste, .modus .tempo { max-width: 680px; }
+.zaehler { display: flex; align-items: center; justify-content: space-between; }
+.zaehler small { display: block; color: var(--neben); font-size: 14px; }
+.zaehler .klein { font-size: 28px; line-height: 1; }
+.tempo .neben { margin-top: 12px; }
+.show-mitte { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; min-height: calc(100vh - 260px); text-align: center; }
+#show-trick { min-height: 2.3em; display: grid; place-items: center; font-size: clamp(40px, 13vw, 96px); font-weight: 700; line-height: 1.1; letter-spacing: -.02em; overflow-wrap: anywhere; }
+#show-danach { font-size: 19px; }
+.takt { display: flex; gap: 16px; }
+.takt i { width: 18px; height: 18px; border-radius: 50%; background: var(--flaeche-2); transition: background .12s, transform .12s; }
+.takt .an { background: var(--orange); transform: scale(1.35); }
+
+.quiz figure { max-width: 560px; margin-top: 18px; }
+.antworten { display: grid; gap: 10px; max-width: 560px; margin: 18px 0; }
+.antwort { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 10px 20px; border: 2px solid transparent; border-radius: 18px; background: var(--flaeche); text-align: left; font-weight: 600; }
+.antwort:disabled { color: var(--neben); cursor: default; }
+.antwort span { font-size: 14px; }
+.antwort.richtig { border-color: var(--orange); color: var(--orange); }
+.antwort.falsch { border-color: #636366; color: var(--text); }
+
+.stammbaum .vorspann { margin-top: 12px; }
+.baum-legende { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 0 26px; }
+.baum { position: relative; }
+.baum section + section { margin-top: 56px; }
+.baum h2 { position: relative; z-index: 1; margin-bottom: 14px; font-size: 17px; color: var(--neben); }
+.reihe { display: flex; flex-wrap: wrap; gap: 12px 10px; }
+.aeste { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.aeste path { fill: none; stroke: var(--orange); stroke-width: 2.5; }
+.aeste .danach { stroke: #8e8e93; stroke-dasharray: 5 5; }
+.blatt-knopf { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 6px 15px; border: 2px solid var(--flaeche-2); border-radius: 22px; background: var(--flaeche); font-size: 15px; text-align: left; transition: opacity .2s; }
+.blatt-knopf i { color: var(--orange); font-style: normal; }
+.blatt-knopf.kann, .blatt-knopf.uebe { background: var(--flaeche-2); }
+.blatt-knopf.vor, .blatt-knopf.mitte { border-color: var(--orange); }
+.blatt-knopf.mitte { background: var(--orange); color: #000; font-weight: 600; }
+.blatt-knopf.mitte i { color: #000; }
+.blatt-knopf.danach { border-color: #8e8e93; border-style: dashed; }
+.baum-karte { max-width: 680px; margin: 18px 0 12px; padding: 8px 20px; border-radius: 20px; background: var(--flaeche); }
+.baum-karte strong { font-size: 20px; }
+.baum-karte .zeile small { display: block; color: var(--neben); font-size: 14px; }
+.stammbaum > p > .leise { margin-top: 12px; }
+.schleife + .videoliste { margin-top: 14px; }
+.baum h2 { display: inline-block; padding-right: 10px; background: var(--schwarz); }
+.baum.auswahl-da .reihe { justify-content: center; }
