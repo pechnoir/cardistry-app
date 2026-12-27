@@ -1,0 +1,1224 @@
+{
+"stand": "2026-12-27",
+"shops": {
+  "spielkartenshop": {"name": "Spielkartenshop", "land": "Deutschland", "waehrung": "EUR", "versand": 4.95, "freiAb": 40},
+  "zaubern": {"name": "Zaubern.org", "land": "Deutschland", "waehrung": "EUR", "versand": 6.19, "freiAb": 60},
+  "jokerhouse": {"name": "The Joker House", "land": "Spanien", "waehrung": "EUR", "annahme": 10},
+  "collection": {"name": "Collection Playing Cards", "land": "Spanien", "waehrung": "EUR", "annahme": 10},
+  "rare": {"name": "Rare Playing Cards", "land": "USA", "waehrung": "USD", "annahme": 30},
+  "pcd": {"name": "PlayingCardDecks", "land": "USA", "waehrung": "USD", "annahme": 30},
+  "52kards": {"name": "52Kards", "land": "USA", "waehrung": "USD", "annahme": 30},
+  "cardmafia": {"name": "Card Mafia", "land": "USA", "waehrung": "USD", "annahme": 30}
+},
+"decks": [
+  {"id": "bicycle-rider-back", "name": "Bicycle Rider Back 808", "marke": "Bicycle", "seltenheit": 1, "optik": 1,
+    "kurz": "Der Klassiker, mit dem fast alle anfangen.",
+    "beschreibung": "Robust, günstig und überall zu bekommen. Ideal zum Üben, weil es nicht wehtut, wenn Karten knicken. Der weiße Rand lässt Fächer ordentlich aussehen.",
+    "bild": "media/decks/bicycle-rider-back.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 3.69, "url": "https://www.spielkartenshop.com/products/bicycle-poker-deck-standard-rider-back-blau"}
+    ],
+    "videos": [
+      {"titel": "Aviator vs Bicycle vs Bee Cards Compared (The Magic of Keelan Wendorf)", "url": "https://www.youtube.com/watch?v=vwsBEyvo3nA"}
+    ],
+    "geprueft": false},
+  {"id": "tally-ho-circle", "name": "Tally-Ho Circle Back", "marke": "Tally-Ho", "seltenheit": 1, "optik": 2,
+    "kurz": "Klassisches Deck mit großem Kreis auf der Rückseite.",
+    "beschreibung": "Der Kreis in der Mitte wird im Fächer zu einem gleichmäßigen Band. Ein beliebtes und günstiges Deck für Flourishes.",
+    "bild": "media/decks/tally-ho-circle.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 4.49, "url": "https://www.spielkartenshop.com/products/tally-ho-circle-back-blau"},
+      {"shop": "rare", "preis": 5.0, "url": "https://rareplayingcards.com/products/tally-ho-circle-back"}
+    ],
+    "videos": [
+      {"titel": "Aviator vs Bicycle vs Bee Cards Compared (The Magic of Keelan Wendorf)", "url": "https://www.youtube.com/watch?v=vwsBEyvo3nA"}
+    ],
+    "geprueft": false},
+  {"id": "bee-standard", "name": "Bee Casino", "marke": "Bee", "seltenheit": 1, "optik": 1,
+    "kurz": "Casino-Deck mit randlosem Rautenmuster.",
+    "beschreibung": "Das kleine Rautenmuster läuft bis an den Kartenrand. Schräg verschobene Karten fallen dadurch kaum auf, Fächer wirken wie eine Fläche.",
+    "bild": "media/decks/bee-standard.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 4.49, "url": "https://www.spielkartenshop.com/products/bee-casino-poker-normaler-index-blau"}
+    ],
+    "videos": [
+      {"titel": "Aviator vs Bicycle vs Bee Cards Compared (The Magic of Keelan Wendorf)", "url": "https://www.youtube.com/watch?v=vwsBEyvo3nA"}
+    ],
+    "geprueft": false},
+  {"id": "bicycle-stargazer", "name": "Bicycle Stargazer", "marke": "Bicycle", "seltenheit": 2, "optik": 5, "visuell": ["loch"],
+    "kurz": "Sternenhimmel mit einem schwarzen Loch in der Mitte.",
+    "beschreibung": "Rund um das dunkle Zentrum ziehen blaue Sternenwirbel. Beim Drehen und im Fächer entsteht ein deutlicher Sog zur Mitte.",
+    "bild": "media/decks/bicycle-stargazer.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 10.0, "url": "https://rareplayingcards.com/products/bicycle-stargazer"},
+      {"shop": "spielkartenshop", "preis": 13.99, "url": "https://www.spielkartenshop.com/products/bicycle-stargazer-deck", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Bicycle Stargazer Deck Review (Shuffle Up and Deal)", "url": "https://www.youtube.com/watch?v=92ep29McTnA"}
+    ],
+    "geprueft": false},
+  {"id": "stargazer-201", "name": "Bicycle Stargazer 201", "marke": "Bicycle", "seltenheit": 1, "optik": 4, "visuell": ["trip"],
+    "kurz": "Violetter Weltraumnebel.",
+    "beschreibung": "Die Rückseite zeigt den Krebsnebel in Rot- und Violetttönen, nach einer Aufnahme des Hubble-Teleskops.",
+    "bild": "media/decks/stargazer-201.svg",
+    "angebote": [
+      {"shop": "pcd", "preis": 7.99, "url": "https://playingcarddecks.com/products/bicycle-stargazer-201"},
+      {"shop": "spielkartenshop", "preis": 8.99, "url": "https://www.spielkartenshop.com/products/bicycle-stargazer-201"},
+      {"shop": "rare", "preis": 9.95, "url": "https://rareplayingcards.com/products/bicycle-stargazer-201-playing-cards"}
+    ],
+    "videos": [
+      {"titel": "Bicycle Stargazer 201 Deck Review (Shuffle Up and Deal)", "url": "https://www.youtube.com/watch?v=jNn9uiH4OtQ"}
+    ],
+    "geprueft": false},
+  {"id": "stargazer-202", "name": "Bicycle Stargazer 202", "marke": "Bicycle", "seltenheit": 1, "optik": 4, "visuell": ["loch"],
+    "kurz": "Glühendes Orange rund um ein schwarzes Loch.",
+    "beschreibung": "Das Bild geht auf eine Aufnahme des Hubble-Teleskops vom April 2022 zurück. Im Fächer sieht das Deck aus, als würde es glühen.",
+    "bild": "media/decks/stargazer-202.svg",
+    "angebote": [
+      {"shop": "pcd", "preis": 7.99, "url": "https://playingcarddecks.com/products/bicycle-stargazer-202-playing-cards-by-us-playing-card-co"},
+      {"shop": "rare", "preis": 7.99, "url": "https://rareplayingcards.com/products/bicycle-stargazer-202-playing-cards"},
+      {"shop": "spielkartenshop", "preis": 8.99, "url": "https://www.spielkartenshop.com/products/bicycle-stargazer-202"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "stargazer-204", "name": "Bicycle Stargazer 204", "marke": "Bicycle", "seltenheit": 1, "optik": 4, "visuell": ["trip"],
+    "kurz": "Weltraumnebel in Gelb, Grün und Violett.",
+    "beschreibung": "Die Rückseite zeigt den Lagunennebel, aufgenommen 2009 vom Hubble-Teleskop. Die Farben laufen weich ineinander.",
+    "bild": "media/decks/stargazer-204.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 8.99, "url": "https://www.spielkartenshop.com/products/bicycle-stargazer-204-playing-cards"},
+      {"shop": "rare", "preis": 8.99, "url": "https://rareplayingcards.com/products/bicycle-stargazer-204-playing-cards"},
+      {"shop": "52kards", "preis": 9.95, "url": "https://shop.52kards.com/products/bicycle-stargazer-204"},
+      {"shop": "pcd", "preis": 8.99, "url": "https://playingcarddecks.com/products/bicycle-stargazer-204-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Bicycle Stargazer 204 Deck Review (Shuffle Up and Deal)", "url": "https://www.youtube.com/watch?v=5uF-nprPc5A"}
+    ],
+    "geprueft": false},
+  {"id": "stargazer-sunspot", "name": "Bicycle Stargazer Sunspot", "marke": "Bicycle", "seltenheit": 1, "optik": 5, "visuell": ["loch"],
+    "kurz": "Eine glühende Sonne mitten auf der Karte.",
+    "beschreibung": "Die Sonne sitzt genau in der Mitte. Beim Drehen bleibt sie fast stehen, während sich der dunkle Rand bewegt.",
+    "bild": "media/decks/stargazer-sunspot.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 11.99, "url": "https://www.spielkartenshop.com/products/bicycle-stargazer-sunspot"}
+    ],
+    "videos": [
+      {"titel": "Bicycle Stargazer Sunspot Deck Review (Shuffle Up and Deal)", "url": "https://www.youtube.com/watch?v=6N1xrNp4zXc"}
+    ],
+    "geprueft": false},
+  {"id": "bicycle-stellar", "name": "Bicycle Stellar", "marke": "Bicycle", "seltenheit": 1, "optik": 4, "visuell": ["trip"],
+    "kurz": "Neonfarbene Planeten auf Schwarz.",
+    "beschreibung": "Viele kleine Himmelskörper und Ornamente in kräftigen Farben auf dunklem Grund.",
+    "bild": "media/decks/bicycle-stellar.svg",
+    "angebote": [
+      {"shop": "52kards", "preis": 9.95, "url": "https://shop.52kards.com/products/bicycle-stellar"},
+      {"shop": "pcd", "preis": 11.99, "url": "https://playingcarddecks.com/products/bicycle-stellar-playing-cards"},
+      {"shop": "spielkartenshop", "preis": 12.99, "url": "https://www.spielkartenshop.com/products/bicycle-stellar-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "bicycle-nyx", "name": "Bicycle NYX", "marke": "Bicycle", "seltenheit": 2, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Kaleidoskop in Nachtblau.",
+    "beschreibung": "Benannt nach der griechischen Göttin der Nacht. Das spiegelbildliche Muster wirkt im Fächer wie ein Kaleidoskop.",
+    "bild": "media/decks/bicycle-nyx.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 12.99, "url": "https://www.spielkartenshop.com/products/bicycle-nyx-playing-cards"},
+      {"shop": "rare", "preis": 7.96, "url": "https://rareplayingcards.com/products/bicycle-nyx", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "bicycle-neon-cardistry", "name": "Bicycle Neon Cardistry", "marke": "Bicycle", "seltenheit": 2, "optik": 3,
+    "kurz": "Geometrische Linien, extra für Cardistry.",
+    "beschreibung": "Die Rückseite ist nicht wie üblich aufgebaut. Spreads und Fächer ergeben dadurch ungewohnte Muster.",
+    "bild": "media/decks/bicycle-neon-cardistry.svg",
+    "angebote": [
+      {"shop": "jokerhouse", "preis": 7.99, "url": "https://thejokerhouse.com/de/spielkarten/1976-bicycle-neon-cardistry-aurora.html"},
+      {"shop": "zaubern", "preis": 12.9, "url": "https://zaubern.org/produkt/bicycle-neon-cardistry-deck/"},
+      {"shop": "collection", "preis": 46.31, "url": "https://collectionplayingcards.com/playing-cards/bicycle-neon-cardistry-playing-cards/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "bicycle-psychedelic", "name": "Bicycle Psychedelic", "marke": "Bicycle", "seltenheit": 4, "optik": 5, "visuell": ["trip"],
+    "kurz": "Grelle Farben im Stil der Hippie-Zeit.",
+    "beschreibung": "Eines der buntesten Bicycle-Decks. Der Händler verbindet es mit KI-Kunst. Zuletzt war es ausverkauft.",
+    "bild": "media/decks/bicycle-psychedelic.svg",
+    "angebote": [
+      {"shop": "pcd", "preis": 9.99, "url": "https://playingcarddecks.com/products/bicycle-psychedelic-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "starlight-black-hole", "name": "Bicycle Starlight Black Hole", "marke": "Bicycle", "seltenheit": 5, "optik": 5, "visuell": ["loch", "trip"],
+    "kurz": "Sternenlicht, das in ein schwarzes Loch gezogen wird.",
+    "beschreibung": "Ein Wirbel aus Licht zieht den Blick in die schwarze Mitte. Das Deck gehört zur Starlight-Reihe und war zuletzt nur noch ausverkauft zu finden.",
+    "bild": "media/decks/starlight-black-hole.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 12.0, "url": "https://rareplayingcards.com/products/starlight-black-hole", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Starlight Black Hole - Collectible Playing Cards - Deck Review (magicorthodoxy)", "url": "https://www.youtube.com/watch?v=TqweTp0Exo0"},
+      {"titel": "BICYCLE - Starlight Black Hole Playing Cards (Amerio Costumi)", "url": "https://www.youtube.com/watch?v=tozi3__LFSw"}
+    ],
+    "geprueft": false},
+  {"id": "bicycle-charming", "name": "Bicycle Charming Optical Illusion", "marke": "Bicycle", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Optische Täuschung vom Zauberkünstler Charming Choi.",
+    "beschreibung": "Das Deck stammt von einem Zauberkünstler aus Südkorea. Das rote Muster ist als optische Täuschung angelegt.",
+    "bild": "media/decks/bicycle-charming.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 24.99, "url": "https://www.spielkartenshop.com/products/bicycle-charming-opticaillusion-deck"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "hypnosis", "name": "Bicycle Hypnosis V3", "marke": "Bicycle", "seltenheit": 4, "optik": 5, "visuell": ["trip", "illusion"],
+    "kurz": "Randlose Hypnose-Spirale in Rot, Schwarz und Weiß.",
+    "beschreibung": "Die Ringe laufen ohne Rand über die ganze Karte. Schon beim langsamen Drehen flimmert das Bild.",
+    "bild": "media/decks/hypnosis.svg",
+    "angebote": [
+      {"shop": "pcd", "preis": 11.99, "url": "https://playingcarddecks.com/products/hypnosis-v3-bicycle-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Bicycle Hypnosis Playing Cards (Bazar da Magia)", "url": "https://www.youtube.com/watch?v=FDDji25ZZE8"}
+    ],
+    "geprueft": false},
+  {"id": "kaleidoscope", "name": "Bicycle Kaleidoscope Blue", "marke": "Bicycle", "seltenheit": 4, "optik": 5, "visuell": ["trip"],
+    "kurz": "Kristallmuster wie durch ein Kaleidoskop.",
+    "beschreibung": "Blaue und weiße Splitter ordnen sich um einen Stern in der Mitte. Im Fächer verschmelzen sie zu neuen Formen.",
+    "bild": "media/decks/kaleidoscope.svg",
+    "angebote": [
+      {"shop": "pcd", "preis": 9.99, "url": "https://playingcarddecks.com/products/bicycle-kaleidoscope-blue-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-v3", "name": "Orbit V3", "marke": "Orbit", "seltenheit": 5, "optik": 3,
+    "kurz": "Lila mit dem typischen Ring in der Mitte.",
+    "beschreibung": "Gedruckt wurden 7.500 Decks. Die Rückseite stammt von Daniel Schneider. Heute gibt es sie fast nur noch bei Sammlern.",
+    "bild": "media/decks/orbit-v3.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 148.7, "url": "https://collectionplayingcards.com/playing-cards/orbit-v3/"},
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/orbit-v3", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-v4", "name": "Orbit V4", "marke": "Orbit", "seltenheit": 5, "optik": 4,
+    "kurz": "Schwarz mit weißem Ring und Sternbahnen.",
+    "beschreibung": "Eines der gesuchten älteren Orbit-Decks. Der Ring bleibt beim Drehen stehen, die Bahnen kreisen darum.",
+    "bild": "media/decks/orbit-v4.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 85.0, "url": "https://rareplayingcards.com/products/orbit-v4"},
+      {"shop": "collection", "preis": 109.9, "url": "https://collectionplayingcards.com/playing-cards/orbit-v4-playing-cards/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-v5", "name": "Orbit V5", "marke": "Orbit", "seltenheit": 4, "optik": 3,
+    "kurz": "Hellblau, mit Bergen rund um den Ring.",
+    "beschreibung": "Die Ausgabe von 2018. Je nach Händler schwankt der Preis stark, ein Vergleich lohnt sich.",
+    "bild": "media/decks/orbit-v5.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 19.99, "url": "https://collectionplayingcards.com/playing-cards/orbit-v5-playing-cards/"},
+      {"shop": "zaubern", "preis": 39.99, "url": "https://zaubern.org/produkt/orbit-v5/", "ausverkauft": true},
+      {"shop": "rare", "preis": 45.0, "url": "https://rareplayingcards.com/products/orbit-v5", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-v6", "name": "Orbit V6", "marke": "Orbit", "seltenheit": 4, "optik": 3,
+    "kurz": "Tiefes Grün mit Ring.",
+    "beschreibung": "Von der V6 wurden 23.000 Stück gedruckt. Trotzdem ist sie inzwischen schwer zu finden.",
+    "bild": "media/decks/orbit-v6.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 66.7, "url": "https://collectionplayingcards.com/playing-cards/orbit-v6-playing-cards/"},
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/orbit-v6", "ausverkauft": true},
+      {"shop": "zaubern", "preis": 39.99, "url": "https://zaubern.org/produkt/orbit-v6/", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Orbit V6 Playing Cards Deck Review! (Card Perfect Magician)", "url": "https://www.youtube.com/watch?v=veY1uTe4EGQ"}
+    ],
+    "geprueft": false},
+  {"id": "orbit-v7", "name": "Orbit V7", "marke": "Orbit", "seltenheit": 3, "optik": 4,
+    "kurz": "Rosa Zentrum mit umgedrehter Bergkette.",
+    "beschreibung": "Das Deck ist markiert, man kann die Karte also an der Rückseite erkennen. Es soll nicht nachgedruckt werden.",
+    "bild": "media/decks/orbit-v7.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 29.95, "url": "https://zaubern.org/produkt/orbit-v7/"},
+      {"shop": "collection", "preis": 65.94, "url": "https://collectionplayingcards.com/playing-cards/orbit-v7-playing-cards/"},
+      {"shop": "rare", "preis": 22.0, "url": "https://rareplayingcards.com/products/orbit-v7", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "MARKED Orbit V7 Playing Cards Deck Review! (Card Perfect Magician)", "url": "https://www.youtube.com/watch?v=4puZwUd5Cbo"}
+    ],
+    "geprueft": false},
+  {"id": "orbit-v8", "name": "Orbit V8", "marke": "Orbit", "seltenheit": 3, "optik": 3,
+    "kurz": "Orange und Dunkelgrau mit Ring.",
+    "beschreibung": "Marsberge rund um den Ring, in kräftigem Orange. Wie die V7 hat das Deck eine geheime Markierung.",
+    "bild": "media/decks/orbit-v8.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 22.95, "url": "https://zaubern.org/produkt/orbit-v8-spielkarten-deck/"},
+      {"shop": "rare", "preis": 13.75, "url": "https://rareplayingcards.com/products/orbit-v8-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Orbit V8 Playing Cards Deck Review! (Card Perfect Magician)", "url": "https://www.youtube.com/watch?v=xazAxhfF5qM"}
+    ],
+    "geprueft": false},
+  {"id": "orbit-v9", "name": "Orbit V9", "marke": "Orbit", "seltenheit": 2, "optik": 4,
+    "kurz": "Türkise Farbwirbel mit weißem Rand.",
+    "beschreibung": "Das Bild beruht auf Aufnahmen der Jupiter-Kamera JunoCam. Die Wirbel umrahmen den bekannten Ring.",
+    "bild": "media/decks/orbit-v9.svg",
+    "angebote": [
+      {"shop": "52kards", "preis": 15.0, "url": "https://shop.52kards.com/products/orbit-v9"},
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/orbit-v9-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-v9-parallel", "name": "Orbit V9 Parallel", "marke": "Orbit", "seltenheit": 3, "optik": 5, "visuell": ["loch"],
+    "kurz": "Tiefrote Wirbel um ein fast schwarzes Zentrum.",
+    "beschreibung": "Laut Hersteller das erste randlose Orbit-Deck. Im Fächer gibt es keine weißen Linien, nur rote Wirbel und die dunkle Mitte.",
+    "bild": "media/decks/orbit-v9-parallel.svg",
+    "angebote": [
+      {"shop": "52kards", "preis": 17.0, "url": "https://shop.52kards.com/products/orbit-v9-parallel-edition"},
+      {"shop": "rare", "preis": 18.0, "url": "https://rareplayingcards.com/products/orbit-v9-parallel-edition-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-black-hole", "name": "Orbit Black Hole", "marke": "Orbit", "seltenheit": 3, "optik": 5, "visuell": ["loch"],
+    "kurz": "Karten mit einem echten Loch in der Mitte.",
+    "beschreibung": "Kein Druck, sondern wirklich ausgestanzt: Man kann durch das ganze Deck hindurchsehen. Eine Idee von Joe Feldpausch. Ungewohnt in der Hand, dafür einmalig.",
+    "bild": "media/decks/orbit-black-hole.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/orbit-black-hole-playing-cards"},
+      {"shop": "jokerhouse", "preis": 18.99, "url": "https://thejokerhouse.com/de/spielkarten/1848-orbit-black-hole.html"},
+      {"shop": "pcd", "preis": 16.99, "url": "https://playingcarddecks.com/products/limited-edition-orbit-black-hole-playing-cards", "ausverkauft": true},
+      {"shop": "spielkartenshop", "preis": 17.99, "url": "https://www.spielkartenshop.com/products/orbit-black-hole-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Orbit Black Hole Playing Cards Deck Review! (Card Perfect Magician)", "url": "https://www.youtube.com/watch?v=ow1nWs_6yfY"},
+      {"titel": "HOLE-Y CARDS! // Orbit Black Hole Playing Cards (Butterfly Playing Cards)", "url": "https://www.youtube.com/watch?v=_gM5FTBUuJo"}
+    ],
+    "geprueft": false},
+  {"id": "orbit-chroma-key", "name": "Orbit Chroma Key", "marke": "Orbit", "seltenheit": 2, "optik": 4,
+    "kurz": "Leuchtendes Greenscreen-Grün.",
+    "beschreibung": "Das Grün lässt sich im Videoschnitt durch andere Bilder ersetzen. So bekommen die Karten im Video jede beliebige Rückseite. 7.500 Stück.",
+    "bild": "media/decks/orbit-chroma-key.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 13.0, "url": "https://rareplayingcards.com/products/orbit-chroma-key-playing-cards"},
+      {"shop": "jokerhouse", "preis": 14.99, "url": "https://thejokerhouse.com/de/spielkarten/1851-orbit-chroma-key.html"},
+      {"shop": "spielkartenshop", "preis": 15.99, "url": "https://www.spielkartenshop.com/products/orbit-chroma-key-playing-cards"},
+      {"shop": "pcd", "preis": 17.99, "url": "https://playingcarddecks.com/products/orbit-chroma-key-playing-cards-uspcc", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Orbit Chroma Key Playing Cards Deck Review! (Card Perfect Magician)", "url": "https://www.youtube.com/watch?v=_BzUGbVcNvE"}
+    ],
+    "geprueft": false},
+  {"id": "orbit-squintz", "name": "Orbit Squintz", "marke": "Orbit", "seltenheit": 2, "optik": 4, "visuell": ["trip"],
+    "kurz": "Wilde Zusammenarbeit in Lila und Rot.",
+    "beschreibung": "Ein buntes Gemeinschaftsdeck mit der Cannabis-Marke Squintz. 10.000 Stück, gedruckt bei Cartamundi.",
+    "bild": "media/decks/orbit-squintz.svg",
+    "angebote": [
+      {"shop": "jokerhouse", "preis": 15.99, "url": "https://thejokerhouse.com/de/spielkarten/1852-orbit-squintz.html"},
+      {"shop": "spielkartenshop", "preis": 16.99, "url": "https://www.spielkartenshop.com/products/orbit-squintz-playing-cards"},
+      {"shop": "pcd", "preis": 16.99, "url": "https://playingcarddecks.com/products/orbit-squintz-playing-cards"},
+      {"shop": "rare", "preis": 17.0, "url": "https://rareplayingcards.com/products/orbit-squintz-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "virtuoso-p1", "name": "Virtuoso P1", "marke": "Virtuoso", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Geometrische Flächen in Schwarz, Weiß und Grau.",
+    "beschreibung": "Aus der Perspective-Reihe der Virts. Die Dreiecke setzen sich beim Drehen immer neu zusammen.",
+    "bild": "media/decks/virtuoso-p1.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 22.42, "url": "https://collectionplayingcards.com/playing-cards/virtuoso-p1/"},
+      {"shop": "rare", "preis": 24.0, "url": "https://rareplayingcards.com/products/virtuoso-p1-playing-cards-limited-edition"},
+      {"shop": "zaubern", "preis": 29.95, "url": "https://zaubern.org/produkt/virtuoso-p1/"},
+      {"shop": "spielkartenshop", "preis": 49.99, "url": "https://www.spielkartenshop.com/products/virtuoso-p1-playing-cards"}
+    ],
+    "videos": [
+      {"titel": "Virtuoso P1 Playing Cards Deck Review! @thevirts (Card Perfect Magician)", "url": "https://www.youtube.com/watch?v=YFAzbUVdgE4"},
+      {"titel": "This Deck CHANGES CARDISTRY | Virtuoso P1 Deck Review @thevirts (Jeremy Tan)", "url": "https://www.youtube.com/watch?v=vkP7YxASWds"}
+    ],
+    "geprueft": false},
+  {"id": "virtuoso-ss15", "name": "Virtuoso SS15", "marke": "Virtuoso", "seltenheit": 5, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Rot, Blau und Grau um ein kleines Zentrum.",
+    "beschreibung": "Die Formen sind von echten Cardistry-Bewegungen abgeleitet. Eine der gesuchten älteren Ausgaben.",
+    "bild": "media/decks/virtuoso-ss15.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 99.99, "url": "https://www.spielkartenshop.com/products/virtuoso-spring-summer-2015-cardistry-deck"},
+      {"shop": "rare", "preis": 45.0, "url": "https://rareplayingcards.com/products/virtuoso", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Virtuoso SS15 & SS16 // deck review (KC)", "url": "https://www.youtube.com/watch?v=pvWE1__wOgs"},
+      {"titel": "\"Anti-Gravity\" Cardistry | Air Time | Cardistry by Virtuoso (thevirts)", "url": "https://www.youtube.com/watch?v=iWq5n_8mrfU"}
+    ],
+    "geprueft": false},
+  {"id": "virtuoso-ss16", "name": "Virtuoso SS16", "marke": "Virtuoso", "seltenheit": 5, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Gelb und Schwarz auf Weiß.",
+    "beschreibung": "Klare Linien und große Flächen. Fächer und Spreads bekommen dadurch ein eigenes Muster.",
+    "bild": "media/decks/virtuoso-ss16.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 79.99, "url": "https://www.spielkartenshop.com/products/virtuoso-spring-summer-2016-cardistry-deck"},
+      {"shop": "collection", "preis": 90.37, "url": "https://collectionplayingcards.com/playing-cards/virtuoso-spring-summer-2016-2/"}
+    ],
+    "videos": [
+      {"titel": "Virtuoso SS15 & SS16 // deck review (KC)", "url": "https://www.youtube.com/watch?v=pvWE1__wOgs"},
+      {"titel": "The Virts Playing cards // Deck Review // SS16 + FW17 (Man Meets Magic)", "url": "https://www.youtube.com/watch?v=eYclpsI-7gs"}
+    ],
+    "geprueft": false},
+  {"id": "virtuoso-fw17", "name": "Virtuoso FW17", "marke": "Virtuoso", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Dunkelgrün, Schwarz und Grau.",
+    "beschreibung": "Die Winterausgabe 2017 der Virts. Sie wird noch vereinzelt zu sehr unterschiedlichen Preisen verkauft.",
+    "bild": "media/decks/virtuoso-fw17.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 25.04, "url": "https://collectionplayingcards.com/playing-cards/virtuoso-fall-winter-2017-deck/"},
+      {"shop": "spielkartenshop", "preis": 39.99, "url": "https://www.spielkartenshop.com/products/virtuoso-fall-winter-2017-cardistry-deck"},
+      {"shop": "zaubern", "preis": 55.99, "url": "https://zaubern.org/produkt/virtuoso-fw17/"},
+      {"shop": "rare", "preis": 35.0, "url": "https://rareplayingcards.com/products/virtuoso-fall-winter-2017", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "The Virts Playing cards // Deck Review // SS16 + FW17 (Man Meets Magic)", "url": "https://www.youtube.com/watch?v=eYclpsI-7gs"},
+      {"titel": "High-Speed Cardistry Shot in Slow-Mo. No CGI, Strings, or Magnets | RISE | Cardistry by Virtuoso (thevirts)", "url": "https://www.youtube.com/watch?v=S7kG641iA_g"}
+    ],
+    "geprueft": false},
+  {"id": "virtuoso-open-court", "name": "Virtuoso Open Court", "marke": "Virtuoso", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Bekannte Virtuoso-Formen, neu gemischt.",
+    "beschreibung": "Das Deck greift die Muster der früheren Ausgaben auf. Es gibt zwei Fassungen, I und II.",
+    "bild": "media/decks/virtuoso-open-court.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 29.95, "url": "https://zaubern.org/produkt/virtuoso-open-court/"},
+      {"shop": "spielkartenshop", "preis": 29.99, "url": "https://www.spielkartenshop.com/products/virtuoso-open-court-i-playing-cards"},
+      {"shop": "rare", "preis": 16.0, "url": "https://rareplayingcards.com/products/virtuoso-open-court-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-blue", "name": "Fontaine Blue", "marke": "Fontaine", "seltenheit": 5, "optik": 2,
+    "kurz": "Die blaue Ausgabe von 2014.",
+    "beschreibung": "Zach Mueller brachte sie nach dem roten Fontaine heraus. Es gab 5.000 Stück, sie waren zuletzt ausverkauft.",
+    "bild": "media/decks/fontaine-blue.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 35.0, "url": "https://rareplayingcards.com/products/blue-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-carrots-v2", "name": "Fontaine Carrots V2", "marke": "Fontaine", "seltenheit": 4, "optik": 3,
+    "kurz": "Zusammenarbeit mit dem Modelabel Carrots.",
+    "beschreibung": "Karotten ziehen sich über die Rückseite, in der Mitte steht der lange Fontaine-Strich. Die Auflage lag bei 10.000 Stück.",
+    "bild": "media/decks/fontaine-carrots-v2.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/fontaine-carrots-v2-playing-cards"},
+      {"shop": "spielkartenshop", "preis": 39.99, "url": "https://www.spielkartenshop.com/products/fontaine-carrots-v2-playing-cards"},
+      {"shop": "zaubern", "preis": 49.99, "url": "https://zaubern.org/produkt/fontaine-carrots-v2/"},
+      {"shop": "pcd", "preis": 19.99, "url": "https://playingcarddecks.com/products/fontaine-carrots-v2-playing-cards-uspcc", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Fontaine Carrots V2 Deck Review, Tutorial & Giveaway (52 Wonders)", "url": "https://www.youtube.com/watch?v=SjsPEW6eXLA"},
+      {"titel": "FONTAINE CARROTS V2 and V3 | Deck Review and GIVEAWAY! (Kier Gomes)", "url": "https://www.youtube.com/watch?v=jomdpwuPpB0"}
+    ],
+    "geprueft": false},
+  {"id": "fontaine-chinatown", "name": "Fontaine Chinatown Market", "marke": "Fontaine", "seltenheit": 4, "optik": 3,
+    "kurz": "Knallgelb mit Smiley.",
+    "beschreibung": "Gemeinsam mit dem Label Chinatown Market entstanden. Von den 10.000 Decks sind nur noch wenige im Handel.",
+    "bild": "media/decks/fontaine-chinatown.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 35.0, "url": "https://rareplayingcards.com/products/fontaine-chinatown-playing-cards"},
+      {"shop": "zaubern", "preis": 49.0, "url": "https://zaubern.org/produkt/fontaine-chinatown/"},
+      {"shop": "spielkartenshop", "preis": 49.99, "url": "https://www.spielkartenshop.com/products/fontaine-chinatown-market-playing-cards"},
+      {"shop": "pcd", "preis": 19.99, "url": "https://playingcarddecks.com/products/fontaine-chinatown-playing-cards-uspcc", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Fontaine Chinatown Market Deck Review (Shuffle Up and Deal)", "url": "https://www.youtube.com/watch?v=lrQIVk5wDGU"},
+      {"titel": "DECK REVIEW #13 : FONTAINE playing cards (By:Zach Mueller, & Chinatown Market) (Disfunkshinal Reviews)", "url": "https://www.youtube.com/watch?v=5dbxMAfVml8"}
+    ],
+    "geprueft": false},
+  {"id": "fontaine-chocolate", "name": "Fontaine Chocolate", "marke": "Fontaine", "seltenheit": 4, "optik": 2,
+    "kurz": "Warmes Schokoladenbraun.",
+    "beschreibung": "Vorgestellt zur Cardistry-Con 2019 in Portland. Schlicht, aber bei Sammlern beliebt.",
+    "bild": "media/decks/fontaine-chocolate.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 36.99, "url": "https://zaubern.org/produkt/fontaine-chocolate/"},
+      {"shop": "spielkartenshop", "preis": 39.99, "url": "https://www.spielkartenshop.com/products/fontaine-chocolate-playing-cards"},
+      {"shop": "collection", "preis": 78.25, "url": "https://collectionplayingcards.com/playing-cards/fontaine-chocolate/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-holo", "name": "Fontaine Holo", "marke": "Fontaine", "seltenheit": 4, "optik": 5, "visuell": ["holo"],
+    "kurz": "Regenbogenfolie auf jeder Karte.",
+    "beschreibung": "Die Rückseite glänzt je nach Winkel in anderen Farben. Es wurden 10.000 Decks gedruckt.",
+    "bild": "media/decks/fontaine-holo.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 39.99, "url": "https://zaubern.org/produkt/fontaine-holo-deck/"}
+    ],
+    "videos": [
+      {"titel": "Holographic Fontaines Trailer // Cardistry // Carter, Zach, Lewis, James, Kyle + Edgar // 2021 (Fontaine Cards)", "url": "https://www.youtube.com/watch?v=AIwTvoxnoVE"}
+    ],
+    "geprueft": false},
+  {"id": "fontaine-spiral-holo", "name": "Fontaine Spiral Holo", "marke": "Fontaine", "seltenheit": 5, "optik": 5, "visuell": ["trip", "holo"],
+    "kurz": "Schwarz-weiße Wirbel mit Holo-Glanz.",
+    "beschreibung": "Ein Muster aus vielen kleinen Spiralen, dazu holografische Folie. Von 6.000 Decks war zuletzt keins mehr im Handel.",
+    "bild": "media/decks/fontaine-spiral-holo.svg",
+    "angebote": [
+      {"shop": "pcd", "preis": 39.99, "url": "https://playingcarddecks.com/products/fontaine-spiral-holo-playing-cards-lpcc", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-pink-panther", "name": "Fontaine Pink Panther", "marke": "Fontaine", "seltenheit": 4, "optik": 2,
+    "kurz": "Rosa Deck zur Zeichentrickfigur.",
+    "beschreibung": "Eine offizielle Zusammenarbeit mit 10.000 Stück Auflage.",
+    "bild": "media/decks/fontaine-pink-panther.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 39.99, "url": "https://zaubern.org/produkt/fontaine-pink-panther/"},
+      {"shop": "pcd", "preis": 24.99, "url": "https://playingcarddecks.com/products/fontaine-pink-panther-playing-cards-uspcc", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-good-company", "name": "Fontaine Good Company V2", "marke": "Fontaine", "seltenheit": 4, "optik": 3,
+    "kurz": "Orange, im Stil von Straßenmode.",
+    "beschreibung": "Entstanden mit dem Modelabel Good Company aus New York. 10.000 Stück auf dünnem Papier.",
+    "bild": "media/decks/fontaine-good-company.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 29.99, "url": "https://zaubern.org/produkt/fontaine-good-co-v2/"},
+      {"shop": "rare", "preis": 18.0, "url": "https://rareplayingcards.com/products/fontaine-x-good-co-v2-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "noc-pro-2021", "name": "NOC Pro 2021", "marke": "NOC", "seltenheit": 1, "optik": 1,
+    "kurz": "Schlichtes, einfarbiges Deck mit geheimer Markierung.",
+    "beschreibung": "Einfarbig mit weißem Rand. Wert und Farbe lassen sich an der Rückseite ablesen. Gut für ruhige, saubere Bilder.",
+    "bild": "media/decks/noc-pro-2021.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/noc-pro-2021-jet-black-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "noc-v3-blue", "name": "NOC V3 Blau", "marke": "NOC", "seltenheit": 4, "optik": 1,
+    "kurz": "Einfarbiges Blau, fast ohne Ablenkung.",
+    "beschreibung": "Die NOC-Reihe steht seit 2012 für ganz einfache Rückseiten. Diese Ausgabe ist kaum noch zu bekommen.",
+    "bild": "media/decks/noc-v3-blue.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 15.99, "url": "https://www.spielkartenshop.com/products/noc-v3-blue", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "noc-original", "name": "NOC Original Blau", "marke": "NOC", "seltenheit": 3, "optik": 1,
+    "kurz": "Die Grundform der NOC-Reihe.",
+    "beschreibung": "Einfarbig, weißer Rand, geheime Markierung. Weniger geht kaum.",
+    "bild": "media/decks/noc-original.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 42.08, "url": "https://collectionplayingcards.com/playing-cards/noc-original-deck-blue-printed-at-uspcc-by-the-blue-crown/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "noc-cardistry-con", "name": "NOC Cardistry-Con", "marke": "NOC", "seltenheit": 5, "optik": 3,
+    "kurz": "Grün-gelbe Pixel, nur 2.019 Stück.",
+    "beschreibung": "Alex Pandrea und Dan and Dave haben es für die Cardistry-Con 2019 entworfen. Die Auflage passt zum Jahr: 2.019 Decks.",
+    "bild": "media/decks/noc-cardistry-con.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 30.0, "url": "https://rareplayingcards.com/products/noc-cardistry-con"},
+      {"shop": "spielkartenshop", "preis": 45.99, "url": "https://www.spielkartenshop.com/products/noc-cardistry-con-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fort-noc", "name": "Fort NOC", "marke": "NOC", "seltenheit": 4, "optik": 2,
+    "kurz": "Das Deck im Goldbarren-Stil.",
+    "beschreibung": "Die Schachtel sieht aus wie ein Goldbarren. Es soll keinen Nachdruck geben.",
+    "bild": "media/decks/fort-noc.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 27.6, "url": "https://collectionplayingcards.com/playing-cards/fort-noc-gold-playing-cards/"},
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/fort-nocs", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "smoke-mirrors-v8", "name": "Smoke & Mirrors V8 Grün", "marke": "Dan and Dave", "seltenheit": 3, "optik": 2,
+    "kurz": "Verzierte Rückseite auf dünnem Papier.",
+    "beschreibung": "Die Rückseite geht auf die erste Ausgabe von 2008 zurück. Das dünne Papier wurde eigens für Cardistry entwickelt.",
+    "bild": "media/decks/smoke-mirrors-v8.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/smoke-mirrors-playing-cards-v8-green-standard-edition"},
+      {"shop": "spielkartenshop", "preis": 19.99, "url": "https://www.spielkartenshop.com/products/smoke-mirrors-v8-green-standard-edition-playing-cards-by-dan-dave"},
+      {"shop": "cardmafia", "preis": 9.0, "url": "https://www.cardmafia.com/products/smoke-mirrors-v8-green-playing-cards-by-dan-and-dave", "ausverkauft": true},
+      {"shop": "pcd", "preis": 14.99, "url": "https://playingcarddecks.com/products/smoke-mirrors-v8-green-playing-cards-uspcc", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "The BEST of Smoke & Mirrors (Dan and Dave Buck) (Kier Gomes)", "url": "https://www.youtube.com/watch?v=KR8SSJ5UT3Y"}
+    ],
+    "geprueft": false},
+  {"id": "smoke-mirrors-v9", "name": "Smoke & Mirrors V9 Lila", "marke": "Dan and Dave", "seltenheit": 3, "optik": 2,
+    "kurz": "Sattes Lila mit feinen Ornamenten.",
+    "beschreibung": "Die Nachfolgerin der V8. Du bekommst sie direkt bei Card Mafia, der Versand aus den USA kommt dazu.",
+    "bild": "media/decks/smoke-mirrors-v9.svg",
+    "angebote": [
+      {"shop": "cardmafia", "preis": 9.0, "url": "https://www.cardmafia.com/products/smoke-mirrors-v9-purple-playing-cards-by-dan-and-dave"},
+      {"shop": "pcd", "preis": 8.99, "url": "https://playingcarddecks.com/products/smoke-mirrors-v9-purple-playing-cards-uspcc", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "The BEST of Smoke & Mirrors (Dan and Dave Buck) (Kier Gomes)", "url": "https://www.youtube.com/watch?v=KR8SSJ5UT3Y"}
+    ],
+    "geprueft": false},
+  {"id": "smoke-mirrors-private", "name": "Smoke & Mirrors Private Reserve", "marke": "Dan and Dave", "seltenheit": 5, "optik": 2,
+    "kurz": "Goldfarbenes Deck aus der privaten Reserve.",
+    "beschreibung": "2014 für Dan and Dave selbst gedruckt, in 2.500 Stück. Ein Sammlerstück und entsprechend teuer.",
+    "bild": "media/decks/smoke-mirrors-private.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 150.0, "url": "https://rareplayingcards.com/products/smoke-mirrors-private-reserve", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "The BEST of Smoke & Mirrors (Dan and Dave Buck) (Kier Gomes)", "url": "https://www.youtube.com/watch?v=KR8SSJ5UT3Y"}
+    ],
+    "geprueft": false},
+  {"id": "demon-vengeance", "name": "Demon V2: Vengeance", "marke": "Card Mafia", "seltenheit": 4, "optik": 4,
+    "kurz": "Die Schachtel öffnet sich wie Fledermausflügel.",
+    "beschreibung": "Card Mafia ist für Schachteln bekannt, die sich verwandeln. Hier öffnen sich zwei Flügel.",
+    "bild": "media/decks/demon-vengeance.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 18.0, "url": "https://rareplayingcards.com/products/demon-v2-vengeance-edition-playing-cards", "ausverkauft": true},
+      {"shop": "cardmafia", "preis": 18.0, "url": "https://www.cardmafia.com/products/demon-v2-vengeance-edition-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "The Demons are here!!! Demon V2: Vengeance Edition Playing Cards Review (Ace Of Diamonds Magic)", "url": "https://www.youtube.com/watch?v=XxL_05upQuo"}
+    ],
+    "geprueft": false},
+  {"id": "cosmo-voyager", "name": "Cosmo Voyager Spaceship", "marke": "Card Mafia", "seltenheit": 5, "optik": 4,
+    "kurz": "Schachtel in Form eines Raumschiffs.",
+    "beschreibung": "Das Sammlerset hat eine ungewöhnlich geformte Schachtel mit mehreren Metallfolien. Zuletzt war es beim Hersteller ausverkauft.",
+    "bild": "media/decks/cosmo-voyager.svg",
+    "angebote": [
+      {"shop": "cardmafia", "preis": 80.0, "url": "https://www.cardmafia.com/products/cosmo-voyager-spaceship-edition", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "trident", "name": "Arsenal: Trident", "marke": "Card Mafia", "seltenheit": 5, "optik": 4,
+    "kurz": "Schachtel, die sich wie ein Fächer öffnet.",
+    "beschreibung": "In der Mitte sitzt der Dreizack des Poseidon. Die Auflage lag bei 3.500 Stück.",
+    "bild": "media/decks/trident.svg",
+    "angebote": [
+      {"shop": "cardmafia", "preis": 50.0, "url": "https://www.cardmafia.com/products/trident-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "classic-sword", "name": "Arsenal: Sword", "marke": "Card Mafia", "seltenheit": 4, "optik": 4,
+    "kurz": "Fächerschachtel mit dem Schwert des Ares.",
+    "beschreibung": "Das Gegenstück zum Trident, ebenfalls mit 3.500 Stück Auflage.",
+    "bild": "media/decks/classic-sword.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 35.0, "url": "https://rareplayingcards.com/products/classic-sword-playing-cards-by-the-card-mafia"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-black-dot", "name": "Anyone Black Dot", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 4, "visuell": ["loch"],
+    "kurz": "Grau mit einem einzigen schwarzen Punkt.",
+    "beschreibung": "Minimalismus, der beim Drehen wirkt: Der Punkt steht still, alles andere bewegt sich. Er sieht aus wie ein kleines schwarzes Loch.",
+    "bild": "media/decks/anyone-black-dot.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 44.95, "url": "https://zaubern.org/produkt/anyone-black-dot-2020/"},
+      {"shop": "rare", "preis": 40.0, "url": "https://rareplayingcards.com/products/anyone-worldwide-black-dot", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Black Dot Playing Cards by Anyone Worldview DECK REVIEW (Ever So Sleight)", "url": "https://www.youtube.com/watch?v=6panzDIZ1AA"},
+      {"titel": "Black Dot Playing Cards (Bazar da Magia)", "url": "https://www.youtube.com/watch?v=cS5RamoaD0o"}
+    ],
+    "geprueft": false},
+  {"id": "anyone-multicolor", "name": "Anyone Multicolor Checkerboard", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Buntes Schachbrett.",
+    "beschreibung": "Die Quadrate laufen bis an den Rand. In schnellen Cuts verschwimmen sie zu Farbstreifen.",
+    "bild": "media/decks/anyone-multicolor.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 29.0, "url": "https://zaubern.org/produkt/anyone-multi-color-checkerboard/"}
+    ],
+    "videos": [
+      {"titel": "DECK REVIEW #21 :CHECKERBOARD Playing Cards (By: Anyone World Wide) (Disfunkshinal Reviews)", "url": "https://www.youtube.com/watch?v=i-GibbMJhmg"}
+    ],
+    "geprueft": false},
+  {"id": "anyone-bomb", "name": "Anyone Bomb V2", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 3,
+    "kurz": "Hellgrau mit zwei roten Bomben.",
+    "beschreibung": "Viel leere Fläche und zwei auffällige Figuren in den Ecken.",
+    "bild": "media/decks/anyone-bomb.svg",
+    "angebote": [
+      {"shop": "zaubern", "preis": 29.99, "url": "https://zaubern.org/produkt/anyone-bomb-playing-cards-v2/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-houndstooth", "name": "Anyone Black Houndstooth", "marke": "Anyone Worldwide", "seltenheit": 5, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Hahnentritt-Muster in Schwarz und Weiß.",
+    "beschreibung": "Das Stoffmuster flimmert schon bei kleinen Bewegungen. Mit 1.000 Stück ist es sehr selten.",
+    "bild": "media/decks/anyone-houndstooth.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 45.0, "url": "https://rareplayingcards.com/products/anyone-worldwide-black-houndstooth", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "offworld", "name": "Offworld", "marke": "Dealersgrip", "seltenheit": 4, "optik": 4,
+    "kurz": "Türkise Formen auf Weiß.",
+    "beschreibung": "Dealersgrip ist eine kleine Marke, deren Decks ganz auf Cardistry-Videos ausgelegt sind. Dieses hier ist hell und klar gegliedert.",
+    "bild": "media/decks/offworld.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 30.0, "url": "https://rareplayingcards.com/products/offworld-playing-cards-by-dealersgrip"}
+    ],
+    "videos": [
+      {"titel": "'In No Particular Order' // Cardistry by Oliver Sogard (dealersgrip)", "url": "https://www.youtube.com/watch?v=E1KoWyazaBQ"}
+    ],
+    "geprueft": false},
+  {"id": "glisk", "name": "Glisk", "marke": "Dealersgrip", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Muster wie gebrochenes Licht.",
+    "beschreibung": "Die Formen sind von Prismen und Leuchtturm-Linsen abgeleitet. In Bewegung entstehen Lichtkanten in Blau, Gelb und Türkis.",
+    "bild": "media/decks/glisk.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/glisk-playing-cards-by-dealersgrip"}
+    ],
+    "videos": [
+      {"titel": "Unboxing & Review | GLISK Playing Cards by Dealersgrip (Andre Folvanko)", "url": "https://www.youtube.com/watch?v=Hr8Xo3kszCY"},
+      {"titel": "PLANAR LIGHT – Cardistry by Oliver Sogard (dealersgrip)", "url": "https://www.youtube.com/watch?v=99Dc5PLKE2I"}
+    ],
+    "geprueft": false},
+  {"id": "scene-dealersgrip", "name": "Scene", "marke": "Dealersgrip", "seltenheit": 4, "optik": 4, "visuell": ["trip"],
+    "kurz": "Farbige Zeichen auf hellem Grund.",
+    "beschreibung": "Eine wilde Rückseite mit vielen kleinen Formen. Laut Händler das erste Dealersgrip-Deck mit glattem Finish.",
+    "bild": "media/decks/scene-dealersgrip.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/scene-playing-cards-by-dealersgrip"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "jerrys-nugget-original", "name": "Jerry’s Nugget (Original)", "marke": "Jerry’s Nugget", "seltenheit": 5, "optik": 1,
+    "kurz": "Das legendäre Casino-Deck aus den 1970ern.",
+    "beschreibung": "Es kostete im Casino-Shop einmal einen Dollar. Um das Jahr 2000 kaufte ein Sammler den Rest auf, geschätzt 40.000 Decks. Heute zahlt man für ein Original ein kleines Vermögen.",
+    "bild": "media/decks/jerrys-nugget-original.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 525.0, "url": "https://rareplayingcards.com/products/jerrys-nugget", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Should YOU Buy Vintage Feel Jerry's Nugget? ($500 for Original Deck?!) (Josh Tully)", "url": "https://www.youtube.com/watch?v=37979OuwYOk"},
+      {"titel": "Deck worth $500? Jerry’s Nugget Playing Cards - Casino Inspired Decks! (TheGentlemanWake)", "url": "https://www.youtube.com/watch?v=38xD0wGp84E"}
+    ],
+    "geprueft": false},
+  {"id": "jerrys-vintage-steel", "name": "Jerry’s Nugget Vintage Feel Steel", "marke": "Jerry’s Nugget", "seltenheit": 2, "optik": 1,
+    "kurz": "Nachdruck des berühmten Casino-Decks.",
+    "beschreibung": "Papier und Schnitt sollen sich so anfühlen wie beim Original. Die günstige Art, den Klassiker kennenzulernen.",
+    "bild": "media/decks/jerrys-vintage-steel.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 13.99, "url": "https://www.spielkartenshop.com/products/vintage-feel-jerrys-nuggets-steel-playing-cards"},
+      {"shop": "collection", "preis": 46.14, "url": "https://collectionplayingcards.com/playing-cards/vintage-feel-jerrys-nuggets-steel-playing-cards/"},
+      {"shop": "rare", "preis": 12.0, "url": "https://rareplayingcards.com/products/vintage-feel-jerrys-nuggets-steel-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Jerry’s Nugget Deck Review Vintage reprint by EPCC (deckreview)", "url": "https://www.youtube.com/watch?v=Ca0Ibp7JDFQ"}
+    ],
+    "geprueft": false},
+  {"id": "jerrys-purple", "name": "Jerry’s Nugget Royal Purple", "marke": "Jerry’s Nugget", "seltenheit": 2, "optik": 1,
+    "kurz": "Moderner Nachdruck in Lila.",
+    "beschreibung": "Dünneres, weicheres Papier als bei der Vintage-Fassung.",
+    "bild": "media/decks/jerrys-purple.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 13.99, "url": "https://www.spielkartenshop.com/products/modern-feel-jerrys-nuggets-royal-purple-edition-playing-cards"},
+      {"shop": "collection", "preis": 53.76, "url": "https://collectionplayingcards.com/playing-cards/modern-feel-jerrys-nugget-playing-cards-royal-purple-edition/"},
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/modern-feel-jerrys-nugget-playing-cards-royal-purple-edition", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "black-hole-riffle", "name": "Black Hole", "marke": "Riffle Shuffle", "seltenheit": 5, "optik": 5, "visuell": ["loch", "illusion"],
+    "kurz": "Gekrümmte Streifen, die in ein Loch stürzen.",
+    "beschreibung": "Die schwarz-weißen Linien biegen sich zur Mitte wie Licht an einem schwarzen Loch. 5.000 Stück, kein Nachdruck geplant.",
+    "bild": "media/decks/black-hole-riffle.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/black-hole-playing-cards", "ausverkauft": true},
+      {"shop": "collection", "preis": 24.0, "url": "https://collectionplayingcards.com/playing-cards/black-hole-playing-cards/", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Black Hole Playing Cards. Feat. Joe Feldpausch (Riffle Shuffle)", "url": "https://www.youtube.com/watch?v=58GZyFFmE_o"},
+      {"titel": "Blackhole Playing Cards - Deck Review By Caroline Ravn (ravnmagic)", "url": "https://www.youtube.com/watch?v=Ln1b-dfgoC0"}
+    ],
+    "geprueft": false},
+  {"id": "soundboard", "name": "Soundboards", "marke": "Riffle Shuffle", "seltenheit": 2, "optik": 3,
+    "kurz": "Musikdeck im Kassetten-Look.",
+    "beschreibung": "Es feiert alte Musikgeräte wie Kassettenspieler und Grammofone. Erschienen ist es zuerst 2015, diese Neuauflage hat 2.500 Stück.",
+    "bild": "media/decks/soundboard.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 12.0, "url": "https://rareplayingcards.com/products/soundboard-playing-cards"},
+      {"shop": "spielkartenshop", "preis": 18.99, "url": "https://www.spielkartenshop.com/products/soundboard-playing-cards-by-riffle-shuffle"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "babylon-riffle", "name": "Babylon Ruby Red", "marke": "Riffle Shuffle", "seltenheit": 2, "optik": 3,
+    "kurz": "Rote Stadtansicht voller Details.",
+    "beschreibung": "Das Studio Muti hat die Rückseite rund um die Legenden von Babylon gezeichnet.",
+    "bild": "media/decks/babylon-riffle.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/babylon-ruby-red-playing-cards-by-riffle-shuffle"},
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/babylon-playing-cards-ruby-red"},
+      {"shop": "jokerhouse", "preis": 19.0, "url": "https://thejokerhouse.com/de/spielkarten/1485-babylon-ruby-red-playing-cards-by-riffle-shuffle.html"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sinful-silver", "name": "Devil’s in the Details: Sinful Silver", "marke": "Riffle Shuffle", "seltenheit": 3, "optik": 3,
+    "kurz": "Dunkles Deck mit silberner Metallfarbe.",
+    "beschreibung": "Sehr feine Linien und nur 2.666 Stück mit nummeriertem Siegel. Eher zum Bestaunen als zum täglichen Üben.",
+    "bild": "media/decks/sinful-silver.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 16.99, "url": "https://www.spielkartenshop.com/products/devils-in-the-details-sinful-silver-playing-cards-by-riffle-shuffle"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "hypnotik", "name": "Hypnotik", "marke": "Sam Hayles", "seltenheit": 2, "optik": 5, "visuell": ["trip", "illusion"],
+    "kurz": "Schwarz-weiße Wellen, die sich zu bewegen scheinen.",
+    "beschreibung": "Klassische optische Täuschung: Schon ein ruhiger Fächer wirkt, als würde er fließen.",
+    "bild": "media/decks/hypnotik.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 13.99, "url": "https://www.spielkartenshop.com/products/hypnotik-playing-cards"},
+      {"shop": "collection", "preis": 41.22, "url": "https://collectionplayingcards.com/playing-cards/hypnotik-playing-cards/"},
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/hypnotik", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "HYPNOTIK Playing Cards Trailer (Sam Hayles)", "url": "https://www.youtube.com/watch?v=gA254PwK0CM"},
+      {"titel": "Hypnotik Jeu de cartes - Hypnose Playing Cards (MAGICDREAMPARIS)", "url": "https://www.youtube.com/watch?v=2p3_18QqjQ4"}
+    ],
+    "geprueft": false},
+  {"id": "le-cercle", "name": "Le Cercle", "marke": "Hanson Chien", "seltenheit": 2, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Feine Kreise in Blau und Gold.",
+    "beschreibung": "Schlicht und trotzdem hypnotisch. Die Kreise ergeben beim Auffächern ein Wellenmuster.",
+    "bild": "media/decks/le-cercle.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/le-cercle-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "waves", "name": "Waves", "marke": "Murphy’s Magic", "seltenheit": 2, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Linien, die wie Wasser wirken.",
+    "beschreibung": "Die feinen Linien sind als Bewegungstäuschung angelegt. Gedruckt bei Cartamundi in Belgien.",
+    "bild": "media/decks/waves.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 18.99, "url": "https://www.spielkartenshop.com/products/waves-playing-cards"},
+      {"shop": "pcd", "preis": 10.99, "url": "https://playingcarddecks.com/products/waves-playing-cards-cartamundi", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "royal-vortex", "name": "Royal Vortex Gold Foil", "marke": "PlayingCardDecks", "seltenheit": 4, "optik": 5, "visuell": ["trip", "illusion"],
+    "kurz": "Goldene Folie als Strudel.",
+    "beschreibung": "Verzerrte goldene Streifen ziehen den Blick in die Mitte. Die Auflage lag bei 500 Stück.",
+    "bild": "media/decks/royal-vortex.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 17.99, "url": "https://www.spielkartenshop.com/products/royal-vortex-gold-foil-playing-cards-gemaco-ultra-rare"},
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/royal-vortex-gold-foil"},
+      {"shop": "collection", "preis": 46.1, "url": "https://collectionplayingcards.com/playing-cards/royal-vortex-gold-foil-playing-cards-gemaco/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "oblique", "name": "Oblique", "marke": "CardCutz", "seltenheit": 3, "optik": 4, "visuell": ["trip"],
+    "kurz": "Schräge Pop-Art in grellen Farben.",
+    "beschreibung": "Entworfen von Adrian Valenzuela, mit 2.862 Stück Auflage. Bewusst schief und schrill.",
+    "bild": "media/decks/oblique.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 13.99, "url": "https://www.spielkartenshop.com/products/oblique-playing-cards-by-cardcutz"},
+      {"shop": "collection", "preis": 44.91, "url": "https://collectionplayingcards.com/playing-cards/oblique-playing-cards-by-cardcutz/"},
+      {"shop": "rare", "preis": 12.0, "url": "https://rareplayingcards.com/products/oblique-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fluid-art-blue", "name": "Fluid Art Blau (Cardistry Edition)", "marke": "TCC", "seltenheit": 2, "optik": 5, "visuell": ["trip"],
+    "kurz": "Fließende Farben wie flüssige Tinte.",
+    "beschreibung": "Um einen Wirbel in der Mitte laufen Blau und Weiß ineinander. Eines der günstigsten Decks mit Trip-Gefühl.",
+    "bild": "media/decks/fluid-art-blue.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 10.99, "url": "https://www.spielkartenshop.com/products/fluid-art-blue-cardistry-edition-playing-cards"}
+    ],
+    "videos": [
+      {"titel": "Fluid Art Playing Cards by TCC - First Look and Review (Yin Howe)", "url": "https://www.youtube.com/watch?v=BmQlcTjjlSM"}
+    ],
+    "geprueft": false},
+  {"id": "rainbow-holo", "name": "Rainbow Holo", "marke": "TCC", "seltenheit": 2, "optik": 5, "visuell": ["holo"],
+    "kurz": "Regenbogen, der mit dem Licht wandert.",
+    "beschreibung": "Die ganze Rückseite schillert. Am besten wirkt das Deck unter einer einzelnen hellen Lampe.",
+    "bild": "media/decks/rainbow-holo.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/rainbow-holo-playing-cards-by-tcc-fashion"},
+      {"shop": "rare", "preis": 11.25, "url": "https://rareplayingcards.com/products/rainbow-holo-playing-cards-by-tcc-fashion", "ausverkauft": true},
+      {"shop": "pcd", "preis": 12.95, "url": "https://playingcarddecks.com/products/rainbow-holo-playing-cards-by-tcc-fashion", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "venus-onyx", "name": "Venus Onyx", "marke": "TCC", "seltenheit": 3, "optik": 4, "visuell": ["holo"],
+    "kurz": "Dunkles Deck mit schillernden Ornamenten.",
+    "beschreibung": "Ein edles Schmuckdeck in Schwarz und Silber mit schillernden Lichteffekten.",
+    "bild": "media/decks/venus-onyx.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 18.99, "url": "https://www.spielkartenshop.com/products/venus-onyx-playing-cards-by-tcc-fashion"},
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/venus-onyx-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "mirage-v3", "name": "Mirage V3 Eclipse", "marke": "Patrick Kun", "seltenheit": 2, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Schwarz mit feinen Ringen.",
+    "beschreibung": "Die Rückseite ist als optische Täuschung für Zauberei und Cardistry gedacht. Das Papier ist besonders weich.",
+    "bild": "media/decks/mirage-v3.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/mirage-v3-eclipse-playing-cards-by-patrick-kun"},
+      {"shop": "rare", "preis": 10.0, "url": "https://rareplayingcards.com/products/mirage-v3", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "mirage-v2", "name": "Mirage V2 Dawn", "marke": "Patrick Kun", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Weinrot mit versetzten Kreisen.",
+    "beschreibung": "Die Kreise scheinen beim Drehen zu eiern. Schwerer zu finden als die V3.",
+    "bild": "media/decks/mirage-v2.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 19.99, "url": "https://www.spielkartenshop.com/products/mirage-v2-dawn-edition-playing-cards-by-patrick-kun"},
+      {"shop": "rare", "preis": 30.0, "url": "https://rareplayingcards.com/products/mirage-v2", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "wonder", "name": "Wonder", "marke": "David Koehler", "seltenheit": 2, "optik": 5, "visuell": ["trip"],
+    "kurz": "Bunte Ringe mit einem Auge in der Mitte.",
+    "beschreibung": "Gelbe, rote und blaue Bögen verschwimmen beim Drehen. Ganz im Zentrum bleibt das Auge ruhig stehen.",
+    "bild": "media/decks/wonder.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 13.99, "url": "https://www.spielkartenshop.com/products/wonder-playing-cards-printed-at-us-playing-cards-by-david-koehler"},
+      {"shop": "collection", "preis": 14.99, "url": "https://collectionplayingcards.com/playing-cards/wonder-playing-cards-by-david-koehler-printed-at-us-playing-cards/"},
+      {"shop": "rare", "preis": 7.0, "url": "https://rareplayingcards.com/products/wonder", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "broken-borders", "name": "Broken Borders", "marke": "New Deck Order", "seltenheit": 2, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Zerbrochene Ränder statt glatter Rahmen.",
+    "beschreibung": "Schräge Streifen in Schwarz und Gelb laufen über den Rand hinaus. In Bewegung wirkt das laut und unruhig, genau das ist gewollt.",
+    "bild": "media/decks/broken-borders.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 13.99, "url": "https://www.spielkartenshop.com/products/broken-borders-playing-cards"},
+      {"shop": "jokerhouse", "preis": 15.95, "url": "https://thejokerhouse.com/de/spielkarten/1953-broken-borders.html"},
+      {"shop": "rare", "preis": 12.0, "url": "https://rareplayingcards.com/products/broken-borders", "ausverkauft": true},
+      {"shop": "pcd", "preis": 14.99, "url": "https://playingcarddecks.com/products/broken-borders-2020-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "jaspas-eggplant", "name": "Jaspas Eggplant", "marke": "New Deck Order", "seltenheit": 3, "optik": 2,
+    "kurz": "Schlichtes Deck in Auberginen-Lila.",
+    "beschreibung": "Ein ruhiges Deck aus der Cardistry-Szene, das man selten in Shops sieht.",
+    "bild": "media/decks/jaspas-eggplant.svg",
+    "angebote": [
+      {"shop": "jokerhouse", "preis": 26.99, "url": "https://thejokerhouse.com/de/spielkarten/911-Jaspas-Eggplant-kartendeck-kartendeck.html"},
+      {"shop": "collection", "preis": 58.56, "url": "https://collectionplayingcards.com/playing-cards/jaspas-eggplant-playing-cards/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "school-of-cardistry-v3", "name": "School of Cardistry V3", "marke": "New Deck Order", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Hellgrüne Ringe, gemacht für Drehungen.",
+    "beschreibung": "Entworfen von Edo Huang. Auch die Vorderseiten sind anders als bei normalen Karten.",
+    "bild": "media/decks/school-of-cardistry-v3.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 15.99, "url": "https://www.spielkartenshop.com/products/school-of-cardistry-v3-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "school-of-cardistry-v4", "name": "School of Cardistry V4", "marke": "New Deck Order", "seltenheit": 3, "optik": 5, "visuell": ["trip", "illusion"],
+    "kurz": "Lila-orange Spiralen ohne Rand.",
+    "beschreibung": "Die Spiralen sind dafür gemacht, Drehungen zu betonen. Im Fächer entsteht ein riesiger Strudel.",
+    "bild": "media/decks/school-of-cardistry-v4.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 26.24, "url": "https://collectionplayingcards.com/playing-cards/the-school-of-cardistry-v4-deck/"},
+      {"shop": "rare", "preis": 15.95, "url": "https://rareplayingcards.com/products/the-school-of-cardistry-v4", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "School of Cardistry V4 Playing Cards Deck Review! (Card Perfect Magician)", "url": "https://www.youtube.com/watch?v=Xfc_0jn4zhg"}
+    ],
+    "geprueft": false},
+  {"id": "cardistry-con-2019", "name": "Cardistry-Con 2019", "marke": "Dan and Dave", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Das Deck zum Szenetreffen in Portland.",
+    "beschreibung": "Die Schrift auf der Rückseite scheint sich in Bewegung zu verändern. 5.000 Stück Auflage.",
+    "bild": "media/decks/cardistry-con-2019.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 15.99, "url": "https://www.spielkartenshop.com/products/cardistry-con-2019-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "materia-deep-sea", "name": "Materia Deep Sea", "marke": "Cardistry Touch", "seltenheit": 3, "optik": 4,
+    "kurz": "Ein Deck für jeden Tag, nur für Cardistry.",
+    "beschreibung": "Alle Karten sind gleich, zum Kartenspielen taugt es also nicht. Dafür sieht jeder Move von beiden Seiten einheitlich aus.",
+    "bild": "media/decks/materia-deep-sea.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 19.99, "url": "https://www.spielkartenshop.com/products/materia-deep-sea-by-cardistry-touch"},
+      {"shop": "jokerhouse", "preis": 25.7, "url": "https://thejokerhouse.com/de/spielkarten/1447-materia-deep-sea-by-cardistry-touch.html"}
+    ],
+    "videos": [
+      {"titel": "UNBOXING the CARDISTRY TOUCH Collection + Cardistry ASMR (Chandler Henry)", "url": "https://www.youtube.com/watch?v=-4ML8h0vvW8"}
+    ],
+    "geprueft": false},
+  {"id": "derive", "name": "Dérive Pepper", "marke": "Cardistry Touch", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Wellenlinien in Rot und Blau.",
+    "beschreibung": "Eine von drei Farben der Dérive-Reihe, mit je 2.500 Stück.",
+    "bild": "media/decks/derive.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/derive-cardistry-playing-cards-pepper"},
+      {"shop": "pcd", "preis": 19.99, "url": "https://playingcarddecks.com/products/derive-cardistry-cards-uspcc-pepper", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "UNBOXING the CARDISTRY TOUCH Collection + Cardistry ASMR (Chandler Henry)", "url": "https://www.youtube.com/watch?v=-4ML8h0vvW8"}
+    ],
+    "geprueft": false},
+  {"id": "selflesshands", "name": "Selflesshands", "marke": "Cardistry Touch", "seltenheit": 4, "optik": 4,
+    "kurz": "Knallorange mit türkisen Händen.",
+    "beschreibung": "Mit 1.000 Stück ein seltenes Deck. Die kräftigen Gegenfarben sieht man auch aus der Entfernung.",
+    "bild": "media/decks/selflesshands.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 19.99, "url": "https://www.spielkartenshop.com/products/selflesshands-playing-cards-by-cardistry-touch"}
+    ],
+    "videos": [
+      {"titel": "Deck Review - Selfless Hands Playing Cards by Zalēm Industries (magicorthodoxy)", "url": "https://www.youtube.com/watch?v=gHxidzv1wys"}
+    ],
+    "geprueft": false},
+  {"id": "lost-deer", "name": "Lost Deer", "marke": "Bocopo", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Ein Hirschgeweih, das sich zum Strudel verdreht.",
+    "beschreibung": "Entworfen von Eriksson, mit 2.500 Stück Auflage. Das Geweih wird im Fächer zu einem Wirbel.",
+    "bild": "media/decks/lost-deer.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/lost-deer-edition"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "art-of-cardistry", "name": "Art of Cardistry Rot", "marke": "Bocopo", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Bunte Splitter in Rot, Rosa und Lila.",
+    "beschreibung": "Viele kleine Flächen, die sich in Bewegung gegeneinander verschieben.",
+    "bild": "media/decks/art-of-cardistry.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 49.98, "url": "https://collectionplayingcards.com/playing-cards/art-of-cardistry-playing-cards-red-edition/"},
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/art-of-cardistry-red-edition", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Red Art of Cardistry Deck Review (Shuffle Up and Deal)", "url": "https://www.youtube.com/watch?v=9Veug9ZQCHY"}
+    ],
+    "geprueft": false},
+  {"id": "love-dream", "name": "Love and Dream Pink", "marke": "Murphy’s Magic", "seltenheit": 2, "optik": 5, "visuell": ["loch", "trip"],
+    "kurz": "Spiralen, die sich im Herzen der Karte treffen.",
+    "beschreibung": "Ein pinker Strudel dreht sich in die Mitte und endet in einer winzigen Form. Die Schachtel greift das Muster auf.",
+    "bild": "media/decks/love-dream.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/love-and-dream-pink-limited-edition-playing-cards"},
+      {"shop": "pcd", "preis": 9.99, "url": "https://playingcarddecks.com/products/love-and-dream-pink-limited-edition-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "modern-times", "name": "Modern Times", "marke": "Art of Play", "seltenheit": 5, "optik": 5, "visuell": ["trip"],
+    "kurz": "Buntes Mosaik mit Hippie-Anklängen.",
+    "beschreibung": "Rot, Gelb und Grün in kräftigen Umrissen. Zuletzt war es ausverkauft.",
+    "bild": "media/decks/modern-times.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 30.0, "url": "https://rareplayingcards.com/products/modern-times-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "psychonauts", "name": "Psychonauts Rot", "marke": "Art of Play", "seltenheit": 5, "optik": 5, "visuell": ["trip"],
+    "kurz": "Verbeugung vor der Psychedelik der 1960er.",
+    "beschreibung": "Rote, grüne und gelbe Schlingen ohne ruhige Stelle, gezeichnet von Pedro Oyarbide. Mehr Trip geht auf einer Karte kaum.",
+    "bild": "media/decks/psychonauts.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/psychonauts-playing-cards-1", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "illusion-optique", "name": "Illusion d’Optique", "marke": "Art of Play", "seltenheit": 5, "optik": 5, "visuell": ["illusion"],
+    "kurz": "54 Karten voller optischer Täuschungen.",
+    "beschreibung": "Der Künstler Gianni Sarcone hat auch die Vorderseiten mit Täuschungen gefüllt. Eher ein Staunen-Deck als ein Übungsdeck.",
+    "bild": "media/decks/illusion-optique.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 136.85, "url": "https://collectionplayingcards.com/playing-cards/illusion-doptique-paying-cards/"},
+      {"shop": "rare", "preis": 18.0, "url": "https://rareplayingcards.com/products/illusion-doptique", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "varius", "name": "Varius Purple", "marke": "Montenzi", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Kachelmuster in Lila und Silber.",
+    "beschreibung": "Ein Bodenmuster aus Fliesen stand Pate. Aus der Nähe und aus der Ferne sieht es jeweils anders aus. Es gibt 1.000 Stück.",
+    "bild": "media/decks/varius.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/varius-playing-cards-purple"},
+      {"shop": "pcd", "preis": 24.99, "url": "https://playingcarddecks.com/products/varius-purple-playing-cards-cartamundi", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "prism-dusk", "name": "Prism: Dusk", "marke": "Legends", "seltenheit": 4, "optik": 5, "visuell": ["trip"],
+    "kurz": "Lichtstrahlen von Blau nach Orange.",
+    "beschreibung": "Die Strahlen laufen in der Mitte zusammen, dazu kommt eine Schicht mit extra Glanz.",
+    "bild": "media/decks/prism-dusk.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/prism-dusk"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "vertigo", "name": "Vertigo", "marke": "Fulton’s", "seltenheit": 4, "optik": 5, "visuell": ["trip", "illusion"],
+    "kurz": "Die berühmte Spirale aus dem Hitchcock-Film.",
+    "beschreibung": "Ein offizielles Deck zum Film von 1958. Die Spirale geht auf die Grafik von Saul Bass zurück.",
+    "bild": "media/decks/vertigo.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 22.8, "url": "https://collectionplayingcards.com/playing-cards/alfred-hitchcocks-vertigo-playing-cards/"},
+      {"shop": "pcd", "preis": 17.99, "url": "https://playingcarddecks.com/products/vertigo-playing-cards-uspcc", "ausverkauft": true},
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/alfred-hitchcocks-vertigo-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "ace-fultons", "name": "Ace Fulton’s Casino Black", "marke": "Fulton’s", "seltenheit": 2, "optik": 1,
+    "kurz": "Erfundenes Casino im Siebziger-Stil.",
+    "beschreibung": "Schwarz mit Silber und angenehm dünnem Papier. Das Casino hat es nie gegeben.",
+    "bild": "media/decks/ace-fultons.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 19.99, "url": "https://www.spielkartenshop.com/products/ace-fultons-casino-black-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "cherry-casino-v3", "name": "Cherry Casino V3", "marke": "Pure Imagination", "seltenheit": 5, "optik": 1,
+    "kurz": "Türkis mit zwei Kirschen.",
+    "beschreibung": "Eine der gesuchten älteren Ausgaben. Neuere Farben der Reihe sind deutlich günstiger.",
+    "bild": "media/decks/cherry-casino-v3.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 59.99, "url": "https://www.spielkartenshop.com/products/cherry-casino-v3-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "gemini-casino", "name": "Gemini Casino Emerald", "marke": "Gemini", "seltenheit": 3, "optik": 1,
+    "kurz": "Grünes Deck im Casino-Stil.",
+    "beschreibung": "Ein erfundenes Casino, gestaltet wie ein Fund aus dem Las Vegas der 1970er. Mit nur 1.100 Stück nicht alltäglich.",
+    "bild": "media/decks/gemini-casino.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/gemini-casino-playing-cards-emerald-green"},
+      {"shop": "collection", "preis": 43.86, "url": "https://collectionplayingcards.com/playing-cards/gemini-casino-emerald-green-playing-cards-by-gemini/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "prototype-v3", "name": "Prototype V3 Tricolor", "marke": "Vin", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Schräge Streifen in drei Neonfarben.",
+    "beschreibung": "Die Linien sind so gesetzt, dass sie sich in Bewegung zu einem Regenbogen verbinden.",
+    "bild": "media/decks/prototype-v3.svg",
+    "angebote": [
+      {"shop": "pcd", "preis": 14.99, "url": "https://playingcarddecks.com/products/prototype-v3-tricolor-edition-playing-cards-by-vin-hcpc", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "drawing-scratch", "name": "Drawing Scratch", "marke": "JL Magic", "seltenheit": 3, "optik": 4,
+    "kurz": "Schwarz mit bunten, wie gekratzten Zeichen.",
+    "beschreibung": "Es erinnert an Kratzbilder aus der Schulzeit: bunte Farbe unter Schwarz.",
+    "bild": "media/decks/drawing-scratch.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 11.99, "url": "https://www.spielkartenshop.com/products/drawing-scratch-playing-cards-uspcc"},
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/drawing-scratch", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "pollock", "name": "Pollock Cardistry", "marke": "Riffle Shuffle", "seltenheit": 2, "optik": 4, "visuell": ["trip"],
+    "kurz": "Farbspritzer in Gelb und Blau.",
+    "beschreibung": "Eine Hommage an den Maler Jackson Pollock und seine getropften Bilder.",
+    "bild": "media/decks/pollock.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 10.99, "url": "https://www.spielkartenshop.com/products/pollock-cardistry-playing-card-deck"},
+      {"shop": "collection", "preis": 49.44, "url": "https://collectionplayingcards.com/playing-cards/pollock-cardistry-deck/"},
+      {"shop": "rare", "preis": 10.0, "url": "https://rareplayingcards.com/products/pollock-playing-cards-cardistry-deck", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "memento-mori", "name": "Memento Mori", "marke": "Murphy’s Magic", "seltenheit": 2, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Bunte Kristalle, die einen Schädel ergeben.",
+    "beschreibung": "Der Name erinnert daran, dass alles endlich ist. Erst beim genauen Hinsehen erkennst du den Schädel.",
+    "bild": "media/decks/memento-mori.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 9.95, "url": "https://rareplayingcards.com/products/memento-mori"},
+      {"shop": "spielkartenshop", "preis": 15.99, "url": "https://www.spielkartenshop.com/products/memento-mori-deck-playing-cards"}
+    ],
+    "videos": [
+      {"titel": "Memento Mori Deck Review - Caroline Ravn (ravnmagic)", "url": "https://www.youtube.com/watch?v=FsmzJ4DMnrs"}
+    ],
+    "geprueft": false},
+  {"id": "views", "name": "Views", "marke": "Yves Krähenbühl", "seltenheit": 2, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Schwarz-weißes Punktraster als optische Täuschung.",
+    "beschreibung": "Ein Deck für Cardistry und Zauberei gleichermaßen. Es gibt 10.000 Stück, danach soll Schluss sein.",
+    "bild": "media/decks/views.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 11.5, "url": "https://rareplayingcards.com/products/views"},
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/views-playing-cards"},
+      {"shop": "collection", "preis": 16.33, "url": "https://collectionplayingcards.com/playing-cards/views-playing-cards/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "copag-alpha", "name": "Copag 310 Alpha", "marke": "Copag", "seltenheit": 4, "optik": 3,
+    "kurz": "Weiß mit roten und blauen Linien.",
+    "beschreibung": "Eine Cardistry-Ausgabe der bekannten Marke Copag. Derzeit nur zu Sammlerpreisen zu finden.",
+    "bild": "media/decks/copag-alpha.svg",
+    "angebote": [
+      {"shop": "collection", "preis": 97.58, "url": "https://collectionplayingcards.com/playing-cards/copag-310-alpha-playing-cards/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "turn", "name": "Turn", "marke": "Mechanic Industries", "seltenheit": 2, "optik": 2,
+    "kurz": "Ruhiges Deck mit Extrakarten für Zaubertricks.",
+    "beschreibung": "Benannt nach einer Setzrunde beim Poker. Im Deck stecken auch Trickkarten mit doppelter Rückseite. Nimm sie zum Üben heraus.",
+    "bild": "media/decks/turn.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 11.99, "url": "https://www.spielkartenshop.com/products/turn"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "palette", "name": "Palette Cardistry", "marke": "Palette", "seltenheit": 2, "optik": 2,
+    "kurz": "Pastellfarbene Flächen, sonst nichts.",
+    "beschreibung": "Rechtecke in sanften Farben, wie eine leere Leinwand. Damit zählt nur die Form deiner Moves.",
+    "bild": "media/decks/palette.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 9.99, "url": "https://www.spielkartenshop.com/products/palette-cardistry-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "monarchs", "name": "Monarchs", "marke": "theory11", "seltenheit": 1, "optik": 2,
+    "kurz": "Edles Alltagsdeck mit feinen Goldlinien.",
+    "beschreibung": "Eines der bekanntesten Decks von theory11. Gute Karten in einer schönen Schachtel.",
+    "bild": "media/decks/monarchs.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/monarch-black-blue-playing-cards-by-theory11"},
+      {"shop": "rare", "preis": 12.95, "url": "https://rareplayingcards.com/products/monarchs", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Theory 11 Monarch Playing Cards - Deck Review (The Illusionist's Foundation)", "url": "https://www.youtube.com/watch?v=33qhUyri81I"},
+      {"titel": "THEORY11 Monarch Deck Review (EverythingCardz YT)", "url": "https://www.youtube.com/watch?v=LzFKrM9l9f4"}
+    ],
+    "geprueft": false},
+  {"id": "artisans", "name": "Artisans", "marke": "theory11", "seltenheit": 1, "optik": 2,
+    "kurz": "Schwarz und Gold mit klassischem Muster.",
+    "beschreibung": "Elegant und leicht zu bekommen. Entworfen mit dem Zeichner Simon Frouws.",
+    "bild": "media/decks/artisans.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/artisan-black-edition-playing-cards-by-theory11"},
+      {"shop": "rare", "preis": 12.95, "url": "https://rareplayingcards.com/products/artisans", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "Theory 11 Artisans Playing Cards - Deck Review (The Illusionist's Foundation)", "url": "https://www.youtube.com/watch?v=6TqEZFUOxo0"}
+    ],
+    "geprueft": false},
+  {"id": "killer-bee", "name": "Killer Bees", "marke": "Ellusionist", "seltenheit": 5, "optik": 3,
+    "kurz": "Giftgelbe Waben auf Schwarz.",
+    "beschreibung": "Die Waben laufen randlos über die Karte. Inzwischen ein Sammlerdeck.",
+    "bild": "media/decks/killer-bee.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 49.99, "url": "https://www.spielkartenshop.com/products/killer-bee-playing-cards-by-ellusionist"},
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/killer-bees", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "ravn-x", "name": "Ravn X", "marke": "Stockholm17", "seltenheit": 3, "optik": 3,
+    "kurz": "Dunkles Deck mit roten Metall-Schnörkeln.",
+    "beschreibung": "Stockholm17 ist für besonders feine Zeichnungen bekannt. Es ist eines der begehrteren Ravn-Decks.",
+    "bild": "media/decks/ravn-x.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 15.99, "url": "https://www.spielkartenshop.com/products/ravn-x-playing-cards"},
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/ravn-x-playing-cards-by-stockholm17"},
+      {"shop": "collection", "preis": 44.84, "url": "https://collectionplayingcards.com/playing-cards/ravn-x/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "ravn-purple-haze", "name": "Ravn Purple Haze", "marke": "Stockholm17", "seltenheit": 5, "optik": 3,
+    "kurz": "Lila Schnörkel für die Zauberkünstlerin Caroline Ravn.",
+    "beschreibung": "2016 bei Cartamundi gedruckt. Bei allen geprüften Shops war es ausverkauft.",
+    "bild": "media/decks/ravn-purple-haze.svg",
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 24.99, "url": "https://www.spielkartenshop.com/products/ravn-purple-haze-playing-cards-designed-by-stockholm17", "ausverkauft": true},
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/ravn-purple-haze", "ausverkauft": true},
+      {"shop": "collection", "preis": 90.0, "url": "https://collectionplayingcards.com/playing-cards/ravn-purple-haze-playing-cards-designed-by-stockholm17/", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "blrd", "name": "BLRD Rot", "marke": "David Blaine", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Rotes Linienmuster mit versteckter Markierung.",
+    "beschreibung": "Die Linien sind eine optische Täuschung: Wer den Dreh kennt, liest die Karte von hinten.",
+    "bild": "media/decks/blrd.svg",
+    "angebote": [
+      {"shop": "rare", "preis": 45.0, "url": "https://rareplayingcards.com/products/blrd-playing-cards-by-david-blaine-red"},
+      {"shop": "collection", "preis": 83.29, "url": "https://collectionplayingcards.com/playing-cards/blrd-blk-red-black-inc-2/"}
+    ],
+    "videos": [],
+    "geprueft": false}
+]
+}

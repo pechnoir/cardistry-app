@@ -78,6 +78,7 @@ function ortsName(pfad) {
   if (art === 'lexikon' && id) return eintragName(id);
   if (art === 'kombos') return (id && zustand.kombos.find((k) => k.id === id)?.name.trim()) || 'Kombo';
   if (art === 'uebergang') return 'Übergang';
+  if (art === 'decks') return id ? 'Deck' : 'Decks';
   return { hilfe: 'Fehlerhilfe', ueben: 'Üben', profil: 'Profil', pfad: 'Lernpfad', runde: 'Übungsrunde', schritt: 'Schritt für Schritt', baum: 'Stammbaum', quiz: 'Griff-Quiz', wuerfel: 'Würfel', show: 'Showmodus', lexikon: 'Lexikon' }[art] ?? 'Zurück';
 }
 

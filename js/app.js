@@ -15,6 +15,7 @@ import * as baum from './baum.js';
 import * as quiz from './quiz.js';
 import * as wuerfel from './wuerfel.js';
 import * as show from './show.js';
+import * as decks from './decks.js';
 import { setzePunkte, ergaenzeTagebuch, trageKombo, punkte, rang } from './punkte.js';
 import { setzePfade, pfadSeite, fertigeEtappen } from './pfad.js';
 import { setzeLernzeiten } from './lernzeit.js';
@@ -25,7 +26,7 @@ import { merkeFehler, vergissFehler, merkeDeck } from './fehler.js';
 import { TABS, uebersicht, skillListe, detail, meldung, einstellungen } from './ansichten.js';
 
 // Eigenständige Seiten. Jede hat seite() und tat(), dazu nach Bedarf nach(), verlasse(), sichtbar() und groesse().
-const SEITEN = { schritt, baum, quiz, wuerfel, show };
+const SEITEN = { schritt, baum, quiz, wuerfel, show, decks };
 const TATEN = { ...SEITEN, video, bild };
 let offeneSeite = null;
 
@@ -159,7 +160,7 @@ function wechsle() {
   gemerktHier = false;
   sicherungsMeldung = '';
   if (!zurueck) { // frisch geöffnet, nicht zurückgekehrt
-    const frisch = vorherige.match(/^#\/(skills|kombos|hilfe|lexikon)$/)?.[1] ?? (vorherige.endsWith('/bearbeiten') ? 'hinzu' : null);
+    const frisch = vorherige.match(/^#\/(skills|kombos|hilfe|lexikon|decks)$/)?.[1] ?? (vorherige.endsWith('/bearbeiten') ? 'hinzu' : null);
     if (frisch) suchen[frisch] = '';
   }
   zeichne();
@@ -408,7 +409,7 @@ document.addEventListener('click', (e) => {
   if (!('uebernehmen' in ziel.dataset || 'pfad' in ziel.dataset)) juble(punkteVorher, etappenVorher);
 });
 
-const TREFFER = { skills: skillListe, kombos: kombos.komboListe, hilfe: hilfeTreffer, lexikon: trefferListe, hinzu: kombos.hinzuListe };
+const TREFFER = { skills: skillListe, kombos: kombos.komboListe, hilfe: hilfeTreffer, lexikon: trefferListe, hinzu: kombos.hinzuListe, decks: decks.deckListe };
 document.addEventListener('input', (e) => {
   if (e.target.id === 'komboname') kombos.benenne(e.target.closest('[data-kombo]').dataset.kombo, e.target.value);
   if (e.target.id === 'profilname') {
@@ -463,9 +464,9 @@ document.addEventListener('change', async (e) => {
 setzeFarbe();
 try {
   history.scrollRestoration = 'manual';
-  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge, lexikon, vorlagen, raenge, lernpfad] = await Promise.all(
-    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge', 'lexikon', 'kombos', 'raenge', 'lernpfad'].map((name) => ladeJson(`data/${name}.json`)));
-  daten = { skills, kategorien, stufen, uebergaenge, lexikon, vorlagen, ...fehlerhilfe };
+  const [skills, kategorien, stufen, fehlerhilfe, uebergaenge, lexikon, vorlagen, raenge, lernpfad, sammlung] = await Promise.all(
+    ['skills', 'kategorien', 'lernstufen', 'fehlerhilfe', 'uebergaenge', 'lexikon', 'kombos', 'raenge', 'lernpfad', 'decks'].map((name) => ladeJson(`data/${name}.json`)));
+  daten = { skills, kategorien, stufen, uebergaenge, lexikon, vorlagen, ...fehlerhilfe, ...sammlung };
   setzeEintraege(skills, lexikon);
   setzePunkte({ skills, raenge });
   setzePfade(lernpfad);

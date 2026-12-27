@@ -1,10 +1,10 @@
 // Offline-Nutzung: zuerst das Netz (damit Änderungen sofort ankommen),
 // bei fehlendem oder langsamem Netz die gespeicherte Fassung.
-const CACHE = 'cardistry-14';
+const CACHE = 'cardistry-15';
 const GRUNDLAGE = ['./', 'css/app.css', 'js/app.js', 'js/ansichten.js', 'js/bausteine.js', 'js/hilfe.js', 'js/uebergang.js', 'js/lexikon.js', 'js/kombos.js', 'js/plan.js', 'js/sicherung.js', 'js/lernen.js', 'js/fehler.js',
   'js/text.js', 'js/suche.js', 'js/pfad.js', 'js/lernzeit.js', 'js/runde.js', 'js/staerken.js', 'js/wischen.js', 'js/speicher.js', 'js/video.js', 'js/punkte.js', 'js/profil.js',
-  'js/geraet.js', 'js/bewegung.js', 'js/schrittmodus.js', 'js/baum.js', 'js/quiz.js', 'js/wuerfel.js', 'js/show.js',
-  'data/skills.json', 'data/kategorien.json', 'data/lernstufen.json', 'data/fehlerhilfe.json', 'data/uebergaenge.json', 'data/lexikon.json', 'data/kombos.json', 'data/raenge.json', 'data/lernpfad.json', 'manifest.webmanifest',
+  'js/geraet.js', 'js/bewegung.js', 'js/schrittmodus.js', 'js/baum.js', 'js/quiz.js', 'js/wuerfel.js', 'js/show.js', 'js/decks.js',
+  'data/skills.json', 'data/kategorien.json', 'data/lernstufen.json', 'data/fehlerhilfe.json', 'data/uebergaenge.json', 'data/lexikon.json', 'data/kombos.json', 'data/raenge.json', 'data/lernpfad.json', 'data/decks.json', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -15,7 +15,8 @@ self.addEventListener('install', (e) => {
     const skills = await (await cache.match('data/skills.json')).json();
     const { ursachen } = await (await cache.match('data/fehlerhilfe.json')).json();
     const uebergaenge = await (await cache.match('data/uebergaenge.json')).json();
-    const bilder = [...uebergaenge.flatMap((u) => u.schritte.map((s) => s.bild).filter(Boolean)),
+    const { decks } = await (await cache.match('data/decks.json')).json();
+    const bilder = [...decks.map((d) => ({ datei: d.bild })), ...uebergaenge.flatMap((u) => u.schritte.map((s) => s.bild).filter(Boolean)),
       ...skills.flatMap((s) => [...(s.medien ?? []), ...Object.values(s.schrittbilder ?? {})]), ...ursachen.flatMap((u) => Object.values(u.bilder ?? {}))]
       .filter((m) => m.typ !== 'clip')
       .flatMap((m) => [m.datei, m.dateiLinkshaender]).filter(Boolean);

@@ -477,6 +477,7 @@
       "Corner Spin Grip"
     ],
     "kategorie": "fundamentals",
+    "start": "biddle-grip",
     "schwierigkeit": 2,
     "effekt": 2,
     "lernzeit": [20, 45],
@@ -2979,6 +2980,7 @@
       "5 Packet Display"
     ],
     "kategorie": "cuts",
+    "start": "biddle-grip",
     "schwierigkeit": 4,
     "effekt": 5,
     "lernzeit": [240, 600],
@@ -3157,6 +3159,8 @@
       "Scheren-Cut"
     ],
     "kategorie": "cuts",
+    "start": "straddle-grip",
+    "ende": "straddle-grip",
     "schwierigkeit": 3,
     "effekt": 3,
     "lernzeit": [120, 300],
@@ -3211,6 +3215,8 @@
       "Schaufel-Cut"
     ],
     "kategorie": "cuts",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
     "schwierigkeit": 3,
     "effekt": 3,
     "lernzeit": [120, 300],
@@ -3257,6 +3263,8 @@
       "Dreh-Cut"
     ],
     "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
     "schwierigkeit": 2,
     "effekt": 3,
     "lernzeit": [30, 60],
@@ -3310,6 +3318,7 @@
       "Kalush Cut"
     ],
     "kategorie": "cuts",
+    "start": "biddle-grip",
     "schwierigkeit": 3,
     "effekt": 4,
     "lernzeit": [120, 300],
@@ -3367,6 +3376,7 @@
       "The Werm"
     ],
     "kategorie": "cuts",
+    "start": "z-grip",
     "schwierigkeit": 3,
     "effekt": 4,
     "lernzeit": [120, 300],
@@ -3421,6 +3431,7 @@
     "name": "Pandora",
     "auch": [],
     "kategorie": "cuts",
+    "start": "biddle-grip",
     "schwierigkeit": 4,
     "effekt": 4,
     "lernzeit": [300, 720],
@@ -3469,6 +3480,8 @@
       "Anaconda Dribble"
     ],
     "kategorie": "flourishes",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
     "schwierigkeit": 4,
     "effekt": 5,
     "lernzeit": [300, 900],
@@ -3525,6 +3538,7 @@
       "Molecule"
     ],
     "kategorie": "cuts",
+    "start": "biddle-grip",
     "schwierigkeit": 5,
     "effekt": 5,
     "lernzeit": [900, 1800],
@@ -3576,6 +3590,7 @@
     "name": "Smear Fan",
     "auch": [],
     "kategorie": "flourishes",
+    "start": "mechanics-grip",
     "schwierigkeit": 3,
     "effekt": 3,
     "lernzeit": [120, 360],
@@ -3621,6 +3636,7 @@
       "S-Spread"
     ],
     "kategorie": "flourishes",
+    "start": "biddle-grip",
     "schwierigkeit": 4,
     "effekt": 4,
     "lernzeit": [300, 900],
@@ -3680,6 +3696,7 @@
       "Hot Shot"
     ],
     "kategorie": "wuerfe",
+    "start": "biddle-grip",
     "schwierigkeit": 3,
     "effekt": 5,
     "lernzeit": [120, 360],
@@ -4061,6 +4078,8 @@
     "name": "Friffle",
     "auch": [],
     "kategorie": "shuffles",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
     "schwierigkeit": 4,
     "effekt": 4,
     "lernzeit": [240, 600],
@@ -4110,6 +4129,7 @@
     "name": "Faro Fan",
     "auch": [],
     "kategorie": "flourishes",
+    "start": "mechanics-grip",
     "schwierigkeit": 4,
     "effekt": 5,
     "lernzeit": [180, 480],
@@ -4161,6 +4181,7 @@
       "S Fan"
     ],
     "kategorie": "flourishes",
+    "start": "mechanics-grip",
     "schwierigkeit": 4,
     "effekt": 5,
     "lernzeit": [300, 720],
@@ -4204,6 +4225,7 @@
     "name": "Under Pressure",
     "auch": [],
     "kategorie": "flourishes",
+    "start": "biddle-grip",
     "schwierigkeit": 4,
     "effekt": 5,
     "lernzeit": [300, 720],
@@ -4257,6 +4279,7 @@
     "name": "Tumblr Cut",
     "auch": [],
     "kategorie": "cuts",
+    "start": "biddle-grip",
     "schwierigkeit": 2,
     "effekt": 3,
     "lernzeit": [60, 120],
@@ -4301,6 +4324,7 @@
       "Tornado"
     ],
     "kategorie": "cuts",
+    "start": "biddle-grip",
     "schwierigkeit": 3,
     "effekt": 5,
     "lernzeit": [120, 360],
@@ -4348,6 +4372,7 @@
     "name": "Spider Cut",
     "auch": [],
     "kategorie": "cuts",
+    "start": "z-grip",
     "schwierigkeit": 3,
     "effekt": 4,
     "lernzeit": [120, 360],
@@ -4390,6 +4415,8 @@
     "name": "Kryptonite",
     "auch": [],
     "kategorie": "cuts",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
     "schwierigkeit": 4,
     "effekt": 5,
     "lernzeit": [300, 720],
@@ -4434,6 +4461,7 @@
     "name": "Jackson Five",
     "auch": [],
     "kategorie": "cuts",
+    "start": "biddle-grip",
     "schwierigkeit": 5,
     "effekt": 5,
     "lernzeit": [900, 1800],
@@ -4479,6 +4507,8 @@
       "Biddle Flick Toss"
     ],
     "kategorie": "wuerfe",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
     "schwierigkeit": 3,
     "effekt": 4,
     "lernzeit": [120, 360],
@@ -4523,6 +4553,8 @@
     "name": "Flying Packet",
     "auch": [],
     "kategorie": "wuerfe",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
     "schwierigkeit": 3,
     "effekt": 4,
     "lernzeit": [120, 360],
@@ -4703,6 +4735,8 @@
       "Falsches Abheben"
     ],
     "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
     "schwierigkeit": 2,
     "effekt": 4,
     "lernzeit": [30, 90],
@@ -4768,6 +4802,7 @@
       "Easy Square"
     ],
     "kategorie": "cuts",
+    "start": "biddle-grip",
     "schwierigkeit": 2,
     "effekt": 4,
     "lernzeit": [60, 120],
@@ -4813,6 +4848,8 @@
       "Endlos-Cut"
     ],
     "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
     "schwierigkeit": 2,
     "effekt": 4,
     "lernzeit": [60, 120],
@@ -4858,6 +4895,7 @@
       "Falsches Mischen"
     ],
     "kategorie": "shuffles",
+    "ende": "mechanics-grip",
     "schwierigkeit": 2,
     "effekt": 4,
     "lernzeit": [30, 90],
@@ -4980,6 +5018,7 @@
       "Karte auf dem Deck drehen"
     ],
     "kategorie": "einzelkarten",
+    "start": "mechanics-grip",
     "schwierigkeit": 2,
     "effekt": 4,
     "lernzeit": [30, 90],

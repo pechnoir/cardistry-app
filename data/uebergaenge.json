@@ -1168,5 +1168,1085 @@
       }
     ],
     "achtung": "Hebe erst an, wenn keine Karte mehr quer liegt."
+  },
+  {
+    "id": "mechanics-grip-zu-flick",
+    "von": "mechanics-grip",
+    "nach": "flick",
+    "geprueft": false,
+    "kurz": "Du nimmst eine Karte ab und hältst sie locker zum Schnipsen.",
+    "schritte": [
+      {
+        "text": "Schiebe die oberste Karte ein kleines Stück zur Seite.",
+        "linke": "Hält das Deck. Der Daumen schiebt die oberste Karte nach {rechts}.",
+        "rechte": "Wartet flach neben dem Deck.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Nimm die Karte ab, ohne sie zu knicken.",
+        "linke": "Hält das Deck ruhig. Der Daumen legt sich wieder oben auf.",
+        "rechte": "Fasst die Karte am überstehenden Rand, Daumen oben und Finger darunter.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      },
+      {
+        "text": "Lege die Karte in den Schnipsgriff.",
+        "linke": "Hält das Deck ruhig, etwa auf Höhe des Bauchs.",
+        "rechte": "Hält die Karte in der Mitte locker zwischen zwei Fingern. Ein weiterer Finger bleibt zum Schnipsen frei.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte",
+        "bild": {
+          "datei": "media/skizzen/s-flick-2.svg",
+          "dateiLinkshaender": "media/skizzen/s-flick-2-links.svg"
+        }
+      }
+    ],
+    "achtung": "Am Anfang darfst du das Deck auf den Tisch legen. Dann achtest du nur auf die Karte."
+  },
+  {
+    "id": "mechanics-grip-zu-back-drop",
+    "von": "mechanics-grip",
+    "nach": "back-drop",
+    "geprueft": false,
+    "kurz": "Eine Karte wandert in die andere Hand, das Deck wird zum Landeplatz.",
+    "schritte": [
+      {
+        "text": "Schiebe die oberste Karte ein kleines Stück zur Seite.",
+        "linke": "Hält das Deck. Der Daumen schiebt die oberste Karte nach {rechts}.",
+        "rechte": "Wartet flach neben dem Deck.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Nimm die Karte ab, ohne sie zu knicken.",
+        "linke": "Hält das Deck ruhig. Der Daumen legt sich wieder oben auf.",
+        "rechte": "Fasst die Karte am überstehenden Rand, Daumen oben und Finger darunter.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      },
+      {
+        "text": "Bringe die Karte schräg über das Deck, nur eine Handbreit entfernt.",
+        "linke": "Hält das Deck ruhig, etwa auf Höhe des Bauchs.",
+        "rechte": "Hält die Karte locker an der Ecke, bereit zum Loslassen.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      }
+    ],
+    "achtung": "Halte das Deck wirklich waagerecht. Sonst rutscht die Karte beim Landen weg."
+  },
+  {
+    "id": "mechanics-grip-zu-flicker-shot",
+    "von": "mechanics-grip",
+    "nach": "flicker-shot",
+    "geprueft": false,
+    "kurz": "Du nimmst eine Karte zum Werfen und machst eine Hand zum Fangen frei.",
+    "schritte": [
+      {
+        "text": "Schiebe die oberste Karte ein kleines Stück zur Seite.",
+        "linke": "Hält das Deck. Der Daumen schiebt die oberste Karte nach {rechts}.",
+        "rechte": "Wartet flach neben dem Deck.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Nimm die Karte ab, ohne sie zu knicken.",
+        "linke": "Hält das Deck ruhig. Der Daumen legt sich wieder oben auf.",
+        "rechte": "Fasst die Karte am überstehenden Rand, Daumen oben und Finger darunter.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      },
+      {
+        "text": "Lege jetzt das Deck auf den Tisch. Nur die Karte bleibt in der Hand.",
+        "linke": "Hält das Deck ruhig, etwa auf Höhe des Bauchs.",
+        "rechte": "Hält die Karte an einer Ecke wie beim [[boomerang]].",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      }
+    ],
+    "achtung": "Mit freier Fanghand lernst du den Flug schneller. In einer Kombo kann das Deck später in der Hand bleiben."
+  },
+  {
+    "id": "mechanics-grip-zu-ferris-twirl",
+    "von": "mechanics-grip",
+    "nach": "ferris-twirl",
+    "geprueft": false,
+    "kurz": "Du nimmst eine Karte ab und fasst sie an zwei Ecken.",
+    "schritte": [
+      {
+        "text": "Schiebe die oberste Karte ein kleines Stück zur Seite.",
+        "linke": "Hält das Deck. Der Daumen schiebt die oberste Karte nach {rechts}.",
+        "rechte": "Wartet flach neben dem Deck.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Nimm die Karte ab, ohne sie zu knicken.",
+        "linke": "Hält das Deck ruhig. Der Daumen legt sich wieder oben auf.",
+        "rechte": "Fasst die Karte am überstehenden Rand, Daumen oben und Finger darunter.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      },
+      {
+        "text": "Fasse die Karte neu.",
+        "linke": "Hält das Deck ruhig, etwa auf Höhe des Bauchs.",
+        "rechte": "Hält die Karte an zwei gegenüberliegenden Ecken, mit so wenig Druck wie möglich.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      }
+    ],
+    "achtung": "Die Karte muss sich zwischen den Fingern drehen können. Bleibt sie stehen, drückst du zu fest."
+  },
+  {
+    "id": "mechanics-grip-zu-around-the-world",
+    "von": "mechanics-grip",
+    "nach": "around-the-world",
+    "geprueft": false,
+    "kurz": "Du nimmst eine Karte ab und klemmst sie für die erste Runde ein.",
+    "schritte": [
+      {
+        "text": "Schiebe die oberste Karte ein kleines Stück zur Seite.",
+        "linke": "Hält das Deck. Der Daumen schiebt die oberste Karte nach {rechts}.",
+        "rechte": "Wartet flach neben dem Deck.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Nimm die Karte ab, ohne sie zu knicken.",
+        "linke": "Hält das Deck ruhig. Der Daumen legt sich wieder oben auf.",
+        "rechte": "Fasst die Karte am überstehenden Rand, Daumen oben und Finger darunter.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      },
+      {
+        "text": "Lass die Karte zwischen Daumen und Zeigefinger hängen.",
+        "linke": "Hält das Deck ruhig, etwa auf Höhe des Bauchs.",
+        "rechte": "Klemmt die Karte locker zwischen Daumen und Zeigefinger. Die anderen Finger sind frei.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      }
+    ],
+    "achtung": "Nimm eine gerade Karte. Eine gewölbte stößt schneller an den Fingern an."
+  },
+  {
+    "id": "flick-zu-mechanics-grip",
+    "von": "flick",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die Karte kommt zur Ruhe und geht zurück auf das Deck.",
+    "schritte": [
+      {
+        "text": "Fange die Karte und lass sie ganz ausdrehen.",
+        "linke": "Hält das Deck ruhig und bündig.",
+        "rechte": "Hält die Karte flach an einer langen Kante.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      },
+      {
+        "text": "Lege die Karte flach oben auf das Deck.",
+        "linke": "Der Daumen geht kurz zur Seite und legt sich dann auf die Karte.",
+        "rechte": "Schiebt die Karte auf das Deck, bis alle Kanten passen.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Mach das Deck bündig. Du bist wieder im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Streicht über die kurzen Kanten und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Lag das Deck auf dem Tisch, hebst du es zuerst in die {linke} Hand."
+  },
+  {
+    "id": "flicker-shot-zu-mechanics-grip",
+    "von": "flicker-shot",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Nach dem Fang geht die Karte zurück auf das Deck.",
+    "schritte": [
+      {
+        "text": "Fange die Karte. Hebe das Deck auf, falls es auf dem Tisch liegt.",
+        "linke": "Hält das Deck ruhig und bündig.",
+        "rechte": "Hält die Karte flach an einer langen Kante.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      },
+      {
+        "text": "Lege die Karte flach oben auf das Deck.",
+        "linke": "Der Daumen geht kurz zur Seite und legt sich dann auf die Karte.",
+        "rechte": "Schiebt die Karte auf das Deck, bis alle Kanten passen.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Mach das Deck bündig. Du bist wieder im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Streicht über die kurzen Kanten und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Kam die Karte in der {linken} Hand an, gib sie zuerst in die {rechte}."
+  },
+  {
+    "id": "ferris-twirl-zu-mechanics-grip",
+    "von": "ferris-twirl",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die Drehung läuft aus, dann liegt die Karte wieder auf dem Deck.",
+    "schritte": [
+      {
+        "text": "Lass die Drehung so enden, dass die Rückseite nach oben zeigt.",
+        "linke": "Hält das Deck ruhig und bündig.",
+        "rechte": "Hält die Karte flach an zwei Ecken.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      },
+      {
+        "text": "Lege die Karte flach oben auf das Deck.",
+        "linke": "Der Daumen geht kurz zur Seite und legt sich dann auf die Karte.",
+        "rechte": "Schiebt die Karte auf das Deck, bis alle Kanten passen.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Mach das Deck bündig. Du bist wieder im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Streicht über die kurzen Kanten und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Zeigt die Bildseite nach oben, dreh die Karte noch eine halbe Runde weiter."
+  },
+  {
+    "id": "around-the-world-zu-mechanics-grip",
+    "von": "around-the-world",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Nach der letzten Runde legst du die Karte einfach oben auf.",
+    "schritte": [
+      {
+        "text": "Beende die Runde wieder zwischen Daumen und Zeigefinger.",
+        "linke": "Hält das Deck ruhig und bündig.",
+        "rechte": "Dreht das Handgelenk, bis die Karte flach liegt.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an der Karte"
+      },
+      {
+        "text": "Lege die Karte flach oben auf das Deck.",
+        "linke": "Der Daumen geht kurz zur Seite und legt sich dann auf die Karte.",
+        "rechte": "Schiebt die Karte auf das Deck, bis alle Kanten passen.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Mach das Deck bündig. Du bist wieder im [[mechanics-grip]].",
+        "linke": "Hält das Deck.",
+        "rechte": "Streicht über die kurzen Kanten und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Hör lieber nach einer sauberen Runde auf als mitten in einer wackeligen."
+  },
+  {
+    "id": "back-drop-zu-mechanics-grip",
+    "von": "back-drop",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die Karte liegt schon auf dem Deck. Du musst sie nur noch ausrichten.",
+    "schritte": [
+      {
+        "text": "Bremse die gelandete Karte mit dem Daumen.",
+        "linke": "Hält das Deck, der Daumen legt sich auf die Karte.",
+        "rechte": "Bleibt offen daneben, falls die Karte rutscht.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Schiebe die Karte gerade und mach das Deck bündig.",
+        "linke": "Hält das Deck im [[mechanics-grip]].",
+        "rechte": "Schiebt von den kurzen Kanten, bis nichts mehr übersteht.",
+        "halt": "{Linke} Hand am Deck"
+      }
+    ],
+    "achtung": "Liegt die Karte mit der Bildseite nach oben, dreh sie um, bevor du weitermachst."
+  },
+  {
+    "id": "card-spin-zu-mechanics-grip",
+    "von": "card-spin",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die Drehung stoppt, dann ist das Deck sofort wieder bereit.",
+    "schritte": [
+      {
+        "text": "Lass die Karte ausdrehen oder stoppe sie sanft von oben.",
+        "linke": "Hält das Deck waagerecht und locker.",
+        "rechte": "Legt einen Finger flach auf die Mitte der Karte.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Richte die Karte aus und nimm die kleine Biegung heraus.",
+        "linke": "Schließt die Finger wieder normal um das Deck.",
+        "rechte": "Drückt die Karte flach und schiebt die Kanten gerade.",
+        "halt": "{Linke} Hand im [[mechanics-grip]]"
+      }
+    ],
+    "achtung": "Lass die gebogene Karte nicht dauerhaft oben. Sonst wölbt sich mit der Zeit auch das Deck."
+  },
+  {
+    "id": "mechanics-grip-zu-crazy-aerial",
+    "von": "mechanics-grip",
+    "nach": "crazy-aerial",
+    "geprueft": false,
+    "kurz": "Aus dem ganzen Deck werden zwei Hälften, die wie ein V in einer Hand stehen.",
+    "schritte": [
+      {
+        "text": "Fasse das Deck von oben im [[biddle-grip]].",
+        "linke": "Stützt das Deck von unten.",
+        "rechte": "Daumen an der hinteren kurzen Kante, Mittelfinger und Ringfinger vorne.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Hebe die obere Hälfte ab.",
+        "linke": "Behält die untere Hälfte.",
+        "rechte": "Hebt die obere Hälfte ein kleines Stück an.",
+        "halt": "Jede Hand hält eine Hälfte"
+      },
+      {
+        "text": "Stecke den Zeigefinger zwischen die Hälften und öffne sie zum V.",
+        "linke": "Hält beide Hälften: Der Daumen drückt von oben, der Zeigefinger trennt.",
+        "rechte": "Lässt ihre Hälfte erst los, wenn die {linke} Hand sie sicher hält.",
+        "halt": "{Linke} Hand allein",
+        "bild": {
+          "datei": "media/skizzen/s-crazy-aerial-2.svg",
+          "dateiLinkshaender": "media/skizzen/s-crazy-aerial-2-links.svg"
+        }
+      }
+    ],
+    "achtung": "Zähle bis drei, bevor du wirfst. Rutscht das V, ist der Daumen zu weit außen."
+  },
+  {
+    "id": "crazy-aerial-zu-mechanics-grip",
+    "von": "crazy-aerial",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Fang die Hälfte flach auf und schließe erst dann.",
+    "schritte": [
+      {
+        "text": "Lande das geworfene Päckchen flach auf der anderen Hälfte.",
+        "linke": "Hält die untere Hälfte waagerecht.",
+        "rechte": "Hilft von oben, damit nichts verrutscht.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schließe Daumen und Finger um das ganze Deck.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Drückt die kurzen Kanten zusammen.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Mach das Deck bündig.",
+        "linke": "Hält ruhig.",
+        "rechte": "Streicht einmal über alle Kanten.",
+        "halt": "{Linke} Hand im [[mechanics-grip]]"
+      }
+    ],
+    "achtung": "Ist noch ein Fächer offen, schließ ihn zuerst ganz. Dann kommen die Hälften zusammen."
+  },
+  {
+    "id": "mechanics-grip-zu-one-hand-shuffle",
+    "von": "mechanics-grip",
+    "nach": "one-hand-shuffle",
+    "geprueft": false,
+    "kurz": "Du teilst das Deck und legst beide Hälften nebeneinander in eine Hand.",
+    "schritte": [
+      {
+        "text": "Hebe etwa die Hälfte im [[biddle-grip]] ab.",
+        "linke": "Behält die untere Hälfte.",
+        "rechte": "Hält die obere Hälfte an den kurzen Kanten.",
+        "halt": "Jede Hand hält eine Hälfte"
+      },
+      {
+        "text": "Lege die Hälfte neben die andere, die langen Kanten zueinander.",
+        "linke": "Öffnet sich weit. Der kleine Finger sichert die äußere Hälfte.",
+        "rechte": "Führt ihre Hälfte neben die andere, noch ohne loszulassen.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Lass den Zeigefinger zwischen beiden Hälften liegen.",
+        "linke": "Hält beide Hälften, der Zeigefinger trennt sie.",
+        "rechte": "Lässt erst los, wenn nichts mehr rutscht.",
+        "halt": "{Linke} Hand allein",
+        "bild": {
+          "datei": "media/skizzen/s-one-hand-shuffle-2.svg",
+          "dateiLinkshaender": "media/skizzen/s-one-hand-shuffle-2-links.svg"
+        }
+      }
+    ],
+    "achtung": "Übe das Umlegen zuerst mit einem halben Deck. Mit kleinen Händen bleibt das auch später die bessere Wahl."
+  },
+  {
+    "id": "one-hand-shuffle-zu-mechanics-grip",
+    "von": "one-hand-shuffle",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die Verzahnung geht zusammen, dann rutscht das Deck in den normalen Griff.",
+    "schritte": [
+      {
+        "text": "Drücke die verzahnten Hälften ganz ineinander.",
+        "linke": "Schließt die Finger langsam.",
+        "rechte": "Drückt von außen gegen die lange Kante.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das Deck tiefer in die Handfläche.",
+        "linke": "Rutscht mit dem Daumen auf die Seite, der Zeigefinger geht nach vorne.",
+        "rechte": "Hält das Deck kurz an den kurzen Kanten.",
+        "halt": "{Rechte} Hand an den kurzen Kanten"
+      },
+      {
+        "text": "Mach das Deck bündig.",
+        "linke": "Hält das Deck im [[mechanics-grip]].",
+        "rechte": "Streicht über die Kanten und lässt los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Klemmt eine Ecke, zieh die Hälften ein Stück zurück und schieb neu. Drücken knickt Karten."
+  },
+  {
+    "id": "mechanics-grip-zu-packet-muscle-pass",
+    "von": "mechanics-grip",
+    "nach": "packet-muscle-pass",
+    "geprueft": false,
+    "kurz": "Du nimmst nur ein kleines Päckchen ab und klemmst es in den Handballen.",
+    "schritte": [
+      {
+        "text": "Nimm etwa zehn Karten vom Deck ab.",
+        "linke": "Hält das restliche Deck.",
+        "rechte": "Hebt die Karten im [[biddle-grip]] ab.",
+        "halt": "Jede Hand hält ihre Karten"
+      },
+      {
+        "text": "Lege das restliche Deck weg.",
+        "linke": "Legt das Deck auf den Tisch und kommt leer zurück.",
+        "rechte": "Hält das Päckchen ruhig.",
+        "halt": "{Rechte} Hand am Päckchen"
+      },
+      {
+        "text": "Klemme das Päckchen quer in die Hand.",
+        "linke": "Hilft beim Einsetzen und wartet dann offen darüber.",
+        "rechte": "Klemmt das Päckchen zwischen Daumenballen und Finger.",
+        "halt": "{Rechte} Hand allein",
+        "bild": {
+          "datei": "media/skizzen/s-packet-muscle-pass-2.svg",
+          "dateiLinkshaender": "media/skizzen/s-packet-muscle-pass-2-links.svg"
+        }
+      }
+    ],
+    "achtung": "Tut der Handballen weh, hör für heute auf. Die Kraft kommt über Wochen."
+  },
+  {
+    "id": "packet-muscle-pass-zu-mechanics-grip",
+    "von": "packet-muscle-pass",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das gefangene Päckchen geht zurück auf das Deck.",
+    "schritte": [
+      {
+        "text": "Mach das gefangene Päckchen bündig.",
+        "linke": "Hat das Päckchen gefangen.",
+        "rechte": "Drückt die Kanten zusammen und übernimmt es im [[biddle-grip]].",
+        "halt": "{Rechte} Hand am Päckchen"
+      },
+      {
+        "text": "Hole das restliche Deck.",
+        "linke": "Nimmt das Deck vom Tisch in den [[mechanics-grip]].",
+        "rechte": "Hält das Päckchen.",
+        "halt": "Jede Hand hält ihre Karten"
+      },
+      {
+        "text": "Lege das Päckchen oben auf.",
+        "linke": "Hält das Deck, der Daumen legt sich oben auf.",
+        "rechte": "Setzt das Päckchen auf und richtet die Kanten.",
+        "halt": "{Linke} Hand am Deck"
+      }
+    ],
+    "achtung": "Willst du mit dem kleinen Päckchen weitermachen, reicht der erste Schritt."
+  },
+  {
+    "id": "mechanics-grip-zu-snake-charmer",
+    "von": "mechanics-grip",
+    "nach": "snake-charmer",
+    "geprueft": false,
+    "kurz": "Aus einem Deck werden drei Päckchen, zwei in der einen und eins in der anderen Hand.",
+    "schritte": [
+      {
+        "text": "Hebe das obere Drittel ab.",
+        "linke": "Hält die unteren zwei Drittel.",
+        "rechte": "Hebt das obere Drittel im [[biddle-grip]] ab.",
+        "halt": "Jede Hand hält ihre Karten"
+      },
+      {
+        "text": "Trenne die unteren zwei Drittel mit dem kleinen Finger.",
+        "linke": "Schiebt den kleinen Finger zwischen die beiden Teile, wie beim [[pinky-break]].",
+        "rechte": "Hält ihr Päckchen ruhig daneben.",
+        "halt": "Jede Hand hält ihre Karten"
+      },
+      {
+        "text": "Öffne den Spalt, bis du alle drei Päckchen siehst.",
+        "linke": "Hält zwei Päckchen getrennt.",
+        "rechte": "Hält das dritte Päckchen an den kurzen Kanten.",
+        "halt": "Beide Hände"
+      }
+    ],
+    "achtung": "Achte auf drei gleich dicke Päckchen. Ein dünnes zerfällt zuerst."
+  },
+  {
+    "id": "mechanics-grip-zu-false-shuffle",
+    "von": "mechanics-grip",
+    "nach": "false-shuffle",
+    "geprueft": false,
+    "kurz": "Das Deck wechselt aus der flachen Hand in die Finger der anderen.",
+    "schritte": [
+      {
+        "text": "Biete das Deck der {rechten} Hand an.",
+        "linke": "Hebt das hintere Ende ein kleines Stück.",
+        "rechte": "Fasst das hintere Ende: Daumen auf einer Seite, Finger auf der anderen.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Lass die {linke} Hand los und halte das Deck mit einer Hand.",
+        "linke": "Geht unter das Deck und öffnet sich.",
+        "rechte": "Trägt das Deck am hinteren Ende.",
+        "halt": "{Rechte} Hand allein"
+      },
+      {
+        "text": "Lege die {linken} Finger an das unterste Päckchen.",
+        "linke": "Daumen und Mittelfinger liegen an den Seiten des untersten Teils.",
+        "rechte": "Hält so locker, dass sich unten Karten herausziehen lassen.",
+        "halt": "{Rechte} Hand am Deck",
+        "bild": {
+          "datei": "media/skizzen/s-false-shuffle-2.svg",
+          "dateiLinkshaender": "media/skizzen/s-false-shuffle-2-links.svg"
+        }
+      }
+    ],
+    "achtung": "Kommt unten nichts heraus, halten die {rechten} Finger zu fest."
+  },
+  {
+    "id": "corner-grip-zu-mechanics-grip",
+    "von": "corner-grip",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das gedrehte Päckchen landet wieder auf dem Deck.",
+    "schritte": [
+      {
+        "text": "Fange das Päckchen nach der halben Drehung auf.",
+        "linke": "Lässt die Ecke erst los, wenn die andere Hand sicher hält.",
+        "rechte": "Fasst das Päckchen im [[biddle-grip]].",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Drehe die {linke} Hand mit der Handfläche nach oben.",
+        "linke": "Wird zur flachen Ablage. Liegt noch ein Restdeck bereit, nimmt sie es auf.",
+        "rechte": "Senkt das Päckchen auf die Hand oder das Restdeck.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Bei nur einem Päckchen ist der Weg derselbe, nur ohne Restdeck."
+  },
+  {
+    "id": "spin-doctor-zu-mechanics-grip",
+    "von": "spin-doctor",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Vom Zielbild zurück zum Deck, ein Päckchen nach dem anderen.",
+    "schritte": [
+      {
+        "text": "Schließe zuerst das Päckchen, das zwischen den Händen liegt.",
+        "linke": "Nimmt das mittlere Päckchen auf ihr oberes.",
+        "rechte": "Gibt das mittlere Päckchen frei.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Klappe dann in jeder Hand die zwei Teile zusammen.",
+        "linke": "Schließt ihre zwei Teile.",
+        "rechte": "Schließt ihre zwei Teile und hält sie an den kurzen Kanten.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Schließe nie zwei Päckchen gleichzeitig, solange du übst. Sonst verhaken sich die Ecken."
+  },
+  {
+    "id": "kalush-cut-zu-mechanics-grip",
+    "von": "kalush-cut",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Drei Päckchen in einer Reihe werden wieder ein Deck.",
+    "schritte": [
+      {
+        "text": "Drehe das mittlere Päckchen zurück, bis alle Rückseiten nach oben zeigen.",
+        "linke": "Stützt das mittlere Päckchen von unten.",
+        "rechte": "Dreht es zu Ende.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Lege die Päckchen aufeinander.",
+        "linke": "Hält das unterste Päckchen.",
+        "rechte": "Legt das mittlere und das äußere Päckchen darauf.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Schau kurz auf die Kanten. Eine verkehrt liegende Karte findest du jetzt am schnellsten."
+  },
+  {
+    "id": "werm-zu-mechanics-grip",
+    "von": "werm",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die Kette zieht sich zusammen und wird zum Deck.",
+    "schritte": [
+      {
+        "text": "Bring die Kette zur Ruhe.",
+        "linke": "Hält ihr Ende der Kette waagerecht.",
+        "rechte": "Hält das andere Ende auf gleicher Höhe.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Falte die Päckchen von außen nach innen.",
+        "linke": "Nimmt das nächste Päckchen auf ihres.",
+        "rechte": "Führt ihr Päckchen als letztes oben auf.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Die Ecken bleiben beim Schließen in Kontakt. So fällt kein Päckchen heraus."
+  },
+  {
+    "id": "pandora-zu-mechanics-grip",
+    "von": "pandora",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Vier Teile gehen in fester Reihenfolge wieder zusammen.",
+    "schritte": [
+      {
+        "text": "Halte an, sobald in jeder Hand zwei Päckchen liegen.",
+        "linke": "Hält ihre zwei Päckchen getrennt.",
+        "rechte": "Hält ihre zwei Päckchen getrennt.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schließe erst eine Hand, dann die andere.",
+        "linke": "Schließt zuerst und wird flach.",
+        "rechte": "Schließt danach und legt ihre Karten oben auf.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Immer dieselbe Hand zuerst. Dann wird das Schließen schnell zur Gewohnheit."
+  },
+  {
+    "id": "molecule-cut-zu-mechanics-grip",
+    "von": "molecule-cut",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die offene Form fällt Stück für Stück wieder zusammen.",
+    "schritte": [
+      {
+        "text": "Hole das äußerste Päckchen nach innen.",
+        "linke": "Hält ihre Seite der Form ruhig.",
+        "rechte": "Führt das äußerste Päckchen auf das nächste.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Wiederhole das, bis in jeder Hand nur noch eine Hälfte liegt.",
+        "linke": "Schließt ihre Seite.",
+        "rechte": "Schließt ihre Seite und fasst sie im [[biddle-grip]].",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Mit weniger Päckchen übst du zuerst nur den Rückweg. Er entscheidet, wie sauber das Ende aussieht."
+  },
+  {
+    "id": "smear-fan-zu-mechanics-grip",
+    "von": "smear-fan",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Der Fächer schließt in der Gegenrichtung.",
+    "schritte": [
+      {
+        "text": "Lege die Finger an die äußerste Karte des Fächers.",
+        "linke": "Hält den Drehpunkt unten fest.",
+        "rechte": "Legt sich flach an das Ende des Fächers.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schiebe den Fächer im Bogen zu.",
+        "linke": "Gibt beim Drehpunkt etwas nach.",
+        "rechte": "Schiebt alle Karten zurück zum Anfang.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Kleben Karten zusammen, lockere das Deck danach mit einem kurzen [[dribble]]."
+  },
+  {
+    "id": "lepaul-spread-zu-mechanics-grip",
+    "von": "lepaul-spread",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das Band schiebt sich zusammen wie eine Ziehharmonika.",
+    "schritte": [
+      {
+        "text": "Halte beide Enden des Bandes auf gleicher Höhe.",
+        "linke": "Hält ihr Ende von unten.",
+        "rechte": "Hält ihr Ende an der kurzen Kante.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schiebe die Hände langsam zusammen.",
+        "linke": "Bleibt ruhig stehen.",
+        "rechte": "Schiebt ihr Ende zur {linken} Hand hin.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Sinkt die Mitte ab, bist du zu weit auseinander. Schließe dann schneller."
+  },
+  {
+    "id": "hot-shot-cut-zu-mechanics-grip",
+    "von": "hot-shot-cut",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die geschossene Karte kommt zurück auf das geschlossene Deck.",
+    "schritte": [
+      {
+        "text": "Fange die Karte und schließe die Hälften ganz.",
+        "linke": "Schließt die beiden Hälften.",
+        "rechte": "Hält die gefangene Karte flach.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Lege die Karte oben auf.",
+        "linke": "Der Daumen geht kurz zur Seite.",
+        "rechte": "Schiebt die Karte auf das Deck.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Prüfe die Karte auf Knicke. Eine geknickte Schusskarte tauschst du besser aus."
+  },
+  {
+    "id": "faro-fan-zu-mechanics-grip",
+    "von": "faro-fan",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Erst schließt sich der große Fächer, dann die Verzahnung.",
+    "schritte": [
+      {
+        "text": "Führe den Fächer langsam zurück.",
+        "linke": "Hält den Block unten am Drehpunkt.",
+        "rechte": "Schiebt den Fächer im Bogen nach {links} zu.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schiebe die Hälften ineinander.",
+        "linke": "Hält die untere Hälfte.",
+        "rechte": "Drückt die obere Hälfte gerade nach unten.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Schiebe erst, wenn der Fächer ganz zu ist. Schräge Karten bleiben sonst stecken."
+  },
+  {
+    "id": "s-fan-zu-mechanics-grip",
+    "von": "s-fan",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Zwei Fächer schließen nacheinander zur Mitte.",
+    "schritte": [
+      {
+        "text": "Schließe zuerst den oberen Teil.",
+        "linke": "Hält die Mitte fest.",
+        "rechte": "Schiebt den oberen Teil zurück zur Mitte.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schließe dann den unteren Teil in die Gegenrichtung.",
+        "linke": "Gibt unten nach und führt mit den Fingern.",
+        "rechte": "Hält den oberen Teil geschlossen.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Behalte den Druck in der Mitte bis zum Schluss. Sonst trennt sich das Deck."
+  },
+  {
+    "id": "under-pressure-zu-mechanics-grip",
+    "von": "under-pressure",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die laufende Bewegung endet in einem geschlossenen Deck.",
+    "schritte": [
+      {
+        "text": "Lass keine neuen Karten mehr nachkommen.",
+        "linke": "Hält den Rest des Fächers von unten.",
+        "rechte": "Beendet die Drehung.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schließe, was noch offen ist.",
+        "linke": "Schiebt die letzten Karten mit den Fingern zu.",
+        "rechte": "Hält das Deck an den kurzen Kanten im [[biddle-grip]].",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Das Deck ist danach oft gewölbt. Biege es einmal sanft in die andere Richtung."
+  },
+  {
+    "id": "tumblr-cut-zu-mechanics-grip",
+    "von": "tumblr-cut",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das gedrehte Päckchen landet und das Deck ist wieder ganz.",
+    "schritte": [
+      {
+        "text": "Lass das untere Päckchen seine Drehung beenden.",
+        "linke": "Hält ihr Päckchen flach als Ablage.",
+        "rechte": "Führt das gedrehte Päckchen nach oben.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Lege alle drei Päckchen aufeinander.",
+        "linke": "Trägt die unteren zwei Päckchen.",
+        "rechte": "Legt das letzte Päckchen auf.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Im ruhigen Takt schließt du beim selben Schlag, in dem die Drehung endet."
+  },
+  {
+    "id": "tornado-cut-zu-mechanics-grip",
+    "von": "tornado-cut",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die Reihe kommt zum Stehen und schließt von einer Seite.",
+    "schritte": [
+      {
+        "text": "Beende die Drehung, bis die Reihe waagerecht liegt.",
+        "linke": "Hält ihr Ende der Reihe.",
+        "rechte": "Hält das andere Ende.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schiebe die Reihe zusammen.",
+        "linke": "Hält zwei Päckchen und klappt sie zu.",
+        "rechte": "Legt das dritte Päckchen oben auf.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Schließe nicht schon in der Drehung. Das ist die häufigste Stelle für fallende Karten."
+  },
+  {
+    "id": "spider-cut-zu-mechanics-grip",
+    "von": "spider-cut",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Aus dem Zickzack wird wieder ein flacher Stapel.",
+    "schritte": [
+      {
+        "text": "Lege das mittlere Päckchen flach.",
+        "linke": "Hält das untere Päckchen.",
+        "rechte": "Kippt das mittlere Päckchen auf das untere.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Klappe das letzte äußere Päckchen darüber.",
+        "linke": "Trägt die ersten zwei Päckchen.",
+        "rechte": "Führt das letzte Päckchen über die Mitte.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Die Ecken berühren sich bis zuletzt. Daran merkst du, dass die Reihenfolge stimmt."
+  },
+  {
+    "id": "jackson-five-zu-mechanics-grip",
+    "von": "jackson-five",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Fünf Päckchen gehen von außen nach innen zusammen.",
+    "schritte": [
+      {
+        "text": "Lege das fünfte Päckchen auf eine der Hände ab.",
+        "linke": "Nimmt das fünfte Päckchen auf.",
+        "rechte": "Gibt das fünfte Päckchen ab.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schließe die Päckchen in jeder Hand einzeln.",
+        "linke": "Schließt ihre Päckchen.",
+        "rechte": "Schließt ihre Päckchen und legt sie oben auf.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Übe das Schließen getrennt vom Rest. Fünfmal zu, dann erst wieder auf."
+  },
+  {
+    "id": "square-display-zu-mechanics-grip",
+    "von": "square-display",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das Viereck klappt zu, Seite für Seite.",
+    "schritte": [
+      {
+        "text": "Trenne die beiden Ecken des Vierecks ein kleines Stück.",
+        "linke": "Hält ihre zwei Päckchen als Ecke.",
+        "rechte": "Hält ihre zwei Päckchen als Ecke.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Klappe in jeder Hand den Winkel zu.",
+        "linke": "Schließt ihre Hälfte.",
+        "rechte": "Schließt ihre Hälfte und legt sie oben auf.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Klappe beide Winkel im selben Moment zu. Dann sieht auch das Ende geplant aus."
+  },
+  {
+    "id": "snake-charmer-zu-mechanics-grip",
+    "von": "snake-charmer",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die drei Päckchen kommen zur Ruhe und liegen wieder aufeinander.",
+    "schritte": [
+      {
+        "text": "Bring alle drei Päckchen auf eine Höhe.",
+        "linke": "Hält zwei Päckchen getrennt.",
+        "rechte": "Hält das dritte Päckchen waagerecht.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Schließe zuerst die zwei Päckchen in einer Hand.",
+        "linke": "Nimmt den trennenden Finger heraus.",
+        "rechte": "Legt danach ihr Päckchen oben auf.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Setze das ganze Deck in die {linke} Hand und mach es bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Richtet die kurzen Kanten aus und lässt dann los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Halte vor dem Schließen kurz still. Die Ruhe macht die Bewegung davor deutlicher."
+  },
+  {
+    "id": "mechanics-grip-zu-z-grip",
+    "von": "mechanics-grip",
+    "nach": "z-grip",
+    "geprueft": false,
+    "kurz": "Die zweite Hand kommt dazu und öffnet das Deck in drei Päckchen.",
+    "schritte": [
+      {
+        "text": "Greife von oben in den [[biddle-grip]].",
+        "linke": "Hält das Deck von unten im [[mechanics-grip]].",
+        "rechte": "Daumen an der hinteren kurzen Kante, Mittelfinger vorne.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Öffne das obere Drittel.",
+        "linke": "Hält die unteren zwei Drittel ruhig.",
+        "rechte": "Der Mittelfinger hebt vorne ab. Der Daumen bleibt der Drehpunkt.",
+        "halt": "{Linke} Hand am unteren Teil",
+        "bild": {
+          "datei": "media/skizzen/s-z-grip-2.svg",
+          "dateiLinkshaender": "media/skizzen/s-z-grip-2-links.svg"
+        }
+      },
+      {
+        "text": "Öffne das zweite Drittel in die andere Richtung, bis ein Z entsteht.",
+        "linke": "Hält das unterste Päckchen.",
+        "rechte": "Der Daumen hebt hinten ab. Der Zeigefinger ist jetzt der Drehpunkt.",
+        "halt": "Beide Hände",
+        "bild": {
+          "datei": "media/skizzen/s-z-grip-5.svg",
+          "dateiLinkshaender": "media/skizzen/s-z-grip-5-links.svg"
+        }
+      }
+    ],
+    "achtung": "Halte das Z kurz still, bevor du weitergehst. Beim [[werm]] und beim [[spider-cut]] beginnt hier alles."
   }
 ]

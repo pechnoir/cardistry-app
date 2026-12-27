@@ -56,6 +56,18 @@ Sie stehen in `data/uebergaenge.json`. `von` und `nach` sind die beiden Skills. 
 
 Bei Kombos sucht die App den Weg zwischen zwei Skills selbst. Dafür stehen in `data/skills.json` zwei Felder: `start` ist der Griff, in dem ein Skill beginnt, `ende` der Griff, in dem er endet. Ohne passenden Weg zeigt die App, dass eine Anleitung fehlt. `startHinweis` ersetzt diese Meldung durch einen eigenen Text.
 
+### Decks
+
+Alles steht in `data/decks.json`.
+
+- `stand` ist der Tag, an dem du die Preise zuletzt geprüft hast. Ändere ihn mit den Preisen.
+- `shops` nennt Land, Währung, `versand` nach Deutschland und `freiAb` (ab wann der Versand nichts kostet). Kennst du den Versand nicht, schreibe `annahme`: einen Schätzwert, der nur für die Reihenfolge zählt.
+- Bei jedem Deck stehen unter `angebote` der Shop, der Preis und die Adresse. `"ausverkauft": true` schiebt ein Angebot nach unten. Das günstigste sucht die App selbst.
+- `seltenheit` und `optik` gehen von 1 bis 5. `visuell` ist eine Liste aus `trip`, `loch`, `illusion` und `holo` und braucht `optik` ab 4.
+- `videos` funktioniert wie `tutorials` bei den Skills. Hast du ein Deck geprüft, setze `geprueft` auf `true`.
+
+Die Bilder sind eigene Zeichnungen aus `tools/decks.mjs`. Hast du ein Deck selbst, fotografiere es, lade das Foto in `media/eigene/` hoch und trage es bei `bild` ein. Am besten passt das Format 5 zu 7.
+
 ### Fertige Kombos
 
 Sie stehen in `data/kombos.json`. `art` ist `klassiker` (weit verbreitete Verbindung) oder `vorschlag` (eigene Idee). `schwierigkeit` und `effekt` gehen von 1 bis 5. Hast du beides geprüft, setze `geprueft` auf `true`. `skills` nennt die `id` der Skills in der richtigen Reihenfolge.
@@ -140,6 +152,7 @@ Die Ränge stehen in `data/raenge.json`: `ab` ist die nötige Punktzahl. Wie vie
 - App starten: `python3 -m http.server 8000`, dann `http://localhost:8000` öffnen
 - Inhalte prüfen: `node tools/pruefen.mjs`
 - Skizzen neu zeichnen: `node tools/skizzen.mjs`
+- Deckbilder neu zeichnen: `node tools/decks.mjs`
 
 ## Bewegte Skizzen
 
@@ -154,5 +167,6 @@ Die Schrittbilder zeichnet `node tools/skizzen.mjs`. In derselben Datei legt der
 | `#/quiz` | Griff-Quiz mit den großen Skizzen | `js/quiz.js` |
 | `#/wuerfel` | Kombo-Würfel, nutzt die Übergänge | `js/wuerfel.js` |
 | `#/show/…` | Showmodus für Kombos | `js/show.js` |
+| `#/decks` | Decks mit Preisvergleich | `js/decks.js` |
 
 Die Video-Schleife steckt in `js/video.js`. Sie lädt die Schnittstelle von YouTube erst, wenn du ein Video antippst.

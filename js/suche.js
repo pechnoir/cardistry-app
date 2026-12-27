@@ -1,8 +1,8 @@
-// Gemeinsame Suche für Skills, Kombos, Fehlerhilfe und Lexikon.
+// Gemeinsame Suche für Skills, Kombos, Fehlerhilfe, Lexikon und Decks.
 import { sicher } from './text.js';
 
 // Der getippte Text je Bereich. Bleibt nur, solange die App offen ist.
-export const suchen = { skills: '', kombos: '', hilfe: '', lexikon: '', hinzu: '' };
+export const suchen = { skills: '', kombos: '', hilfe: '', lexikon: '', hinzu: '', decks: '' };
 
 // "Fächer" soll man auch mit "faecher" oder "facher" finden.
 function varianten(t) {

@@ -24,6 +24,8 @@ const STANDARD = {
   quiz: { beste: 0, offen: [] }, // beste Runde und zuletzt falsch Geratenes
   autoSchritt: 0, // Schrittmodus: Sekunden je Schritt, 0 = von Hand
   tempo: 80, schlaege: 8, // Showmodus: Schläge pro Minute und pro Trick
+  deckAnsicht: 'zwei', deckMarke: 'alle', deckSortierung: 'preis', deckAbsteigend: false,
+  deckVisuell: '', deckLieferbar: false, // Filter: '' = aus, sonst 'alle' oder eine Art
   gesichert: null, // Zeitpunkt der letzten Sicherung
 };
 
@@ -54,7 +56,7 @@ export function bereinige(roh) {
   const ganz = (x, von, bis) => (Number.isInteger(x) && x >= von && x <= bis ? x : undefined);
   const paare = (x, fn) => Object.fromEntries(Object.entries(objekt(x)).filter(([id]) => istId(id)).map(([id, w]) => [id, fn(objekt(w))]).filter(([, w]) => w));
   const neu = JSON.parse(JSON.stringify(STANDARD));
-  for (const k of ['linkshaender', 'absteigend', 'lohnt', 'nurFavoriten', 'komboAbsteigend']) neu[k] = roh[k] === true;
+  for (const k of ['linkshaender', 'absteigend', 'lohnt', 'nurFavoriten', 'komboAbsteigend', 'deckAbsteigend', 'deckLieferbar']) neu[k] = roh[k] === true;
   if (istId(roh.kategorie)) neu.kategorie = roh.kategorie;
   if (['effekt', 'lernzeit'].includes(roh.sortierung)) neu.sortierung = roh.sortierung;
   if (['effekt', 'lernzeit'].includes(roh.komboSortierung)) neu.komboSortierung = roh.komboSortierung;
@@ -105,6 +107,10 @@ export function bereinige(roh) {
   if ([15, 30, 60].includes(roh.autoSchritt)) neu.autoSchritt = roh.autoSchritt;
   neu.tempo = ganz(roh.tempo, 40, 160) ?? 80;
   if ([4, 16].includes(roh.schlaege)) neu.schlaege = roh.schlaege;
+  if (['liste', 'vier'].includes(roh.deckAnsicht)) neu.deckAnsicht = roh.deckAnsicht;
+  if (['seltenheit', 'optik', 'name'].includes(roh.deckSortierung)) neu.deckSortierung = roh.deckSortierung;
+  if (['alle', 'trip', 'loch', 'illusion', 'holo'].includes(roh.deckVisuell)) neu.deckVisuell = roh.deckVisuell;
+  if (typeof roh.deckMarke === 'string') neu.deckMarke = roh.deckMarke.slice(0, 60);
   neu.gesichert = zeit(roh.gesichert) ?? null;
   return neu;
 }

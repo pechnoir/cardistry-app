@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { findeWeg } from '../js/kombos.js';
 import { videoVon } from '../js/video.js';
+import { ARTEN } from '../js/decks.js';
 import { fuerHand, istSeitenwort } from '../js/text.js';
 
 const wurzel = new URL('../', import.meta.url);
@@ -97,8 +98,8 @@ for (const u of lies('data/uebergaenge.json')) {
 // Zwischen welchen Skills fehlt noch ein erklärter Weg?
 const uebergaenge = lies('data/uebergaenge.json');
 for (const b of skills) {
-  const ohne = skills.filter((a) => !a.nurVideo && findeWeg(a.id, b.id, { skills, uebergaenge }) === null).map((a) => a.name);
-  if (ohne.length && !b.startHinweis && !b.nurVideo) hinweise.push(`${b.id}: Umgreifen fehlt von ${ohne.join(', ')}`);
+  const ohne = skills.filter((a) => findeWeg(a.id, b.id, { skills, uebergaenge }) === null).map((a) => a.name);
+  if (ohne.length && !b.startHinweis) hinweise.push(`${b.id}: Umgreifen fehlt von ${ohne.join(', ')}`);
 }
 
 const kombos = lies('data/kombos.json');
@@ -110,7 +111,7 @@ for (const k of kombos) {
   if (!['klassiker', 'vorschlag'].includes(k.art)) melde(k, 'art muss "klassiker" oder "vorschlag" sein');
   for (const id of k.skills) if (!ids.has(id)) melde(k, `Skill "${id}" gibt es nicht`);
   k.skills.slice(1).forEach((id, i) => {
-    if ([id, k.skills[i]].some((x) => skills.find((s) => s.id === x)?.nurVideo) || skills.find((s) => s.id === id)?.startHinweis) return;
+    if (skills.find((s) => s.id === id)?.startHinweis) return;
     if (findeWeg(k.skills[i], id, { skills, uebergaenge }) === null) melde(k, `zwischen ${k.skills[i]} und ${id} fehlt ein Übergang`);
   });
 }
@@ -159,6 +160,26 @@ for (const u of ursachen) {
     for (const d of [b.datei, b.dateiLinkshaender].filter(Boolean)) pruefeDatei(u, d);
   }
 }
+const { shops, decks, stand } = lies('data/decks.json');
+if (new Set(decks.map((d) => d.id)).size !== decks.length) probleme.push('Eine id kommt bei den Decks doppelt vor.');
+if (Number.isNaN(Date.parse(stand))) probleme.push('Decks: "stand" muss ein Datum sein, zum Beispiel "2026-12-27"');
+for (const d of decks) {
+  if (!/^[a-z0-9-]+$/.test(d.id)) melde(d, 'id nur aus Kleinbuchstaben, Zahlen und Bindestrichen');
+  for (const w of ['seltenheit', 'optik']) if (!Number.isInteger(d[w]) || d[w] < 1 || d[w] > 5) melde(d, `${w} muss eine ganze Zahl von 1 bis 5 sein`);
+  if (d.visuell && (!d.visuell.length || d.optik < 4)) melde(d, '"visuell" braucht mindestens eine Art und optik ab 4');
+  for (const v of d.visuell ?? []) if (!ARTEN[v]) melde(d, `unbekannte Art "${v}"`);
+  if (!d.marke) melde(d, 'marke fehlt');
+  for (const t of [d.kurz, d.beschreibung]) pruefeText(d, t);
+  pruefeDatei(d, d.bild);
+  if (!d.angebote.length) melde(d, 'braucht mindestens ein Angebot');
+  for (const a of d.angebote) {
+    if (!shops[a.shop]) melde(d, `Shop "${a.shop}" gibt es nicht`);
+    if (!(a.preis > 0)) melde(d, 'preis muss eine Zahl über 0 sein');
+    if (!/^https:\/\//.test(a.url)) melde(d, 'Kauflink muss mit https:// beginnen');
+  }
+  for (const v of d.videos) if (!videoVon(v.url)) melde(d, `YouTube-Link nicht erkannt: ${v.url}`);
+}
+for (const [id, s] of Object.entries(shops)) if (!['EUR', 'USD'].includes(s.waehrung) || !Number.isFinite(s.versand ?? s.annahme)) probleme.push(`Shop ${id}: braucht waehrung (EUR oder USD) und versand oder annahme`);
 const raenge = lies('data/raenge.json');
 if (raenge[0]?.ab !== 0 || raenge.some((r, i) => !r.name || !Number.isInteger(r.ab) || (i && r.ab <= raenge[i - 1].ab))) probleme.push('Ränge: Der erste beginnt bei 0, danach muss "ab" immer größer werden.');
 if (lies('data/lernstufen.json').length !== 4) probleme.push('Es müssen genau vier Lernstufen sein.');
@@ -168,4 +189,4 @@ if (probleme.length) {
   process.exit(1);
 }
 if (hinweise.length) console.log(`Hinweise:\n${hinweise.join('\n')}`);
-console.log(`Alles in Ordnung: ${skills.length} Skills, ${kombos.length} Kombos, ${lexikon.length} Lexikon-Einträge, ${symptome.length} Symptome und ${ursachen.length} Ursachen geprüft.`);
+console.log(`Alles in Ordnung: ${skills.length} Skills, ${kombos.length} Kombos, ${lexikon.length} Lexikon-Einträge, ${symptome.length} Symptome, ${ursachen.length} Ursachen und ${decks.length} Decks geprüft.`);

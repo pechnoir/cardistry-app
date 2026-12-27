@@ -16,6 +16,7 @@ export const TABS = [
   { id: 'ueben', name: 'Üben', bild: symbol('<path d="M20 12a8 8 0 1 1-2.4-5.7M20 3.5v4h-4"/><path d="m9 12.2 2.2 2.2 4-4.4"/>') },
   { id: 'kombos', name: 'Kombos', bild: symbol('<circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M8 11 16 7M8 13l8 4"/>') },
   { id: 'lexikon', name: 'Lexikon', bild: symbol('<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5v13"/>') },
+  { id: 'decks', name: 'Decks', bild: symbol('<rect x="6" y="3.5" width="12" height="17" rx="2.2"/><circle cx="12" cy="12" r="2.8"/><path d="M9 6.5v.1M15 17.4v.1"/>') },
   { id: 'profil', name: 'Profil', bild: symbol('<circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 19.5c.9-3.6 3.7-5.4 7.2-5.4s6.3 1.8 7.2 5.4"/>') },
 ];
 
