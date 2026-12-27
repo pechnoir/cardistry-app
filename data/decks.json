@@ -198,6 +198,7 @@
     "beschreibung": "Gedruckt wurden 7.500 Decks. Die Rückseite stammt von Daniel Schneider. Heute gibt es sie fast nur noch bei Sammlern.",
     "fotos": [{"url": "https://collectionplayingcards.com/wp-content/uploads/2021/04/fdfd.jpg", "shop": "collection", "frei": true}, {"url": "https://rareplayingcards.com/cdn/shop/products/orbit-v3-1.jpg?v=1509918317&width=500", "shop": "rare", "frei": true}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 93.95, "url": "https://www.paperdecks.com/products/orbit-v3-playing-cards", "ausverkauft": true},
       {"shop": "collection", "preis": 148.7, "url": "https://collectionplayingcards.com/playing-cards/orbit-v3/"},
       {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/orbit-v3", "ausverkauft": true}
     ],
@@ -208,6 +209,7 @@
     "beschreibung": "Eines der gesuchten älteren Orbit-Decks. Der Ring bleibt beim Drehen stehen, die Bahnen kreisen darum.",
     "fotos": [{"url": "https://collectionplayingcards.com/wp-content/uploads/2021/04/h5.jpg", "shop": "collection", "frei": true}, {"url": "https://rareplayingcards.com/cdn/shop/products/orbit-v4-1.jpg?v=1515079438&width=500", "shop": "rare", "frei": true}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 56.95, "url": "https://www.paperdecks.com/products/orbit-v4-playing-cards"},
       {"shop": "rare", "preis": 85.0, "url": "https://rareplayingcards.com/products/orbit-v4"},
       {"shop": "collection", "preis": 109.9, "url": "https://collectionplayingcards.com/playing-cards/orbit-v4-playing-cards/"}
     ],
@@ -218,6 +220,7 @@
     "beschreibung": "Die Ausgabe von 2018. Je nach Händler schwankt der Preis stark, ein Vergleich lohnt sich.",
     "fotos": [{"url": "https://zaubern.org/wp-content/uploads/2020/11/orbit-v5-spielkarten.png", "shop": "zaubern"}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 28.95, "url": "https://www.paperdecks.com/products/orbit-v5-playing-cards"},
       {"shop": "collection", "preis": 19.99, "url": "https://collectionplayingcards.com/playing-cards/orbit-v5-playing-cards/"},
       {"shop": "zaubern", "preis": 39.99, "url": "https://zaubern.org/produkt/orbit-v5/", "ausverkauft": true},
       {"shop": "rare", "preis": 45.0, "url": "https://rareplayingcards.com/products/orbit-v5", "ausverkauft": true}
@@ -229,6 +232,7 @@
     "beschreibung": "Von der V6 wurden 23.000 Stück gedruckt. Trotzdem ist sie inzwischen schwer zu finden.",
     "fotos": [{"url": "https://zaubern.org/wp-content/uploads/2020/11/orbit-v6-spielkarten.png", "shop": "zaubern"}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/orbit-v6-playing-cards", "ausverkauft": true},
       {"shop": "collection", "preis": 66.7, "url": "https://collectionplayingcards.com/playing-cards/orbit-v6-playing-cards/"},
       {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/orbit-v6", "ausverkauft": true},
       {"shop": "zaubern", "preis": 39.99, "url": "https://zaubern.org/produkt/orbit-v6/", "ausverkauft": true}
@@ -242,6 +246,7 @@
     "beschreibung": "Das Deck ist markiert, man kann die Karte also an der Rückseite erkennen. Es soll nicht nachgedruckt werden.",
     "fotos": [{"url": "https://zaubern.org/wp-content/uploads/imported/Orbit-V7-Seventh-Edtion-Spielkarten-Pokergre-Deck-USPCC-Custom-Limited-Edition-fr-Kardistrie-und-Kartenmagie-B07X3YSM85.jpg", "shop": "zaubern"}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/orbit-v7-playing-cards"},
       {"shop": "zaubern", "preis": 29.95, "url": "https://zaubern.org/produkt/orbit-v7/"},
       {"shop": "collection", "preis": 65.94, "url": "https://collectionplayingcards.com/playing-cards/orbit-v7-playing-cards/"},
       {"shop": "rare", "preis": 22.0, "url": "https://rareplayingcards.com/products/orbit-v7", "ausverkauft": true}
@@ -316,6 +321,7 @@
     "beschreibung": "Ein buntes Gemeinschaftsdeck mit der Cannabis-Marke Squintz. 10.000 Stück, gedruckt bei Cartamundi.",
     "fotos": [{"url": "https://www.spielkartenshop.com/cdn/shop/files/squintzplayingcards1jpg-212446.jpg?v=1795067597&width=500", "shop": "spielkartenshop", "frei": true}, {"url": "https://thejokerhouse.com/7905-large_default/orbit-squintz.jpg", "shop": "jokerhouse"}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 14.95, "url": "https://www.paperdecks.com/products/orbit-x-squintz-ship-later-this-week"},
       {"shop": "jokerhouse", "preis": 15.99, "url": "https://thejokerhouse.com/de/spielkarten/1852-orbit-squintz.html"},
       {"shop": "spielkartenshop", "preis": 16.99, "url": "https://www.spielkartenshop.com/products/orbit-squintz-playing-cards"},
       {"shop": "pcd", "preis": 16.99, "url": "https://playingcarddecks.com/products/orbit-squintz-playing-cards"},
@@ -328,6 +334,7 @@
     "beschreibung": "Aus der Perspective-Reihe der Virts. Die Dreiecke setzen sich beim Drehen immer neu zusammen.",
     "fotos": [{"url": "https://www.spielkartenshop.com/cdn/shop/files/v1frontpng-161686.png?v=1767815343&width=500", "shop": "spielkartenshop", "frei": true}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/virtuoso-p1-cards", "ausverkauft": true},
       {"shop": "collection", "preis": 22.42, "url": "https://collectionplayingcards.com/playing-cards/virtuoso-p1/"},
       {"shop": "rare", "preis": 24.0, "url": "https://rareplayingcards.com/products/virtuoso-p1-playing-cards-limited-edition"},
       {"shop": "zaubern", "preis": 29.95, "url": "https://zaubern.org/produkt/virtuoso-p1/"},
@@ -343,6 +350,7 @@
     "beschreibung": "Die Formen sind von echten Cardistry-Bewegungen abgeleitet. Eine der gesuchten älteren Ausgaben.",
     "fotos": [{"url": "https://www.spielkartenshop.com/cdn/shop/files/virts2015png-169433.png?v=1767817378&width=500", "shop": "spielkartenshop", "frei": true}, {"url": "https://rareplayingcards.com/cdn/shop/products/virtuoso-ss15-1.jpg?v=1511180458&width=500", "shop": "rare", "frei": true}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 56.95, "url": "https://www.paperdecks.com/products/virtuoso-ss15-playing-cards", "ausverkauft": true},
       {"shop": "spielkartenshop", "preis": 99.99, "url": "https://www.spielkartenshop.com/products/virtuoso-spring-summer-2015-cardistry-deck"},
       {"shop": "rare", "preis": 45.0, "url": "https://rareplayingcards.com/products/virtuoso", "ausverkauft": true}
     ],
@@ -356,6 +364,7 @@
     "beschreibung": "Klare Linien und große Flächen. Fächer und Spreads bekommen dadurch ein eigenes Muster.",
     "fotos": [{"url": "https://www.spielkartenshop.com/cdn/shop/files/virtuoso2016png-169397.png?v=1767817397&width=500", "shop": "spielkartenshop", "frei": true}, {"url": "https://collectionplayingcards.com/wp-content/uploads/2018/12/virtuoso-frente.jpg", "shop": "collection", "frei": true}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 44.95, "url": "https://www.paperdecks.com/products/virtuoso-ss16-playing-cards", "ausverkauft": true},
       {"shop": "spielkartenshop", "preis": 79.99, "url": "https://www.spielkartenshop.com/products/virtuoso-spring-summer-2016-cardistry-deck"},
       {"shop": "collection", "preis": 90.37, "url": "https://collectionplayingcards.com/playing-cards/virtuoso-spring-summer-2016-2/"}
     ],
@@ -369,6 +378,7 @@
     "beschreibung": "Die Winterausgabe 2017 der Virts. Sie wird noch vereinzelt zu sehr unterschiedlichen Preisen verkauft.",
     "fotos": [{"url": "https://www.spielkartenshop.com/cdn/shop/files/virts2017png-169425.png?v=1767817407&width=500", "shop": "spielkartenshop", "frei": true}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 21.95, "url": "https://www.paperdecks.com/products/virtuoso-fw17-playing-cards", "ausverkauft": true},
       {"shop": "collection", "preis": 25.04, "url": "https://collectionplayingcards.com/playing-cards/virtuoso-fall-winter-2017-deck/"},
       {"shop": "spielkartenshop", "preis": 39.99, "url": "https://www.spielkartenshop.com/products/virtuoso-fall-winter-2017-cardistry-deck"},
       {"shop": "zaubern", "preis": 55.99, "url": "https://zaubern.org/produkt/virtuoso-fw17/"},
@@ -395,6 +405,7 @@
     "beschreibung": "Zach Mueller brachte sie nach dem roten Fontaine heraus. Es gab 5.000 Stück, sie waren zuletzt ausverkauft.",
     "fotos": [{"url": "https://rareplayingcards.com/cdn/shop/products/blue-fontaine-1.jpg?v=1612095767&width=500", "shop": "rare", "frei": true}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 46.95, "url": "https://www.paperdecks.com/products/blue-fontaine-playing-cards", "ausverkauft": true},
       {"shop": "rare", "preis": 35.0, "url": "https://rareplayingcards.com/products/blue-fontaine", "ausverkauft": true}
     ],
     "videos": [],
@@ -465,6 +476,7 @@
     "beschreibung": "Eine offizielle Zusammenarbeit mit 10.000 Stück Auflage.",
     "fotos": [{"url": "https://zaubern.org/wp-content/uploads/2021/04/fontaine-pink-panther-playing-card.png", "shop": "zaubern"}, {"url": "https://playingcarddecks.com/cdn/shop/files/img427_d1054a0e-8a50-4e2b-8ed2-8751d761c0fc.jpg?v=1694407214&width=500", "shop": "pcd"}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/fontaine-pink-panther-playing-cards", "ausverkauft": true},
       {"shop": "zaubern", "preis": 39.99, "url": "https://zaubern.org/produkt/fontaine-pink-panther/"},
       {"shop": "pcd", "preis": 24.99, "url": "https://playingcarddecks.com/products/fontaine-pink-panther-playing-cards-uspcc", "ausverkauft": true}
     ],
@@ -650,6 +662,7 @@
     "beschreibung": "Dealersgrip ist eine kleine Marke, deren Decks ganz auf Cardistry-Videos ausgelegt sind. Dieses hier ist hell und klar gegliedert.",
     "fotos": [{"url": "https://rareplayingcards.com/cdn/shop/products/DealersGripOffworldplayingcards_8b7c13e1-c13d-4e84-9e9c-29ab53733ea7.jpg?v=1675872491&width=500", "shop": "rare"}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 21.95, "url": "https://www.paperdecks.com/products/dealergrip-offworld", "ausverkauft": true},
       {"shop": "rare", "preis": 30.0, "url": "https://rareplayingcards.com/products/offworld-playing-cards-by-dealersgrip"}
     ],
     "videos": [
@@ -661,6 +674,7 @@
     "beschreibung": "Die Formen sind von Prismen und Leuchtturm-Linsen abgeleitet. In Bewegung entstehen Lichtkanten in Blau, Gelb und Türkis.",
     "fotos": [{"url": "https://rareplayingcards.com/cdn/shop/products/GLISKPlayingcards_b6396f4e-5239-4598-85d3-9f33b9384c5a.jpg?v=1675872518&width=500", "shop": "rare"}],
     "angebote": [
+      {"shop": "paperdecks", "preis": 23.95, "url": "https://www.paperdecks.com/products/dealersgrip-glisk", "ausverkauft": true},
       {"shop": "dealersgrip", "preis": 18.0, "url": "https://dealersgrip.com/kiosk/p/glisk"},
       {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/glisk-playing-cards-by-dealersgrip"}
     ],
@@ -1385,6 +1399,7 @@
       {"url": "https://deckita.com/cdn/shop/files/IMG_1984.jpg?v=1770389098&width=500", "shop": "deckita"}
     ],
     "angebote": [
+      {"shop": "paperdecks", "preis": 29.95, "url": "https://www.paperdecks.com/products/dealersgrip-plateau", "ausverkauft": true},
       {"shop": "deckita", "preis": 30.95, "url": "https://deckita.com/products/plateau"}
     ],
     "videos": [],
@@ -1638,6 +1653,1655 @@
     ],
     "angebote": [
       {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/harajuku", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "henry-sally", "name": "Henry & Sally", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "Zwei Bierfreunde mit langen Nasen, bunt und frech gezeichnet.",
+    "beschreibung": "Die Figuren stammen von Keith Shore, der auch die Etiketten der dänischen Brauerei Mikkeller zeichnet. Ein Deck zum Schmunzeln.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/henry-sally-mikkeller-playing-cards-pull-tab_png.webp?v=1796739586&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/henry-sally-mikkeller-playing-cards-yellow_png.webp?v=1796739272&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 19.95, "url": "https://www.paperdecks.com/products/henry-sally-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "mondrian", "name": "Mondrian", "marke": "Art of Play", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Rot, Blau, Gelb und schwarze Linien wie auf einem Mondrian-Bild.",
+    "beschreibung": "Sechzehn Werke des Malers wurden auf Kartengröße gebracht. Im Fächer setzen sich die Farbfelder immer neu zusammen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/mondrian-playing-cards-box-crop_png.avif?v=1796819619&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/mondrian-playing-cards-spread-2_png.avif?v=1796738964&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/mondrian-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sm-brutalist-red", "name": "Smoke & Mirrors Brutalist Rot", "marke": "Dan and Dave", "seltenheit": 5, "optik": 2,
+    "kurz": "Kräftiges Rot mit großem DD-Zeichen und viel Fläche.",
+    "beschreibung": "Vorbild sind Betonbauten mit klaren Kanten. Nummerierte Kleinauflage von 288 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/red_png.jpg?v=1796737567&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-12-08at13.46.20.png?v=1796737615&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/s-m-brutalist-edition-red-playing-card"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sm-brutalist-blue", "name": "Smoke & Mirrors Brutalist Blau", "marke": "Dan and Dave", "seltenheit": 5, "optik": 2,
+    "kurz": "Dieselbe klare Form in dunklem Blau.",
+    "beschreibung": "Das blaue Gegenstück zur roten Ausgabe, ebenfalls 288 nummerierte Decks.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/smoke-mirrors-brutalist-colors_14700936-1e5d-4628-9097-a1dcda82a089.png?v=1796737063&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/royal-flush-landscape_png_7ccef9f4-1fcd-4430-9827-414fd8a377a1.jpg?v=1796736888&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/s-m-brutalist-edition-blue-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "dd-steamboat-black", "name": "Steamboat Schwarz", "marke": "Dan and Dave", "seltenheit": 3, "optik": 2,
+    "kurz": "Alter Raddampfer vorn, kleines Muster ohne Rand hinten.",
+    "beschreibung": "Eine Hommage an die alten Steamboat-Karten. 2.500 Stück auf dünnem Karton von der USPCC.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-12-06at17.48.27.png?v=1796579641&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-12-06at17.48.33.png?v=1796579689&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 21.95, "url": "https://www.paperdecks.com/products/d-d-steamboat-black-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "monarchs-winter", "name": "Monarchs Winter Edition", "marke": "theory11", "seltenheit": 3, "optik": 3,
+    "kurz": "Mattschwarz mit eisblauer Metallfolie.",
+    "beschreibung": "Das bekannte Monarchs-Muster in kalten Farben. Die blaue Folie glänzt auf jeder Rückseite.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Monarch-Winter-04.jpg?v=1796578977&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/monarch-winter_thumb_2.jpg?v=1796578976&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 26.95, "url": "https://www.paperdecks.com/products/monarchs-winter-edition-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-cell", "name": "Fontaine Cell", "marke": "Fontaine", "seltenheit": 3, "optik": 3,
+    "kurz": "Orange und Braun, geformt wie Zellen unter dem Mikroskop.",
+    "beschreibung": "Das lange Fontaine-f läuft mitten durch das Muster. 3.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/cell-back_png.webp?v=1796388216&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/cell-front_png.avif?v=1796388151&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 14.95, "url": "https://www.paperdecks.com/products/fontaine-cell-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-pimlico", "name": "Fontaine Pimlico", "marke": "Fontaine", "seltenheit": 3, "optik": 3,
+    "kurz": "Gelbe Blumen auf Schwarz mit rotem f.",
+    "beschreibung": "Sehr kräftige Farben, die auch aus der Ferne auffallen. 2.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/pimlico-back_png.avif?v=1796387110&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/fontaine-fantasies-pimlico-playing-cards_jpg.webp?v=1796387140&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 26.95, "url": "https://www.paperdecks.com/products/fontaine-pimlico-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-decoder", "name": "Fontaine Decoder", "marke": "Fontaine", "seltenheit": 3, "optik": 3,
+    "kurz": "Rotes Wirrwarr aus Schrift, wie ein Bild für eine Decoder-Brille.",
+    "beschreibung": "Das f versteckt sich im Muster. 3.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/decoder-back_cacea98a-7a20-486e-861e-6d356fbd8dcb_png.avif?v=1796385271&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/decoder-front_fc914ead-a8ca-469c-ad57-768e6562bbeb_png.avif?v=1796385327&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 17.95, "url": "https://www.paperdecks.com/products/fontaine-decoder-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-brain-dead-v2", "name": "Fontaine Brain Dead V2", "marke": "Fontaine", "seltenheit": 2, "optik": 3,
+    "kurz": "Schwarz-weiß gekritzelt, mit einem Kopf auf der Schachtel.",
+    "beschreibung": "Zusammenarbeit mit der Modemarke Brain Dead. 5.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/bds-back_png.avif?v=1796385406&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/bds-front_png.avif?v=1796385444&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 27.95, "url": "https://www.paperdecks.com/products/fontaine-brain-dead-v2-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-discovery", "name": "Fontaine Discovery", "marke": "Fontaine", "seltenheit": 3, "optik": 3,
+    "kurz": "Knallgelb mit einem Bild wie aus einem alten Kinderbuch.",
+    "beschreibung": "In der Mitte sitzt ein bunt gemaserter Kreis, der bei Drehungen gut zu sehen ist. 2.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/discovery-back_png.webp?v=1796349080&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/discovery-front_png.webp?v=1796349123&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/fontaine-discovery-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "small-things-grow", "name": "Small Things Grow", "marke": "Small Wonder", "seltenheit": 5, "optik": 4, "visuell": ["trip"],
+    "kurz": "Ein Trickfilm, der beim Durchblättern wächst.",
+    "beschreibung": "Gezeichnet von Alex Khabbazi. Die Bewegung läuft über das ganze Deck. 350 nummerierte Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Final6-01_webp.jpg?v=1796308168&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/small-things-grow-playing-cards_jpg.webp?v=1796308300&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 64.95, "url": "https://www.paperdecks.com/products/small-things-grow-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "aladdin-anyone", "name": "Aladdin x Anyone", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 2,
+    "kurz": "Ein Klassiker aus Asien, neu aufgelegt.",
+    "beschreibung": "Das alte Aladdin-1001-Muster auf dünnem Karton. Laut Shop macht die Druckfarbe die Karten besonders glatt. 2.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/1001-aladdin-anyone-1.jpg?v=1790379509&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/1001-aladdin-anyone-9.jpg?v=1790379435&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/aladdin-x-anyone-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "base-foil-ocean", "name": "Base Foil Ocean", "marke": "Missing New York", "seltenheit": 3, "optik": 3,
+    "kurz": "Glitzerndes Blau mit großem Schriftzug.",
+    "beschreibung": "Die Marke gibt drei Größen an: 87, 93 und 100 Prozent. Bei der Recherche gab es nur noch die kleinste.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-09-11at16.26.21.png?v=1789142561&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 14.95, "url": "https://www.paperdecks.com/products/base-foil-ocean-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "missing-spring", "name": "Spring", "marke": "Missing New York", "seltenheit": 3, "optik": 5, "visuell": ["trip"],
+    "kurz": "Ein Card Spring, der sich beim Durchblättern bewegt.",
+    "beschreibung": "Die Rückseiten ergeben zusammen einen kleinen Film. Auch in kleineren Größen gedacht.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/spring-playing-cards-1.jpg?v=1789137318&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/spring-playing-cards-2.jpg?v=1789137319&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/spring-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "above-the-radar", "name": "Above the Radar", "marke": "Missing New York", "seltenheit": 4, "optik": 3,
+    "kurz": "Rot-schwarze Bilder zum Jubiläum eines Cardistry-Videos.",
+    "beschreibung": "Fünf Jahre nach „Above the Radar“ erschienen, 555 Stück. Die Schachtel hat geprägte Schrift.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-09-11at15.25.21.png?v=1789137018&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-09-11at15.25.27.png?v=1789136878&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/above-the-radar-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "missing-found", "name": "Found", "marke": "Missing New York", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Lauter bunte Fundstücke auf Weiß.",
+    "beschreibung": "Die Bilder entstanden aus gefundenen Gegenständen. Im Fächer wird daraus ein Konfettistreifen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/found-playing-cards-by-missing-1.jpg?v=1789136474&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/found.webp?v=1789136418&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/missing-found-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "missing-mind-52", "name": "Mind 52", "marke": "Missing New York", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Hirnwindungen auf der Rückseite, im Fächer erscheint ein Schriftzug.",
+    "beschreibung": "Gemacht mit Smooth Writing und silberner Metallfarbe. 1.000 Stück, dazu 200 mit vergoldetem Rand.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/mind52-playing-cards-by-missing-2.jpg?v=1789136257&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/mind52-back.webp?v=1789136257&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/missing-mind-52-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "echo-redux", "name": "Echo Redux", "marke": "lotusinhand", "seltenheit": 4, "optik": 3,
+    "kurz": "Schwarz mit einem weißen Ring in der Mitte.",
+    "beschreibung": "Ganz reduziert: Der Ring zeigt dir bei jeder Drehung den Mittelpunkt. 666 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-0003.webp?v=1787838789&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-0005.webp?v=1787838864&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/echo-redux-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-v7-parallel", "name": "Orbit V7 Parallel", "marke": "Orbit", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Hellblau und Rosa mit dem typischen Orbit-Kreis.",
+    "beschreibung": "Die seltenere Farbe der V7. Der Kreis läuft im Fächer zu einem breiten Ring zusammen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9969.webp?v=1787764851&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9968.webp?v=1787764874&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 37.95, "url": "https://www.paperdecks.com/products/orbit-v7-parallel-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "echo-niagara", "name": "1:51 Echo Niagara", "marke": "lotusinhand", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Ringe wie auf einer Wasseroberfläche.",
+    "beschreibung": "Die Linien laufen von der Mitte nach außen. 691 Stück, gedruckt in Taiwan.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9963.webp?v=1787763904&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9962.webp?v=1787763875&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 37.95, "url": "https://www.paperdecks.com/products/1-51-echo-niagara-edition-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-carrots", "name": "Fontaine Carrots", "marke": "Fontaine", "seltenheit": 3, "optik": 3,
+    "kurz": "Leuchtendes Orange, zusammen mit der Marke Carrots.",
+    "beschreibung": "Die erste Ausgabe dieser Zusammenarbeit. Eine Neuauflage steht hier unter Carrots V2.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9956.png?v=1787763237&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9960.webp?v=1787763208&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/fontaine-carrots-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-watermelon", "name": "Fontaine Watermelon", "marke": "Fontaine", "seltenheit": 3, "optik": 2,
+    "kurz": "Wassermelonenrot mit weißem f.",
+    "beschreibung": "Einfache Fläche, klares Zeichen: So sieht man jeden Cut. 2.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9952.webp?v=1787762751&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9953.webp?v=1787762684&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 29.95, "url": "https://www.paperdecks.com/products/fontaine-watermelon-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-grey-checks", "name": "Anyone Grey Checks", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Graues Schachbrett ohne Rand.",
+    "beschreibung": "Die Kästchen fließen beim Fächern ineinander. Gedruckt von der USPCC.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/13157418_jpeg.webp?v=1787052403&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot-2023-08-11-at-13-35-35-Anyone-Worldwide-Grey-Checkerboard.png?v=1787052370&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 23.95, "url": "https://www.paperdecks.com/products/anyone-grey-checks-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "red-camp", "name": "Red Camp", "marke": "Art of Play", "seltenheit": 3, "optik": 2,
+    "kurz": "Rotes Deck für Lagerfeuer und Rucksack.",
+    "beschreibung": "Eine Zusammenarbeit mit Bradley Mountain und 1924. Die Zeichen erinnern an alte Campingschilder.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/bradley_mountain_camp_playing_cards_1_jpg.webp?v=1787052124&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/12546649_1024x1024_2x_86b3a01d-9a72-4653-a0d4-fc69a9577d0e.webp?v=1787052102&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 27.95, "url": "https://www.paperdecks.com/products/red-camp-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "peelers-v4", "name": "Peelers V4", "marke": "Riffle Shuffle", "seltenheit": 3, "optik": 3,
+    "kurz": "Zwei Bananen auf Blau, verpackt in einer Holzkiste.",
+    "beschreibung": "Die Schachtel sieht aus wie eine Obstkiste. Das Blau ist metallisch.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/peelerv4front_1600x_jpg.webp?v=1786556446&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/peelersv4back-min_1600x_png.webp?v=1786556412&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 12.95, "url": "https://www.paperdecks.com/products/peelers-v4-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-slit-houndstooth", "name": "Anyone Slit Houndstooth", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Hahnentritt in zwei Farben: oben Blau, unten Grün.",
+    "beschreibung": "Weil die Hälften verschieden sind, sieht man sofort, ob sich ein Päckchen gedreht hat.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2026-08-12_at_18.34.27.png?v=1786556184&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/12608836_jpeg.webp?v=1786556109&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 27.95, "url": "https://www.paperdecks.com/products/anyone-slit-houndstooth-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "case-study-10", "name": "Case Study 10", "marke": "Dan and Dave", "seltenheit": 5, "optik": 3,
+    "kurz": "Zwei große Buchstaben auf feinem Raster.",
+    "beschreibung": "Die zehnte Ausgabe einer Reihe von Entwürfen. Nummeriert, nur 288 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-08-02at17.27.19.png?v=1786026528&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-08-02at17.27.14.png?v=1786026483&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/case-study-10-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "eat-extra", "name": "Eat Extra, Eat It Up!", "marke": "Small Wonder", "seltenheit": 5, "optik": 3,
+    "kurz": "Verspielte Früchte, gemalt wie in einem Traum.",
+    "beschreibung": "Die Bilder stammen von Lulu Lin. Jede Schachtel trägt eine Nummer.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-07-30at00.30.57.png?v=1785368695&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-07-30at00.31.01.png?v=1785368696&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 42.95, "url": "https://www.paperdecks.com/products/small-wonder-eat-extra-eat-it-up-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "cardistry-con-2026", "name": "Cardistry-Con 2026", "marke": "Cardistry-Con", "seltenheit": 5, "optik": 3,
+    "kurz": "Das Deck zum Treffen in Kopenhagen.",
+    "beschreibung": "Braune Wellen auf hellem Grund. Nur 250 nummerierte Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_9503.heic?v=1785367500&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_9504.heic?v=1785367582&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 43.95, "url": "https://www.paperdecks.com/products/cardfistry-con-2026-numbered-250"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sm-brutalist-smoke", "name": "Smoke & Mirrors Brutalist Smoke", "marke": "Dan and Dave", "seltenheit": 3, "optik": 2,
+    "kurz": "Rauchgrau mit breitem Streifen und DD-Zeichen.",
+    "beschreibung": "Die Ausgabe der Brutalist-Reihe in ruhigem Grau.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_9462.heic?v=1785366760&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_9461.heic?v=1785366981&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 34.95, "url": "https://www.paperdecks.com/products/s-m-brutalist-standards-smoke", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sepal-orchid", "name": "Sepal Orchid", "marke": "Dealersgrip", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Orangefarbene Orchideen auf dunklem Grün.",
+    "beschreibung": "Erschienen zur Cardistry-Con 2026 in Kopenhagen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_9494.heic?v=1785366279&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_9495.heic?v=1785366181&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 29.95, "url": "https://www.paperdecks.com/products/sepal-orchid-edition-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "lotus-05", "name": "Lotus #05", "marke": "lotusinhand", "seltenheit": 4, "optik": 3,
+    "kurz": "Orange, weiß und mit heißer Folie geprägt.",
+    "beschreibung": "Folie auf beiden Seiten der Karten. 555 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9234.webp?v=1783098641&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9233.webp?v=1783098768&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 37.95, "url": "https://www.paperdecks.com/products/lotus-05-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "artifacts-2", "name": "Artifacts #2", "marke": "Small Wonder", "seltenheit": 5, "optik": 3,
+    "kurz": "Japanische Alltagsdinge, ausgestellt wie im Museum.",
+    "beschreibung": "Der Künstler Nicolas Yuthanan sammelt darauf Töpfe, Vasen und andere übersehene Stücke.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-05-29at12.54.40.png?v=1780062128&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-05-29at12.54.48.png?v=1780062076&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 43.95, "url": "https://www.paperdecks.com/products/small-wonder-artifacts-2-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sticker-fontaine", "name": "Fontaine Sticker", "marke": "Fontaine", "seltenheit": 4, "optik": 3,
+    "kurz": "Schwarz, über und über mit Stickern beklebt.",
+    "beschreibung": "Wild und bunt, trotzdem bleibt das f gut lesbar. 2.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/fontaine-guess-stickers-playing-cards-728068_740x416_jpg.webp?v=1778254983&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/fontaine-guess-stickers-playing-cards-968062_740x416_jpg.webp?v=1778254938&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/sticker-fontaine-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "arctic-lotus", "name": "Arctic Lotus", "marke": "lotusinhand", "seltenheit": 3, "optik": 3,
+    "kurz": "Kühles Blaugrün mit zwei weißen Lotusblüten.",
+    "beschreibung": "Ein stilles Deck. Die beiden Blüten machen Drehungen leicht sichtbar.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-05-08at15.42.33.png?v=1778251593&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/ResizedJokers_1024x1024_2x_947774e6-ba6d-4273-b758-7c0b0f481016.png?v=1778251521&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 27.95, "url": "https://www.paperdecks.com/products/artic-lotus-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-tally-ho", "name": "Anyone x Tally-Ho", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 3,
+    "kurz": "Der klassische Tally-Ho-Kreis mit neuer Schachtel.",
+    "beschreibung": "Laut Shop weckte dieses Muster bei vielen Cardists die Lust am Sammeln.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2026-05-05_at_13.24.03.png?v=1777984266&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-05-05at00.21.42.png?v=1777937296&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/anyone-x-tally-ho-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-runaway-green", "name": "Anyone Runaway World Grün", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Ein Schachbrett, das sich in der Mitte aufzublähen scheint.",
+    "beschreibung": "Die gewölbten Kästchen täuschen das Auge auch dann, wenn die Karte still liegt.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/WEBSITEDISP_00000_749d9fe0-a993-47f2-b436-21f9705ddcaa.jpg?v=1715637090&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Runaway_Green_1024x1024_75b72e73-ad45-4c2b-8444-0e056636d9d6.jpg?v=1788292488&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 82.95, "url": "https://www.paperdecks.com/products/anyone-green-runaway-world-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-korea", "name": "Anyone Korea Souvenir", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 2,
+    "kurz": "Ein Andenken mit der Flagge Südkoreas.",
+    "beschreibung": "Aus der Souvenir-Reihe. Die große weiße Fläche wirkt im Fächer sehr sauber.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-05-01at16.23.50.png?v=1777651076&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-05-01at16.23.46.png?v=1777651612&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 26.95, "url": "https://www.paperdecks.com/products/anyone-korea-souvenir-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "jerrys-rose-gold", "name": "Jerry’s Nugget Monotone Rosé-Gold", "marke": "Jerry’s Nugget", "seltenheit": 3, "optik": 3,
+    "kurz": "Das berühmte Casino-Deck in zartem Rosa.",
+    "beschreibung": "Alles ist in einem Farbton gehalten. 2.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/75319-full_png.webp?v=1777384882&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/75319-alt1_png.webp?v=1777384839&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/jerrys-nugget-rose-gold-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-coral", "name": "Fontaine Coral", "marke": "Fontaine", "seltenheit": 3, "optik": 3,
+    "kurz": "Lila Korallenmuster mit weißem f.",
+    "beschreibung": "Das Muster ist fein, das f bleibt trotzdem klar. 3.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/coral-back_png.webp?v=1777384397&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/coral-front_png.webp?v=1777384361&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 16.95, "url": "https://www.paperdecks.com/products/fontaine-coral-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-slime", "name": "Fontaine Slime", "marke": "Fontaine", "seltenheit": 3, "optik": 3,
+    "kurz": "Neongrün wie Schleim.",
+    "beschreibung": "Mehr Leuchtkraft geht kaum. Auf Videos knallt die Farbe richtig.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DSC02620_png.webp?v=1777384213&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/slime-front_png.webp?v=1777384174&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 23.95, "url": "https://www.paperdecks.com/products/fontaine-slime-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "gatorbacks-silver", "name": "Gatorbacks Silber", "marke": "David Blaine", "seltenheit": 3, "optik": 4, "visuell": ["holo"],
+    "kurz": "Silberne Ranken, die im Licht spiegeln.",
+    "beschreibung": "Metallische Farbe auf dünnem Karton. Das Muster kennt man von den Decks des Zauberers David Blaine.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Silver1_960x_crop_center_e25b697f-80d8-4624-868c-99d3d56a552f.jpg?v=1777208114&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/SIlver2_960x_crop_center_9c2974aa-418f-4532-8282-672c15250336.jpg?v=1777208114&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/silver-gatorbacks-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "gatorbacks-rose", "name": "Gatorbacks Roségold", "marke": "David Blaine", "seltenheit": 3, "optik": 4, "visuell": ["holo"],
+    "kurz": "Dasselbe Rankenmuster in warmem Roségold.",
+    "beschreibung": "Die Schachtel ist tief geprägt. Gedruckt auf dünnem Karton.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/ROSEGOLD10_960x_crop_center_jpg.webp?v=1777207629&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/WhiteLionsExpanded_960x_crop_center_jpg.webp?v=1777207670&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/rose-gold-gatorbacks-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "touch-origins", "name": "Origins", "marke": "Cardistry Touch", "seltenheit": 5, "optik": 3,
+    "kurz": "Das allererste Deck von Cardistry Touch.",
+    "beschreibung": "Rot, Blau und Weiß in wilden Formen. Heute vor allem etwas für Sammler.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/touch.jpg?v=1777051129&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-04-24at18.11.13.png?v=1777051094&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 54.95, "url": "https://www.paperdecks.com/products/cardistry-touch-origins-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-headlong", "name": "Anyone Headlong Into Eternity", "marke": "Anyone Worldwide", "seltenheit": 5, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Enge Ringe, die scheinbar in die Tiefe führen.",
+    "beschreibung": "Gemacht mit dem Künstler B. Thom Stevenson. Bei Drehungen beginnen die Ringe zu flimmern.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-04-16at20.28.18.png?v=1776369277&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-04-16at20.28.02.png?v=1776369309&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 93.95, "url": "https://www.paperdecks.com/products/anyone-headlong-into-eternity-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "virtuoso-ss14", "name": "Virtuoso SS14", "marke": "Virtuoso", "seltenheit": 5, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Blau und Orange in spitzen Flächen.",
+    "beschreibung": "Frühling und Sommer 2014: eines der frühen Decks, die nur für Cardistry entworfen wurden.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-04-16at19.34.33.png?v=1776366487&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-04-16at19.41.33.png?v=1776366249&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 64.95, "url": "https://www.paperdecks.com/products/virtuoso-ss14-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "cardistry-con-2016", "name": "Cardistry-Con 2016", "marke": "Cardistry-Con", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Kreise und Bögen in Rot, Grün und Schwarz.",
+    "beschreibung": "Das Deck zum Treffen in Berlin, gemacht von Art of Play.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-04-16at18.44.40.png?v=1776361574&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-04-16at18.44.57.png?v=1776361524&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 14.95, "url": "https://www.paperdecks.com/products/cardistry-con-2016-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "komorebi-louisiana", "name": "Komorebi Louisiana", "marke": "Komorebi", "seltenheit": 3, "optik": 3,
+    "kurz": "Fast ganz gelb, mit einer umgeknickten Ecke.",
+    "beschreibung": "Die farbige Ecke zeigt dir, wie herum eine Karte liegt. 2.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Louisian-Back_jpg.webp?v=1776361010&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Louisiana-Back_jpg.webp?v=1776361011&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 16.95, "url": "https://www.paperdecks.com/products/komoberi-louisiana-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "touch-offset-orange", "name": "Offset Orange", "marke": "Cardistry Touch", "seltenheit": 3, "optik": 3,
+    "kurz": "Ein Konzept-Deck, bei dem alles leicht verschoben ist.",
+    "beschreibung": "Selbst die Kartensymbole sitzen versetzt. Schwarz, Weiß und Orange.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Cardistry-Cards-OFFSET-ORANGEacopy.webp?v=1776360800&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Cardistry-cards-OFFSET-ORANGE-FRONT1a.webp?v=1776360775&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/offset-cardistry-touch-orange-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "damn-good-7", "name": "Damn Good Cards No. 7", "marke": "Dan and Dave", "seltenheit": 2, "optik": 3,
+    "kurz": "Lange Rauten in Blau und Gold wie auf alter Werbung.",
+    "beschreibung": "Das Wort „Play“ steht nur in eine Richtung. So erkennst du gedrehte Karten.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/dgc-7-box-back_png.webp?v=1774044048&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/dgc-7-pyramid_png.webp?v=1678727552&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 12.95, "url": "https://www.paperdecks.com/products/damn-good-cards-no-7-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "damn-good-1", "name": "Damn Good Cards No. 1", "marke": "Dan and Dave", "seltenheit": 2, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Schwarz-weiße Bögen, die ineinandergreifen.",
+    "beschreibung": "Dünner Karton und normale Bildkarten: gut zum Üben und nicht zu teuer.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/7d16f711d457b251e01c77084a3e388454fcd50fef11468d21c193ae189dca58_png.webp?v=1773951976&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/31d5bfbee0061b0ed94b6593961ee0cbebd5c2422d9fa594b7d547584b64948f_png.webp?v=1773952032&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 12.95, "url": "https://www.paperdecks.com/products/damn-good-cards-no-1-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "case-study-08", "name": "Case Study 08", "marke": "Dan and Dave", "seltenheit": 5, "optik": 3,
+    "kurz": "Schwarze Kreise und rote Formen auf Creme.",
+    "beschreibung": "Sieht aus wie ein Plakat aus den Zwanzigern. 288 nummerierte Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/case-study-version-8.png?v=1771020646&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/case-study-playing-cards-version-8.jpg?v=1771020575&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/case-study-08-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "case-study-07", "name": "Case Study 07", "marke": "Dan and Dave", "seltenheit": 5, "optik": 3,
+    "kurz": "Rot mit zwei großen schwarzen Tropfen.",
+    "beschreibung": "Einfach und sehr gut zu erkennen. 288 nummerierte Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/case-study-version-7.png?v=1769973191&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/splay.jpg?v=1769973221&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/case-study-07-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "case-study-06", "name": "Case Study 06", "marke": "Dan and Dave", "seltenheit": 5, "optik": 3,
+    "kurz": "Feine Linien wie auf einem Bauplan.",
+    "beschreibung": "Die Buchstaben D sind in Rechtecke und Bögen zerlegt. 288 nummerierte Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/case-study-version6.png?v=1764354313&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/case-study-06-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "case-study-05", "name": "Case Study 05", "marke": "Dan and Dave", "seltenheit": 5, "optik": 3,
+    "kurz": "Zwei riesige Zeichen, eins auf dem Kopf.",
+    "beschreibung": "Schwarz auf Creme und sehr kräftig. 288 nummerierte Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/case-study-version5.png?v=1762647771&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/case-study-joker2_74db73d1-1874-4de0-beca-65a19083243b.png?v=1762647771&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/case-study-05-playing-card"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-bleed-logo", "name": "Anyone Bleed Logo", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Schwarze Flächen, die zusammen ein Logo ergeben.",
+    "beschreibung": "Legst du die Karten aneinander, entsteht ein großes Bild. 500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/BackDesign_3261b4e4-e077-4a33-8756-efc55441b30e.jpg-2.webp?v=1768306885&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Deck_jpg.webp?v=1768306960&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 43.95, "url": "https://www.paperdecks.com/products/anyone-bleed-logo-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-benjamin-edgar-v2", "name": "Anyone x Benjamin Edgar V2", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Schachbrett mit einem einzigen roten Feld.",
+    "beschreibung": "Dem roten Punkt kannst du bei jeder Drehung mit den Augen folgen. 500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-12-24at17.28.32.png?v=1766671540&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Boxv2_jpg.webp?v=1766671540&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/anyone-benjamin-edgar-v2-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-sesame-street", "name": "Fontaine Sesamstraße", "marke": "Fontaine", "seltenheit": 3, "optik": 2,
+    "kurz": "Bibo, Elmo und die anderen auf der Schachtel.",
+    "beschreibung": "Die Rückseite ist schlicht grün mit weißem f. 3.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/sesame-front.png?v=1766224485&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/sesame-back.png?v=1766224411&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 16.95, "url": "https://www.paperdecks.com/products/fontaine-sesame-street-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "69-atlantic", "name": "69 Atlantic", "marke": "69 Atlantic", "seltenheit": 3, "optik": 3,
+    "kurz": "Gold auf Schwarz im Stil der Zwanzigerjahre.",
+    "beschreibung": "Klare Linien und eine große 69. 1.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/69-atlantic-playing-cards-back_png.webp?v=1765489688&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/69-atlantic-playing-cards-box-front_png.webp?v=1765489560&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/69-atlantic-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "eames-starburst-red", "name": "Eames Starburst Rot", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "Ein weißer Stern auf Rot.",
+    "beschreibung": "Entstanden mit dem Büro der Designer Charles und Ray Eames. Der Stern sitzt genau in der Mitte.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/Eames_Back.png?v=1708798363&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/image_c7ddebe1-4fcc-481c-b472-4fe7445dd405.webp?v=1708799031&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 21.95, "url": "https://www.paperdecks.com/products/eames-x-art-of-play-starburst-red-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "cabinetarium", "name": "Cabinetarium", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "55 Zeichnungen voller seltsamer Wesen.",
+    "beschreibung": "Armando Veve hat jede Karte von Hand gezeichnet. Eher zum Anschauen als für schnelle Cuts.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/cabinetarium-tuck-box-front_911e7e20-dc9e-49b5-9bc5-93ad30739c98_1024x1024-3.png?v=1662151560&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/Screenshot2021-01-12at11.58.19.png?v=1631713478&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 26.95, "url": "https://www.paperdecks.com/products/cabinetarium-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "think-big", "name": "Think Big", "marke": "Small Wonder", "seltenheit": 5, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Schwarz-weiße Risse in einer giftgrünen Schachtel.",
+    "beschreibung": "Gemacht mit dem Künstler Julien Jaca. 500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-25at13.23.27.png?v=1764077328&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-25at13.23.51.png?v=1764077283&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 48.95, "url": "https://www.paperdecks.com/products/think-big-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "little-friends", "name": "Say Hello to My Little Friends", "marke": "Small Wonder", "seltenheit": 5, "optik": 3,
+    "kurz": "Kleine Kritzelfiguren und leuchtende Farbflecken.",
+    "beschreibung": "Gemacht mit Aaron Johnson. 500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-25at13.14.53.png?v=1764076631&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-25at13.14.49.png?v=1764076531&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 58.95, "url": "https://www.paperdecks.com/products/say-hello-to-my-little-friends-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "road-to-art", "name": "The Road to Art", "marke": "Small Wonder", "seltenheit": 5, "optik": 4, "visuell": ["trip"],
+    "kurz": "Bunt bemalte Lastwagen aus aller Welt.",
+    "beschreibung": "Nicolas Yuthanan zeigt auf jeder Karte einen anderen Wagen. Nur 200 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Yuthanan1_993a7dd8-f7de-479d-9539-586ca9777fc6.jpg?v=1764078523&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Yuthanan2_0fbac61f-a30c-485b-8ea4-ff0054be00e0.jpg?v=1764078434&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 58.95, "url": "https://www.paperdecks.com/products/small-wonder-x-yuthanan-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "labyrinth-forest", "name": "Labyrinth Forest", "marke": "Small Wonder", "seltenheit": 5, "optik": 3,
+    "kurz": "Zwei freundliche Figuren im Farbverlauf.",
+    "beschreibung": "Die Bildkarten sind gezeichnet wie Comics. 500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-25at13.05.59.png?v=1764076163&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-25at13.05.50.png?v=1764076044&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 41.95, "url": "https://www.paperdecks.com/products/small-wonder-labyrinth-forest-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "eggshells", "name": "Eggshells", "marke": "Small Wonder", "seltenheit": 5, "optik": 2,
+    "kurz": "Hellblau und Creme, ganz ruhig.",
+    "beschreibung": "Wie die Originals der Marke, nur in zarten Farben. 250 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/1_59206d6a-d4fa-4ed5-93b1-5dab198aec7e.jpg?v=1764075656&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/2_07a90969-4c04-4624-a29f-1deb6f556b82.png?v=1764075685&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 28.95, "url": "https://www.paperdecks.com/products/small-wonder-eggshells-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-parrot", "name": "Fontaine Parrot", "marke": "Fontaine", "seltenheit": 4, "optik": 3,
+    "kurz": "Türkis, das f ist ein Papagei.",
+    "beschreibung": "Laut Shop haben alle Decks einen kleinen Knick an der Schachtel. 3.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2025-11-16_at_16.48.45.png?v=1763311805&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 56.95, "url": "https://www.paperdecks.com/products/fontaine-parrot-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-polka", "name": "Fontaine Polka", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Bunte Punkte auf hellem Gelb.",
+    "beschreibung": "Im Fächer hüpfen die Punkte durcheinander. 1.500 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2025-11-16_at_16.37.54.png?v=1763311308&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 41.95, "url": "https://www.paperdecks.com/products/fontaine-polka-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "hmnim-slate", "name": "HMNIM Slate", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "Grau mit einem Kraken.",
+    "beschreibung": "Gemacht mit Mark Hoppus von Blink-182. Auf den Bildkarten leben Fabelwesen aus dem Meer.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/HMNIM_Front_1000x_68a76017-88b2-4b93-98e3-7106b91fb090.png?v=1708806152&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/image_a2e7d507-df5d-4692-bf8a-94384c7c4b53.jpg?v=1708806152&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 32.95, "url": "https://www.paperdecks.com/products/hmnim-slate-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-last-laugh", "name": "Anyone Last Laugh", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 3,
+    "kurz": "Schwarz mit blauen Linien und frechen Figuren.",
+    "beschreibung": "Gezeichnet von Tim Lahan.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Tim_Lahan_decks-3_jpg.webp?v=1762977762&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Tim_Lahan_decks-5_jpg.webp?v=1762977763&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/anyone-last-laugh-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "mirinos-blackout", "name": "Mirinos Blackout", "marke": "Cartelago", "seltenheit": 4, "optik": 3,
+    "kurz": "Schwarz mit goldenem Stern im Oval.",
+    "beschreibung": "Laut Shop ist es die schwarze Ausgabe der Karten aus dem F1-Film.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_6843.heic?v=1780091754&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_6844.heic?v=1762865710&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 64.95, "url": "https://www.paperdecks.com/products/cartelago-blackout-mirinos-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "mirinos", "name": "Mirinos", "marke": "Cartelago", "seltenheit": 4, "optik": 3,
+    "kurz": "Tiefes Grün, ein Oval aus Schrift und ein goldener Stern.",
+    "beschreibung": "Laut Shop sind das die Karten aus dem F1-Film. Schlicht und edel.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Mirinos.png?v=1741734304&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Cartelago_Mirinos_2.jpg?v=1763906037&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 69.95, "url": "https://www.paperdecks.com/products/mirinos", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "duo-52", "name": "DUO 52", "marke": "lotusinhand", "seltenheit": 4, "optik": 3,
+    "kurz": "Altes Grün und Creme, von Hand gezeichnet.",
+    "beschreibung": "Zusammen mit Lunzi entstanden, von dem auch der Trick Boooom stammt. 1.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/duo52_7_jpg.webp?v=1775160250&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/duo52_2_jpg.webp?v=1775160250&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 28.95, "url": "https://www.paperdecks.com/products/duo52-x-sw-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "void", "name": "Void", "marke": "Void", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Ein blauer Schacht, der in die Karte hineinführt.",
+    "beschreibung": "Aus schrägen Flächen entsteht Tiefe. Zuerst über Kickstarter finanziert.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-09at17.04.18.png?v=1762708460&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-09at17.04.31.png?v=1762708197&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 64.95, "url": "https://www.paperdecks.com/products/void-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "alphabet", "name": "Alphabet", "marke": "ManoSanta", "seltenheit": 3, "optik": 4, "visuell": ["trip"],
+    "kurz": "56 verschiedene Rückseiten in einem Deck.",
+    "beschreibung": "Jede Karte sieht hinten anders aus. Dadurch verändert sich ein Fächer ständig.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-09at17.21.17.png?v=1762709377&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-09at17.20.26.png?v=1762709264&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 13.95, "url": "https://www.paperdecks.com/products/alphabet-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "lotus-pirouette", "name": "Lotusinhand Pirouette", "marke": "lotusinhand", "seltenheit": 5, "optik": 5, "visuell": ["trip", "illusion"],
+    "kurz": "Drehst du die Karte, bewegt sich das Bild.",
+    "beschreibung": "Gemacht mit Traceloops. Drei alte Trickfilm-Ideen stecken darin, eine davon ist das Daumenkino. 456 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Box_9a956f45-e60f-4352-a66a-8fed37bbc0b3_1024x1024_2x_jpg.webp?v=1761409632&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 37.95, "url": "https://www.paperdecks.com/products/lotusinhand-pirouette", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fades-white", "name": "Fades Weiß", "marke": "Paperdecks", "seltenheit": 5, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Rote, grüne und schwarze Kreise, die sich überlappen.",
+    "beschreibung": "Das eigene Deck von Paperdecks. In der weißen Schachtel gibt es nur 100 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_5212.heic?v=1761573837&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_6742.heic?v=1761572591&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/fades-white-tuck-edition", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fades-2023", "name": "Fades Shuffle Up 2023", "marke": "Paperdecks", "seltenheit": 5, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Dieselben Kreise in der schwarzen Schachtel.",
+    "beschreibung": "Gemacht für das Londoner Treffen „Shuffle Up“. 400 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_5212.heic?v=1761573837&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DAE4D88F-BA63-4A49-885D-4E23ED42D532.jpg?v=1761572591&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 14.95, "url": "https://www.paperdecks.com/products/fades-shuffle-up-2023"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-blue-glitch", "name": "Fontaine Blue Glitch", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Das f ist in Stücke zerfallen wie bei einem Bildfehler.",
+    "beschreibung": "In Bewegung wirkt es, als würde das Zeichen springen. 1.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/blueglitch-front_png.webp?v=1760730028&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/blueglitch-back_png.webp?v=1760729950&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 47.95, "url": "https://www.paperdecks.com/products/fontaine-blue-glitch-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "dkng-green-wheels", "name": "DKNG Green Wheels", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "Grüne Räder, Flügel und kleine Totenköpfe.",
+    "beschreibung": "Vom Studio DKNG. Je länger du schaust, desto mehr entdeckst du.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DKNG_Green_Wheel_Playing_Cards-2.webp?v=1775158990&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DKNG_Green_Wheel_Playing_Cards.webp?v=1775158990&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 37.95, "url": "https://www.paperdecks.com/products/dkng-green-wheels-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "peelers-v2", "name": "Peelers V2", "marke": "Riffle Shuffle", "seltenheit": 3, "optik": 3,
+    "kurz": "Bananen auf Pink.",
+    "beschreibung": "Fröhlich und gut zu erkennen. 2.500 Stück auf Bee-Karton.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/2_1600x_png.webp?v=1775162013&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/peeler2ft_1600x_jpg.webp?v=1775162013&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/peelers-v2-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "arctic-echo", "name": "Arctic Echo", "marke": "lotusinhand", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Feine Ringe in Eisblau.",
+    "beschreibung": "Der helle Punkt in der Mitte macht jeden Spin sichtbar. 1.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/P1250463_1024x1024_2x_jpg.webp?v=1758062706&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/P1250673_1024x1024_2x_jpg.webp?v=1758062596&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 64.95, "url": "https://www.paperdecks.com/products/arctic-echo-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "guerrilla-echo", "name": "Guerrilla Echo", "marke": "lotusinhand", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Ringe in Olivgrün, schlicht und auffällig zugleich.",
+    "beschreibung": "Laut Shop war Echo das „Deck of the Year“ 2019. Das hier ist die grüne Fassung.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/P1170109_1024x1024_2x_jpg.webp?v=1757840022&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/P1170083_1024x1024_2x_jpg.webp?v=1757839882&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 64.95, "url": "https://www.paperdecks.com/products/guerrilla-echo-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "channel-52", "name": "Channel 52", "marke": "Missing New York", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Alte Fernseher, dicht an dicht gezeichnet.",
+    "beschreibung": "Mit silberner Metallfarbe, zusammen mit Smooth Writing. 1.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/channel-52-playing-cards-by-missing.webp?v=1758033414&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/channel-52-playing-cards-by-missing-3.jpg?v=1758033415&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/channel-52-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "arrowdynamix-v2", "name": "ArrowDynamix V2", "marke": "ArrowDynamix", "seltenheit": 3, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Ein dicker schwarzer Pfeil auf Gelb.",
+    "beschreibung": "Die Pfeile zeigen dir immer, wohin ein Päckchen schaut. Damit baust du Muster in Displays.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/ArrowdynamixV2-2_2048x_jpg.webp?v=1757854550&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/ArrowdynamixV2-7_1512x_jpg.webp?v=1757854527&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 17.95, "url": "https://www.paperdecks.com/products/arrowdynamix-v2-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-australia", "name": "Anyone Australia Souvenir", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 2,
+    "kurz": "Die Flagge Australiens als Kartenrückseite.",
+    "beschreibung": "Aus der Souvenir-Reihe und inzwischen schwer zu bekommen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2025-09-13_at_23.39.38.png?v=1757803362&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/aust2_1024x1024_2x_jpg.webp?v=1757802900&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 64.95, "url": "https://www.paperdecks.com/products/anyone-australia-souvenir-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sepal-bouquet", "name": "Holo Sepal Bouquet", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+    "kurz": "Ein ganzer Blumenstrauß aus Regenbogenfolie.",
+    "beschreibung": "Aus der Sepal-Reihe. Die hellen Karten schimmern in allen Farben.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2025-09-09_at_17.30.03.png?v=1757435986&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/CBJ01786.jpg?v=1757435917&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/holo-sepal-bouquet-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "into-the-weird", "name": "Into the Weird", "marke": "Art of Play", "seltenheit": 4, "optik": 5, "visuell": ["trip"],
+    "kurz": "Eine Reise durch 54 fremde Bilder.",
+    "beschreibung": "Jenny Gebhardt hat jede Karte anders gestaltet. Beim Mischen entsteht jedes Mal eine neue Geschichte.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-08-14at19.47.03.png?v=1755197618&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-08-14at19.46.48.png?v=1755197646&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 68.95, "url": "https://www.paperdecks.com/products/into-the-weird-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-heat-vision", "name": "Fontaine Heat Vision", "marke": "Fontaine", "seltenheit": 5, "optik": 5, "visuell": ["trip"],
+    "kurz": "Regenbogen wie auf dem Bild einer Wärmekamera.",
+    "beschreibung": "Aus der 5000s-Reihe. Nur 400 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_5888.heic?v=1775160690&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_5889.heic?v=1756573009&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 80.95, "url": "https://www.paperdecks.com/products/fontaine-heat-vision"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-forever-r02", "name": "Anyone Forever Checkerboards R.02", "marke": "Anyone Worldwide", "seltenheit": 2, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Blaues Schachbrett ohne Rand.",
+    "beschreibung": "Aus der Forever-Reihe mit großer Auflage: 5.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2024-12-13at18.55.10.png?v=1757154977&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2024-12-13at18.55.17.png?v=1750183951&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 19.95, "url": "https://www.paperdecks.com/products/anyone-forever-checkerboards-r-02-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-eclipse-dot", "name": "Anyone Eclipse Dot", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 4, "visuell": ["loch"],
+    "kurz": "Eine Sonnenfinsternis auf Schwarz.",
+    "beschreibung": "Der leuchtende Ring sitzt oben statt in der Mitte. Bei Drehungen kreist er mit.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-06-04at18.52.31_e066bd5f-0efe-4cc2-9e23-706b028c19ef.png?v=1749059878&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-06-04at18.52.05_e486e303-22e6-4452-bf6e-9cd703fd864d.png?v=1749059796&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/anyone-eclipse-dot-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "wondr-pyramids", "name": "Wondr: The Pyramids", "marke": "Cartelago", "seltenheit": 3, "optik": 3,
+    "kurz": "Rosa-rote Karten wie aus einem alten Reisebuch.",
+    "beschreibung": "Von Ben Rabin und Derek McKee zusammen mit Cartelago. Die Bildkarten sind eigens gezeichnet.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Photoroom_20250525_91305pm.jpg?v=1748205222&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Photoroom_20250525_91319pm.jpg?v=1748204349&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/wondr-the-pyramids-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "eames-kite", "name": "Eames Kite", "marke": "Art of Play", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Bunte Flächen wie an einem Papierdrachen.",
+    "beschreibung": "Vorbild ist ein Drachen aus Seidenpapier, den Charles Eames 1950 entworfen hat.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/eames-kite-design-playing-cards-cards_png.webp?v=1706551675&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/eames-kite-design-playing-cards-box_png.webp?v=1706551726&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/eames-kite"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "yosegi", "name": "Yosegi", "marke": "Art of Play", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Muster wie bei japanischen Einlegearbeiten aus Holz.",
+    "beschreibung": "Viele kleine Formen in Blau und Creme greifen ineinander. Von der USPCC gedruckt.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/yosegi-playing-cards-box-front_png.webp?v=1721165145&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/yosegi-playing-cards-grid_png.webp?v=1721165145&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/yosegi", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "piracy", "name": "Piracy", "marke": "theory11", "seltenheit": 2, "optik": 3,
+    "kurz": "Totenkopf, Gold und altes Papier.",
+    "beschreibung": "Gemacht mit dem Fotografen und YouTuber Peter McKinnon.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/Back_of_Box_ab4c0aae-d734-47ac-b84f-0544b7a227f4.jpg?v=1741897671&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/3de03b341485726514828e75a9151087.jpg?v=1670172053&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/piracy"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-gradient-dot", "name": "Anyone Gradient Dot", "marke": "Anyone Worldwide", "seltenheit": 5, "optik": 5, "visuell": ["illusion", "trip"],
+    "kurz": "Ein weißer Punkt vor einem Verlauf von Schwarz nach Weiß.",
+    "beschreibung": "Der Verlauf zieht sich durch das ganze Deck. Nur 288 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2024-09-30at18.15.30.png?v=1766875714&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2024-09-30at18.15.26.png?v=1766875714&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 56.95, "url": "https://www.paperdecks.com/products/anyone-gradient-dot-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "drifters-green", "name": "Drifters Grün", "marke": "Dan and Dave", "seltenheit": 3, "optik": 3,
+    "kurz": "Cowboys, Pferde und Ornamente in Dunkelgrün.",
+    "beschreibung": "Gezeichnet von Curtis Jinkins, der auch die Monarchs gestaltet hat.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/drifters-green.png-2.webp?v=1741474815&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/drifters-playing-cards-ace_png.webp?v=1741025610&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/green-drifters"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "missing-scotopic", "name": "Scotopic", "marke": "Missing New York", "seltenheit": 3, "optik": 5, "visuell": ["holo", "trip"],
+    "kurz": "Schwarze Tinte auf schimmernder Folie.",
+    "beschreibung": "56 verschiedene Rückseiten mit Tropfen und Spritzern. Der Schriftzug taucht aus der Farbe auf.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/scotopic-playing-cards-by-missing-3.jpg?v=1738346494&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/scotopic-playing-cards-by-missing-2.jpg?v=1738346494&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 27.95, "url": "https://www.paperdecks.com/products/missing-scotopic", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "missing-photopic", "name": "Photopic", "marke": "Missing New York", "seltenheit": 3, "optik": 4, "visuell": ["trip"],
+    "kurz": "Goldgelbe Tinte läuft über die Karte.",
+    "beschreibung": "Das helle Gegenstück zum Scotopic, ebenfalls mit 56 verschiedenen Rückseiten.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/photopic-playing-cards-by-missing-3.jpg?v=1739914693&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/missing-photopic", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-dfww", "name": "Orbit DFWW", "marke": "Orbit", "seltenheit": 3, "optik": 3,
+    "kurz": "Rosa Comic mit dem Orbit-Kreis.",
+    "beschreibung": "Eine Sonderausgabe mit 2.500 Stück auf dünnem Karton.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/426175926_268208929630586_4984822392591778338_n.png?v=1759618966&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/416514002_424939613222917_2002344184431670812_n.png?v=1759618966&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 16.95, "url": "https://www.paperdecks.com/products/orbit-dfww"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-flaming-speed", "name": "Anyone Flaming Speed Dot", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Blaue Flammen rund um einen roten Punkt.",
+    "beschreibung": "Gezeichnet von Tetsuya Nakamura. Der Punkt bleibt bei Spins ruhig, die Flammen kreisen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/CARDS-100_1512x_3f9a10fd-2deb-4efe-b015-966c2d070908.jpg?v=1734807552&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/BOX-100_1512x_06973e0a-1112-408e-8108-c6a817c4da90.jpg?v=1734807521&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/flaming-speed-dot"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "dd-garden", "name": "Smoke & Mirrors Garden", "marke": "Dealersgrip", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Das DD-Zeichen, überwuchert von Blumen.",
+    "beschreibung": "Dealersgrip hat das bekannte Deck von Dan und Dave neu gedacht. Sattes Grün.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DSC00974.jpg?v=1735511123&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DSC01277.jpg?v=1735511123&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/dealersgrip-x-dan-dave-garden", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "ambient", "name": "Ambient", "marke": "Dealersgrip", "seltenheit": 4, "optik": 4, "visuell": ["trip"],
+    "kurz": "Träumerische Farbformen auf hellem Grund.",
+    "beschreibung": "Laut Shop wurden die Bilder mithilfe von maschinellem Lernen erzeugt.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DSC04428.jpg?v=1734805741&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Aktiv_350.png?v=1734805337&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/ambient", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "in-spades-holo", "name": "In Spades Holographic", "marke": "David Blaine", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+    "kurz": "Das Gatorback-Muster in voller Regenbogenfolie.",
+    "beschreibung": "Eine Zusammenarbeit von Bicycle und David Blaine. Auch die Bildkarten glänzen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/holo3_960x_crop_center_jpg.webp?v=1734804460&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Holo4_960x_crop_center_jpg.webp?v=1734804460&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 37.95, "url": "https://www.paperdecks.com/products/in-spades-holographic"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "gatorbacks-black", "name": "Gatorbacks Schwarz", "marke": "David Blaine", "seltenheit": 4, "optik": 3,
+    "kurz": "Das ursprüngliche Alligator-Muster in Schwarz.",
+    "beschreibung": "Auf der Schachtel sitzt ein kleiner silberner Alligator.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/523d3b43d3f704cb67a417bf71e901db.jpg?v=1742055303&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Black_Gator_Product_Shot_1_copy_grande_grande_8a089425-ecae-41bf-b4d6-a3c11839dc72_960x_crop_center_jpg.webp?v=1742055324&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/black-gatorbacks", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sepal-umbra", "name": "Holo Sepal Umbra", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+    "kurz": "Blumen auf dunklem Grund, darüber Regenbogenglanz.",
+    "beschreibung": "Die dunkle Schwester des hellen Holo Sepal.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DSC06761.jpg?v=1713977212&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_8648.jpg?v=1713977189&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/holo-sepal-umbra", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-blur-checks", "name": "Anyone Blur Checks", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Ein Schachbrett, das unscharf wird.",
+    "beschreibung": "Das Auge sucht vergeblich nach Schärfe. 1.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG_1625.heic?v=1732219606&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2024-11-21at20.03.09.png?v=1732219490&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 49.95, "url": "https://www.paperdecks.com/products/anyone-blur-checks"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "cherry-mccarran", "name": "Cherry Casino McCarran Silver", "marke": "Pure Imagination", "seltenheit": 2, "optik": 3,
+    "kurz": "Silbergrau mit roten Kirschen.",
+    "beschreibung": "Die Kirschen sitzen in den Ecken und machen Fächer sehr hübsch. Dünner Bee-Karton.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/67480-full.png?v=1731764969&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/67480-alt3.png?v=1731763865&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 12.95, "url": "https://www.paperdecks.com/products/cherry-casino-mccarran-silver"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "nasa-worm", "name": "NASA Worm", "marke": "Fulton’s", "seltenheit": 3, "optik": 2,
+    "kurz": "Der rote NASA-Schriftzug, den Fans „Worm“ nennen.",
+    "beschreibung": "Die Bildkarten zeigen Grafiken aus derselben Zeit.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/74062-alt5.png?v=1729937753&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/74062-full.png?v=1729939595&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/nasa-worm", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "nasa-worm-silver", "name": "NASA Worm Silber", "marke": "Fulton’s", "seltenheit": 3, "optik": 2,
+    "kurz": "Dasselbe Motiv mit silberner Folie.",
+    "beschreibung": "Für alle, denen das normale NASA-Deck zu brav ist.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/77349-full.png?v=1728930362&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/77349-alt3.png?v=1728930317&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 21.95, "url": "https://www.paperdecks.com/products/silver-foil-nasa-worm"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "odyssey-khaos", "name": "Odyssey Khaos", "marke": "Odyssey", "seltenheit": 3, "optik": 5, "visuell": ["trip"],
+    "kurz": "54 Rückseiten, die unter Schwarzlicht leuchten.",
+    "beschreibung": "Die Bilder stammen von Dimitri Thouzery. 3.000 Stück, die Schachtel trägt schwarze Folie.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/75389-alt1.png?v=1729439274&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/75389-full.png?v=1729439499&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/odyssey-khaos", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "curved-mirror", "name": "Curved Mirror", "marke": "Curved Mirror", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Flache Karten, die gewölbt aussehen.",
+    "beschreibung": "Eine besondere Drucktechnik bricht das Licht so, dass du einen runden Spiegel siehst. Fühlen kannst du ihn nicht.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/77537-alt3.png?v=1728925918&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/77537-full.png?v=1728926017&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 21.95, "url": "https://www.paperdecks.com/products/curved-mirror", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "materia-001", "name": "Materia 001", "marke": "Cardistry Touch", "seltenheit": 3, "optik": 3,
+    "kurz": "Ein farbiger Balken auf Schwarz.",
+    "beschreibung": "Vorder- und Rückseite zeigen dieselbe Form. So bleiben auch schwere Cuts übersichtlich.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2024-09-20_at_21.43.31.png?v=1726865319&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2024-09-20_at_21.43.37.png?v=1726865318&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 17.95, "url": "https://www.paperdecks.com/products/materia", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "calder", "name": "Calder", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "Lockere Striche nach dem Künstler Alexander Calder.",
+    "beschreibung": "Calder wurde mit seinen schwebenden Mobiles berühmt.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/77077-alt1.png?v=1721855369&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/77077-full_2024-07-24T21_10_30.367Z.png?v=1721855433&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/calder", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "lotus-mirage", "name": "Mirage (lotusinhand)", "marke": "lotusinhand", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Rotes Karomuster mit einer Landschaft am Rand.",
+    "beschreibung": "Gestaltet von April Seelbach. 888 Stück. Nicht verwandt mit den Mirage-Decks von Patrick Kun.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/BoxFrontandBack_1024x1024_2x_aa18f1de-d06e-47e6-9c45-385c8ad80b8e.jpg?v=1720200350&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Back_900x_jpg.webp?v=1720201724&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/mirage"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "umbra-ventus", "name": "Umbra Ventus", "marke": "lotusinhand", "seltenheit": 3, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Weiße Bögen auf Schwarz, die sich im Cut verbinden.",
+    "beschreibung": "Legst du Päckchen passend aneinander, entstehen größere Bögen. 1.111 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2024-05-17at20.50.22.png?v=1715975516&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2024-05-17at20.50.16.png?v=1715975567&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 28.95, "url": "https://www.paperdecks.com/products/umbra-ventus", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "stoics", "name": "Stoics", "marke": "David Blaine", "seltenheit": 4, "optik": 2,
+    "kurz": "Weiß, still und sehr klar.",
+    "beschreibung": "Achtung: Laut Shop sind die Karten leicht schräg geschnitten, für Zaubertricks. Für Cardistry gibt es Passenderes.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DSC_0055.jpg?v=1714227989&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DSC_0057.jpg?v=1714227945&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 21.95, "url": "https://www.paperdecks.com/products/stoics", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "basquiat", "name": "Basquiat", "marke": "theory11", "seltenheit": 2, "optik": 3,
+    "kurz": "Gelb mit Zeichnungen von Jean-Michel Basquiat.",
+    "beschreibung": "Krone, Köpfe und wilde Striche sind Originale des Künstlers.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/B163D22C-130E-4673-9613-C2AE059BBEF7.jpg?v=1684776819&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/74702-alt1.png?v=1684776819&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 17.95, "url": "https://www.paperdecks.com/products/basquiat", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "keith-haring", "name": "Keith Haring", "marke": "Keith Haring", "seltenheit": 2, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Dicht an dicht tanzende Figuren.",
+    "beschreibung": "Das Linienmuster von Keith Haring flimmert, sobald sich die Karten bewegen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/75306-alt4.png?v=1692030368&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/75306-full.png?v=1692030386&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 16.95, "url": "https://www.paperdecks.com/products/keith-haring"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "databend-seven", "name": "Databend Seven", "marke": "Missing New York", "seltenheit": 4, "optik": 5, "visuell": ["trip"],
+    "kurz": "Giftgrün und Gelb, völlig verzerrt.",
+    "beschreibung": "Die Bilder wurden mit einem Tonprogramm verfremdet. 1.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/databend-seven-playing-cards-by-missing.png?v=1689283179&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/PhotoRoom_20230713_101645pm.jpg?v=1689283246&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/databend-seven", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "messymod-v2", "name": "Messymod V2", "marke": "Art of Play", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Rote Kreise und Streifen, wild gemischt.",
+    "beschreibung": "Entworfen vom Studio TRÜF. Auch die Bildkarten bestehen nur aus Formen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/messymod-playing-cards-ace_png.webp?v=1686074765&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/messymod-playing-cards-grid_png.webp?v=1686074732&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 17.95, "url": "https://www.paperdecks.com/products/messymod-v2", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "flying-dog-v2", "name": "Flying Dog V2", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "Tintenkleckse und Monster von Ralph Steadman.",
+    "beschreibung": "Der Zeichner gestaltet auch die Etiketten der Brauerei Flying Dog.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/FlyingDog2_d908eb04-3f28-4c5b-ac71-51d7bab43c2c_png.webp?v=1683653141&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/4H5A6967_png.webp?v=1683653141&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 29.95, "url": "https://www.paperdecks.com/products/flying-dog-v2", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "cybernetic", "name": "Cybernetic", "marke": "Art of Play", "seltenheit": 3, "optik": 5, "visuell": ["trip"],
+    "kurz": "Leuchtende Kurven aus einer Zeichenmaschine.",
+    "beschreibung": "Ivan Moscovich ließ seine Maschine ab 1967 schwingende Linien malen. Jede Karte zeigt ein anderes Bild.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/Grid-9992_progressive_png_jpg.png?v=1659981682&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/Cybernetic_Front_1000x_png.png?v=1659981655&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/cybernetic", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "prime", "name": "Prime", "marke": "Art of Play", "seltenheit": 4, "optik": 3,
+    "kurz": "Kreise, Dreiecke und Quadrate in Grundfarben.",
+    "beschreibung": "Erinnert an Holzbausteine und altes Spielzeug.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/Prime_1000x_png.webp?v=1652724763&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 27.95, "url": "https://www.paperdecks.com/products/prime", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "gold-standards", "name": "Gold Standards", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "Alles in Gold.",
+    "beschreibung": "Aus der Standards-Reihe von Art of Play, gedruckt von der USPCC.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/StandardsGold_Back_1000x_4c632a8d-fd01-4cc1-9884-6f5e960ba114.webp?v=1733009923&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/DD7B30E9-56E9-4804-87D1-23AAA8722018.jpg?v=1672944061&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/gold-standards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "balance-black", "name": "Balance Schwarz", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "Schwarze Karten mit dünnen goldenen Linien.",
+    "beschreibung": "Die Linien schweben wie ein Mobile über die Fläche.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/Screenshot2022-02-24at20.10.08.png?v=1690018662&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/H5A3513_png.webp?v=1689953626&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 16.95, "url": "https://www.paperdecks.com/products/balance-black", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "futterfly", "name": "Futterfly", "marke": "Butterfly", "seltenheit": 4, "optik": 3,
+    "kurz": "Schwarz bis an die Kante, mit zwei Schmetterlingen.",
+    "beschreibung": "Auch der Rand der Karten ist schwarz gefärbt. Im geschlossenen Deck siehst du deshalb kein Weiß.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/67_futterfly-playing-cards-back-design_png.jpg?v=1710223224&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/MG_0539_1296x_90f75d1e-789b-4cdd-95ac-5ad5a22a9dbe.jpg?v=1710223214&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 32.95, "url": "https://www.paperdecks.com/products/futterfly-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-aesop-rock", "name": "Orbit x Aesop Rock", "marke": "Orbit", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Der Orbit-Kreis vor einem Himmel voller Blitze.",
+    "beschreibung": "Gemacht mit dem Rapper Aesop Rock.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/IMG_8401.jpg?v=1752965242&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2024-11-30at21.44.36.png?v=1752965242&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/orbit-x-aesop-rock"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "dreyfus", "name": "Dreyfus", "marke": "Art of Play", "seltenheit": 3, "optik": 4, "visuell": ["trip"],
+    "kurz": "Pilze, Regenbögen und Gesichter in Bonbonfarben.",
+    "beschreibung": "Gemalt von Ashley Dreyfus.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/dreyfus-playing-cards-box-front.png-2.webp?v=1729958680&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/1B344EE2-3515-435B-9527-845FB796B943.jpg?v=1672770496&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/dreyfus"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "cherry-holo", "name": "Cherry Casino Sands Mirage Holographic", "marke": "Pure Imagination", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+    "kurz": "Rote Kirschen auf Regenbogenfolie.",
+    "beschreibung": "Der Klassiker glänzt hier auf der ganzen Rückseite.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/72363-alt2-2.png?v=1780260538&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/Screenshot2022-11-18at17.42.50.png?v=1741519032&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/cherry-casino-holographic"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "orbit-v8-parallel", "name": "Orbit V8 Parallel", "marke": "Orbit", "seltenheit": 3, "optik": 4, "visuell": ["loch"],
+    "kurz": "Schwarz mit orangefarbenem Ring.",
+    "beschreibung": "Die Parallel-Farbe zur V8. 6.000 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/IMG_7610.jpg?v=1664096726&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/IMG_7467.jpg?v=1631744040&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/orbit-v8-parallel-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "missing-cobweb", "name": "Cobweb", "marke": "Missing New York", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Spinnweben auf Schwarz, dazu ein Kürbis.",
+    "beschreibung": "Das Halloween-Deck der Marke. 1.250 Stück.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/cobweb-playing-cards-by-missing.png?v=1699472396&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/ace-of-spades-from-cobweb-playing-cards-by-missing.png?v=1699472397&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/missing-cobweb", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "just-type", "name": "Just Type", "marke": "Art of Play", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Zahlen und Buchstaben als Muster.",
+    "beschreibung": "Rot, Schwarz und Weiß in großen Formen. Für alle, die Schrift mögen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/PhotoRoom_20230103_72050pm.png?v=1672773950&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/PhotoRoom_20230103_72038pm.png?v=1672773950&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/just-type", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "spark", "name": "Spark", "marke": "Art of Play", "seltenheit": 3, "optik": 3,
+    "kurz": "Hellblau mit Fragen, die auf Ideen bringen.",
+    "beschreibung": "36 Karten tragen kleine Aufgaben. Hängst du bei einer eigenen Kombo fest, zieh eine.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/H5A3985_png.webp?v=1701533857&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Spark_png.webp?v=1701533858&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 14.95, "url": "https://www.paperdecks.com/products/spark-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "lepidopterist", "name": "The Lepidopterist", "marke": "Lepidopterist", "seltenheit": 3, "optik": 3,
+    "kurz": "Falter und Ornamente in Gold und Schwarz.",
+    "beschreibung": "Entworfen von Ethan Kowaleski. Das Muster ist sehr fein, am schönsten in langsamen Displays.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/PhotoRoom_20240224_64440pm.png?v=1708800528&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/IMG_8387.jpg?v=1624739150&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 14.95, "url": "https://www.paperdecks.com/products/the-lepidopterist-standard"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "black-requiem", "name": "Black Requiem", "marke": "Black Requiem", "seltenheit": 4, "optik": 3,
+    "kurz": "Düster, mit Gold und Silber auf Schwarz.",
+    "beschreibung": "Gedruckt in Belgien. Die aufwendig geprägte Schachtel kommt aus Italien.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/73327-alt3-2.png?v=1728925331&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/73327-full-2.png?v=1728925358&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/black-requiem", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "arrowdynamix-v3", "name": "ArrowDynamix V3 Chinatown", "marke": "ArrowDynamix", "seltenheit": 3, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Ein cremefarbener Pfeil auf Rot.",
+    "beschreibung": "Für Cardistry entworfen: In Displays zeigen die Pfeile zueinander oder voneinander weg.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/IMG_9735_6b403311-9eb2-40e8-bea1-d115de93cb57.jpg?v=1632674783&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/image_558b4aa7-700d-4648-bc95-91ce61c9030a.webp?v=1664094694&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 7.95, "url": "https://www.paperdecks.com/products/arrowdynamix-v3-chinatown", "ausverkauft": true}
     ],
     "videos": [],
     "geprueft": false}

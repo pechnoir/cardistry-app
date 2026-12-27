@@ -70,7 +70,7 @@ export function deckListe({ decks, shops }) {
   const reihe = (liste) => sortiereDecks(liste, zustand.deckSortierung, zustand.deckAbsteigend, shops);
   const kacheln = (liste) => `${anzahl(liste.length, 'Deck', 'Decks')}<ul class="decks ${zustand.deckAnsicht}">${liste.map((d) => karte(d, shops)).join('')}</ul>`;
   if (suchen.decks.trim()) {
-    const liste = finde(reihe(decks), suchen.decks, (d) => ({ name: d.name, auch: `${d.marke} ${(d.visuell ?? []).map((v) => ARTEN[v]).join(' ')}`, sonst: d.kurz }));
+    const liste = finde(reihe(decks), suchen.decks, (d) => ({ name: d.name, auch: `${d.marke} ${d.angebote.map((a) => shops[a.shop].name).join(' ')} ${(d.visuell ?? []).map((v) => ARTEN[v]).join(' ')}`, sonst: d.kurz }));
     return liste.length ? kacheln(liste) : nichts;
   }
   const marke = gewaehlteMarke(decks);

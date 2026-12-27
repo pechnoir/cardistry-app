@@ -7204,5 +7204,1120 @@
       }
     ],
     "medien": []
+  },
+  {
+    "id": "netsky",
+    "name": "Netsky",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Mehrere Päckchen drehen sich zugleich, ein Schnipser macht zu.",
+    "erklaerung": "Daniel Lin zeigte ihn 2018 in seinem Video „Shapes in the Dark“. Mehrere Päckchen bewegen sich gleichzeitig. Drehende Päckchen kennst du vom [[tornado-cut]].",
+    "schritte": [
+      "Wärme dich mit dem [[tornado-cut]] auf und achte auf leichte Finger.",
+      "Teile das Deck wie im Video und halte an, sobald sich das erste Päckchen löst.",
+      "Drehe jedes Päckchen einzeln, bis du seinen Drehpunkt kennst.",
+      "Lass zwei Päckchen gleichzeitig laufen. Keins soll auf das andere warten.",
+      "Übe den Schnipser am Ende getrennt. Er schließt das Deck.",
+      "Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-netsky-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-netsky-4-links.svg",
+        "beschreibung": "Zwei Päckchen laufen gleichzeitig, die Mitte hält still. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "tornado-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Netsky von Daniel Lin (Englisch)",
+        "url": "https://www.youtube.com/watch?v=HhrBhyHnn54"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "gandhis-flip-flop",
+    "name": "Gandhi’s Flip Flop",
+    "auch": [
+      "Ghandi’s Flip Flop"
+    ],
+    "kategorie": "cuts",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Erst klappt ein Päckchen um das Deck, dann eine einzelne Karte.",
+    "erklaerung": "Daniel Lin baute ihn 2020 so, dass du ihn endlos wiederholen kannst. Alles passiert in einer Hand. Den sicheren Halt dafür bringt der [[revolution-cut]].",
+    "schritte": [
+      "Zeige den [[revolution-cut]] zehnmal, ohne umzugreifen.",
+      "Löse ein Päckchen und klappe es langsam um das Deck herum.",
+      "Halte an, wenn es auf der anderen Seite ankommt. Das Deck bleibt ruhig.",
+      "Mach dieselbe Runde mit einer einzelnen Karte.",
+      "Hänge beide Runden aneinander, bis kein Anfang mehr zu sehen ist.",
+      "Schließe im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-gandhis-flip-flop-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-gandhis-flip-flop-2-links.svg",
+        "beschreibung": "Das Päckchen klappt einmal um das ruhige Deck herum. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "revolution-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Gandhi’s Flip Flop von Daniel Lin (Englisch)",
+        "url": "https://www.youtube.com/watch?v=f6d7x_CkC2U"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "satwotm",
+    "name": "SATWOTM",
+    "auch": [
+      "Sick and Twisted Wings"
+    ],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Karten wirbeln in beiden Händen wie Flügel.",
+    "erklaerung": "Die Buchstaben kürzen einen sehr langen englischen Namen ab. Kevin Ho spielt damit auf drei Dreh-Cuts an, einer davon ist der [[mockingbird]].",
+    "schritte": [
+      "Übe den [[mockingbird]], bis die Drehungen ohne Kraft laufen.",
+      "Schau dir an, welche Karten in welcher Hand bleiben. Karten mit einem Pfeil helfen beim Zuschauen.",
+      "Lerne die Drehung der einen Hand allein.",
+      "Lerne danach die andere Hand allein.",
+      "Lass beide Hände zusammen laufen, ganz langsam und im selben Takt.",
+      "Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-satwotm-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-satwotm-5-links.svg",
+        "beschreibung": "Beide Hände drehen im selben Takt. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "mockingbird"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "SATWOTM von Kevin Ho (Englisch)",
+        "url": "https://www.youtube.com/watch?v=BLt0hf2XpiI"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "eye-cut",
+    "name": "Eye Cut",
+    "auch": [
+      "Auge"
+    ],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Cut mit großem Bild in beiden Händen.",
+    "erklaerung": "Bone Ho hat ihn 2008 gezeigt, er gehört also zu den älteren Tricks. In jeder Hand stehen mehrere Päckchen. Die Grundlage dafür ist der [[sybil-cut]].",
+    "schritte": [
+      "Wiederhole den [[sybil-cut]] und halte ihn offen.",
+      "Gehe im Video bis zum ersten offenen Bild und halte an.",
+      "Vergleiche beide Hände. Zähle in jeder die Päckchen.",
+      "Baue das Bild rückwärts ab, ein Päckchen nach dem anderen. So lernst du den Weg.",
+      "Mach es vorwärts und halte das Bild zwei Sekunden.",
+      "Schließe im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-eye-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-eye-cut-4-links.svg",
+        "beschreibung": "Jede Hand hält ihren Teil vom Bild. Ungefähres Bild."
+      }
+    },
+    "voraussetzungen": [
+      "sybil-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Eye Cut von Bone Ho (Englisch)",
+        "url": "https://www.youtube.com/watch?v=QGkvZNP_OK8"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "boooom",
+    "name": "Boooom",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Kurz und schnell, dann stehen vier Päckchen im Bild.",
+    "erklaerung": "Lun Zi verbindet Drehung, Tempo und leicht gebogene Karten. Am Ende steht ein Bild aus vier Päckchen. Ein ruhiges Bild halten lernst du beim [[square-display]].",
+    "schritte": [
+      "Halte den [[square-display]] fünf Sekunden ruhig.",
+      "Schau dir das Ende von Boooom an und stelle es mit Hilfe der freien Hand nach.",
+      "Lerne den Anfang bis zur ersten Drehung.",
+      "Biege die Karten nur ganz leicht. Zu viel Druck lässt sie wegspringen.",
+      "Verbinde beides erst langsam, dann mit Schwung.",
+      "Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-boooom-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-boooom-2-links.svg",
+        "beschreibung": "Das Ziel: vier Päckchen, die auseinanderplatzen und dann stillstehen. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "square-display"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Boooom von Lun Zi (Englisch)",
+        "url": "https://www.youtube.com/watch?v=KgOz2Qm1m1w"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "sideflow",
+    "name": "Sideflow",
+    "auch": [
+      "Side Flow"
+    ],
+    "kategorie": "shuffles",
+    "startHinweis": "Der Sideflow beginnt mit einem [[friffle]]. Setze ihn direkt davor.",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Zwei verschiedene Wasserfälle in einer Bewegung.",
+    "erklaerung": "Etanvu beginnt mit einem [[friffle]] und lässt die Karten danach zur Seite fließen. Das Fallen kennst du vom [[cascade]].",
+    "schritte": [
+      "Zeige den [[friffle]] fünfmal sauber hintereinander.",
+      "Übe den [[cascade]] so, dass die Karten gleichmäßig fallen.",
+      "Beginne mit dem [[friffle]] und kippe die Hände danach leicht zur Seite.",
+      "Lockere eine Seite. Die Karten fließen jetzt seitlich ab, statt nach unten zu fallen.",
+      "Fange den Strom weich auf und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-sideflow-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-sideflow-4-links.svg",
+        "beschreibung": "Der Strom läuft zur Seite statt nach unten. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "friffle",
+      "cascade"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Side Flow von Etanvu, kurze Vorführung mit Hinweisen (Englisch)",
+        "url": "https://www.youtube.com/watch?v=-rygLH-Gb44"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "preqel",
+    "name": "PREQEL",
+    "auch": [
+      "Prequel"
+    ],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Klassiker von Dan und Dave für den Sprung zu schweren Cuts.",
+    "erklaerung": "Dan und Dave Buck haben ihn 2009 veröffentlicht. Er übt viele Griffe, die in schweren Cuts wiederkommen. Vorher solltest du den [[sybil-cut]] können.",
+    "schritte": [
+      "Mach den [[sybil-cut]] ein paar Mal als Aufwärmen.",
+      "Lerne den Einstieg und halte nach dem zweiten Päckchen an.",
+      "Prüfe die Finger: Jedes Päckchen hat genau zwei Haltepunkte.",
+      "Gehe im Video ein Stück weiter und übe nur diesen Abschnitt.",
+      "Verbinde die Abschnitte ohne Pause.",
+      "Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-preqel-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-preqel-3-links.svg",
+        "beschreibung": "Zwei Haltepunkte pro Päckchen reichen: einer oben, einer unten."
+      }
+    },
+    "voraussetzungen": [
+      "sybil-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "PREQEL ausführlich erklärt von CardisTree (Englisch)",
+        "url": "https://www.youtube.com/watch?v=s80tGegWaTM"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "smorgasbord",
+    "name": "Smorgasbord",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Einhand-Cut mit lauter ungewohnten Griffen.",
+    "erklaerung": "Beckett Behel sagt selbst, dass hier fast kein normaler Griff vorkommt. Plane deshalb Zeit für das Greifen ein. Beweglich machst du die Finger mit dem [[scissor-cut]].",
+    "schritte": [
+      "Lockere die Finger mit dem [[scissor-cut]].",
+      "Lege den ersten Griff mit der freien Hand zurecht und halte ihn zehn Sekunden.",
+      "Mach das auch mit den nächsten Griffen aus dem Video. Noch bewegt sich nichts.",
+      "Gehe von einem Griff zum nächsten. Die freie Hand hilft mit.",
+      "Lass die Hilfe weg, sobald nichts mehr rutscht.",
+      "Schließe im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-smorgasbord-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-smorgasbord-2-links.svg",
+        "beschreibung": "Die freie Hand legt die Päckchen zurecht, die andere hält. Ungefähres Bild."
+      }
+    },
+    "voraussetzungen": [
+      "scissor-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Smorgasbord von Beckett Behel (Englisch)",
+        "url": "https://www.youtube.com/watch?v=3AwqKkpbLG0"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "false-sybil",
+    "name": "False Sybil",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Sieht aus wie wildes Abheben, aber die Reihenfolge bleibt.",
+    "erklaerung": "Er stammt aus „The System“ von Dan und Dave aus dem Jahr 2004. Das Bild erinnert an den [[sybil-cut]], am Ende liegen die Karten aber wie vorher. Das Prinzip kennst du vom [[false-cut]].",
+    "schritte": [
+      "Mach den [[sybil-cut]] und merke dir die Reihenfolge der Päckchen.",
+      "Lege zur Kontrolle eine offene Karte ganz oben auf das Deck.",
+      "Öffne das Bild wie im Video und halte an.",
+      "Schließe die Päckchen einzeln in der gezeigten Reihenfolge.",
+      "Prüfe wie beim [[false-cut]]: Liegt die offene Karte wieder oben?",
+      "Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-false-sybil-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-false-sybil-2-links.svg",
+        "beschreibung": "Die offene Karte oben ist deine Kontrolle. Am Ende muss sie wieder dort liegen."
+      }
+    },
+    "voraussetzungen": [
+      "sybil-cut",
+      "false-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "False Sybil von sedimental (Englisch)",
+        "url": "https://www.youtube.com/watch?v=G25NF5JGVHQ"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "railslide",
+    "name": "360 Railslide",
+    "auch": [
+      "Railslide"
+    ],
+    "kategorie": "wuerfe",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchen dreht sich frei und wird wieder gefangen.",
+    "erklaerung": "Auch er kommt aus „The System“ von Dan und Dave. Ein Teil des Decks ist dabei kurz in der Luft. Den Dreh in der Luft kennst du vom [[flying-packet]].",
+    "schritte": [
+      "Übe über einem Bett oder Sofa.",
+      "Wärme dich mit dem [[flying-packet]] auf.",
+      "Gib dem Päckchen nur einen kleinen Stoß. Es soll drehen, nicht hochfliegen.",
+      "Halte die fangende Hand schon vorher bereit.",
+      "Werde erst schneller, wenn du fünfmal in Folge fängst.",
+      "Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-railslide-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-railslide-3-links.svg",
+        "beschreibung": "Kleiner Stoß, eine ganze Drehung, kurzer Weg. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "flying-packet"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "360 Railslide von sedimental (Englisch)",
+        "url": "https://www.youtube.com/watch?v=P2FqpUjmsa8"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "clustercuss",
+    "name": "Clustercuss",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein verdrehter Einhand-Cut, bei dem sich Päckchen durch die Finger fädeln.",
+    "erklaerung": "Lewis Caldwell hat ihn 2017 gezeigt. Ringfinger und Mittelfinger drehen, der Daumen schiebt nach. Die Drehung in einer Hand kennst du vom [[revolution-cut]].",
+    "schritte": [
+      "Wiederhole den [[revolution-cut]].",
+      "Drehe ein Päckchen mit Ringfinger und Mittelfinger.",
+      "Strecke dabei den Zeigefinger aus. Er macht Platz.",
+      "Schiebe das Päckchen mit dem Daumen zwischen Zeigefinger und kleinen Finger.",
+      "Wiederhole diesen Teil, bis nichts mehr hakt, und schließe im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-clustercuss-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-clustercuss-3-links.svg",
+        "beschreibung": "Der Zeigefinger ist gestreckt und macht Platz. Das Päckchen dreht darunter durch.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "revolution-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Clustercuss von Lewis Caldwell (Englisch)",
+        "url": "https://www.youtube.com/watch?v=UM_u-F8E7oM"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "nova",
+    "name": "Nova",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Sechs Teile im Bild, einige davon sind nur eine Karte dick.",
+    "erklaerung": "Nick Stumphauzer nutzt mehrere Päckchen, die aus nur einer Karte bestehen. So entsteht ein großes Bild mit wenig Gewicht. Das Aufbauen übst du beim [[sybil-cut]].",
+    "schritte": [
+      "Übe den [[sybil-cut]] mit dünnen Päckchen.",
+      "Ziehe eine einzelne Karte ab und halte sie an den kurzen Kanten.",
+      "Biege sie dabei nicht. Einzelne Karten brauchen nur ganz wenig Druck.",
+      "Baue das Bild auf und zähle mit: Es sind sechs Teile.",
+      "Schließe von außen nach innen und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-nova-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-nova-4-links.svg",
+        "beschreibung": "Sechs Teile. Die hellen sind einzelne Karten, die dunklen sind Päckchen."
+      }
+    },
+    "voraussetzungen": [
+      "sybil-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Nova von Nick Stumphauzer (Englisch)",
+        "url": "https://www.youtube.com/watch?v=1IyEWA11x0o"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "akimbo",
+    "name": "Akimbo",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "lernzeit": [360, 900],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Kompakt: Päckchen schieben sich gegenseitig an.",
+    "erklaerung": "Dom Corrado kommt mit vier bis fünf Päckchen auf engem Raum aus. Der Trick endet mit einem [[charlier-cut]].",
+    "schritte": [
+      "Zeige den [[charlier-cut]] mit beiden Händen. Du brauchst ihn am Schluss.",
+      "Teile das Deck wie im Video und halte die Hände nah beieinander.",
+      "Schiebe ein Päckchen mit dem nächsten an, statt es zu ziehen.",
+      "Achte darauf, dass die Kanten sauber bleiben.",
+      "Beende den Ablauf mit dem [[charlier-cut]] und schließe im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-akimbo-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-akimbo-3-links.svg",
+        "beschreibung": "Ein Päckchen schiebt das nächste an. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "charlier-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Akimbo von Dom Corrado (Englisch)",
+        "url": "https://www.youtube.com/watch?v=VKa8Epobwpw"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "foursquare",
+    "name": "Foursquare",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Vier Päckchen stehen gleichzeitig im Bild.",
+    "erklaerung": "Dom Corrado erklärt den Trick sehr ausführlich. Im Mittelpunkt steht ein Bild aus vier Päckchen. Eine gute Vorübung ist der [[square-display]].",
+    "schritte": [
+      "Halte den [[square-display]] und zähle bis fünf.",
+      "Schau dir das fertige Bild an: Welcher Finger hält welches Päckchen?",
+      "Lege die vier Päckchen mit der freien Hand in dieses Bild.",
+      "Lerne den Weg dorthin in zwei Hälften.",
+      "Halte das Bild kurz, bevor du es auflöst.",
+      "Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-foursquare-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-foursquare-3-links.svg",
+        "beschreibung": "Vier Päckchen, vier feste Plätze. Ungefähres Bild."
+      }
+    },
+    "voraussetzungen": [
+      "square-display"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Foursquare von Dom Corrado (Englisch)",
+        "url": "https://www.youtube.com/watch?v=e0JNm1GyN_U"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "yin-yang-fan",
+    "name": "Yin-Yang Fan",
+    "auch": [
+      "Yin Yang"
+    ],
+    "kategorie": "flourishes",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein geschwungener Fächer, der beide Kartenseiten zeigt.",
+    "erklaerung": "Er verlängert den [[smear-fan]] und biegt ihn so, dass Vorder- und Rückseiten zu sehen sind.",
+    "schritte": [
+      "Öffne einen gleichmäßigen [[smear-fan]].",
+      "Wische weiter als sonst, bis der Fächer eine Kurve bekommt.",
+      "Drehe das Handgelenk mit, damit das eine Ende seine andere Seite zeigt.",
+      "Kontrolliere im Spiegel, ob beide Seiten zu sehen sind.",
+      "Schließe langsam in die Gegenrichtung und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-yin-yang-fan-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-yin-yang-fan-3-links.svg",
+        "beschreibung": "Eine Kurve zeigt die Vorderseiten, die andere die Rückseiten.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "smear-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Yin-Yang Fan von CardBandit (Englisch)",
+        "url": "https://www.youtube.com/watch?v=dPa7bmcVPaY"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "slinky",
+    "name": "Slinky",
+    "auch": [
+      "Treppenläufer"
+    ],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Cut, in dem sich die Päckchen auffächern wie eine Spirale.",
+    "erklaerung": "Yang Nguyen baut kleine gefächerte Streifen in einen Cut ein. Das gleichmäßige Ausbreiten übst du mit dem [[hand-spread]].",
+    "schritte": [
+      "Übe den [[hand-spread]] mit nur zehn Karten.",
+      "Teile das Deck und breite ein Päckchen zwischen den Händen aus.",
+      "Halte den Streifen gerade. Alle Abstände sind gleich.",
+      "Schiebe ihn wieder zusammen, während das nächste Päckchen aufgeht.",
+      "Lass beides ineinander übergehen und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-slinky-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-slinky-2-links.svg",
+        "beschreibung": "Das Päckchen zieht sich auseinander wie eine Spiralfeder.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "hand-spread"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Slinky von Yang Nguyen (Englisch)",
+        "url": "https://www.youtube.com/watch?v=iy0ByjAP6uo"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "blumen-dribble",
+    "name": "Dribble Flower Fan",
+    "auch": [
+      "Blüten-Dribble"
+    ],
+    "kategorie": "flourishes",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karten rieseln und bleiben als runde Blüte stehen.",
+    "erklaerung": "Hier verbindest du zwei Bewegungen: Die Karten fallen wie beim [[dribble]], das Ergebnis sieht aus wie ein [[flower-fan]]. Im Video gibt Trin Changkasiri Tipps dazu.",
+    "schritte": [
+      "Übe den [[dribble]] langsam und gleichmäßig.",
+      "Wiederhole den [[flower-fan]], damit du das Ziel kennst.",
+      "Stelle beide Hände ein wie im Video unter „Starting Position“ gezeigt.",
+      "Lass die Karten rieseln und ziehe die Hände dabei auseinander. So wird die Blüte größer.",
+      "Führe die Hand im Bogen. Der Bogen macht die Abstände gleichmäßig.",
+      "Schließe die Blüte und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-blumen-dribble-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-blumen-dribble-5-links.svg",
+        "beschreibung": "Die Hand läuft im Bogen, die Karten rieseln nach. So wird es rund.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "dribble",
+      "flower-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Tipps von Trin Changkasiri (Englisch)",
+        "url": "https://www.youtube.com/watch?v=DDwFUg2NH3I"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "tokyo-twirl",
+    "name": "Tokyo Twirl",
+    "auch": [],
+    "kategorie": "einzelkarten",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine kleine Kombo, bei der ein paar Karten von Hand zu Hand wirbeln.",
+    "erklaerung": "SQUAREUP zeigt ihn als Trick für Zuschauer. Er wuchs aus einer Kombo und wurde mit der Zeit zu einem eigenen Move. Gute Vorübungen sind der [[ferris-twirl]] und der [[flicker-shot]].",
+    "schritte": [
+      "Nimm wenige Karten aus dem [[mechanics-grip]] und lege den Rest weg.",
+      "Mach den [[ferris-twirl]] mit jeder Hand.",
+      "Übe den [[flicker-shot]] über einem weichen Untergrund.",
+      "Lerne den Tokyo Twirl in kurzen Stücken und wiederhole jedes zehnmal.",
+      "Setze die Stücke zusammen. Halte die Hände auf einer Höhe.",
+      "Lege die Karten zurück und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-tokyo-twirl-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-tokyo-twirl-5-links.svg",
+        "beschreibung": "Beide Hände bleiben auf einer Höhe, die Karten wirbeln hinüber.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "ferris-twirl",
+      "flicker-shot"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Tokyo Twirl von SQUAREUP (Englisch)",
+        "url": "https://www.youtube.com/watch?v=5Mcj0BmWCkI"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "erdnase-go-round",
+    "name": "Erdnase Go Round",
+    "auch": [
+      "Karussell"
+    ],
+    "kategorie": "wuerfe",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchen fliegt eine kurze Runde.",
+    "erklaerung": "Der Trick gehört zur „Trilogy“ von Dan und Dave aus dem Jahr 2004. Ein Päckchen verlässt kurz die Finger. Das Fangen übst du mit dem [[fountain-toss]].",
+    "schritte": [
+      "Übe den [[fountain-toss]] über einem Bett.",
+      "Teile das Deck wie im Video. Nimm für den Anfang ein dünnes Päckchen.",
+      "Wirf es nur wenige Zentimeter weit.",
+      "Schau beim Fangen auf die Finger, nicht auf das ganze Deck.",
+      "Lege das Päckchen zurück und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-erdnase-go-round-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-erdnase-go-round-3-links.svg",
+        "beschreibung": "Kurzer Flug im Bogen, die Finger warten schon. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "fountain-toss"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Erdnase Go Round von sedimental (Englisch)",
+        "url": "https://www.youtube.com/watch?v=RQrfhYNYHIs"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "feldspar",
+    "name": "Feldspar",
+    "auch": [
+      "Feldspat"
+    ],
+    "kategorie": "cuts",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Einhand-Cut als Baukasten mit vielen Varianten.",
+    "erklaerung": "Beckett Behel zeigt im Video gleich mehrere Fassungen. Beginne mit der einfachsten. Vorher solltest du den [[shovel-cut]] können.",
+    "schritte": [
+      "Zeige den [[shovel-cut]] zehnmal hintereinander.",
+      "Suche im Video die erste, einfachste Fassung.",
+      "Teile mit einer Hand und halte an, sobald alle Päckchen offen sind.",
+      "Bewege nur einen Finger auf einmal und schau, welches Päckchen folgt.",
+      "Schließe im [[mechanics-grip]]. Erst dann kommt die nächste Fassung dran."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-feldspar-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-feldspar-3-links.svg",
+        "beschreibung": "Alle Päckchen offen in einer Hand. Pro Schritt bewegt sich nur ein Finger."
+      }
+    },
+    "voraussetzungen": [
+      "shovel-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Feldspar von Beckett Behel, alle Fassungen (Englisch)",
+        "url": "https://www.youtube.com/watch?v=uhTOGJi_pIw"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "firebolt",
+    "name": "Firebolt",
+    "auch": [
+      "Feuerblitz"
+    ],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Cut, der im Kreis läuft und immer schneller werden darf.",
+    "erklaerung": "Der Name ist ein Scherz von Beckett Behel: Bei Harry Potter ist der Firebolt der bessere Besen als der [[nimbus]]. Du kannst den Ablauf beliebig oft wiederholen.",
+    "schritte": [
+      "Wärme dich mit dem [[endless-cut]] auf. Auch er läuft im Kreis.",
+      "Lerne eine einzige Runde und halte danach an.",
+      "Prüfe, ob deine Finger wieder genau am Anfang stehen.",
+      "Mach zwei Runden, dann drei. Der [[nimbus]] zeigt dir, wie ruhig die Hände dabei bleiben können.",
+      "Schließe im [[mechanics-grip]]. Die schwerere Fassung „Supreme“ kommt später."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-firebolt-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-firebolt-3-links.svg",
+        "beschreibung": "Eine Runde endet dort, wo sie beginnt. Dann geht es weiter.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "endless-cut",
+      "nimbus"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Firebolt von Beckett Behel (Englisch)",
+        "url": "https://www.youtube.com/watch?v=Re-Rwndqaao"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "bracket-cut",
+    "name": "Bracket Cut",
+    "auch": [
+      "Klammer-Cut"
+    ],
+    "kategorie": "cuts",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "lernzeit": [360, 900],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Einhand-Cut, den du Stufe für Stufe schwerer machst.",
+    "erklaerung": "Conor O’Kane baut den Trick in mehreren Stufen auf. Du kannst also früh einsteigen und später mehr dazunehmen. Grundlage ist der [[charlier-cut]].",
+    "schritte": [
+      "Zeige den [[charlier-cut]] mit deiner stärkeren Hand.",
+      "Lerne nur die erste Stufe aus dem Video.",
+      "Wiederhole sie zwanzigmal, ohne hinzusehen.",
+      "Nimm die nächste Stufe dazu und halte dazwischen kurz an.",
+      "Schließe nach jeder Stufe im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-bracket-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-bracket-cut-4-links.svg",
+        "beschreibung": "Jede Stufe setzt auf der vorigen auf."
+      }
+    },
+    "voraussetzungen": [
+      "charlier-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Bracket Cut in Stufen von SQUAREUP (Englisch)",
+        "url": "https://www.youtube.com/watch?v=bOKhS-IBXwM"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "stoneroller",
+    "name": "Stoneroller",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Zwei Päckchen haken sich ein und rollen umeinander.",
+    "erklaerung": "Bei diesem Trick von Dom Corrado greifen Päckchen kurz ineinander und ziehen sich gegenseitig mit. Das Rollen kennst du vom [[werm]].",
+    "schritte": [
+      "Übe den [[werm]] ganz langsam und achte auf das Rollen.",
+      "Teile das Deck und schiebe die Ecken zweier Päckchen ein kleines Stück ineinander.",
+      "Bewege nur eins. Das andere soll von selbst mitkommen.",
+      "Rolle beide umeinander, ohne zu drücken.",
+      "Löse die Ecken und schließe im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "2": {
+        "datei": "media/skizzen/s-stoneroller-2.svg",
+        "dateiLinkshaender": "media/skizzen/s-stoneroller-2-links.svg",
+        "beschreibung": "Die Ecken haken nur ein kleines Stück ineinander.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "werm"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Stoneroller von Dom Corrado (Englisch)",
+        "url": "https://www.youtube.com/watch?v=sqHtSWVq6sg"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "tesla",
+    "name": "Tesla",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eingehakte Päckchen treiben sich an wie Zahnräder.",
+    "erklaerung": "Auch Tesla kommt von Dom Corrado und nutzt eingehakte Päckchen. Lerne vorher den [[stoneroller]], er zeigt dasselbe Prinzip.",
+    "schritte": [
+      "Wiederhole den [[stoneroller]], bis das Einhaken sicher klappt.",
+      "Hake die Päckchen wie im Video ein und halte an.",
+      "Drehe ein Päckchen. Das andere dreht in die Gegenrichtung mit.",
+      "Halte die Hände locker. Zu viel Druck sperrt die Bewegung.",
+      "Löse die Päckchen und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-tesla-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-tesla-3-links.svg",
+        "beschreibung": "Wie zwei Zahnräder: Sie drehen sich in entgegengesetzte Richtungen.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "stoneroller"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Tesla von Dom Corrado (Englisch)",
+        "url": "https://www.youtube.com/watch?v=JaUxciPCXkA"
+      }
+    ],
+    "medien": []
   }
 ]
