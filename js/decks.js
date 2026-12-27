@@ -1,7 +1,7 @@
 // Decks: Liste mit Ansichten, Filtern und Sortierung, dazu eine Seite je Deck mit Preisvergleich.
 import { sicher } from './text.js';
 import { zustand, merke } from './speicher.js';
-import { textMitLinks, herkunft, zurueck, symbol, wertung, entwurf, PFEIL } from './bausteine.js';
+import { textMitLinks, herkunft, zurueck, symbol, wertung, entwurf, PFEIL, HERZ } from './bausteine.js';
 import { finde, suchen, suchfeld, anzahl, nichts } from './suche.js';
 import { videoBereich } from './video.js';
 
@@ -17,16 +17,17 @@ const SORTIERUNGEN = [['preis', 'Preis', 'günstig', 'teuer'], ['seltenheit', 'S
 const geld = (wert, waehrung) => new Intl.NumberFormat('de-DE', { style: 'currency', currency: waehrung }).format(wert);
 const datum = (tag) => tag.split('-').reverse().map(Number).join('.');
 
-// Was ein Kunde in Deutschland etwa zahlt. Ohne bekannten Versand zählt die Annahme des Shops, Dollar zählt wie Euro.
+// Was ein Kunde in Deutschland etwa zahlt. Ohne bekannten Versand zählt die Annahme des Shops, Dollar zählt wie Euro. Andere Währungen brauchen beim Shop einen kurs.
 export function gesamt(angebot, shops) {
-  const { versand, annahme, freiAb } = shops[angebot.shop];
-  return angebot.preis + (angebot.preis >= (freiAb ?? Infinity) ? 0 : versand ?? annahme);
+  const { versand, annahme, freiAb, kurs = 1 } = shops[angebot.shop];
+  return angebot.preis * kurs + (angebot.preis >= (freiAb ?? Infinity) ? 0 : versand ?? annahme);
 }
 
 // Lieferbare zuerst, darin das voraussichtlich günstigste.
 export const vergleiche = (deck, shops) => [...deck.angebote].sort((a, b) =>
   Boolean(a.ausverkauft) - Boolean(b.ausverkauft) || gesamt(a, shops) - gesamt(b, shops));
 
+const istLieb = (d) => zustand.deckFavoriten.includes(d.id);
 const lieferbar = (deck) => deck.angebote.some((a) => !a.ausverkauft);
 
 export function sortiereDecks(liste, nach, absteigend, shops) {
@@ -51,8 +52,8 @@ function preis(deck, shops) {
 const foto = (d, f) => `<span class="deck-foto${f?.frei ? ' frei' : ''}"><span class="deck-ersatz" aria-hidden="true">${sicher(d.name)}</span>${f ? `<img src="${sicher(f.url)}" alt="" width="400" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-foto>` : ''}</span>`;
 
 function karte(d, shops) {
-  return `<li><a class="deck" href="#/decks/${sicher(d.id)}">${foto(d, d.fotos[0])}
-    <span class="deck-text"><strong>${sicher(d.name)}</strong><span class="neben">${sicher(d.marke)}</span>${preis(d, shops)}</span></a></li>`;
+  return `<li><a class="deck" href="#/decks/${sicher(d.id)}">${foto(d, d.fotos[0])}${istLieb(d) ? `<span class="deck-lieb">${HERZ}</span>` : ''}
+    <span class="deck-text"><strong>${sicher(d.name)}${istLieb(d) ? '<span class="nur-vorlesen">, Favorit</span>' : ''}</strong><span class="neben">${sicher(d.marke)}</span>${preis(d, shops)}</span></a></li>`;
 }
 
 const MINDESTENS = 3; // Marken mit weniger Decks stehen unter "Weitere".
@@ -76,7 +77,9 @@ export function deckListe({ decks, shops }) {
   const grosse = marken(decks);
   const liste = reihe(decks.filter((d) => (marke === 'alle' || (marke === 'weitere' ? !grosse.includes(d.marke) : d.marke === marke))
     && (!zustand.deckVisuell || (zustand.deckVisuell === 'alle' ? d.visuell : d.visuell?.includes(zustand.deckVisuell)))
-    && (!zustand.deckLieferbar || lieferbar(d))));
+    && (!zustand.deckLieferbar || lieferbar(d))
+    && (!zustand.deckNurFavoriten || istLieb(d))));
+  if (!liste.length && zustand.deckNurFavoriten) return `<p class="leer" role="status">${zustand.deckFavoriten.length ? 'Von deinen Favoriten passt hier keiner. Wähle eine andere Marke oder schalte einen Filter aus.' : 'Noch kein Favorit. Öffne ein Deck und tippe auf das Herz.'}</p>`;
   return liste.length ? kacheln(liste) : '<p class="leer" role="status">Dazu passt kein Deck. Schalte einen Filter aus oder wähle eine andere Marke.</p>';
 }
 
@@ -91,7 +94,7 @@ function uebersicht(daten) {
     <div class="filter"${suchen.decks.trim() ? ' hidden' : ''}>
     <div class="chips" role="group" aria-label="Marke">${chip('marke', 'alle', 'Alle', marke === 'alle')}${marken(decks).map((m) => chip('marke', m, m, m === marke)).join('')}${chip('marke', 'weitere', 'Weitere', marke === 'weitere')}</div>
     <div class="segment sortierung vier" role="group" aria-label="Sortierung">${SORTIERUNGEN.map(([id, name, klein, gross]) => `<button type="button" data-tat="decks:sortierung:${id}" aria-pressed="${id === nach}" aria-label="Nach ${name} sortieren${id === nach ? `, ${ab ? gross : klein} zuerst` : ''}">${name}<span aria-hidden="true">${id === nach ? (ab ? ' ↓' : ' ↑') : ''}</span></button>`).join('')}</div>
-    <div class="lohnt">${chip('visuell', 'alle', 'Visuell anspruchsvoll', Boolean(visuell))}${chip('lieferbar', 'ja', 'Lieferbar', zustand.deckLieferbar)}</div>
+    <div class="lohnt">${chip('visuell', 'alle', 'Visuell anspruchsvoll', Boolean(visuell))}${chip('lieferbar', 'ja', 'Lieferbar', zustand.deckLieferbar)}<button type="button" class="chip lieb" data-tat="decks:favoriten:ja" aria-pressed="${zustand.deckNurFavoriten}">${HERZ}Favoriten</button></div>
     ${visuell ? `<div class="chips arten" role="group" aria-label="Art der Optik">${chip('art', 'alle', 'Alle Arten', visuell === 'alle')}${Object.entries(ARTEN).map(([id, name]) => chip('art', id, name, id === visuell)).join('')}</div>` : ''}</div>
     <div id="treffer">${deckListe(daten)}</div>
     <p class="neben deck-fuss">Fotos: von den Shops, sie werden direkt von dort geladen. Dafür brauchst du Internet. Preise vom ${datum(stand)}, ohne Versand.</p>`;
@@ -102,7 +105,7 @@ function angebot(a, shops, bestes) {
   const frei = a.preis >= (s.freiAb ?? Infinity);
   const versand = frei ? 'Versand kostenlos'
     : s.versand ? `mit Versand ${geld(a.preis + s.versand, s.waehrung)}`
-      : s.waehrung === 'USD' ? 'plus Versand, Einfuhrsteuer und eventuell Zoll' : 'plus Versand, siehe Warenkorb';
+      : s.einfuhr ? 'plus Versand, Einfuhrsteuer und eventuell Zoll' : 'plus Versand, siehe Warenkorb';
   return `<li><a class="auswahl" href="${sicher(a.url)}" target="_blank" rel="noopener noreferrer"><span class="breit">${sicher(s.name)}${bestes ? ' <b class="bestes">Am günstigsten</b>' : ''}<small>${s.land} · ${a.ausverkauft ? 'zurzeit ausverkauft' : versand}</small></span><span class="preis${a.ausverkauft ? ' weg' : ''}">${geld(a.preis, s.waehrung)}</span>${PFEIL}</a></li>`;
 }
 
@@ -110,11 +113,11 @@ function deckSeite(d, { shops, stand }) {
   const angebote = vergleiche(d, shops);
   const da = angebote.filter((a) => !a.ausverkauft);
   const weg = angebote.filter((a) => a.ausverkauft);
-  const usa = da.some((a) => shops[a.shop].waehrung === 'USD');
+  const einfuhr = da.some((a) => shops[a.shop].einfuhr);
   return `<article class="detail">${herkunft() ?? zurueck('#/decks', 'Decks')}
-    <h1 tabindex="-1">${sicher(d.name)}</h1><p class="neben">${sicher(d.marke)}</p>
+    <div class="titel"><h1 tabindex="-1">${sicher(d.name)}</h1><button type="button" class="rund herz" data-tat="decks:favorit:${sicher(d.id)}" aria-pressed="${istLieb(d)}" aria-label="Favorit">${HERZ}</button></div><p class="neben">${sicher(d.marke)}</p>
     <figure class="deck-buehne${d.fotos.length > 1 ? ' zwei' : ''}">${d.fotos.map((f) => foto(d, f)).join('')}
-      <figcaption>${d.fotos.length > 1 ? 'Fotos' : 'Foto'}: ${d.fotos.map((f) => `<a class="verweis" href="${sicher(d.angebote.find((a) => a.shop === f.shop).url)}" target="_blank" rel="noopener noreferrer">${sicher(shops[f.shop].name)}</a>`).join(' und ')}. Farbe und Auflage können beim Kauf abweichen.</figcaption></figure>
+      <figcaption>${d.fotos.length > 1 ? 'Fotos' : 'Foto'}: ${[...new Map(d.fotos.map((f) => [f.shop, f])).values()].map((f) => `<a class="verweis" href="${sicher(d.angebote.find((a) => a.shop === f.shop).url)}" target="_blank" rel="noopener noreferrer">${sicher(shops[f.shop].name)}</a>`).join(' und ')}. Farbe und Auflage können beim Kauf abweichen.</figcaption></figure>
     <p class="vorspann">${textMitLinks(d.kurz)}</p><p class="deck-beschreibung">${textMitLinks(d.beschreibung)}</p>
     ${d.visuell ? `<p class="merkmale">${d.visuell.map((v) => `<span class="entwurf">${ARTEN[v]}</span>`).join(' ')}</p>` : ''}
     <section class="flaeche"><div class="wertungen">${wertung('Optik', d.optik)}${wertung('Seltenheit', d.seltenheit)}</div>
@@ -123,7 +126,7 @@ function deckSeite(d, { shops, stand }) {
       ${da.length ? `<ul class="liste">${da.map((a, i) => angebot(a, shops, i === 0 && da.length > 1)).join('')}</ul>`
     : '<p class="hinweis">Bei allen geprüften Shops ausverkauft. Manchmal taucht so ein Deck gebraucht bei Sammlern auf.</p>'}
       ${weg.length ? `<h3 class="weg-titel">${da.length ? 'Zurzeit ausverkauft' : 'Letzte bekannte Preise'}</h3><ul class="liste">${weg.map((a) => angebot(a, shops)).join('')}</ul>` : ''}
-      <p class="neben">Stand ${datum(stand)}. Preise ändern sich, es zählt der Preis im Shop. ${da.length > 1 ? 'Oben steht, was für dich in Deutschland voraussichtlich am wenigsten kostet. Unbekannter Versand ist dabei geschätzt.' : ''}${usa ? ' Aus den USA kommen Versand und Einfuhrsteuer dazu. Ein einzelnes Deck lohnt sich dort selten.' : ''}</p></section>
+      <p class="neben">Stand ${datum(stand)}. Preise ändern sich, es zählt der Preis im Shop. ${da.length > 1 ? 'Oben steht, was für dich in Deutschland voraussichtlich am wenigsten kostet. Unbekannter Versand ist dabei geschätzt.' : ''}${einfuhr ? ' Von außerhalb der EU kommen Versand und Einfuhrsteuer dazu. Ein einzelnes Deck lohnt sich dort selten.' : ''}</p></section>
     ${videoBereich({ tutorials: d.videos })}</article>`;
 }
 
@@ -139,6 +142,8 @@ export function tat(was, wert) {
   if (was === 'visuell') merke({ deckVisuell: zustand.deckVisuell ? '' : 'alle' });
   if (was === 'art') merke({ deckVisuell: wert });
   if (was === 'lieferbar') merke({ deckLieferbar: !zustand.deckLieferbar });
+  if (was === 'favoriten') merke({ deckNurFavoriten: !zustand.deckNurFavoriten });
+  if (was === 'favorit') merke({ deckFavoriten: zustand.deckFavoriten.includes(wert) ? zustand.deckFavoriten.filter((id) => id !== wert) : [...zustand.deckFavoriten, wert] });
   // Zweiter Tipp auf dieselbe Sortierung dreht sie um. Bei Seltenheit und Optik steht das Spannende zuerst.
   if (was === 'sortierung') merke({ deckSortierung: wert, deckAbsteigend: zustand.deckSortierung === wert ? !zustand.deckAbsteigend : ['seltenheit', 'optik'].includes(wert) });
   return { fokus: `[data-tat="${CSS.escape(`decks:${was}:${wert}`)}"]` };

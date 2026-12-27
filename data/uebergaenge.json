@@ -2472,5 +2472,173 @@
       }
     ],
     "achtung": "Drücke beim Zusammenschieben nicht von oben. Sonst klemmen die Karten."
+  },
+  {
+    "id": "mechanics-grip-zu-double-barrel",
+    "von": "mechanics-grip",
+    "nach": "double-barrel",
+    "geprueft": false,
+    "kurz": "Zwei Karten kommen in eine Hand, das Deck geht aus dem Weg.",
+    "schritte": [
+      {
+        "text": "Schiebe zwei Karten oben vom Deck.",
+        "linke": "Hält das Deck, der Daumen schiebt.",
+        "rechte": "Nimmt die Karten an den langen Kanten.",
+        "halt": "{Linke} Hand am Deck, {rechte} an zwei Karten"
+      },
+      {
+        "text": "Lege das Deck ab.",
+        "linke": "Legt das Deck auf den Tisch und ist dann frei.",
+        "rechte": "Hält die Karten ruhig.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Sortiere die Karten nebeneinander in die Finger.",
+        "linke": "Hilft und legt jede Karte an ihre Finger.",
+        "rechte": "Hält jede Karte mit eigenen Fingern.",
+        "halt": "{Rechte} Hand"
+      }
+    ],
+    "achtung": "Erst loslassen, wenn beide Karten von allein halten."
+  },
+  {
+    "id": "double-barrel-zu-mechanics-grip",
+    "von": "double-barrel",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Beide Karten kommen wieder aufs Deck.",
+    "schritte": [
+      {
+        "text": "Halte beide Drehungen an.",
+        "linke": "Ist noch frei.",
+        "rechte": "Hält beide Karten still.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege die Karten aufeinander.",
+        "linke": "Schiebt sie bündig.",
+        "rechte": "Lässt sie zusammengleiten.",
+        "halt": "Beide Hände"
+      },
+      {
+        "text": "Nimm das Deck auf und lege die Karten darauf.",
+        "linke": "Nimmt das Deck in den [[mechanics-grip]].",
+        "rechte": "Legt die Karten oben auf.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Nicht aus der Drehung heraus ablegen. Sonst rutschen die Karten weg."
+  },
+  {
+    "id": "mechanics-grip-zu-two-card-twirl",
+    "von": "mechanics-grip",
+    "nach": "two-card-twirl",
+    "geprueft": false,
+    "kurz": "Zwei Karten wandern genau aufeinander in die Fingerspitzen.",
+    "schritte": [
+      {
+        "text": "Schiebe zwei Karten bündig vom Deck.",
+        "linke": "Der Daumen schiebt sie zusammen heraus.",
+        "rechte": "Fasst sie zwischen Daumen und Mittelfinger.",
+        "halt": "{Linke} Hand am Deck, {rechte} an zwei Karten"
+      },
+      {
+        "text": "Bring das Deck aus dem Weg.",
+        "linke": "Hält das Deck nah am Körper oder legt es ab.",
+        "rechte": "Hält die beiden Karten vor dir.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege den Zeigefinger an die untere Karte.",
+        "linke": "Bleibt ruhig.",
+        "rechte": "Der Zeigefinger liegt bereit, Daumen und Mittelfinger halten.",
+        "halt": "{Rechte} Hand"
+      }
+    ],
+    "achtung": "Liegen die Karten nicht genau aufeinander, sieht man den Trick zu früh."
+  },
+  {
+    "id": "two-card-twirl-zu-mechanics-grip",
+    "von": "two-card-twirl",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Das Paar schließt sich und geht zurück aufs Deck.",
+    "schritte": [
+      {
+        "text": "Schließe die beiden Karten.",
+        "linke": "Hält das Deck bereit.",
+        "rechte": "Der Zeigefinger zieht die untere Karte zurück.",
+        "halt": "{Rechte} Hand"
+      },
+      {
+        "text": "Lege sie auf das Deck.",
+        "linke": "Hält das Deck im [[mechanics-grip]].",
+        "rechte": "Legt die Karten oben auf.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Mach das Deck bündig.",
+        "linke": "Daumen und Finger drücken leicht nach.",
+        "rechte": "Streicht über die kurzen Kanten.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Erst schließen, dann ablegen."
+  },
+  {
+    "id": "mechanics-grip-zu-one-hand-table-shuffle",
+    "von": "mechanics-grip",
+    "nach": "one-hand-table-shuffle",
+    "geprueft": false,
+    "kurz": "Das Deck kommt auf den Tisch und wird schräg geteilt.",
+    "schritte": [
+      {
+        "text": "Lege das Deck auf eine weiche Unterlage.",
+        "linke": "Legt das Deck ab.",
+        "rechte": "Stützt es an der Seite.",
+        "halt": "Der Tisch"
+      },
+      {
+        "text": "Teile es genau in der Mitte.",
+        "linke": "Hält die untere Hälfte.",
+        "rechte": "Hebt die obere Hälfte ab und legt sie daneben.",
+        "halt": "Jede Hand an einer Hälfte"
+      },
+      {
+        "text": "Schiebe die Hälften schräg aneinander.",
+        "linke": "Richtet die Ecken aus und geht dann weg.",
+        "rechte": "Legt den Zeigefinger auf die beiden Ecken.",
+        "halt": "Der Tisch, {rechte} Hand darüber"
+      }
+    ],
+    "achtung": "Die Ecken sollen sich nur berühren, noch nicht überlappen."
+  },
+  {
+    "id": "one-hand-table-shuffle-zu-mechanics-grip",
+    "von": "one-hand-table-shuffle",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Zusammenschieben und das Deck wieder aufnehmen.",
+    "schritte": [
+      {
+        "text": "Schiebe die Hälften ganz ineinander.",
+        "linke": "Ist noch frei.",
+        "rechte": "Drückt mit Daumen und kleinem Finger von außen.",
+        "halt": "Der Tisch"
+      },
+      {
+        "text": "Mach das Deck bündig.",
+        "linke": "Richtet die eine Seite aus.",
+        "rechte": "Richtet die andere Seite aus.",
+        "halt": "Der Tisch"
+      },
+      {
+        "text": "Nimm das Deck auf.",
+        "linke": "Umschließt es im [[mechanics-grip]].",
+        "rechte": "Hebt es an und legt es in die andere Hand.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Nicht von oben drücken. Sonst verklemmen die Karten."
   }
 ]

@@ -26,7 +26,8 @@ const STANDARD = {
   autoSchritt: 0, // Schrittmodus: Sekunden je Schritt, 0 = von Hand
   tempo: 80, schlaege: 8, // Showmodus: Schläge pro Minute und pro Trick
   deckAnsicht: 'zwei', deckMarke: 'alle', deckSortierung: 'preis', deckAbsteigend: false,
-  deckVisuell: '', deckLieferbar: false, // Filter: '' = aus, sonst 'alle' oder eine Art
+  deckVisuell: '', deckLieferbar: false, deckNurFavoriten: false, // Filter: '' = aus, sonst 'alle' oder eine Art
+  deckFavoriten: [], // ids
   gesichert: null, // Zeitpunkt der letzten Sicherung
 };
 
@@ -57,7 +58,7 @@ export function bereinige(roh) {
   const ganz = (x, von, bis) => (Number.isInteger(x) && x >= von && x <= bis ? x : undefined);
   const paare = (x, fn) => Object.fromEntries(Object.entries(objekt(x)).filter(([id]) => istId(id)).map(([id, w]) => [id, fn(objekt(w))]).filter(([, w]) => w));
   const neu = JSON.parse(JSON.stringify(STANDARD));
-  for (const k of ['linkshaender', 'absteigend', 'lohnt', 'krone', 'nurFavoriten', 'komboAbsteigend', 'deckAbsteigend', 'deckLieferbar']) neu[k] = roh[k] === true;
+  for (const k of ['linkshaender', 'absteigend', 'lohnt', 'krone', 'nurFavoriten', 'komboAbsteigend', 'deckAbsteigend', 'deckLieferbar', 'deckNurFavoriten']) neu[k] = roh[k] === true;
   if (istId(roh.kategorie)) neu.kategorie = roh.kategorie;
   if (['effekt', 'lernzeit'].includes(roh.sortierung)) neu.sortierung = roh.sortierung;
   if (['effekt', 'lernzeit'].includes(roh.komboSortierung)) neu.komboSortierung = roh.komboSortierung;
@@ -85,7 +86,7 @@ export function bereinige(roh) {
     farbe: Object.keys(FARBEN).includes(profil.farbe) ? profil.farbe : 'orange',
   };
   neu.ziel = ganz(roh.ziel, 1, 8) ?? 3;
-  neu.favoriten = [...new Set(Array.isArray(roh.favoriten) ? roh.favoriten.filter(istId) : [])];
+  for (const k of ['favoriten', 'deckFavoriten']) neu[k] = [...new Set(Array.isArray(roh[k]) ? roh[k].filter(istId) : [])];
   if (istId(roh.pfad)) neu.pfad = roh.pfad;
   neu.geschafft = [...new Set(Array.isArray(roh.geschafft) ? roh.geschafft.filter(istId) : [])];
   if ([5, 10, 20].includes(roh.runde)) neu.runde = roh.runde;

@@ -749,6 +749,8 @@ const haelften = (z, wort) => { // zwei Hälften in einer Hand, aufgeklappt wie 
   z.hand(180, 200, 170, 32, 'Handfläche'); z.karte(134, 116, 124, 22, 58); z.karte(232, 142, 124, 22, -14, DUNKEL); z.text(180, 26, wort);
 };
 const band = (z, n, x1, x2, tief) => { for (let i = 0; i < n; i++) { const t = i / (n - 1); z.karte(x1 + (x2 - x1) * t, 96 + tief * 4 * t * (1 - t), 46, 66, -14 + 28 * t, i % 2 ? '#D1D1D6' : WEISS); } };
+// Karten rund um einen Punkt, Winkel wie bei der Uhr (0 = oben).
+const kranz = (z, cx, cy, r, b, h, von, bis, n, farbe) => { for (let i = 0; i < n; i++) { const w = von + (bis - von) * i / (n - 1), a = w * Math.PI / 180; z.karte(+(cx + r * Math.sin(a)).toFixed(2), +(cy - r * Math.cos(a)).toFixed(2), b, h, +w.toFixed(2), farbe ?? (i % 2 ? DUNKEL : WEISS)); } };
 const drittel = (z, x, teile) => teile.forEach(([y, f, wort]) => { z.karte(x, y, 130, 22, 0, f); z.text(x, y + 6, `<tspan fill="#141416">${wort}</tspan>`); });
 Object.assign(schritte, {
   'corner-grip-2'(z) {
@@ -910,8 +912,6 @@ Object.assign(schritte, {
     [[176, 62], [161, 78], [146, 94], [131, 110], [116, 126], [101, 142]].forEach(([x, y], i) => z.karte(x, y, 50, 5, i % 2 ? -52 : -42, i % 2 ? DUNKEL : WEISS));
     z.karte(236, 104, 118, 18, 56); z.karte(174, 168, 128, 18, 0, DUNKEL); z.pfeil(110, 72, 84, 88, 68, 116); z.text(74, 50, 'Strom'); z.text(294, 84, 'Dach'); z.text(180, 212, 'zwei Päckchen und ein Kartenstrom');
   },
-  'trinity-4'(z) { pakete(z, [[84, 120, 0, 1], [180, 100, 0], [276, 120, 0, 1]]); z.pfeil(140, 40, 180, 8, 220, 40); z.text(84, 188, 'ruhig'); z.text(276, 188, 'ruhig'); z.text(180, 176, 'bewegt sich'); z.text(180, 220, 'drei Päckchen, überall Luft'); },
-  'hand-of-god-3'(z) { haelften(z, 'offenes Dach bleibt stehen'); z.pfeil(60, 176, 40, 120, 66, 74); z.pfeil(306, 74, 330, 120, 304, 172); },
   'windchill-3'(z) {
     z.karte(98, 104, 78, 108, -10); z.karte(262, 104, 78, 108, 10, DUNKEL); for (const [x, y] of [[92, 46], [54, 112], [138, 90], [268, 46], [306, 112], [222, 90]]) z.finger(x, y, 9);
     z.text(180, 30, 'nur Fingerspitzen'); z.text(98, 194, 'eine Hälfte'); z.text(262, 194, 'andere Hälfte');
@@ -944,6 +944,31 @@ Object.assign(schritte, {
   'waterbend-4'(z) {
     for (let i = 0; i < 8; i++) z.karte(104 + i * 22, 62 + i * i * 1.7, 46, 7, 8 + i * 5, i % 2 ? DUNKEL : WEISS); z.hand(56, 92, 84, 32, 'höher'); z.hand(296, 176, 84, 32, 'tiefer'); z.pfeil(156, 34, 236, 34, 292, 104); z.text(120, 190, 'mitführen,'); z.text(120, 210, 'nicht fallen lassen');
   },
+  // Zweite Runde Spitzen-Skills
+  'cadence-3'(z) { pakete(z, [[62, 124, -22, 1], [142, 82, 10], [222, 132, -8, 1], [300, 88, 22]]); z.text(180, 26, 'anhalten, drei Sekunden'); z.text(180, 214, 'überall Luft dazwischen'); },
+  'hummingbird-4'(z) { pakete(z, [[62, 104, -24], [146, 122, 0, 1], [216, 122, 0, 1], [298, 104, 24]], 50, 74); z.pfeil(24, 130, 14, 60, 62, 42); z.pfeil(336, 130, 346, 60, 298, 42); z.text(180, 60, 'Mitte still'); z.text(62, 196, 'zuerst'); z.text(298, 196, 'dann dazu'); },
+  'double-barrel-3'(z) { z.karte(112, 92, 56, 82, -14); z.karte(248, 92, 56, 82, 14, DUNKEL); z.hand(180, 192, 170, 38, 'eine Hand'); z.pfeil(66, 124, 44, 64, 92, 32); z.pfeil(294, 124, 316, 64, 268, 32); z.text(180, 162, 'gleich weit'); },
+  'curly-q-4'(z) { kranz(z, 180, 172, 82, 34, 74, -78, 78, 14); kranz(z, 180, 172, 40, 24, 46, -78, 78, 9, DUNKEL); z.finger(180, 174, 13); z.text(48, 40, 'große Lage'); z.text(180, 212, 'innen die kleine Lage'); },
+  'mockingod-3'(z) { z.karte(126, 60, 40, 58, -20); z.karte(234, 60, 40, 58, 20); z.finger(126, 92, 9); z.finger(234, 92, 9); z.hand(180, 206, 150, 30, 'untere Hand'); z.karte(146, 152, 100, 20, 34, DUNKEL); z.karte(224, 164, 100, 20, -10, DUNKEL); z.pfeil(86, 74, 74, 34, 116, 20); z.pfeil(274, 74, 286, 34, 244, 20); z.text(180, 64, 'oben'); z.text(310, 150, 'unten'); },
+  'lazurai-4'(z) { [[180, 72, 0], [222, 112, 90], [180, 152, 0], [138, 112, 90]].forEach(([x, y, w], i) => z.karte(x, y, 38, 56, w + 12, i % 2 ? DUNKEL : WEISS)); [[54, 62, -20], [306, 62, 20], [54, 160, 20], [306, 160, -20]].forEach(([x, y, w]) => z.karte(x, y, 40, 58, w, ORANGE)); z.text(180, 24, 'innen die Windmühle'); z.text(180, 216, 'außen vier Karten'); },
+  'virus-4'(z) { pakete(z, [[64, 74, -30], [112, 146, 18, 1], [180, 92, 0], [248, 146, -18, 1], [296, 74, 30]], 48, 70); z.text(180, 26, 'viele Päckchen'); z.text(180, 216, 'pro Schritt bewegt sich nur eins'); },
+  'cobra-cut-4'(z) { z.karte(94, 160, 120, 20, -8, DUNKEL); z.karte(240, 82, 116, 18, -26); z.glied(96, 128, 150, 60, 206, 78, 1); z.glied(110, 186, 200, 170, 238, 112, 1); z.pfeil(260, 150, 290, 138, 306, 112); z.text(296, 40, 'zuschnappen'); z.text(74, 222, 'Rest vom Deck'); z.text(296, 178, 'vorstoßen'); },
+  'snake-cascade-4'(z) { for (let i = 0; i < 9; i++) z.karte(180 + Math.sin(i * 0.8) * 46, 52 + i * 15, 66, 8, Math.cos(i * 0.8) * 16, i % 2 ? DUNKEL : WEISS); z.hand(180, 204, 150, 30, 'untere Hand'); z.hand(180, 26, 130, 28, 'obere Hand'); z.pfeil(290, 88, 318, 120, 290, 158); z.pfeil(70, 158, 42, 120, 70, 88); },
+  'nimbus-5'(z) { pakete(z, [[72, 108, 0], [180, 108, 0, 1], [288, 108, 0]]); for (const x of [72, 180, 288]) z.pfeil(x - 34, 52, x, 28, x + 34, 50); kette(z, [], 'alle drei im selben Takt'); },
+  'naoki-fan-4'(z) { kranz(z, 180, 112, 58, 24, 78, 0, 345, 24); z.finger(180, 112, 13); z.pfeil(292, 70, 316, 112, 292, 158); z.text(56, 40, 'voller Kreis'); z.text(56, 200, 'Mitte fest'); },
+  'cake-fan-3'(z) { for (let i = 0; i < 9; i++) z.karte(84 + i * 20, 158 - i * 10, 36, 70, -40 + i * 9, i % 2 ? DUNKEL : WEISS); z.pfeil(80, 212, 150, 216, 232, 206); z.pfeil(322, 160, 326, 110, 322, 52); z.text(290, 212, 'zur Seite'); z.text(290, 34, 'nach oben'); },
+  'waterwheel-4'(z) { kranz(z, 180, 146, 78, 52, 9, -80, 80, 10); z.hand(62, 172, 96, 34, 'gibt ab'); z.hand(298, 172, 96, 34, 'fängt auf'); z.pfeil(116, 48, 180, 12, 244, 48); z.text(180, 150, 'einzeln'); z.text(180, 216, 'wie ein Mühlrad'); },
+  'v-cascade-4'(z) { for (let i = 0; i < 6; i++) { z.karte(76 + i * 18, 66 + i * 17, 72, 8, 42, i % 2 ? DUNKEL : WEISS); z.karte(284 - i * 18, 66 + i * 17, 72, 8, -42, i % 2 ? WEISS : DUNKEL); } z.hand(180, 200, 150, 34, 'offene Hand'); z.pfeil(30, 92, 38, 122, 66, 144); z.pfeil(330, 92, 322, 122, 294, 144); z.text(180, 44, 'gleichzeitig lösen'); },
+  'super-fan-5'(z) { kranz(z, 180, 112, 58, 22, 74, 0, 345, 24); z.finger(166, 112, 10); z.finger(194, 112, 10); z.pfeil(70, 76, 44, 112, 70, 150); z.pfeil(290, 150, 316, 112, 290, 76); z.text(54, 34, 'Spannung'); z.text(306, 34, 'öffnet sich'); },
+  'flower-fan-5'(z) { kranz(z, 180, 118, 62, 18, 82, -150, 150, 23); for (const x of [156, 172, 188, 204]) z.glied(x, 216, x, 170, 180 + (x - 180) * 0.7, 124); z.text(48, 44, 'Blüte'); z.text(326, 218, 'ruhig'); },
+  'yo-3'(z) { for (let i = 0; i < 9; i++) z.karte(180, 28 + i * 16, 92, 8, 0, i % 2 ? DUNKEL : WEISS); z.hand(180, 200, 150, 34, 'Hand darunter'); z.pfeil(278, 156, 278, 100, 278, 36); z.text(74, 96, 'gerader'); z.text(74, 116, 'Turm'); },
+  'phaced-3'(z) { pakete(z, [[62, 112, -16, 1], [298, 112, 16, 1], [180, 104, 0]]); z.finger(180, 58, 10); z.finger(180, 150, 10); z.pfeil(136, 70, 180, 14, 226, 68); z.text(62, 190, 'wartet'); z.text(298, 190, 'wartet'); z.text(180, 204, 'dreht sich'); },
+  'one-hand-kickflip-4'(z) { z.karte(180, 100, 116, 74, 0); z.finger(122, 137, 12); z.finger(238, 63, 12); z.hand(180, 204, 160, 32, 'offene Hand'); z.pfeil(96, 84, 100, 30, 166, 30); z.text(68, 164, 'Daumen'); z.text(298, 44, 'Mittelfinger'); },
+  'spring-spin-4'(z) { for (let i = 0; i < 9; i++) z.karte(84 + i * 24, 142 - Math.sin(i / 8 * Math.PI) * 20, 10, 62, -30 + i * 7.5, i % 2 ? DUNKEL : WEISS); z.karte(180, 58, 84, 56, 0, ORANGE); z.hand(46, 146, 60, 90, ''); z.hand(314, 146, 60, 90, ''); z.pfeil(118, 74, 116, 22, 170, 18); z.text(290, 40, 'kreiselt'); z.text(180, 212, 'der Strom schiebt sie an'); },
+  'two-card-twirl-3'(z) { z.karte(146, 100, 74, 110, -20, DUNKEL); z.karte(214, 100, 74, 110, 20); z.finger(180, 160, 13); z.finger(104, 150, 12); z.pfeil(230, 30, 180, 6, 130, 30); z.text(292, 176, 'Daumen und'); z.text(292, 196, 'Mittelfinger'); z.text(62, 190, 'Zeigefinger'); },
+  'one-hand-table-shuffle-3'(z) { z.karte(124, 126, 82, 116, 14); z.karte(236, 126, 82, 116, -14, DUNKEL); z.finger(180, 80, 14); z.finger(58, 140, 12); z.finger(302, 140, 12); z.pfeil(16, 140, 24, 140, 38, 140); z.pfeil(344, 140, 336, 140, 322, 140); z.text(180, 36, 'Zeigefinger hebt die Ecken'); z.text(52, 212, 'Daumen'); z.text(290, 212, 'kleiner Finger'); },
+  'hand-of-god-3'(z) { z.karte(180, 104, 66, 94, 0); z.finger(180, 104, 5); z.glied(96, 204, 90, 150, 142, 118, 1); for (const [x, y] of [[62, 60], [40, 100], [44, 142]]) z.glied(96, 204, 62, 160, x, y); z.pfeil(236, 172, 300, 150, 300, 84); z.text(180, 32, 'Karte bleibt am Punkt'); z.text(272, 206, 'nur die Hand wandert'); },
+  'trinity-4'(z) { for (const x of [92, 268]) { z.karte(x - 32, 98, 84, 14, -60); z.karte(x + 32, 98, 84, 14, 60); z.karte(x, 144, 92, 14, 0, DUNKEL); z.hand(x, 184, 120, 30, x < 180 ? 'eine Hand' : 'andere Hand'); } z.pfeil(148, 44, 180, 28, 212, 44); z.text(180, 220, 'aus eins wird zwei'); },
 });
 // Bewegungen: Die Teile laufen vom Anfang in die gezeichnete Lage (oder von dort weiter).
 // Nummern sind die Stellen der Teile in der Zeichnung. Winkel und Wege gelten für Rechtshänder.
@@ -986,6 +1011,26 @@ function bewegungen(teile, links) {
   return h;
 }
 const bewegt = {
+  'hummingbird-4'(h) { h.nach([0, 1], [0, 0, 180], { um: [62, 104], t: [0.1, 0.4] }); h.nach([6, 7], [0, 0, 180], { um: [298, 104], t: [0.45, 0.75] }); },
+  'double-barrel-3'(h) { h.nach(0, [0, 0, 360], { t: [0.12, 0.75] }); h.nach(1, [0, 0, 360], { t: [0.12, 0.75] }); },
+  'mockingod-3'(h) { h.nach(0, [0, 0, 360], { um: [126, 92], t: [0.12, 0.75] }); h.nach(1, [0, 0, 360], { um: [234, 92], t: [0.12, 0.75] }); },
+  'cobra-cut-4'(h) { h.von(1, [-146, 58, 18], { t: [0.1, 0.35] }); h.von([2, 3], [-60, 20], { t: [0.25, 0.5] }); },
+  'snake-cascade-4'(h) { h.bis(0, 8).forEach((i) => h.von(i, [180 - h.lage(i)[0], 48 - h.lage(i)[1]], { t: [0.1 + (8 - i) * 0.05, 0.35 + (8 - i) * 0.05], auf: true })); },
+  'nimbus-5'(h) { for (const [a, x] of [[0, 72], [2, 180], [4, 288]]) h.nach([a, a + 1], [0, 0, 180], { um: [x, 108] }); },
+  'naoki-fan-4'(h) { h.bis(0, 23).forEach((i) => h.von(i, [0, 0, -15 * i], { um: [180, 112], t: [0.1, 0.75] })); },
+  'cake-fan-3'(h) { h.bis(0, 8).forEach((i) => h.von(i, [80 - i * 20, i * 10 - 40, 4 - i * 9])); },
+  'waterwheel-4'(h) { h.bis(0, 9).forEach((i) => h.von(i, [0, 0, -80 - h.lage(i)[2]], { um: [180, 146], t: [0.1 + (9 - i) * 0.03, 0.4 + (9 - i) * 0.03] })); },
+  'v-cascade-4'(h) { h.bis(0, 11).forEach((i) => { const n = i >> 1; h.von(i, [(i % 2 ? 1 : -1) * n * 18, -n * 17], { t: [0.1 + (5 - n) * 0.06, 0.35 + (5 - n) * 0.06] }); }); },
+  'super-fan-5'(h) { h.bis(0, 23).forEach((i) => h.von(i, [0, 0, 172 - 15 * i], { um: [180, 112], t: [0.15, 0.8] })); },
+  'flower-fan-5'(h) { h.bis(0, 22).forEach((i) => h.von(i, [0, 0, -150 - h.lage(i)[2]], { um: [180, 118], t: [0.1, 0.75] })); },
+  'yo-3'(h) { h.bis(0, 8).forEach((i) => h.von(i, [0, 172 - h.lage(i)[1]], { t: [0.12, 0.5] })); },
+  'phaced-3'(h) { h.nach([4, 5], [0, 0, 180], { um: [180, 104] }); },
+  'one-hand-kickflip-4'(h) { h.nach(0, [0, 0, 360], { t: [0.12, 0.7], achse: -33 }); },
+  'spring-spin-4'(h) { h.nach(9, [0, 0, 360], { t: [0.12, 0.85] }); h.bis(0, 8).forEach((i) => h.von(i, [84 - h.lage(i)[0], 0], { t: [0.1 + (8 - i) * 0.05, 0.35 + (8 - i) * 0.05], auf: true })); },
+  'two-card-twirl-3'(h) { h.von(0, [0, 0, 40], { um: [180, 160] }); h.von(3, [0, 0, 40], { um: [180, 160] }); },
+  'one-hand-table-shuffle-3'(h) { h.von([0, 3], [-14]); h.von([1, 4], [14]); },
+  'hand-of-god-3'(h) { h.gib(2, [[0], [0.3, 0, 0, -22], [0.7, 0, 0, 16], [1]], [180, 104]); h.gib(3, [[0], [0.3, 0, 0, -22], [0.7, 0, 0, 16], [1]], [180, 104]); h.gib(4, [[0], [0.3, 0, 0, -22], [0.7, 0, 0, 16], [1]], [180, 104]); h.gib(5, [[0], [0.3, 0, 0, -22], [0.7, 0, 0, 16], [1]], [180, 104]); },
+  'trinity-4'(h) { h.von([4, 5, 6], [-176], { t: [0.15, 0.6] }); },
   'duck-change-3'(h) { h.gib(0, [[0, -66], [0.2, -66], [0.4, -30, 26], [0.6], [1]]); },
   'laser-deal-3'(h) { h.gib(1, [[0, 26, -8], [0.2, 26, -8], [0.6, -64, 10, -12], [1, -64, 10, -12]]); h.von(2, [-70, 0], { t: [0.15, 0.6] }); },
   'spring-triangle-4'(h) { h.bis(0, 5).forEach((i) => h.von(i, [186 - h.lage(i)[0], 50 - h.lage(i)[1]], { t: [0.1 + (5 - i) * 0.06, 0.4 + (5 - i) * 0.06], auf: true })); },

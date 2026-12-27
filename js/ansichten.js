@@ -1,7 +1,7 @@
 import { sicher } from './text.js';
 import { zustand } from './speicher.js';
 import { zeitZeile, inTagen } from './lernzeit.js';
-import { text, textMitLinks, ziel, herkunft, symbol, PFEIL, ZAHNRAD, wertungen, sortiere, sortierung, entwurf, istEntwurf, leer, zurueck, bildFassung, schrittbild } from './bausteine.js';
+import { text, textMitLinks, ziel, herkunft, symbol, PFEIL, ZAHNRAD, wertungen, sortiere, sortierung, entwurf, istEntwurf, leer, zurueck, bildFassung, schrittbild, HERZ } from './bausteine.js';
 import { uebergangsListe } from './uebergang.js';
 import { standKurz, standBereich } from './lernen.js';
 import { erinnerung } from './plan.js';
@@ -20,7 +20,6 @@ export const TABS = [
   { id: 'profil', name: 'Profil', bild: symbol('<circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 19.5c.9-3.6 3.7-5.4 7.2-5.4s6.3 1.8 7.2 5.4"/>') },
 ];
 
-const HERZ = symbol('<path d="M12 19.5S4.5 15 4.5 9.6A4 4 0 0 1 12 7.7a4 4 0 0 1 7.5 1.9C19.5 15 12 19.5 12 19.5z"/>');
 const STERN = symbol('<path d="m12 3.8 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>');
 
 function kategorieName(s, kategorien) {

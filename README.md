@@ -69,7 +69,7 @@ Bei Kombos sucht die App den Weg zwischen zwei Skills selbst. Dafür stehen in `
 Alles steht in `data/decks.json`.
 
 - `stand` ist der Tag, an dem du die Preise zuletzt geprüft hast. Ändere ihn mit den Preisen.
-- `shops` nennt Land, Währung, `versand` nach Deutschland und `freiAb` (ab wann der Versand nichts kostet). Kennst du den Versand nicht, schreibe `annahme`: einen Schätzwert, der nur für die Reihenfolge zählt.
+- `shops` nennt Land, Währung, `versand` nach Deutschland und `freiAb` (ab wann der Versand nichts kostet). Kennst du den Versand nicht, schreibe `annahme`: einen Schätzwert, der nur für die Reihenfolge zählt. `"einfuhr": true` ist für Länder außerhalb der EU. Bei anderen Währungen als Euro und Dollar gehört `kurs` dazu: So viel Euro ist eine Einheit wert.
 - Bei jedem Deck stehen unter `angebote` der Shop, der Preis und die Adresse. `"ausverkauft": true` schiebt ein Angebot nach unten. Das günstigste sucht die App selbst.
 - `seltenheit` und `optik` gehen von 1 bis 5. `visuell` ist eine Liste aus `trip`, `loch`, `illusion` und `holo` und braucht `optik` ab 4.
 - `videos` funktioniert wie `tutorials` bei den Skills. Hast du ein Deck geprüft, setze `geprueft` auf `true`.

@@ -150,3 +150,4 @@ export function schrittbild(b) {
   const { datei, klasse, unangepasst } = bildFassung(b);
   return `<figure${b.bewegt ? ' class="bewegt"' : ''}><img src="${sicher(datei)}"${klasse} alt="" width="360" height="230" loading="lazy">${b.bewegt ? '<button type="button" class="text-knopf" data-tat="bild:spiele">Bewegung zeigen</button>' : ''}<figcaption>${text(b.beschreibung)}${unangepasst ? ' <em>Zeigt die Rechtshänder-Fassung.</em>' : ''}</figcaption></figure>`;
 }
+export const HERZ = symbol('<path d="M12 19.5S4.5 15 4.5 9.6A4 4 0 0 1 12 7.7a4 4 0 0 1 7.5 1.9C19.5 15 12 19.5 12 19.5z"/>');

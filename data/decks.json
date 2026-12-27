@@ -5,10 +5,15 @@
   "zaubern": {"name": "Zaubern.org", "land": "Deutschland", "waehrung": "EUR", "versand": 6.19, "freiAb": 60},
   "jokerhouse": {"name": "The Joker House", "land": "Spanien", "waehrung": "EUR", "annahme": 10},
   "collection": {"name": "Collection Playing Cards", "land": "Spanien", "waehrung": "EUR", "annahme": 10},
-  "rare": {"name": "Rare Playing Cards", "land": "USA", "waehrung": "USD", "annahme": 30},
-  "pcd": {"name": "PlayingCardDecks", "land": "USA", "waehrung": "USD", "annahme": 30},
-  "52kards": {"name": "52Kards", "land": "USA", "waehrung": "USD", "annahme": 30},
-  "cardmafia": {"name": "Card Mafia", "land": "USA", "waehrung": "USD", "annahme": 30}
+  "rare": {"name": "Rare Playing Cards", "land": "USA", "waehrung": "USD", "annahme": 30, "einfuhr": true},
+  "pcd": {"name": "PlayingCardDecks", "land": "USA", "waehrung": "USD", "annahme": 30, "einfuhr": true},
+  "52kards": {"name": "52Kards", "land": "USA", "waehrung": "USD", "annahme": 30, "einfuhr": true},
+  "cardmafia": {"name": "Card Mafia", "land": "USA", "waehrung": "USD", "annahme": 30, "einfuhr": true},
+  "paperdecks": {"name": "Paperdecks", "land": "Großbritannien", "waehrung": "EUR", "annahme": 20, "einfuhr": true},
+  "deckita": {"name": "Deckita", "land": "Großbritannien", "waehrung": "EUR", "annahme": 20, "einfuhr": true},
+  "dealersgrip": {"name": "Dealersgrip", "land": "Dänemark", "waehrung": "USD", "annahme": 15},
+  "gamesweb": {"name": "Games", "land": "Dänemark", "waehrung": "DKK", "kurs": 0.134, "annahme": 15},
+  "artofplay": {"name": "Art of Play", "land": "USA", "waehrung": "USD", "annahme": 30, "einfuhr": true}
 },
 "decks": [
   {"id": "bicycle-rider-back", "name": "Bicycle Rider Back 808", "marke": "Bicycle", "seltenheit": 1, "optik": 1,
@@ -656,6 +661,7 @@
     "beschreibung": "Die Formen sind von Prismen und Leuchtturm-Linsen abgeleitet. In Bewegung entstehen Lichtkanten in Blau, Gelb und Türkis.",
     "fotos": [{"url": "https://rareplayingcards.com/cdn/shop/products/GLISKPlayingcards_b6396f4e-5239-4598-85d3-9f33b9384c5a.jpg?v=1675872518&width=500", "shop": "rare"}],
     "angebote": [
+      {"shop": "dealersgrip", "preis": 18.0, "url": "https://dealersgrip.com/kiosk/p/glisk"},
       {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/glisk-playing-cards-by-dealersgrip"}
     ],
     "videos": [
@@ -668,6 +674,7 @@
     "beschreibung": "Eine wilde Rückseite mit vielen kleinen Formen. Laut Händler das erste Dealersgrip-Deck mit glattem Finish.",
     "fotos": [{"url": "https://rareplayingcards.com/cdn/shop/products/SCENEbydealersgrip_577b5314-7537-453d-a101-8972261f1dcd.jpg?v=1675872540&width=500", "shop": "rare"}],
     "angebote": [
+      {"shop": "dealersgrip", "preis": 18.0, "url": "https://dealersgrip.com/kiosk/p/scene"},
       {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/scene-playing-cards-by-dealersgrip"}
     ],
     "videos": [],
@@ -1217,6 +1224,420 @@
     "angebote": [
       {"shop": "rare", "preis": 45.0, "url": "https://rareplayingcards.com/products/blrd-playing-cards-by-david-blaine-red"},
       {"shop": "collection", "preis": 83.29, "url": "https://collectionplayingcards.com/playing-cards/blrd-blk-red-black-inc-2/"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "color-index", "name": "Color Index", "marke": "Small Wonder", "seltenheit": 5, "optik": 5, "visuell": ["trip", "illusion"],
+    "kurz": "Knallige Farbverläufe, die beim Durchblättern zu einem kleinen Film werden.",
+    "beschreibung": "Gestaltet von Julia Schimautz. Die 1.000 Decks zeigen übergroße Kartensymbole auf leuchtenden Flächen. Eine zweite Auflage war bei der Recherche nicht zu finden.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-10-14at12.51.24.png?v=1791979274&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-10-14at12.51.27.png?v=1791979210&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 68.95, "url": "https://www.paperdecks.com/products/color-index-julia-schimautz-playing-cards", "ausverkauft": true},
+      {"shop": "artofplay", "preis": 45.0, "url": "https://www.artofplay.com/products/color-index-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "small-wonder-originals-v1", "name": "Originals V1", "marke": "Small Wonder", "seltenheit": 5, "optik": 2,
+    "kurz": "Streifen in Hellblau, Braun und Rot, sehr aufgeräumt.",
+    "beschreibung": "Die erste Auflage der Hausmarke mit 500 nummerierten Decks. Sie steckt in einer besonders festen Schachtel.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/originals-v1-playing-cards-by-small-wonder-deckita-decks-1.jpg?v=1770388034&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 26.95, "url": "https://deckita.com/products/small-wonder-originals-v1", "ausverkauft": true},
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/small-wonder-originals-v1", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "small-wonder-originals-v2", "name": "Originals V2", "marke": "Small Wonder", "seltenheit": 5, "optik": 2,
+    "kurz": "Dasselbe klare Muster, diesmal in Dunkelblau, Grau und Rot.",
+    "beschreibung": "Die zweite Auflage, wieder mit 500 nummerierten Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/originals-v2-playing-cards-by-small-wonder-deckita-decks-1.jpg?v=1770388019&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 26.95, "url": "https://deckita.com/products/small-wonder-originals-v2", "ausverkauft": true},
+      {"shop": "paperdecks", "preis": 27.95, "url": "https://www.paperdecks.com/products/small-wonder-originals-v2", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "small-wonder-originals-v3", "name": "Originals V3", "marke": "Small Wonder", "seltenheit": 5, "optik": 2,
+    "kurz": "Die dritte Farbe der Reihe: Braun, Schwarz und Rot.",
+    "beschreibung": "Auch hier gibt es 500 nummerierte Decks. Die festen Farbstreifen machen einen Fächer schön gleichmäßig.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/originals-v3-playing-cards-by-small-wonder-deckita-decks-1.jpg?v=1770387997&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/originals-v3-playing-cards-by-small-wonder-deckita-decks-4.jpg?v=1770388008&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 26.95, "url": "https://deckita.com/products/small-wonder-originals-v3", "ausverkauft": true},
+      {"shop": "paperdecks", "preis": 33.95, "url": "https://www.paperdecks.com/products/small-wonder-originals-v3", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "parallax", "name": "Parallax", "marke": "Small Wonder", "seltenheit": 5, "optik": 5, "visuell": ["trip", "illusion"],
+    "kurz": "Ein bunter Trickfilm, den du mit dem Daumen abspielst.",
+    "beschreibung": "Entworfen mit dem Pariser Künstler Jordan Coelho. Beim Durchblättern bewegt sich das Bild über das ganze Deck.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-05-29at13.37.50.png?v=1780060887&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-05-29at13.37.43.png?v=1780058310&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 46.95, "url": "https://www.paperdecks.com/products/small-wonder-parallax-playing-cards"},
+      {"shop": "deckita", "preis": 42.95, "url": "https://deckita.com/products/parallax", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "big-slick", "name": "Big Slick", "marke": "Small Wonder", "seltenheit": 5, "optik": 5, "visuell": ["trip"],
+    "kurz": "Bunte Formen, die sich beim Durchblättern in beide Richtungen bewegen.",
+    "beschreibung": "Eine Zusammenarbeit mit Daniel Savage. Es gibt 350 Stück, jede Schachtel trägt eine Nummer.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2026-05-29_at_13.17.09.png?v=1780057119&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2026-05-29_at_13.17.14.png?v=1780057074&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 56.95, "url": "https://www.paperdecks.com/products/small-wonder-big-slick-playing-cards"},
+      {"shop": "deckita", "preis": 42.95, "url": "https://deckita.com/products/big-slick", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "moths-v2", "name": "Moths V2 (Stripe Edition)", "marke": "Small Wonder", "seltenheit": 5, "optik": 3,
+    "kurz": "Schwarz-weiße Streifen mit einem gemalten Falter.",
+    "beschreibung": "Der Künstler Matthew Palladino hat für die Bildkarten eigene Motten in Wasserfarben gemalt. 350 nummerierte Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/285F4CB0-1E2F-47CF-A06B-669321AD2775.jpg?v=1770389535&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_2023.jpg?v=1770389528&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 42.95, "url": "https://deckita.com/products/moths-v2"},
+      {"shop": "paperdecks", "preis": 41.95, "url": "https://www.paperdecks.com/products/small-wonder-moths-stripe-edition", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "error-holo", "name": "Holographic Error", "marke": "Dealersgrip", "seltenheit": 4, "optik": 5, "visuell": ["holo"],
+    "kurz": "Scharfe Klingenformen, die in allen Farben schimmern.",
+    "beschreibung": "Die Neuauflage des Error-Decks von 2018. Die Zacken auf der dunklen Rückseite sind aus Regenbogenfolie.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DSC02011-5.jpg?v=1786027490&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DSC02050.jpg?v=1786027505&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 26.95, "url": "https://www.paperdecks.com/products/holographic-error-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "error-inverted", "name": "Inverted Holo Error", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+    "kurz": "Das Error-Deck umgekehrt: helle Karten mit schimmernden Klingen.",
+    "beschreibung": "Die Folie sitzt auch auf der Schachtel und auf den Bildkarten. Das helle Gegenstück zum Holographic Error.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/inverted-holographic-error-playing-cards-by-dealersgrip-deckita-decks-4.jpg?v=1770387777&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/inverted-holographic-error-playing-cards-by-dealersgrip-deckita-decks-1.jpg?v=1770387765&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "dealersgrip", "preis": 24.0, "url": "https://dealersgrip.com/kiosk/p/inverted"},
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/inverted-holograpgic-error", "ausverkauft": true},
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/inverted-holo-error", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "error-laser", "name": "Error Laser", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+    "kurz": "Warmes Grau mit blauen Laser-Klingen.",
+    "beschreibung": "Die Ausgabe von 2026. Zum ersten Mal löst sich die Reihe von Schwarz und Weiß. Das Blau kippt im Licht in andere Farben.",
+    "fotos": [
+      {"url": "https://images.squarespace-cdn.com/content/v1/57b4f38bff7c506aed6b3f5a/b94f8dbc-25a6-4c70-9b03-b437ce0db177/laser+1.jpg?format=500w", "shop": "dealersgrip"}
+    ],
+    "angebote": [
+      {"shop": "dealersgrip", "preis": 24.0, "url": "https://dealersgrip.com/kiosk/p/error-laser"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "error-never-never", "name": "Error (Never-Never)", "marke": "Never-Never", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Fehlermeldungen wie auf einem abgestürzten Computer.",
+    "beschreibung": "Nicht verwechseln: Das Deck heißt wie die Reihe von Dealersgrip, kommt aber von der kleinen Marke Never-Never. Im Fächer stapeln sich die Fenster wie bei einem eingefrorenen Bildschirm. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://www.gamesweb.dk/cdn/shop/files/error_spillekort_never_never_56761_gamesweb.jpg?v=1794344702&width=500", "shop": "gamesweb"}
+    ],
+    "angebote": [
+      {"shop": "gamesweb", "preis": 229.0, "url": "https://www.gamesweb.dk/en/products/access-56761"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "havoc", "name": "Havoc", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+    "kurz": "Dunkles Deck mit Farbverlauf und wildem Schriftzug.",
+    "beschreibung": "Das Thema ist das Chaos, in das am Ende alles zerfällt. Gedruckt von der USPCC.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/havoc-playing-cards-by-dealersgrip-deckita-decks-3.jpg?v=1770387912&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/havoc-playing-cards-by-dealersgrip-deckita-decks-1.jpg?v=1770387905&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "dealersgrip", "preis": 24.0, "url": "https://dealersgrip.com/kiosk/p/havoc"},
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/havoc", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "plateau", "name": "Plateau", "marke": "Dealersgrip", "seltenheit": 4, "optik": 4, "visuell": ["holo"],
+    "kurz": "Eine schimmernde Landschaft mit weißem Rand.",
+    "beschreibung": "Kleine Auflage von 500 Decks in einer matten Schachtel.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1985.jpg?v=1770389102&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1984.jpg?v=1770389098&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 30.95, "url": "https://deckita.com/products/plateau"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sepal-silhouette", "name": "Holographic Sepal Silhouette", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+    "kurz": "Schwarzer Grund, darauf Blütenlinien aus Regenbogenfolie.",
+    "beschreibung": "Laut Shop fühlt sich der neue Karton besonders weich an.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-09-09at17.31.24.png?v=1757436302&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-09-09at17.31.13.png?v=1757436697&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/holographic-sepal-silhouette-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "wall", "name": "Wall", "marke": "lotusinhand", "seltenheit": 4, "optik": 2,
+    "kurz": "Ein Deck zum Selbergestalten, mit Stickern in der Schachtel.",
+    "beschreibung": "Vier Bögen zum Aufrubbeln liegen bei. So wird jedes der 666 Decks anders.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1898.webp?v=1795955749&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1897.webp?v=1795955749&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 36.95, "url": "https://deckita.com/products/wall"},
+      {"shop": "paperdecks", "preis": 43.95, "url": "https://www.paperdecks.com/products/wall-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "echo-cabernet", "name": "1:51 Echo Cabernet", "marke": "lotusinhand", "seltenheit": 4, "optik": 3,
+    "kurz": "Weinrot mit einem kleinen Ringzeichen.",
+    "beschreibung": "Ruhige Fläche, klarer Punkt in der Mitte: Drehungen sind damit gut zu verfolgen. Auflage 691.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-9965.webp?v=1787764098&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 37.95, "url": "https://www.paperdecks.com/products/1-51-echo-cabernet-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "optic-normal", "name": "Optic Normal", "marke": "lotusinhand", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Feine Linien, die in Bewegung flimmern.",
+    "beschreibung": "Nur 444 Stück, gedruckt in Taiwan. In Displays laufen die Linien der Päckchen gegeneinander.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Box_26fe60c8-70b7-447b-8089-5c51c72d6916_1024x1024_2x_jpg.webp?v=1746217594&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Cut4_1024x1024_2x_jpg.webp?v=1746217566&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/optic-normal-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "flux", "name": "Flux", "marke": "lotusinhand", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Schwarz-weiße Linien wie ein Magnetfeld.",
+    "beschreibung": "Entstanden zusammen mit Art of Play und gedruckt von der USPCC.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-0020.png?v=1787846965&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/IMG-0018.png?v=1787846862&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 19.95, "url": "https://www.paperdecks.com/products/flux-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "current-cobalt", "name": "Current Cobalt", "marke": "Missing New York", "seltenheit": 3, "optik": 4, "visuell": ["trip"],
+    "kurz": "Blaue Blitze zucken über weiße Karten.",
+    "beschreibung": "Das Vorbild sind Versuche mit Hochspannung. Der Schriftzug bewegt sich beim Durchblättern.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/current-cobalt-playing-cards-1.jpg?v=1789137820&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/current-playing-cards-by-missing-2.jpg?v=1789137577&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 19.95, "url": "https://www.paperdecks.com/products/current-playing-cards-cobalt"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "beam-orange", "name": "Beam Orange", "marke": "Missing New York", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Orange Karten mit winzigen Löchern vom Laser.",
+    "beschreibung": "Zusammen bilden die Löcher den Schriftzug der Marke. Licht scheint durch die Karten. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/beam-playing-cards-orange-by-missing.webp?v=1789136061&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2026-09-11at15.11.33.png?v=1789136012&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 18.95, "url": "https://www.paperdecks.com/products/missing-beam-orange-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fractal-acid", "name": "Fractal Acid", "marke": "Missing New York", "seltenheit": 5, "optik": 5, "visuell": ["trip"],
+    "kurz": "Giftgrünes Muster auf Schwarz, das sich beim Blättern bewegt.",
+    "beschreibung": "Ein Trickfilm-Deck in einer geprägten Schachtel. 500 Stück.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/fractal-acid-playing-cards-by-missing-2.jpg?v=1770388909&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1793.jpg?v=1770388898&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/fractal-acid", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "square-x", "name": "Square X", "marke": "YANGAANYAUHEI", "seltenheit": 3, "optik": 5, "visuell": ["illusion"],
+    "kurz": "Ein Dreieck wie aus einem Rätselbild, dazu Regenbogenfarben.",
+    "beschreibung": "Extra dünner Karton. Rückseiten und Bildseiten sind eigens gezeichnet.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1925_3e38ae5e-51b2-4d44-a04b-ad382fe21d57.jpg?v=1796199239&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1927.jpg?v=1796199240&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/square-x"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "what-the-fly-v3", "name": "What The Fly V3", "marke": "YANGAANYAUHEI", "seltenheit": 3, "optik": 4, "visuell": ["trip"],
+    "kurz": "Ein grünes Insekt füllt die ganze Rückseite.",
+    "beschreibung": "Verrückt und sofort zu erkennen. 999 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1930_6ecf7ca8-725e-49d3-a3dc-453ec1992b06.jpg?v=1796198878&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1932_1445b3fe-f8c4-4600-9bfb-dc0c40b54dde.jpg?v=1796198878&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 15.95, "url": "https://deckita.com/products/what-the-fly-v3"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "yin-yang", "name": "Yin Yang", "marke": "YANGAANYAUHEI", "seltenheit": 3, "optik": 4, "visuell": ["trip"],
+    "kurz": "Pink mit zwei großen Yin-und-Yang-Zeichen.",
+    "beschreibung": "Die runden Zeichen drehen sich bei jedem Spin sichtbar mit. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/C9A54775-BD99-4D74-B8F5-C049B98111EE.jpg?v=1770389021&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1952.jpg?v=1770389015&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 15.95, "url": "https://deckita.com/products/yin-yang"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "swirl-chaos", "name": "Chaos", "marke": "Swirl Cardistry", "seltenheit": 3, "optik": 4, "visuell": ["loch"],
+    "kurz": "Ein weißer Wirbel auf tiefem Schwarz.",
+    "beschreibung": "Swirl Cardistry ist eine junge Marke chinesischer Cardists. Offen im Kreis entsteht ein großer Strudel. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/IMG_2055.jpg?v=1770389632&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/4.png?v=1770389643&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 14.95, "url": "https://deckita.com/products/chaos", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "swirl-shackle", "name": "Shackle", "marke": "Swirl Cardistry", "seltenheit": 4, "optik": 3,
+    "kurz": "Weiße Karten mit einer Kette als Zeichen.",
+    "beschreibung": "Kleine Auflage von 500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/1_1.png?v=1770389624&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_2057.jpg?v=1770389616&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 14.95, "url": "https://deckita.com/products/shackle"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "swirl-loading", "name": "Elapse Loading", "marke": "Swirl Cardistry", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Ein Ladekreis wie am Bildschirm, in Rot, Schwarz und Weiß.",
+    "beschreibung": "Beim Durchblättern soll sich der Kreis drehen. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/3_3.png?v=1770389672&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_2063.jpg?v=1770389664&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 14.95, "url": "https://deckita.com/products/elapse-copy"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "swirl-backlit", "name": "Backlit", "marke": "Swirl Cardistry", "seltenheit": 4, "optik": 5, "visuell": ["holo"],
+    "kurz": "Weiße Karten, die im Licht bunt aufleuchten.",
+    "beschreibung": "Die ganze Rückseite trägt Regenbogenfolie. 488 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/3_dff323c1-e011-49e8-a573-5811281740ba.png?v=1770389603&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_2053.jpg?v=1770389595&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 14.95, "url": "https://deckita.com/products/backlit", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "blueprint", "name": "Blueprint", "marke": "707dot", "seltenheit": 4, "optik": 3,
+    "kurz": "Hellblau wie ein Bauplan, mit magnetischer Schachtel.",
+    "beschreibung": "Die Schachtel schließt mit Magneten und passt auf einen eigenen Ständer. 500 Stück.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/ACSC-6_a7624b06-c2f3-4c3e-a3d5-fa451ff1e866.webp?v=1787054302&width=500", "shop": "deckita", "frei": true},
+      {"url": "https://deckita.com/cdn/shop/files/ACSC-3_5508d07b-973a-422d-afaf-92589ac30893.webp?v=1787054304&width=500", "shop": "deckita", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 28.95, "url": "https://deckita.com/products/blueprint"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "tags", "name": "Tags", "marke": "Under Dark Room", "seltenheit": 3, "optik": 3,
+    "kurz": "Schwarz mit einem farbigen Etikett am Rand.",
+    "beschreibung": "Die Schachtel geht zur Seite auf. Die Etiketten bilden im Fächer einen Farbstreifen.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/i-bought-a-deck-of-playing-cards-from-a-japanese-website-v0-p1oazu0eejke1.webp?v=1770388850&width=500", "shop": "deckita", "frei": true},
+      {"url": "https://deckita.com/cdn/shop/files/i-bought-a-deck-of-playing-cards-from-a-japanese-website-v0-5anz0u0eejke1.webp?v=1770388844&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/tags-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "film", "name": "Film", "marke": "Under Dark Room", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Ein Filmstreifen läuft durch das Deck.",
+    "beschreibung": "Metallische Farben und eine doppelte Schachtel. 1.000 Decks von der USPCC.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1767.jpg?v=1770387832&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1724.jpg?v=1770387820&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/film-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "escp-this-2021", "name": "ESCP_THIS 2021", "marke": "Cardistry Touch", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Wilde schwarz-weiße Wellen mit Schriftzug.",
+    "beschreibung": "Reines Cardistry-Deck: 51 gleiche Karten. Zum Kartenspielen taugt es nicht.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-30at08.21.42.png?v=1764491620&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-11-30at08.21.31.png?v=1764491471&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 19.95, "url": "https://www.paperdecks.com/products/escp_this-2021-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "mizutama-spectrum", "name": "Mizutama Spectrum", "marke": "Mizutama", "seltenheit": 5, "optik": 4, "visuell": ["illusion"],
+    "kurz": "Schwarz mit einem Raster aus hellen Punkten.",
+    "beschreibung": "Von Motoya Tanaka aus dem Jahr 2019. Die Bildseiten sind eigens gestaltet. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/mizutama-spectrum-playing-cards-by-mizutama-playing-cards-deckita-decks-3.jpg?v=1770386929&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/mizutama-spectrum-playing-cards-by-mizutama-playing-cards-deckita-decks-2.jpg?v=1770386926&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 14.95, "url": "https://deckita.com/products/mizutama-spectrum", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "harajuku", "name": "Harajuku", "marke": "Harajuku", "seltenheit": 5, "optik": 4, "visuell": ["trip"],
+    "kurz": "Zuckerwatte-Farben und Straßen wie in einem Anime.",
+    "beschreibung": "Gezeichnet von Tanaka Mugi. 1.000 Decks aus dünnem Karton.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/harajuku-playing-cards-by-harajuku-playing-cards-deckita-decks-1.jpg?v=1770386968&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/harajuku-playing-cards-by-harajuku-playing-cards-deckita-decks-4.jpg?v=1770386977&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/harajuku", "ausverkauft": true}
     ],
     "videos": [],
     "geprueft": false}

@@ -274,7 +274,7 @@ a.leise, label.leise { display: inline-flex; align-items: center; }
 .titel { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
 .titel h1 { min-width: 0; padding-top: 2px; }
 .titel .rund { flex: none; }
-.herz[aria-pressed=true] svg, .lohnt [data-nurfavoriten][aria-pressed=true] svg { fill: currentColor; }
+.herz[aria-pressed=true] svg, .lohnt [data-nurfavoriten][aria-pressed=true] svg, .lohnt .lieb[aria-pressed=true] svg { fill: currentColor; }
 .zeichen { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 50%; background: var(--orange); color: #000; font-size: 26px; line-height: 1; }
 .zeichen.gross { width: 68px; height: 68px; font-size: 38px; }
 .zeichen.klein-zeichen { width: 30px; height: 30px; font-size: 18px; }
@@ -498,6 +498,13 @@ figure > .text-knopf + figcaption { margin-top: 0; }
 .deck { display: block; transition: transform .2s; }
 .deck:active { transform: scale(.97); }
 .deck-foto { position: relative; display: grid; place-items: center; aspect-ratio: 1; overflow: hidden; border-radius: 14px; background: var(--flaeche); }
+.deck { position: relative; }
+.deck-lieb { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(0, 0, 0, .7); color: var(--orange); }
+.deck-lieb svg { width: 16px; height: 16px; fill: currentColor; }
+.vier .deck-lieb { top: 4px; right: 4px; width: 22px; height: 22px; }
+.vier .deck-lieb svg { width: 13px; height: 13px; }
+.liste .deck-lieb { top: 6px; right: auto; left: 60px; width: 22px; height: 22px; }
+.liste .deck-lieb svg { width: 13px; height: 13px; }
 .deck-ersatz { padding: 10px; color: var(--neben); font-size: 13px; line-height: 1.3; text-align: center; overflow-wrap: anywhere; }
 .deck-foto img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border-radius: 0; background: var(--flaeche); object-fit: cover; }
 .deck-foto.frei img { padding: 4%; background: #fff; object-fit: contain; }

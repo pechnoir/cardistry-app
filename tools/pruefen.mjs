@@ -181,7 +181,7 @@ for (const d of decks) {
   }
   for (const v of d.videos) if (!videoVon(v.url)) melde(d, `YouTube-Link nicht erkannt: ${v.url}`);
 }
-for (const [id, s] of Object.entries(shops)) if (!['EUR', 'USD'].includes(s.waehrung) || !Number.isFinite(s.versand ?? s.annahme)) probleme.push(`Shop ${id}: braucht waehrung (EUR oder USD) und versand oder annahme`);
+for (const [id, s] of Object.entries(shops)) if ((!['EUR', 'USD'].includes(s.waehrung) && !(s.kurs > 0)) || !Number.isFinite(s.versand ?? s.annahme)) probleme.push(`Shop ${id}: braucht waehrung (EUR, USD oder eine andere mit kurs) und versand oder annahme`);
 const raenge = lies('data/raenge.json');
 if (raenge[0]?.ab !== 0 || raenge.some((r, i) => !r.name || !Number.isInteger(r.ab) || (i && r.ab <= raenge[i - 1].ab))) probleme.push('Ränge: Der erste beginnt bei 0, danach muss "ab" immer größer werden.');
 if (lies('data/lernstufen.json').length !== 4) probleme.push('Es müssen genau vier Lernstufen sein.');

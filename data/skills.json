@@ -5309,42 +5309,42 @@
     "name": "Trinity",
     "auch": [],
     "kategorie": "cuts",
-    "start": "biddle-grip",
+    "start": "mechanics-grip",
     "ende": "mechanics-grip",
-    "schwierigkeit": 4,
+    "schwierigkeit": 3,
     "effekt": 4,
-    "lernzeit": [300, 900],
+    "lernzeit": [180, 480],
     "nurVideo": true,
     "uebungsweg": true,
-    "offen": "Ein passendes YouTube-Tutorial ließ sich nicht finden, nur Videos auf TikTok. Den Link findest du unten unter „Mehr im Netz“. Der „Trinity Cut“ von 2006 auf YouTube ist ein anderer Trick.",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
-    "kurz": "Ein Cut von Andrei Jikh. Die Drei steckt schon im Namen.",
-    "erklaerung": "Auf TikTok ist er vor allem in Verbindung mit dem [[spring-triangle]] beliebt. Zum Aufwärmen übst du drei Päckchen im [[z-grip]].",
+    "kurz": "Ein Dreieck aus Karten verdoppelt sich und wird wieder eins.",
+    "erklaerung": "Der Trick kommt von Andrei Jikh. Aus dem Dreieck, das du vom [[charlier-cut]] kennst, entsteht in der anderen Hand ein zweites. Danach werden beide wieder zu einem. Bei hohem Tempo sieht das wie Kopieren aus.",
     "schritte": [
-      "Halte das Deck oben mit der {rechten} Hand und unten mit der {linken}.",
-      "Teile es in drei gleich dicke Päckchen, wie beim [[z-grip]].",
-      "Halte alle drei getrennt und zähle bis fünf. Zwischen den Päckchen bleibt Luft.",
-      "Bewege immer nur ein Päckchen und lass die beiden anderen ruhig. Übe das mit jedem der drei.",
-      "Schau dir jetzt ein Tutorial an und lerne den echten Ablauf in kurzen Stücken. Schließe am Ende im [[mechanics-grip]]."
+      "Übe den [[charlier-cut]] mit beiden Händen, bis das Dreieck in der Mitte ruhig steht.",
+      "Öffne das Dreieck in der einen Hand und halte an.",
+      "Greife mit der anderen Hand einen Teil der Karten, so wie im Video gezeigt.",
+      "Ziehe die Hände auseinander. Jetzt steht in jeder Hand ein Dreieck.",
+      "Führe beide wieder zu einem Dreieck zusammen und schließe im [[mechanics-grip]]."
     ],
     "schrittbilder": {
       "4": {
         "datei": "media/skizzen/s-trinity-4.svg",
         "dateiLinkshaender": "media/skizzen/s-trinity-4-links.svg",
-        "beschreibung": "Vorübung: Ein Päckchen bewegt sich, zwei bleiben ruhig."
+        "beschreibung": "Aus einem Dreieck sind zwei geworden, eins in jeder Hand.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
-      "z-grip"
+      "charlier-cut"
     ],
     "fehler": [],
     "tutorials": [
       {
-        "titel": "TikTok: Tutorials zu Trinity (Englisch)",
-        "url": "https://www.tiktok.com/discover/how-to-do-trinity-card-trick"
+        "titel": "Trinity von Kevin Ho (Englisch)",
+        "url": "https://www.youtube.com/watch?v=IUk_t36YTO0"
       }
     ],
     "medien": []
@@ -5353,40 +5353,47 @@
     "id": "hand-of-god",
     "name": "Hand of God",
     "auch": [],
-    "kategorie": "cuts",
+    "kategorie": "einzelkarten",
     "start": "mechanics-grip",
     "ende": "mechanics-grip",
-    "schwierigkeit": 5,
+    "schwierigkeit": 4,
     "effekt": 5,
-    "lernzeit": [600, 1800],
+    "lernzeit": [300, 900],
     "nurVideo": true,
     "uebungsweg": true,
-    "offen": "Es ließ sich kein Tutorial und keine Beschreibung finden. Wertung, Lernzeit und Kategorie sind deshalb nur geraten, die Schritte sind eine allgemeine Vorübung.",
     "geprueft": {
       "wertung": false,
       "erklaerung": false
     },
-    "kurz": "Ein moderner Trick aus der Szene. Genaueres muss noch geklärt werden.",
-    "erklaerung": "Zum Namen gibt es kaum Belege: Gefunden wurde nur ein Kommentar unter einem Video für Einhand-Kombos. Bis das richtige Video da ist, stärkst du mit dem [[charlier-cut]] deine Hand.",
+    "kurz": "Eine Karte scheint zu schweben, während die Finger um sie herumgreifen.",
+    "erklaerung": "Der Trick von Dom Corrado ist eine Illusion mit einer einzelnen Karte. SQUAREUP zeigt ihn in mehreren Stufen, von leicht bis sehr schwer. Die Grundidee kennst du von der [[isolation]].",
     "schritte": [
-      "Mach den [[charlier-cut]] zehnmal mit der starken und zehnmal mit der schwachen Hand.",
-      "Öffne ihn halb und halte ihn fünf Sekunden ruhig.",
-      "Drehe das Handgelenk langsam, während das Dach offen bleibt. Kein Päckchen darf rutschen.",
-      "Schließe das Deck im [[mechanics-grip]] und lockere die Finger.",
-      "Hast du den echten Ablauf im Video gefunden, zerlege ihn in kurze Stücke und lerne eins pro Tag."
+      "Nimm eine Karte aus dem [[mechanics-grip]] und übe die [[isolation]] vor einem Spiegel.",
+      "Suche im Video die erste Stufe und halte an, sobald die Karte „schwebt“. Merke dir, welche Finger sie berühren.",
+      "Lass die Karte am selben Punkt und bewege nur die Hand darum herum. Die freien Finger sind weit gespreizt.",
+      "Wechsle den haltenden Finger, ohne dass die Karte wackelt.",
+      "Nimm die nächste Stufe erst dazu, wenn die erste im Spiegel ruhig aussieht.",
+      "Lege die Karte zurück und ende im [[mechanics-grip]]."
     ],
     "schrittbilder": {
       "3": {
         "datei": "media/skizzen/s-hand-of-god-3.svg",
         "dateiLinkshaender": "media/skizzen/s-hand-of-god-3-links.svg",
-        "beschreibung": "Vorübung: Das Handgelenk dreht, das offene Dach bleibt stehen."
+        "beschreibung": "Die Karte bleibt am festen Punkt. Nur die Hand wandert darum herum. Ungefähres Bild.",
+        "bewegt": true
       }
     },
     "voraussetzungen": [
-      "charlier-cut"
+      "mechanics-grip",
+      "isolation"
     ],
     "fehler": [],
-    "tutorials": [],
+    "tutorials": [
+      {
+        "titel": "Hand of God von SQUAREUP (Englisch)",
+        "url": "https://www.youtube.com/watch?v=DGKWBGZZJuY"
+      }
+    ],
     "medien": []
   },
   {
@@ -5492,6 +5499,10 @@
       {
         "titel": "Vorführung: Above the Horizon",
         "url": "https://www.youtube.com/watch?v=pNNkdltwuSE"
+      },
+      {
+        "titel": "Noch eine Erklärung, kurz (Englisch)",
+        "url": "https://www.youtube.com/watch?v=ZXYFfq44ieE"
       }
     ],
     "medien": []
@@ -6147,6 +6158,1049 @@
       {
         "titel": "Waterbend: häufige Probleme (Englisch)",
         "url": "https://www.youtube.com/watch?v=_oKC1TIW7N0"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "cadence",
+    "name": "Cadence",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "lernzeit": [1200, 3000],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "krone": "„Move of the Year“ 2025, ausgezeichnet von der Cardistry-Con.",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Cuts, Displays und fließende Wege in einem einzigen langen Trick.",
+    "erklaerung": "Azlan Valentine hat ihn 2025 gezeigt. In der Sammlung Cardistry Base steht er auf Stufe 9, also ganz oben. Mehrere Päckchen sicher zu halten, lernst du vorher beim [[spin-doctor]].",
+    "schritte": [
+      "Schau dir den ganzen Ablauf an und zähle, wie oft das Bild kurz stehen bleibt. Das sind deine Haltepunkte.",
+      "Übe zuerst nur bis zum ersten Haltepunkt. Als Aufwärmen dient der [[spin-doctor]].",
+      "Halte das Bild drei Sekunden. Jedes Päckchen hat Luft zum nächsten.",
+      "Lerne das nächste Stück für sich und hänge es erst an, wenn es fünfmal klappt.",
+      "Verbinde die Stücke langsam, ohne anzuhalten. Der gleichmäßige Fluss ist wichtiger als Tempo.",
+      "Schließe in umgekehrter Reihenfolge und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-cadence-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-cadence-3-links.svg",
+        "beschreibung": "Haltepunkt: mehrere Päckchen auf verschiedenen Höhen, überall Luft dazwischen. Ungefähres Bild."
+      }
+    },
+    "voraussetzungen": [
+      "spin-doctor"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Cadence von Azlan (Englisch)",
+        "url": "https://www.youtube.com/watch?v=DcZpm0CIVNE"
+      },
+      {
+        "titel": "Vorführung: Cadence",
+        "url": "https://www.youtube.com/watch?v=TGRR4As--CI"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "hummingbird",
+    "name": "Hummingbird",
+    "auch": [
+      "Kolibri"
+    ],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "lernzeit": [1200, 3000],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Vier Päckchen flattern wie die Flügel eines Kolibris.",
+    "erklaerung": "Daniel Lin hat jahrelang daran gearbeitet. Als Vorbilder nennt er den [[mockingbird]] und den [[nimbus]]. Beide solltest du vorher kennen.",
+    "schritte": [
+      "Wiederhole den ersten Teil vom [[mockingbird]], bis die Drehungen leicht laufen.",
+      "Wiederhole den [[nimbus]]. Achte darauf, dass kein Päckchen auf die anderen wartet.",
+      "Nimm wenige Karten und teile sie in vier Päckchen. Daniel Lin nennt das volle Deck selbst noch sein Ziel.",
+      "Drehe zuerst nur ein äußeres Päckchen. Die drei anderen halten still.",
+      "Nimm das zweite dazu, ohne dass das erste langsamer wird.",
+      "Schließe von außen nach innen und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-hummingbird-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-hummingbird-4-links.svg",
+        "beschreibung": "Vier Päckchen. Erst dreht nur ein äußeres, das zweite kommt später dazu. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "mockingbird",
+      "nimbus"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Hummingbird von Daniel Lin (Englisch)",
+        "url": "https://www.youtube.com/watch?v=mod4T6O0P6A"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "double-barrel",
+    "name": "Double Barrel",
+    "auch": [],
+    "kategorie": "einzelkarten",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "lernzeit": [1200, 3000],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "krone": "„Move of the Year“ 2026. Er sorgte beim Cardistry World Cup 2026 für Aufsehen.",
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Zwei Karten drehen sich gleichzeitig in einer einzigen Hand.",
+    "erklaerung": "Die Idee von Daniel Lin entstand in einem Videoanruf. Eine Karte nur mit den Fingern zu drehen, kennst du von der [[pirouette]].",
+    "schritte": [
+      "Drehe eine Karte wie bei der [[pirouette]], zwanzigmal ohne Fallenlassen.",
+      "Lerne dieselbe Drehung mit den anderen Fingern derselben Hand.",
+      "Nimm beide Karten in eine Hand und drehe sie abwechselnd: eine dreht, eine ruht.",
+      "Lass beide zusammen laufen, erst eine Vierteldrehung, dann eine halbe.",
+      "Werde erst schneller, wenn beide Karten gleich weit drehen."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-double-barrel-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-double-barrel-3-links.svg",
+        "beschreibung": "Eine Hand, zwei Karten, zwei Drehungen. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "pirouette"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Double Barrel von Daniel Lin (Englisch)",
+        "url": "https://www.youtube.com/watch?v=Fpww7xbsBcc"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "curly-q",
+    "name": "Curly-Cue",
+    "auch": [
+      "Curly Q"
+    ],
+    "kategorie": "flourishes",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 5,
+    "effekt": 4,
+    "lernzeit": [900, 2400],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Fächer mit einer Hand, der in zwei Lagen aus dem Nichts aufgeht.",
+    "erklaerung": "Der Klassiker von Randy Holt wirkt, als käme er von allein. Grundlage ist der [[one-hand-fan]].",
+    "schritte": [
+      "Öffne den [[one-hand-fan]] mit der Hand, die später alles allein macht.",
+      "Nimm nur ein halbes Deck. Damit lernst du den Druck leichter.",
+      "Drücke den Daumen in einem engen Bogen über die Karten. Die Finger ziehen gleichzeitig nach unten.",
+      "Prüfe das Ergebnis: Du suchst eine große äußere und eine kleinere innere Lage.",
+      "Schließe den Fächer langsam wieder im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-curly-q-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-curly-q-4-links.svg",
+        "beschreibung": "Das Ziel: ein großer Bogen außen, ein kleinerer innen. Alles hält eine Hand."
+      }
+    },
+    "voraussetzungen": [
+      "one-hand-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Tipps zum Curly Q von Josue Martinez (Englisch)",
+        "url": "https://www.youtube.com/watch?v=IqK2GCaEFnA"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "mockingod",
+    "name": "Mockingod",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "lernzeit": [1200, 3000],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Unten läuft ein Cut, oben wirbeln zwei Karten.",
+    "erklaerung": "Der Trick von Nguyen Hoang Duy ist dafür bekannt, dass er lange dauert. Beide Hände tun Verschiedenes: Die untere führt einen eigenen Cut aus, die obere dreht zwei Karten. Den Drehgriff an der Ecke kennst du vom [[corner-grip]], das Zusammenspiel vom [[mockingbird]].",
+    "schritte": [
+      "Übe die obere Hand allein: Zwei Karten an der Ecke fassen, wie beim [[corner-grip]], und drehen.",
+      "Übe die untere Hand allein, bis der Cut ohne Hinsehen klappt.",
+      "Lass die obere Hand drehen und halte unten nur still.",
+      "Bewege unten das erste Päckchen, während oben die Karten weiterlaufen.",
+      "Setze beides zusammen. Wird eine Hand unruhig, geh einen Schritt zurück. Der [[mockingbird]] ist dafür ein gutes Training.",
+      "Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-mockingod-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-mockingod-3-links.svg",
+        "beschreibung": "Zwei Aufgaben auf einmal: oben zwei kreisende Karten, unten das Deck.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "corner-grip",
+      "mockingbird"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Mockingod (Englisch)",
+        "url": "https://www.youtube.com/watch?v=N_-yw6mC3kQ"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "lazurai",
+    "name": "Lazurai",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "lernzeit": [1200, 3000],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "In der Mitte eine Windmühle, außen herum vier einzelne Karten.",
+    "erklaerung": "Areisix beschreibt ihn als gesteigerten [[spin-doctor]]. Am Ende stehen eine Windmühle in der Mitte und vier Karten am Rand. Die Karten am Rand hält dieselbe Hand.",
+    "schritte": [
+      "Zeige den [[spin-doctor]] fünfmal sauber hintereinander.",
+      "Lerne den Endgriff rückwärts: Lege das fertige Bild mit der freien Hand in die Finger.",
+      "Merke dir, welcher Finger welche Randkarte hält. Sprich es laut mit.",
+      "Baue nur die Windmühle auf und halte sie drei Sekunden.",
+      "Nimm die Randkarten einzeln dazu, erst eine, dann zwei, dann alle vier.",
+      "Löse das Bild langsam auf und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-lazurai-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-lazurai-4-links.svg",
+        "beschreibung": "Ungefähres Zielbild: vier Päckchen als Windmühle, vier Karten am Rand."
+      }
+    },
+    "voraussetzungen": [
+      "spin-doctor"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Lazurai von Areisix (Englisch)",
+        "url": "https://www.youtube.com/watch?v=Mu3Dx3icVo8"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "virus",
+    "name": "Virus",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Das Deck vermehrt sich zu einem wilden Bild aus Päckchen.",
+    "erklaerung": "Noel Heath hat ihn 2015 bei Fontaine erklärt. Cardistry Base stuft ihn mit 7 ein. Mehrere Päckchen übereinander zu halten, kennst du vom [[sybil-cut]].",
+    "schritte": [
+      "Wärme dich mit dem [[sybil-cut]] auf. Er nutzt ähnliche Fächer zwischen den Fingern.",
+      "Teile langsam bis zum ersten Bild aus dem Video und halte an.",
+      "Zähle die Päckchen und suche bei jedem die Stelle, an der es klemmt.",
+      "Gehe weiter bis zum großen Bild. Bewege pro Schritt nur ein Päckchen.",
+      "Übe das Schließen getrennt. Dort fallen am Anfang die meisten Karten.",
+      "Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-virus-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-virus-4-links.svg",
+        "beschreibung": "Ungefähres Zielbild: Die Päckchen verteilen sich zwischen beiden Händen."
+      }
+    },
+    "voraussetzungen": [
+      "sybil-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Virus von Noel Heath (Englisch)",
+        "url": "https://www.youtube.com/watch?v=hpPm1lOSCPg"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "cobra-cut",
+    "name": "Cobra Cut",
+    "auch": [
+      "Kobra"
+    ],
+    "kategorie": "cuts",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Hand schnappt nach dem Päckchen wie eine Kobra.",
+    "erklaerung": "Der Einhand-Cut stammt von De’vo vom Schattenreich. Ein Päckchen löst sich, und dieselbe Hand stößt vor und fängt es. Das Teilen mit einer Hand kennst du vom [[charlier-cut]], das Fangen vom [[packet-toss]].",
+    "schritte": [
+      "Übe über einem Bett oder Sofa. Hier fällt am Anfang viel herunter.",
+      "Öffne das Deck mit einer Hand, wie beim [[charlier-cut]].",
+      "Wirf nur wenige Karten ein paar Zentimeter hoch und fange sie mit derselben Hand, wie beim [[packet-toss]].",
+      "Stoße die Hand beim Fangen nach vorn. Daumen und Finger sind offen wie ein Maul und schließen erst am Päckchen.",
+      "Lege das gefangene Päckchen auf den Rest zurück.",
+      "Schließe im [[mechanics-grip]]. Mehr Karten kommen erst dazu, wenn du zehnmal sicher fängst."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-cobra-cut-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-cobra-cut-4-links.svg",
+        "beschreibung": "Das Päckchen fliegt kurz vor. Die Hand stößt nach und schnappt zu. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "charlier-cut",
+      "packet-toss"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "The Cobra Cut (Englisch)",
+        "url": "https://www.youtube.com/watch?v=yIfuFqZUH3s"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "snake-cascade",
+    "name": "Snake Cascade",
+    "auch": [
+      "Schlange"
+    ],
+    "kategorie": "flourishes",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karten gleiten in einer Schlangenlinie in die Handfläche.",
+    "erklaerung": "Yang Nguyen erklärt den Trick selbst. Die Karten fallen nacheinander wie beim [[dribble]], nur geführt und in einer Kurve.",
+    "schritte": [
+      "Übe den [[dribble]] ganz langsam. Jede Karte soll einzeln fallen.",
+      "Halte die Hände nur eine Kartenlänge auseinander.",
+      "Kippe die obere Hand beim Fallenlassen leicht zur Seite und wieder zurück.",
+      "Gehe mit der unteren Hand mit. Sie nimmt die Karten sanft auf, statt sie abzubremsen.",
+      "Mach die Kurven erst größer, wenn keine Karte mehr zur Seite rutscht.",
+      "Schließe das Deck im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-snake-cascade-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-snake-cascade-4-links.svg",
+        "beschreibung": "Die Karten folgen einer Kurve. Die untere Hand geht mit.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "dribble"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Snake Cascade von Yang Nguyen (Englisch)",
+        "url": "https://www.youtube.com/watch?v=dL0ZxM0b7G4"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "nimbus",
+    "name": "Nimbus",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Drei Päckchen drehen sich gleichzeitig.",
+    "erklaerung": "Chase Duncan hat ihn 2013 mit Theory11 veröffentlicht. Fällt dir das Drehen schwer, hilft ein dünnes oder halbes Deck. Drehende Päckchen kennst du vom [[tornado-cut]].",
+    "schritte": [
+      "Nimm etwa 25 Karten. Mit weniger Gewicht lernst du die Drehung schneller.",
+      "Wiederhole den [[tornado-cut]] und achte auf den Drehpunkt unter dem Finger.",
+      "Teile in drei Päckchen und drehe zuerst jedes für sich.",
+      "Drehe zwei Päckchen zusammen. Beide sollen gleichzeitig ankommen.",
+      "Nimm das dritte dazu. Zähle „eins“ beim Anstoßen und „zwei“ beim Ankommen.",
+      "Schließe im [[mechanics-grip]] und nimm nach und nach mehr Karten."
+    ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-nimbus-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-nimbus-5-links.svg",
+        "beschreibung": "Drei Päckchen, drei Drehungen im selben Takt.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "tornado-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Nimbus lernen mit Ekaterina (Englisch)",
+        "url": "https://www.youtube.com/watch?v=ynl1ApABroE"
+      },
+      {
+        "titel": "Original: NB3 von Chase Duncan (Englisch)",
+        "url": "https://www.youtube.com/watch?v=DTW-A4pV2vM"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "naoki-fan",
+    "name": "360 Fan",
+    "auch": [
+      "Naoki Fan",
+      "Rundfächer"
+    ],
+    "kategorie": "flourishes",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Fächer, der sich zum vollen Kreis schließt.",
+    "erklaerung": "Die Fassung von Naoki Ogi verlängert den [[smear-fan]], bis er einmal ganz herumreicht.",
+    "schritte": [
+      "Übe den [[smear-fan]], bis die Abstände gleichmäßig sind.",
+      "Halte das Deck so nah an der Ecke wie möglich. Je enger der Drehpunkt, desto weiter kommst du herum.",
+      "Wische bis zum Halbkreis und halte an. Die Finger bleiben auf den Karten.",
+      "Drehe die haltende Hand gegen die wischende weiter, bis sich der Kreis schließt.",
+      "Schau nach Lücken. Dort war der Druck ungleich.",
+      "Schließe rückwärts und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-naoki-fan-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-naoki-fan-4-links.svg",
+        "beschreibung": "Der Kreis schließt sich um einen festen Punkt in der Mitte.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "smear-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "360 Fan mit Ryan Bechard (Englisch)",
+        "url": "https://www.youtube.com/watch?v=Yis_Nx6lLRs"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "cake-fan",
+    "name": "Cake Fan",
+    "auch": [
+      "Tortenfächer"
+    ],
+    "kategorie": "flourishes",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Fächer mit Höhe, geformt wie ein Tortenstück.",
+    "erklaerung": "Nikita Yatsik breitet die Karten nicht nur zur Seite aus, sondern auch nach oben. Den gleichmäßigen Druck kennst du vom [[pressure-fan]].",
+    "schritte": [
+      "Öffne einen sauberen [[pressure-fan]].",
+      "Mach ihn noch einmal und lass dabei zwischen den Karten etwas Luft nach oben.",
+      "Verteile die Karten gleichzeitig zur Seite und in die Höhe. Von der Seite sieht das aus wie eine Treppe.",
+      "Drehe das Bild langsam. Von vorn siehst du den Bogen, von der Seite die Schichten.",
+      "Schiebe zuerst die Höhe zusammen, dann den Fächer, und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-cake-fan-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-cake-fan-3-links.svg",
+        "beschreibung": "Zwei Richtungen auf einmal: zur Seite wie ein Fächer und nach oben wie eine Treppe.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "pressure-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Cake Fan von Nikita Yatsik (Englisch)",
+        "url": "https://www.youtube.com/watch?v=-kZy-R4TCUs"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "waterwheel",
+    "name": "Waterwheel",
+    "auch": [
+      "Wasserrad"
+    ],
+    "kategorie": "shuffles",
+    "startHinweis": "Das Waterwheel beginnt mit verzahnten Karten. Setze davor den [[faro-shuffle]].",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [600, 1500],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Verzahnte Karten fallen wie Wasser über ein Mühlrad.",
+    "erklaerung": "Der Trick kommt von Daren Yeow. Er beginnt nach einem [[faro-shuffle]]. Danach fallen die Karten in die andere Hand, ähnlich wie beim [[cascade]].",
+    "schritte": [
+      "Verzahne das Deck mit einem [[faro-shuffle]]. Schiebe es nur ein kurzes Stück ineinander.",
+      "Halte die Enden fest und biege die Karten leicht, wie vor dem [[cascade]].",
+      "Drehe beide Hände langsam wie um eine Achse. Noch fällt nichts.",
+      "Lockere den Druck auf einer Seite. Die Karten lösen sich nacheinander und fallen in die andere Hand.",
+      "Bleib beim Drehen gleichmäßig, sonst kommen die Karten in Klumpen.",
+      "Schiebe alles zusammen und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-waterwheel-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-waterwheel-4-links.svg",
+        "beschreibung": "Die Karten lösen sich einzeln und laufen im Bogen zur anderen Hand. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "faro-shuffle",
+      "cascade"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Waterwheel von Matt Shen (Englisch)",
+        "url": "https://www.youtube.com/watch?v=t37LtSyLJo8"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "v-cascade",
+    "name": "V Cascade",
+    "auch": [],
+    "kategorie": "shuffles",
+    "startHinweis": "Der V Cascade beginnt mit verzahnten Karten. Setze davor den [[faro-shuffle]].",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karten fallen in Form eines V in die untere Hand.",
+    "erklaerung": "Bekannt wurde er durch das Video „Liquid Paper“ von Virtuoso. Er beginnt mit einem [[faro-shuffle]] und endet ähnlich wie der [[cascade]].",
+    "schritte": [
+      "Verzahne das Deck mit einem [[faro-shuffle]].",
+      "Halte die Hälften oben an den äußeren Enden. Die verzahnte Mitte zeigt nach unten.",
+      "Kippe beide Hälften, bis sie von vorn wie ein V aussehen.",
+      "Lass die Karten von beiden Seiten gleichzeitig los. Den Druck kennst du vom [[cascade]].",
+      "Fange sie unten mit der offenen Hand und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-v-cascade-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-v-cascade-4-links.svg",
+        "beschreibung": "Von beiden Seiten fallen die Karten schräg zur Mitte. So entsteht das V.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "faro-shuffle",
+      "cascade"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "V Cascade von Matt Shen (Englisch)",
+        "url": "https://www.youtube.com/watch?v=6OA5gauvFsk"
+      },
+      {
+        "titel": "Vorführung: Liquid Paper von Virtuoso",
+        "url": "https://www.youtube.com/watch?v=I0KSaqiv5C0"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "super-fan",
+    "name": "Super Fan",
+    "auch": [],
+    "kategorie": "flourishes",
+    "startHinweis": "Der Super Fan beginnt mit verzahnten Karten. Setze davor den [[faro-shuffle]].",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Verzahnte Karten öffnen sich langsam von selbst zu einem Kreis.",
+    "erklaerung": "Nanh Kiếm hat ihn 2016 gezeigt. Die Kraft kommt aus der Spannung der Karten. Du brauchst einen sauberen [[faro-shuffle]].",
+    "schritte": [
+      "Verzahne das Deck mit einem [[faro-shuffle]] und schiebe es nur wenig ineinander.",
+      "Stütze die verzahnte Mitte mit der einen Hand. Die Karten bilden ein V.",
+      "Fasse die beiden äußeren Enden mit Daumen und Mittelfinger der anderen Hand.",
+      "Führe die Enden zusammen. Jetzt spürst du die Spannung.",
+      "Nimm die stützende Hand langsam weg. Die Karten drehen sich um den Haltepunkt und gehen auf.",
+      "Schließe den Kreis vorsichtig, trenne die Hälften und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-super-fan-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-super-fan-5-links.svg",
+        "beschreibung": "Daumen und Mittelfinger halten die Mitte. Die Spannung drückt die Karten auseinander.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "faro-shuffle"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Super Fan von December Boys (Englisch)",
+        "url": "https://www.youtube.com/watch?v=RLa_zQ6oHuo"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "flower-fan",
+    "name": "Flower Fan",
+    "auch": [
+      "Blütenfächer"
+    ],
+    "kategorie": "flourishes",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Die Karten stehen wie Blütenblätter rund um die Hand.",
+    "erklaerung": "Der Fächer stammt von Jerry Cestkowski und reicht fast ganz herum. Grundlage ist ein sauberer [[riffle-fan]].",
+    "schritte": [
+      "Nimm ein weiches, eingespieltes Deck. Neue, steife Karten machen es schwerer.",
+      "Übe den [[riffle-fan]], bis alle Abstände gleich sind.",
+      "Biege die Karten stärker als sonst und lass sie rund um die Finger los.",
+      "Drehe die haltende Hand mit, damit der Bogen immer weiter herumgeht.",
+      "Zeige die Blüte von vorn. Die Finger in der Mitte bleiben ganz ruhig.",
+      "Schiebe die Karten von beiden Seiten zusammen und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "5": {
+        "datei": "media/skizzen/s-flower-fan-5.svg",
+        "dateiLinkshaender": "media/skizzen/s-flower-fan-5-links.svg",
+        "beschreibung": "Die Karten stehen fast im Kreis um die Finger.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "riffle-fan"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Flower Fan (Englisch)",
+        "url": "https://www.youtube.com/watch?v=mBX-vhWpOtA"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "yo",
+    "name": "Yo!",
+    "auch": [
+      "The Yo",
+      "Kartenturm"
+    ],
+    "kategorie": "wuerfe",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Das Deck fliegt hoch und steht für einen Moment als Turm in der Luft.",
+    "erklaerung": "Lee Asher hat ihn erfunden. Eine Hand wirft die Karten so, dass sie sich senkrecht verteilen. Das gerade Werfen kennst du vom [[packet-toss]].",
+    "schritte": [
+      "Übe über einem Bett. Achte auf Lampen und Gläser in der Nähe.",
+      "Wirf das Deck gerade hoch wie beim [[packet-toss]]. Es darf nicht kippen.",
+      "Lockere den Griff beim Hochgehen ein wenig, damit sich die Karten übereinander verteilen.",
+      "Lass die Hand gerade unter dem Turm und warte ab.",
+      "Fange von unten und gib beim Fangen nach. Ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-yo-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-yo-3-links.svg",
+        "beschreibung": "Die Karten verteilen sich senkrecht. Die Hand bleibt genau darunter.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "packet-toss"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "The Yo (Englisch)",
+        "url": "https://www.youtube.com/watch?v=ivMB5KubI0s"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "phaced",
+    "name": "Phaced",
+    "auch": [],
+    "kategorie": "cuts",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchen dreht sich zwischen den Händen, während andere es umkreisen.",
+    "erklaerung": "Der wohl beliebteste Trick von Tobias Levin. Er ist eine Weiterentwicklung vom [[skater-cut]].",
+    "schritte": [
+      "Zeige den [[skater-cut]] zehnmal hintereinander ohne Hänger.",
+      "Gehe im Video bis zum ersten Bild und vergleiche: Wo sitzen die Daumen?",
+      "Drehe das mittlere Päckchen langsam. Nur zwei Finger berühren es.",
+      "Die äußeren Päckchen warten, bis die Mitte halb herum ist, und folgen dann.",
+      "Mach daraus eine Bewegung ohne Pause.",
+      "Schließe im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-phaced-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-phaced-3-links.svg",
+        "beschreibung": "Nur die Mitte dreht. Die äußeren Päckchen warten. Ungefähres Bild.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "skater-cut"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Phaced von Tobias Levin (Englisch)",
+        "url": "https://www.youtube.com/watch?v=-YvPnQFHIK4"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "one-hand-kickflip",
+    "name": "One-Handed Kickflip",
+    "auch": [
+      "Einhand-Kickflip"
+    ],
+    "kategorie": "cuts",
+    "start": "mechanics-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 4,
+    "effekt": 5,
+    "lernzeit": [480, 1200],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Ein Päckchen macht in einer Hand eine volle Drehung.",
+    "erklaerung": "Linus Schmidt hat die Fassung für eine Hand für Kombos gebaut, zum Beispiel direkt nach dem [[phaced]]. Gehalten wird an den Ecken, mit Daumen und Mittelfinger. Das ähnelt dem [[corner-grip]].",
+    "schritte": [
+      "Nimm etwa zehn Karten an zwei Ecken zwischen Daumen und Mittelfinger, ähnlich wie im [[corner-grip]].",
+      "Drehe die Handfläche nach oben, damit die Karten auf den Fingern liegen.",
+      "Stoße das Päckchen mit einem freien Finger an. Eine halbe Drehung reicht zuerst.",
+      "Führe die Drehung bis ganz herum. Daumen und Mittelfinger bleiben dabei die Achse.",
+      "Nimm mehr Karten dazu und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-one-hand-kickflip-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-one-hand-kickflip-4-links.svg",
+        "beschreibung": "Daumen und Mittelfinger sind die Achse. Das Päckchen dreht einmal ganz herum.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "corner-grip"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "One-Handed Kickflip von Linus Schmidt (Englisch)",
+        "url": "https://www.youtube.com/watch?v=TeO0amHO4d8"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "spring-spin",
+    "name": "Spring Spin",
+    "auch": [],
+    "kategorie": "flourishes",
+    "start": "biddle-grip",
+    "ende": "mechanics-grip",
+    "schwierigkeit": 5,
+    "effekt": 5,
+    "lernzeit": [900, 2400],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Beim Springenlassen kreiselt oben eine einzelne Karte.",
+    "erklaerung": "Antariksh Singh legt eine Karte auf das Deck und lässt darunter die Karten springen. Der Strom treibt die obere Karte an. Du brauchst einen ruhigen [[card-spring]].",
+    "schritte": [
+      "Übe den [[card-spring]] über eine kurze, immer gleiche Strecke.",
+      "Lege eine Karte leicht versetzt oben auf. Sie balanciert auf der Kante des Decks.",
+      "Lass nur wenige Karten springen und schau, in welche Richtung sich die obere dreht.",
+      "Halte den Strom gleichmäßig. Er schiebt die obere Karte immer weiter an.",
+      "Fange zuletzt die drehende Karte und ende im [[mechanics-grip]]."
+    ],
+    "schrittbilder": {
+      "4": {
+        "datei": "media/skizzen/s-spring-spin-4.svg",
+        "dateiLinkshaender": "media/skizzen/s-spring-spin-4-links.svg",
+        "beschreibung": "Unten fließt der Strom, oben kreiselt die einzelne Karte.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "card-spring"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Spring Spin von Antariksh Singh (Englisch)",
+        "url": "https://www.youtube.com/watch?v=iqib_zQ9Yms"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "two-card-twirl",
+    "name": "Two Card Twirl",
+    "auch": [
+      "Zwei-Karten-Twirl"
+    ],
+    "kategorie": "einzelkarten",
+    "schwierigkeit": 4,
+    "effekt": 4,
+    "lernzeit": [300, 900],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Zwei Karten öffnen, drehen und schließen sich zwischen den Fingern.",
+    "erklaerung": "Im Video zeigt Kenneth Aidan Foo mehrere kleine Bausteine, aus denen du deinen eigenen Ablauf baust. Mit einer Karte übst du das vorher beim [[ferris-twirl]].",
+    "schritte": [
+      "Mach dich mit dem [[ferris-twirl]] warm, einmal mit jeder Hand.",
+      "Nimm zwei Karten genau aufeinander zwischen Daumen und Mittelfinger.",
+      "Schiebe die untere Karte mit dem Zeigefinger heraus, bis beide wie eine Schere offen stehen.",
+      "Drehe das offene Paar einmal und schließe es wieder.",
+      "Lerne einen zweiten Baustein aus dem Video und verbinde beide."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-two-card-twirl-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-two-card-twirl-3-links.svg",
+        "beschreibung": "Der Zeigefinger schiebt die untere Karte heraus. Das Paar öffnet sich wie eine Schere.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "ferris-twirl"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "Two Card Twirl von Kenneth Aidan Foo (Englisch)",
+        "url": "https://www.youtube.com/watch?v=M2ol1RyvhH4"
+      }
+    ],
+    "medien": []
+  },
+  {
+    "id": "one-hand-table-shuffle",
+    "name": "One-Handed Table Shuffle",
+    "auch": [
+      "Einhand-Tischmischen"
+    ],
+    "kategorie": "shuffles",
+    "schwierigkeit": 5,
+    "effekt": 4,
+    "lernzeit": [900, 2400],
+    "nurVideo": true,
+    "uebungsweg": true,
+    "geprueft": {
+      "wertung": false,
+      "erklaerung": false
+    },
+    "kurz": "Eine einzige Hand mischt zwei Hälften auf dem Tisch.",
+    "erklaerung": "Er verbindet Riffeln und Verzahnen. Zwei Hälften liegen schräg aneinander, der Zeigefinger hebt die Ecken an, die übrigen Finger drücken von außen. Das Riffeln am Tisch kennst du vom [[riffle-tisch]].",
+    "schritte": [
+      "Übe den [[riffle-tisch]] mit zwei Händen auf einer weichen Unterlage.",
+      "Lege zwei bündige Hälften schräg zueinander, sodass sich zwei Ecken berühren.",
+      "Setze den Zeigefinger genau dort an, wo die Ecken zusammenkommen, und hebe beide leicht an.",
+      "Drücke mit Daumen und kleinem Finger von außen zur Mitte.",
+      "Lass die Ecken langsam vom Zeigefinger gleiten. Sie fallen abwechselnd ineinander.",
+      "Schiebe die Hälften ganz zusammen."
+    ],
+    "schrittbilder": {
+      "3": {
+        "datei": "media/skizzen/s-one-hand-table-shuffle-3.svg",
+        "dateiLinkshaender": "media/skizzen/s-one-hand-table-shuffle-3-links.svg",
+        "beschreibung": "Blick von oben: Der Zeigefinger hebt die Ecken, Daumen und kleiner Finger drücken von außen.",
+        "bewegt": true
+      }
+    },
+    "voraussetzungen": [
+      "riffle-tisch"
+    ],
+    "fehler": [],
+    "tutorials": [
+      {
+        "titel": "One-Handed Table Shuffle von Mechanic Industries (Englisch)",
+        "url": "https://www.youtube.com/watch?v=sBqGgGtKuqA"
+      },
+      {
+        "titel": "Zweite Erklärung von Hieu Nguyen (Englisch)",
+        "url": "https://www.youtube.com/watch?v=Wl8aX6LG4BY"
       }
     ],
     "medien": []
