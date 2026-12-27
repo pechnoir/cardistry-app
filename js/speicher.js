@@ -26,7 +26,7 @@ const STANDARD = {
   autoSchritt: 0, // Schrittmodus: Sekunden je Schritt, 0 = von Hand
   tempo: 80, schlaege: 8, // Showmodus: Schläge pro Minute und pro Trick
   deckAnsicht: 'zwei', deckMarke: 'alle', deckSortierung: 'preis', deckAbsteigend: false,
-  deckVisuell: '', deckLieferbar: false, deckNurFavoriten: false, // Filter: '' = aus, sonst 'alle' oder eine Art
+  deckVisuell: '', deckStil: '', deckLieferbar: false, deckNurFavoriten: false, // Filter: '' = aus, sonst 'alle' oder eine Art
   deckFavoriten: [], // ids
   gesichert: null, // Zeitpunkt der letzten Sicherung
 };
@@ -112,6 +112,7 @@ export function bereinige(roh) {
   if (['liste', 'vier'].includes(roh.deckAnsicht)) neu.deckAnsicht = roh.deckAnsicht;
   if (['seltenheit', 'optik', 'name'].includes(roh.deckSortierung)) neu.deckSortierung = roh.deckSortierung;
   if (['alle', 'trip', 'loch', 'illusion', 'holo'].includes(roh.deckVisuell)) neu.deckVisuell = roh.deckVisuell;
+  if (['alle', 'meme', 'y2k', 'archiv'].includes(roh.deckStil)) neu.deckStil = roh.deckStil;
   if (typeof roh.deckMarke === 'string') neu.deckMarke = roh.deckMarke.slice(0, 60);
   neu.gesichert = zeit(roh.gesichert) ?? null;
   return neu;

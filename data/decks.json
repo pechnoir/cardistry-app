@@ -13,7 +13,8 @@
   "deckita": {"name": "Deckita", "land": "Großbritannien", "waehrung": "EUR", "annahme": 20, "einfuhr": true},
   "dealersgrip": {"name": "Dealersgrip", "land": "Dänemark", "waehrung": "USD", "annahme": 15},
   "gamesweb": {"name": "Games", "land": "Dänemark", "waehrung": "DKK", "kurs": 0.134, "annahme": 15},
-  "artofplay": {"name": "Art of Play", "land": "USA", "waehrung": "USD", "annahme": 30, "einfuhr": true}
+  "doublenever": {"name": "Never-Never (doublenever.world)", "land": "USA", "waehrung": "USD", "annahme": 30, "einfuhr": true},
+    "artofplay": {"name": "Art of Play", "land": "USA", "waehrung": "USD", "annahme": 30, "einfuhr": true}
 },
 "decks": [
   {"id": "bicycle-rider-back", "name": "Bicycle Rider Back 808", "marke": "Bicycle", "seltenheit": 1, "optik": 1,
@@ -1330,7 +1331,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "error-holo", "name": "Holographic Error", "marke": "Dealersgrip", "seltenheit": 4, "optik": 5, "visuell": ["holo"],
+  {"id": "error-holo", "name": "Holographic Error", "marke": "Dealersgrip", "seltenheit": 4, "optik": 5, "visuell": ["holo"], "stil": ["y2k", "archiv"],
     "kurz": "Scharfe Klingenformen, die in allen Farben schimmern.",
     "beschreibung": "Die Neuauflage des Error-Decks von 2018. Die Zacken auf der dunklen Rückseite sind aus Regenbogenfolie.",
     "fotos": [
@@ -1342,7 +1343,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "error-inverted", "name": "Inverted Holo Error", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+  {"id": "error-inverted", "name": "Inverted Holo Error", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"], "stil": ["y2k", "archiv"],
     "kurz": "Das Error-Deck umgekehrt: helle Karten mit schimmernden Klingen.",
     "beschreibung": "Die Folie sitzt auch auf der Schachtel und auf den Bildkarten. Das helle Gegenstück zum Holographic Error.",
     "fotos": [
@@ -1356,7 +1357,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "error-laser", "name": "Error Laser", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
+  {"id": "error-laser", "name": "Error Laser", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"], "stil": ["y2k", "archiv"],
     "kurz": "Warmes Grau mit blauen Laser-Klingen.",
     "beschreibung": "Die Ausgabe von 2026. Zum ersten Mal löst sich die Reihe von Schwarz und Weiß. Das Blau kippt im Licht in andere Farben.",
     "fotos": [
@@ -1367,16 +1368,20 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "error-never-never", "name": "Error (Never-Never)", "marke": "Never-Never", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+  {"id": "error-never-never", "name": "Error (Double Never)", "marke": "Double Never", "seltenheit": 4, "optik": 4, "visuell": ["illusion"], "stil": ["meme", "y2k"],
     "kurz": "Fehlermeldungen wie auf einem abgestürzten Computer.",
-    "beschreibung": "Nicht verwechseln: Das Deck heißt wie die Reihe von Dealersgrip, kommt aber von der kleinen Marke Never-Never. Im Fächer stapeln sich die Fenster wie bei einem eingefrorenen Bildschirm. 1.000 Decks.",
+    "beschreibung": "Nicht verwechseln: Das Deck heißt wie die Reihe von Dealersgrip, kommt aber von Double Never, auch Never-Never genannt. Im Fächer stapeln sich die Fenster wie bei einem eingefrorenen Bildschirm. Die Zahlen in den Ecken sind extra groß. 1.000 Decks.",
     "fotos": [
-      {"url": "https://www.gamesweb.dk/cdn/shop/files/error_spillekort_never_never_56761_gamesweb.jpg?v=1794344702&width=500", "shop": "gamesweb"}
+      {"url": "https://doublenever.world/cdn/shop/files/IMG_6902.jpg?v=1786726214&width=500", "shop": "doublenever"},
+      {"url": "https://doublenever.world/cdn/shop/files/IMG_8061.jpg?v=1787594373&width=500", "shop": "doublenever"}
     ],
     "angebote": [
+      {"shop": "doublenever", "preis": 18.0, "url": "https://doublenever.world/products/error"},
       {"shop": "gamesweb", "preis": 229.0, "url": "https://www.gamesweb.dk/en/products/access-56761"}
     ],
-    "videos": [],
+    "videos": [
+      {"titel": "Biz with Error playing cards (never-never)", "url": "https://www.youtube.com/watch?v=feoj2PEXYX0"}
+    ],
     "geprueft": false},
   {"id": "havoc", "name": "Havoc", "marke": "Dealersgrip", "seltenheit": 3, "optik": 5, "visuell": ["holo"],
     "kurz": "Dunkles Deck mit Farbverlauf und wildem Schriftzug.",
@@ -1512,7 +1517,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "what-the-fly-v3", "name": "What The Fly V3", "marke": "YANGAANYAUHEI", "seltenheit": 3, "optik": 4, "visuell": ["trip"],
+  {"id": "what-the-fly-v3", "name": "What The Fly V3", "marke": "YANGAANYAUHEI", "seltenheit": 3, "optik": 4, "visuell": ["trip"], "stil": ["meme"],
     "kurz": "Ein grünes Insekt füllt die ganze Rückseite.",
     "beschreibung": "Verrückt und sofort zu erkennen. 999 Decks.",
     "fotos": [
@@ -1560,7 +1565,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "swirl-loading", "name": "Elapse Loading", "marke": "Swirl Cardistry", "seltenheit": 3, "optik": 4, "visuell": ["illusion"],
+  {"id": "swirl-loading", "name": "Elapse Loading", "marke": "Swirl Cardistry", "seltenheit": 3, "optik": 4, "visuell": ["illusion"], "stil": ["meme", "y2k"],
     "kurz": "Ein Ladekreis wie am Bildschirm, in Rot, Schwarz und Weiß.",
     "beschreibung": "Beim Durchblättern soll sich der Kreis drehen. 1.000 Decks.",
     "fotos": [
@@ -1608,7 +1613,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "film", "name": "Film", "marke": "Under Dark Room", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+  {"id": "film", "name": "Film", "marke": "Under Dark Room", "seltenheit": 4, "optik": 4, "visuell": ["illusion"], "stil": ["y2k"],
     "kurz": "Ein Filmstreifen läuft durch das Deck.",
     "beschreibung": "Metallische Farben und eine doppelte Schachtel. 1.000 Decks von der USPCC.",
     "fotos": [
@@ -1752,7 +1757,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "fontaine-decoder", "name": "Fontaine Decoder", "marke": "Fontaine", "seltenheit": 3, "optik": 3,
+  {"id": "fontaine-decoder", "name": "Fontaine Decoder", "marke": "Fontaine", "seltenheit": 3, "optik": 3, "stil": ["y2k"],
     "kurz": "Rotes Wirrwarr aus Schrift, wie ein Bild für eine Decoder-Brille.",
     "beschreibung": "Das f versteckt sich im Muster. 3.000 Stück.",
     "fotos": [
@@ -1764,7 +1769,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "fontaine-brain-dead-v2", "name": "Fontaine Brain Dead V2", "marke": "Fontaine", "seltenheit": 2, "optik": 3,
+  {"id": "fontaine-brain-dead-v2", "name": "Fontaine Brain Dead V2", "marke": "Fontaine", "seltenheit": 2, "optik": 3, "stil": ["archiv"],
     "kurz": "Schwarz-weiß gekritzelt, mit einem Kopf auf der Schachtel.",
     "beschreibung": "Zusammenarbeit mit der Modemarke Brain Dead. 5.000 Stück.",
     "fotos": [
@@ -2063,7 +2068,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "sticker-fontaine", "name": "Fontaine Sticker", "marke": "Fontaine", "seltenheit": 4, "optik": 3,
+  {"id": "sticker-fontaine", "name": "Fontaine Sticker", "marke": "Fontaine", "seltenheit": 4, "optik": 3, "stil": ["archiv"],
     "kurz": "Schwarz, über und über mit Stickern beklebt.",
     "beschreibung": "Wild und bunt, trotzdem bleibt das f gut lesbar. 2.500 Stück.",
     "fotos": [
@@ -2147,7 +2152,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "fontaine-slime", "name": "Fontaine Slime", "marke": "Fontaine", "seltenheit": 3, "optik": 3,
+  {"id": "fontaine-slime", "name": "Fontaine Slime", "marke": "Fontaine", "seltenheit": 3, "optik": 3, "stil": ["y2k"],
     "kurz": "Neongrün wie Schleim.",
     "beschreibung": "Mehr Leuchtkraft geht kaum. Auf Videos knallt die Farbe richtig.",
     "fotos": [
@@ -2231,7 +2236,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "komorebi-louisiana", "name": "Komorebi Louisiana", "marke": "Komorebi", "seltenheit": 3, "optik": 3,
+  {"id": "komorebi-louisiana", "name": "Komorebi Louisiana", "marke": "Komorebi", "seltenheit": 3, "optik": 3, "stil": ["archiv"],
     "kurz": "Fast ganz gelb, mit einer umgeknickten Ecke.",
     "beschreibung": "Die farbige Ecke zeigt dir, wie herum eine Karte liegt. 2.500 Stück.",
     "fotos": [
@@ -2350,7 +2355,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "fontaine-sesame-street", "name": "Fontaine Sesamstraße", "marke": "Fontaine", "seltenheit": 3, "optik": 2,
+  {"id": "fontaine-sesame-street", "name": "Fontaine Sesamstraße", "marke": "Fontaine", "seltenheit": 3, "optik": 2, "stil": ["y2k"],
     "kurz": "Bibo, Elmo und die anderen auf der Schachtel.",
     "beschreibung": "Die Rückseite ist schlicht grün mit weißem f. 3.000 Stück.",
     "fotos": [
@@ -2492,7 +2497,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "anyone-last-laugh", "name": "Anyone Last Laugh", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 3,
+  {"id": "anyone-last-laugh", "name": "Anyone Last Laugh", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 3, "stil": ["meme", "archiv"],
     "kurz": "Schwarz mit blauen Linien und frechen Figuren.",
     "beschreibung": "Gezeichnet von Tim Lahan.",
     "fotos": [
@@ -2599,7 +2604,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "fontaine-blue-glitch", "name": "Fontaine Blue Glitch", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+  {"id": "fontaine-blue-glitch", "name": "Fontaine Blue Glitch", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "visuell": ["illusion"], "stil": ["y2k"],
     "kurz": "Das f ist in Stücke zerfallen wie bei einem Bildfehler.",
     "beschreibung": "In Bewegung wirkt es, als würde das Zeichen springen. 1.000 Stück.",
     "fotos": [
@@ -2659,7 +2664,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "channel-52", "name": "Channel 52", "marke": "Missing New York", "seltenheit": 4, "optik": 4, "visuell": ["illusion"],
+  {"id": "channel-52", "name": "Channel 52", "marke": "Missing New York", "seltenheit": 4, "optik": 4, "visuell": ["illusion"], "stil": ["y2k"],
     "kurz": "Alte Fernseher, dicht an dicht gezeichnet.",
     "beschreibung": "Mit silberner Metallfarbe, zusammen mit Smooth Writing. 1.000 Stück.",
     "fotos": [
@@ -2719,7 +2724,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "fontaine-heat-vision", "name": "Fontaine Heat Vision", "marke": "Fontaine", "seltenheit": 5, "optik": 5, "visuell": ["trip"],
+  {"id": "fontaine-heat-vision", "name": "Fontaine Heat Vision", "marke": "Fontaine", "seltenheit": 5, "optik": 5, "visuell": ["trip"], "stil": ["y2k"],
     "kurz": "Regenbogen wie auf dem Bild einer Wärmekamera.",
     "beschreibung": "Aus der 5000s-Reihe. Nur 400 Stück.",
     "fotos": [
@@ -2862,7 +2867,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "anyone-flaming-speed", "name": "Anyone Flaming Speed Dot", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 5, "visuell": ["illusion"],
+  {"id": "anyone-flaming-speed", "name": "Anyone Flaming Speed Dot", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 5, "visuell": ["illusion"], "stil": ["archiv", "y2k"],
     "kurz": "Blaue Flammen rund um einen roten Punkt.",
     "beschreibung": "Gezeichnet von Tetsuya Nakamura. Der Punkt bleibt bei Spins ruhig, die Flammen kreisen.",
     "fotos": [
@@ -3090,7 +3095,7 @@
     ],
     "videos": [],
     "geprueft": false},
-  {"id": "databend-seven", "name": "Databend Seven", "marke": "Missing New York", "seltenheit": 4, "optik": 5, "visuell": ["trip"],
+  {"id": "databend-seven", "name": "Databend Seven", "marke": "Missing New York", "seltenheit": 4, "optik": 5, "visuell": ["trip"], "stil": ["y2k"],
     "kurz": "Giftgrün und Gelb, völlig verzerrt.",
     "beschreibung": "Die Bilder wurden mit einem Tonprogramm verfremdet. 1.000 Stück.",
     "fotos": [
@@ -3302,6 +3307,826 @@
     ],
     "angebote": [
       {"shop": "paperdecks", "preis": 7.95, "url": "https://www.paperdecks.com/products/arrowdynamix-v3-chinatown", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "inflation", "name": "Inflation", "marke": "Double Never", "seltenheit": 4, "optik": 4, "stil": ["meme", "archiv"],
+    "kurz": "Geldscheine als Karten, mit echten Kerben im Rand.",
+    "beschreibung": "Die Karten sind an den Kanten ausgestanzt. Das macht das Mischen absichtlich schwerer, also eher ein Deck zum Spinnen als zum Üben. 1.000 Decks. Laut Shop wird erst ab Januar 2027 verschickt.",
+    "fotos": [
+      {"url": "https://doublenever.world/cdn/shop/files/02_APC_4020.jpg?v=1797966271&width=500", "shop": "doublenever", "frei": true},
+      {"url": "https://doublenever.world/cdn/shop/files/04_IMG_1192.jpg?v=1797966272&width=500", "shop": "doublenever", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "doublenever", "preis": 20.0, "url": "https://doublenever.world/products/inflation"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "hd", "name": "HD", "marke": "Double Never", "seltenheit": 4, "optik": 4, "stil": ["meme", "y2k"],
+    "kurz": "Sieht aus wie ein viel zu stark verkleinertes Bild aus dem Netz.",
+    "beschreibung": "Die Marke Never-Never hat ein ganzes Deck absichtlich in schlechter Bildqualität gedruckt, samt Klötzchen und Unschärfe. World Edition mit 1.000 Decks, sie darf nachgedruckt werden.",
+    "fotos": [
+      {"url": "https://doublenever.world/cdn/shop/files/APC_0462_8e1b5882-0989-4837-9adb-399cc0f8aea9.jpg?v=1766345733&width=500", "shop": "doublenever", "frei": true},
+      {"url": "https://doublenever.world/cdn/shop/files/IMG_5079.jpg?v=1766345733&width=500", "shop": "doublenever"}
+    ],
+    "angebote": [
+      {"shop": "doublenever", "preis": 18.0, "url": "https://doublenever.world/products/hd", "ausverkauft": true},
+      {"shop": "gamesweb", "preis": 229.0, "url": "https://www.gamesweb.dk/en/products/access-56760"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "flip-never-never", "name": "Flip", "marke": "Double Never", "seltenheit": 4, "optik": 4, "stil": ["meme", "archiv"],
+    "kurz": "Die eine Hälfte liegt richtig, die andere falsch herum.",
+    "beschreibung": "Schwarz mit knallgrünen Rändern. Beim Auspacken schauen Rücken und Bilder durcheinander nach oben. Du sortierst das Deck selbst oder lässt es so, dann blitzt beim Abheben immer wieder die andere Seite auf. Dazu gibt es das Video „Flipping Out“.",
+    "fotos": [
+      {"url": "https://doublenever.world/cdn/shop/files/IMG_7925_ab3cb949-5113-4e6b-ab8a-f62881dca2db.jpg?v=1740814238&width=500", "shop": "doublenever"},
+      {"url": "https://doublenever.world/cdn/shop/files/DSCF0203_d7b0039e-e2c6-4404-b41b-9e17603267b0.jpg?v=1740814238&width=500", "shop": "doublenever"}
+    ],
+    "angebote": [
+      {"shop": "doublenever", "preis": 20.0, "url": "https://doublenever.world/products/flip", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "FLIPPING OUT (never-never)", "url": "https://www.youtube.com/watch?v=Tp5VgcvQ2_Q"}
+    ],
+    "geprueft": false},
+  {"id": "focus-never-never", "name": "Focus", "marke": "Double Never", "seltenheit": 4, "optik": 4, "visuell": ["illusion"], "stil": ["meme", "archiv"],
+    "kurz": "Alles ist unscharf, vorne wie hinten.",
+    "beschreibung": "Du suchst automatisch scharf zu stellen, aber die Karten bleiben verschwommen. Auch die Schachtel ist unscharf gedruckt. World Edition mit 500 Decks.",
+    "fotos": [
+      {"url": "https://doublenever.world/cdn/shop/files/APC_0751.jpg?v=1778876349&width=500", "shop": "doublenever"},
+      {"url": "https://doublenever.world/cdn/shop/files/APC_0721.jpg?v=1778876349&width=500", "shop": "doublenever", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "doublenever", "preis": 18.0, "url": "https://doublenever.world/products/focus-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [
+      {"titel": "FOCUS, Cardistry Performance (never-never)", "url": "https://www.youtube.com/watch?v=vSHbKLxDW7I"}
+    ],
+    "geprueft": false},
+  {"id": "byte", "name": "Byte", "marke": "Double Never", "seltenheit": 4, "optik": 4, "stil": ["meme", "y2k"],
+    "kurz": "Rot und Schwarz mit Mops Byte in der Ecke.",
+    "beschreibung": "Das erste Deck der Marke. Es gibt vier verschiedene Rückseiten, darum taucht der Mops beim Durchblättern auf und verschwindet wieder. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://doublenever.world/cdn/shop/files/1512x_2.webp?v=1771772972&width=500", "shop": "doublenever"},
+      {"url": "https://doublenever.world/cdn/shop/files/1512x.webp?v=1771773005&width=500", "shop": "doublenever"}
+    ],
+    "angebote": [
+      {"shop": "doublenever", "preis": 18.0, "url": "https://doublenever.world/products/byte"},
+      {"shop": "gamesweb", "preis": 229.0, "url": "https://www.gamesweb.dk/en/products/access-56762"}
+    ],
+    "videos": [
+      {"titel": "WE ARE NEVER-NEVER (never-never)", "url": "https://www.youtube.com/watch?v=HU59BDBhv_U"}
+    ],
+    "geprueft": false},
+  {"id": "oliver", "name": "Oliver", "marke": "Dealersgrip", "seltenheit": 4, "optik": 3, "stil": ["meme"],
+    "kurz": "Auf jeder Rückseite schaut dich ein Mann namens Oliver an.",
+    "beschreibung": "Es ist wirklich das Porträt des Dealersgrip-Gründers Oliver Sogard. Im Fächer siehst du ihn dutzendfach. 500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/oliver-playing-cards-by-dealersgrip-deckita-decks-2.jpg?v=1770387971&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/oliver-playing-cards-by-dealersgrip-deckita-decks-3.jpg?v=1770387974&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/oliver"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "kizuna-normal", "name": "Kizuna Normal", "marke": "lotusinhand", "seltenheit": 4, "optik": 2, "stil": ["meme"],
+    "kurz": "Grau, und darauf steht nur „Normal Cards“.",
+    "beschreibung": "Ein trockener Witz als Deck, passend für Leute, die schon alles haben. 864 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/kizuna-normal-playing-cards-by-lotusinhand-deckita-decks-1.jpg?v=1770386313&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/kizuna-normal-playing-cards-by-lotusinhand-deckita-decks-3.jpg?v=1770386320&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 48.95, "url": "https://deckita.com/products/lotusinhand-kizuna-normal", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "poop-emoji", "name": "Poop Emoji", "marke": "Art of Play", "seltenheit": 4, "optik": 3, "stil": ["meme"],
+    "kurz": "Der Kackhaufen als Rückseitenmuster.",
+    "beschreibung": "Auch die Bildkarten machen mit: Bube und Dame wurden komplett neu gezeichnet. 2.500 Decks.",
+    "fotos": [
+      {"url": "https://rareplayingcards.com/cdn/shop/products/PoopEmojiPlayingCards.jpeg?v=1594978286&width=500", "shop": "rare", "frei": true},
+      {"url": "https://rareplayingcards.com/cdn/shop/products/PoopEmojiPlayingCardsBackDesign.jpeg?v=1594978286&width=500", "shop": "rare", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "rare", "preis": 12.0, "url": "https://rareplayingcards.com/products/poop-emoji", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "bicycle-emoji", "name": "Bicycle Emoji", "marke": "Bicycle", "seltenheit": 2, "optik": 3, "stil": ["meme"],
+    "kurz": "Emojis auf jeder Karte, vom Ass bis zum Joker.",
+    "beschreibung": "Gezeichnet von Randy Butterfield. Die Rückseite ist ein Raster aus kleinen gelben Gesichtern.",
+    "fotos": [
+      {"url": "https://rareplayingcards.com/cdn/shop/products/EmojiBicyclePlayingCarddecks_579832a7-6b70-43a4-acff-85521be5f221.jpg?v=1624810852&width=500", "shop": "rare", "frei": true},
+      {"url": "https://rareplayingcards.com/cdn/shop/products/BicycleEmojiPlayingCards_9ac5625f-0333-488f-b0aa-05de251ec445.jpg?v=1624810852&width=500", "shop": "rare", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "rare", "preis": 10.0, "url": "https://rareplayingcards.com/products/bicycle-emoji-playing-cards"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "bicycle-smiley", "name": "Bicycle x Smiley", "marke": "Bicycle", "seltenheit": 4, "optik": 4, "stil": ["meme", "archiv"],
+    "kurz": "Der gelbe Smiley trifft Graffiti.",
+    "beschreibung": "Gestaltet mit dem Street-Art-Künstler André Saraiva. Jedes der 9.999 Decks trägt eine Nummer.",
+    "fotos": [
+      {"url": "https://rareplayingcards.com/cdn/shop/products/BICYCLEXSMILEYdeckofcards_0047cd7b-192f-4057-8592-18cbdc7d37d4.jpg?v=1675874925&width=500", "shop": "rare", "frei": true},
+      {"url": "https://rareplayingcards.com/cdn/shop/products/BICYCLEXSMILEYLIMITEDEDITIONPLAYINGCARDS_3cae4704-0756-4cbd-9e1e-e0efbcba4b2f.jpg?v=1676493168&width=500", "shop": "rare", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "rare", "preis": 49.95, "url": "https://rareplayingcards.com/products/bicycle-x-smiley-collectors-edition-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "bored-ape", "name": "Bicycle Bored Ape", "marke": "Bicycle", "seltenheit": 3, "optik": 3, "stil": ["meme"],
+    "kurz": "Der gelangweilte Affe aus der Zeit der NFT-Bilder.",
+    "beschreibung": "Auf den Bildkarten tragen Affen Rüstung, und zwischen den Zeichen verstecken sich Bananen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/77354-alt1.png?v=1730588607&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/77354-alt2.png?v=1730588625&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 13.95, "url": "https://www.paperdecks.com/products/bicycle-bored-ape", "ausverkauft": true},
+      {"shop": "pcd", "preis": 12.99, "url": "https://playingcarddecks.com/products/bicycle-bored-ape-playing-cards-by-uspcc", "ausverkauft": true},
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/bicycle-bored-ape-playing-cards", "ausverkauft": true},
+      {"shop": "52kards", "preis": 15.0, "url": "https://shop.52kards.com/products/bicycle-bored-ape-playing-cards-by-us-playing-card-co", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-ripndip-v1", "name": "Fontaine x RIPNDIP V1", "marke": "Fontaine", "seltenheit": 5, "optik": 4, "stil": ["meme", "archiv"],
+    "kurz": "Die weiße Katze der Skatemarke RIPNDIP, ganz in Schwarz.",
+    "beschreibung": "Erste Ausgabe der Zusammenarbeit. Auf der Rückseite läuft das f durch ein dunkles Linienmuster.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot_2025-09-16_at_11.38.06.png?v=1758020352&width=500", "shop": "paperdecks"},
+      {"url": "https://deckita.com/cdn/shop/files/ripndip-v1-fontaine-playing-cards-by-fontaine-cards-deckita-decks-2.png?v=1770387205&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 56.95, "url": "https://www.paperdecks.com/products/fontaine-ripndip-v1-playing-cards", "ausverkauft": true},
+      {"shop": "deckita", "preis": 48.95, "url": "https://deckita.com/products/ripndip-v1-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-ripndip-v2", "name": "Fontaine x RIPNDIP V2", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "stil": ["meme", "archiv"],
+    "kurz": "Rosa Tarnmuster, und die Katze macht einen Spring.",
+    "beschreibung": "Zweite Ausgabe mit der Skatemarke. Auf der Schachtel lässt die Katze die Karten springen.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-09-16at11.36.30.png?v=1777055001&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-09-16at11.41.13.png?v=1758020163&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/fontaine-rip-n-dip-v2-playing-cards", "ausverkauft": true},
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/ripndip-v2-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "what-the-fish", "name": "What the Fish", "marke": "YANGAANYAUHEI", "seltenheit": 4, "optik": 5, "visuell": ["illusion"], "stil": ["meme"],
+    "kurz": "Ein halber bunter Fisch auf jeder Rückseite.",
+    "beschreibung": "Legst du zwei Karten passend aneinander, wird der Fisch ganz. Aus derselben Reihe wie What the Fly. 1.500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/what-the-fish-playing-cards-by-yangaanyauhei-deckita-decks-1.jpg?v=1770387669&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/what-the-fish-playing-cards-by-yangaanyauhei-deckita-decks-4.jpg?v=1770387680&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 15.95, "url": "https://deckita.com/products/yangaanyauhei-what-the-fish"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "pocket-knives", "name": "Pocket Knives", "marke": "YANGAANYAUHEI", "seltenheit": 4, "optik": 3, "stil": ["meme", "archiv"],
+    "kurz": "Ein aufgeklapptes Taschenmesser auf Weiß.",
+    "beschreibung": "Schlicht und schräg zugleich. 1.000 Decks aus der ASURA-Reihe.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/E7337468-AAAF-435D-BC78-E60B48076DC9.webp?v=1770388742&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1691.jpg?v=1770388739&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 30.95, "url": "https://deckita.com/products/yangaanyauhei-pocket-knives", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "vampire-horse", "name": "Vampire Horse", "marke": "YANGAANYAUHEI", "seltenheit": 5, "optik": 3, "stil": ["meme", "archiv"],
+    "kurz": "Ein schwarzes Pferd bäumt sich auf Weiß auf.",
+    "beschreibung": "Vorder- und Rückseiten sind eigens gestaltet. Nur 300 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/29887C1D-E67B-4C9E-8B78-DC7F0A92D1C5.jpg?v=1770389011&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/IMG_1954.jpg?v=1770389003&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/vampire-horse"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "lion-head", "name": "Lion Head", "marke": "YANGAANYAUHEI", "seltenheit": 4, "optik": 4, "stil": ["archiv"],
+    "kurz": "Der Kopf des chinesischen Löwentanzes in Neonfarben.",
+    "beschreibung": "Gedruckt mit leuchtender Metallfarbe. 700 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/lion-head-playing-cards-by-yangaanyauhei-deckita-decks-1.jpg?v=1770387616&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/lion-head-playing-cards-by-yangaanyauhei-deckita-decks-2.jpg?v=1770387619&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/yangaanyauhei-lion-head", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "boys-choir", "name": "Boys Choir", "marke": "YANGAANYAUHEI", "seltenheit": 4, "optik": 3, "stil": ["archiv"],
+    "kurz": "Schwarz, mit einem Notenzeichen in einem Zierrahmen.",
+    "beschreibung": "Eine Zusammenarbeit mit Boys’ Choir. 500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/boys-choir-playing-cards-by-yangaanyauhei-deckita-decks-1.jpg?v=1770387568&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/boys-choir-playing-cards-by-yangaanyauhei-deckita-decks-4.jpg?v=1770387577&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 19.95, "url": "https://deckita.com/products/yangaanyauhei-boys-choir", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "plush", "name": "Plush", "marke": "Bloc", "seltenheit": 4, "optik": 4, "stil": ["meme", "y2k"],
+    "kurz": "Rosa Plüsch, zum Glück nur gedruckt.",
+    "beschreibung": "Die Karten sehen aus wie mit Fell bezogen. Ein ganzer Fächer wirkt wie ein Teppich.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/plush-playing-cards-by-bloc-playing-cards-deckita-decks-1.jpg?v=1770386396&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/plush-playing-cards-by-bloc-playing-cards-deckita-decks-3.jpg?v=1770386404&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/bloc-plush", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "kind-time", "name": "Kind Time", "marke": "Anyone Worldwide", "seltenheit": 5, "optik": 4, "stil": ["archiv"],
+    "kurz": "Weiche Wellen in Rosa und Blau.",
+    "beschreibung": "Gezeichnet von Face Oka. Kleine Auflage und entsprechend teuer gehandelt.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/kind-time-face-oka-playing-cards-by-anyone-worldwide-deckita-decks-3.jpg?v=1770386601&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/kind-time-face-oka-playing-cards-by-anyone-worldwide-deckita-decks-4.jpg?v=1770386603&width=500", "shop": "deckita", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 122.95, "url": "https://deckita.com/products/anyone-worldwide-kind-time", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sabukaru-2032", "name": "2032 x Sabukaru", "marke": "Anyone Worldwide", "seltenheit": 4, "optik": 4, "stil": ["archiv", "y2k"],
+    "kurz": "Schwarz-weiß mit Manga-Bildern und einem fließenden S.",
+    "beschreibung": "Zusammen mit dem Magazin Sabukaru, gezeichnet von Johnny Terror. 1.990 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/sabukaru-playing-cards-by-anyone-worldwide-deckita-decks-3.jpg?v=1770387060&width=500", "shop": "deckita"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/DECK2_jpg_36ac6bb3-2599-4a4e-8a1b-fc4a3093486a.webp?v=1709312655&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 22.95, "url": "https://www.paperdecks.com/products/anyone-x-sabukaru-2032-playing-cards"},
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/anyone-worldwide-sabukaru", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "anyone-insane-cap", "name": "Insane Cap Logo", "marke": "Anyone Worldwide", "seltenheit": 3, "optik": 3, "stil": ["archiv"],
+    "kurz": "Grelles Gelb, darauf nur das Logo wie auf einer Kappe.",
+    "beschreibung": "Streetwear zum Mischen. Die Fläche leuchtet, das schräge Wort zeigt dir jede Drehung.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/A1BOX_00050_jpg.webp?v=1709313255&width=500", "shop": "paperdecks"},
+      {"url": "https://deckita.com/cdn/shop/files/insane-cap-logo-playing-cards-by-anyone-worldwide-deckita-decks-1.jpg?v=1770388398&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 17.95, "url": "https://www.paperdecks.com/products/anyone-cap-logo-insane-bright-yellow-playing-cards"},
+      {"shop": "deckita", "preis": 14.95, "url": "https://deckita.com/products/anyone-worldwide-insane-cap-logo", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-ftp", "name": "Fontaine x FTP", "marke": "Fontaine", "seltenheit": 4, "optik": 2, "stil": ["archiv"],
+    "kurz": "Rot mit weißem f, dazu eine Schachtel wie Riffelblech.",
+    "beschreibung": "Mit der Modemarke FTP. Es gibt das Deck in Rot (Paperdecks) und in Schwarz (Deckita).",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/ftp-back_png.webp?v=1752411133&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/ftpred-front_png.webp?v=1752411037&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 44.95, "url": "https://www.paperdecks.com/products/fontaine-ftp-red-playing-cards", "ausverkauft": true},
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/ftp-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "billionaire-boys-club", "name": "Billionaire Boys Club", "marke": "theory11", "seltenheit": 4, "optik": 4, "stil": ["archiv"],
+    "kurz": "Ein Astronaut mit Strahlenkranz in Dunkelblau.",
+    "beschreibung": "Eine Zusammenarbeit von theory11 mit der gleichnamigen Modemarke.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/products/Screenshot2022-08-21at18.12.43.png?v=1670173890&width=500", "shop": "paperdecks"},
+      {"url": "https://www.paperdecks.com/cdn/shop/products/273BACAC-977C-4FD6-8B63-AB0FBE5E6362.jpg?v=1670173908&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 43.95, "url": "https://www.paperdecks.com/products/billionaire-boys-club-x-theory-11", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-dabsmyla", "name": "Fontaine x DabsMyla", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "stil": ["archiv"],
+    "kurz": "Bunte Comic-Blumen auf Schwarz.",
+    "beschreibung": "Gezeichnet vom Künstlerpaar DabsMyla. In Bewegung leuchten viele Farben gleichzeitig.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-09-16at13.07.26.png?v=1758025633&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-09-16at11.33.35.png?v=1758025584&width=500", "shop": "paperdecks"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 31.95, "url": "https://www.paperdecks.com/products/fontaine-dabs-myla-playing-cards", "ausverkauft": true},
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/dabsmyla-fontaine-1", "ausverkauft": true},
+      {"shop": "pcd", "preis": 29.99, "url": "https://playingcarddecks.com/products/fontaine-x-dabsmyla-playing-cards-uspcc", "ausverkauft": true},
+      {"shop": "rare", "preis": 30.0, "url": "https://rareplayingcards.com/products/fontaine-x-dabsmyla-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-kogan", "name": "Fontaine Kogan Alt", "marke": "Fontaine", "seltenheit": 5, "optik": 4, "stil": ["archiv"],
+    "kurz": "Das f steht in Flammen vor einer roten Mauer.",
+    "beschreibung": "Wild gezeichnet wie ein Bandposter. Nur 500 Decks, darum teuer.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/kogan-alt-fontaine-playing-cards-by-fontaine-cards-deckita-decks-2.png?v=1770387342&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/KoganFontaines_3_1024x1024_2x_jpg_75.jpg?v=1779978131&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 85.95, "url": "https://deckita.com/products/kogan-alt-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-thumbprint", "name": "Fontaine Thumbprint", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "visuell": ["illusion"], "stil": ["archiv"],
+    "kurz": "Ein riesiger Fingerabdruck aus feinen Linien.",
+    "beschreibung": "Die Linien laufen um das f herum und flimmern beim Drehen. 1.200 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/thumbprint-fontaine-playing-cards-by-fontaine-cards-deckita-decks-4.png?v=1770387103&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/thumbprint-fontaine-playing-cards-by-fontaine-cards-deckita-decks-2.jpg?v=1770387097&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/fontaine-thumbprint", "ausverkauft": true},
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/thumbprint-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-crazy-rat", "name": "Fontaine Crazy Rat", "marke": "Fontaine", "seltenheit": 3, "optik": 2, "stil": ["meme"],
+    "kurz": "Eine gelbe Ratte grinst von der Schachtel.",
+    "beschreibung": "Aus einer Reihe von Überraschungspackungen. Die Rückseite ist hell mit rosa f. 3.000 Decks.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-07-17at22.59.40.png?v=1752790495&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-07-17at22.59.47.png?v=1752790585&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 14.95, "url": "https://www.paperdecks.com/products/fontaine-crazy-rat-playing-cards"},
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/crazy-rat-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-crazy-kid", "name": "Fontaine Crazy Kid", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "visuell": ["illusion"], "stil": ["meme", "archiv"],
+    "kurz": "Schwarz-weißes Gekrissel wie Bildrauschen, mit pinkem f.",
+    "beschreibung": "Das feine Muster flimmert, wenn sich die Karten bewegen. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-07-17at23.00.39.png?v=1752793228&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-07-17at23.00.45.png?v=1752793200&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 28.95, "url": "https://www.paperdecks.com/products/fontaine-crazy-kid-playing-cards", "ausverkauft": true},
+      {"shop": "deckita", "preis": 30.95, "url": "https://deckita.com/products/crazy-kid-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-alien", "name": "Fontaine Alien", "marke": "Fontaine", "seltenheit": 3, "optik": 2, "stil": ["meme"],
+    "kurz": "Ein kleiner Außerirdischer in Rot auf Grün.",
+    "beschreibung": "Die Rückseite ist ein schlichtes grünes Gitter auf Weiß. 2.000 Decks.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-07-17at22.56.50.png?v=1752792508&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-07-17at22.56.45.png?v=1752792472&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 24.95, "url": "https://www.paperdecks.com/products/fontaine-alien-playing-cards"},
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/alien-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-hacker", "name": "Fontaine Hacker", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "stil": ["y2k"],
+    "kurz": "Dunkelgrün auf Schwarz, wie ein alter Bildschirm voller Code.",
+    "beschreibung": "Aus der Reihe Fever Dreams von 2023. 3.000 Decks.",
+    "fotos": [
+      {"url": "https://playingcarddecks.com/cdn/shop/files/74011-alt4_48fbf4fc-a833-458d-84f9-a584171f4341.png?v=1694407065&width=500", "shop": "pcd"},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/hacker-back_png.webp?v=1766182035&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 12.95, "url": "https://www.paperdecks.com/products/fontaine-hacker-playing-cards", "ausverkauft": true},
+      {"shop": "pcd", "preis": 14.99, "url": "https://playingcarddecks.com/products/fontaine-fever-dream-hacker-playing-cards", "ausverkauft": true},
+      {"shop": "52kards", "preis": 15.0, "url": "https://shop.52kards.com/products/fontaine-fever-dream-hacker-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-cgi", "name": "Fontaine CGI", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "stil": ["y2k"],
+    "kurz": "Computergrafik wie aus den Neunzigern, mit Totenkopf und Jonglierbällen.",
+    "beschreibung": "Die Rückseite ist wie ein Schaltpult mit kleinen 3D-Figuren. 4.000 Decks aus der Reihe Fever Dreams.",
+    "fotos": [
+      {"url": "https://playingcarddecks.com/cdn/shop/files/img765_89f3cda7-a148-4945-bbcc-9f04ff74c6c3.jpg?v=1694407021&width=500", "shop": "pcd"},
+      {"url": "https://playingcarddecks.com/cdn/shop/files/74009-alt2_5e397561-8f47-417f-aa5f-3dfe28b3c2d7.png?v=1694407029&width=500", "shop": "pcd"}
+    ],
+    "angebote": [
+      {"shop": "pcd", "preis": 14.99, "url": "https://playingcarddecks.com/products/fontaine-fever-dream-cgi-playing-cards-uspcc", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-1993", "name": "Fontaine 1993", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "stil": ["y2k"],
+    "kurz": "Buchstabensalat und Zacken im Stil der frühen Neunziger.",
+    "beschreibung": "Die Rückseite ist reines Schwarz-Weiß mit einem Stern, der sich beim Drehen gut verfolgen lässt. 4.000 Decks.",
+    "fotos": [
+      {"url": "https://playingcarddecks.com/cdn/shop/files/img763_c57282bf-44e6-4554-9806-edb5d7cb599c.jpg?v=1694406970&width=500", "shop": "pcd"},
+      {"url": "https://playingcarddecks.com/cdn/shop/files/74008-alt1_ee233dae-3587-4645-be83-55714dabaeca.png?v=1694406974&width=500", "shop": "pcd"}
+    ],
+    "angebote": [
+      {"shop": "pcd", "preis": 14.99, "url": "https://playingcarddecks.com/products/fontaine-fever-dream-1993-playing-cards-uspcc", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-rave", "name": "Fontaine Rave", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "visuell": ["illusion"], "stil": ["y2k", "archiv"],
+    "kurz": "Sieht aus wie ein Flyer für eine Party in den Neunzigern.",
+    "beschreibung": "Knallgelb mit schwarzer Schrift und Schachbrett am Rand. 2.000 Decks.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-08-14at19.36.06.png?v=1755196679&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/Screenshot2025-08-14at19.36.10.png?v=1755196751&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 19.95, "url": "https://www.paperdecks.com/products/fontaine-rave-playing-cards", "ausverkauft": true},
+      {"shop": "pcd", "preis": 14.99, "url": "https://playingcarddecks.com/products/fontaine-fever-dream-rave-playing-cards", "ausverkauft": true},
+      {"shop": "52kards", "preis": 15.0, "url": "https://shop.52kards.com/products/fontaine-fever-dream-rave-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-spongebob", "name": "Fontaine x SpongeBob", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "stil": ["meme", "y2k"],
+    "kurz": "Die Schachtel ist SpongeBobs Gesicht, die Rückseite der Himmel von Bikini Bottom.",
+    "beschreibung": "Offizielle Zusammenarbeit mit Nickelodeon. Auch die Bildkarten zeigen die Figuren.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/spongebob-fontaine-playing-cards-by-fontaine-cards-deckita-decks-1.png?v=1770387233&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/spongebob-fontaine-playing-cards-by-fontaine-cards-deckita-decks-2.png?v=1770387236&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/spongebob-fontaine", "ausverkauft": true},
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/fontaine-spongebob-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-spongebob-holo", "name": "Fontaine SpongeBob Holo", "marke": "Fontaine", "seltenheit": 5, "optik": 5, "visuell": ["holo"], "stil": ["meme", "y2k"],
+    "kurz": "SpongeBob noch einmal, diesmal mit Glanzfolie.",
+    "beschreibung": "Die seltenere Ausgabe für Sammler. Zum Üben ist das normale SpongeBob-Deck die bessere Wahl.",
+    "fotos": [
+      {"url": "https://www.paperdecks.com/cdn/shop/files/spongebobholo-front_png.webp?v=1760731537&width=500", "shop": "paperdecks", "frei": true},
+      {"url": "https://www.paperdecks.com/cdn/shop/files/spongebobholo-back_png.webp?v=1760731442&width=500", "shop": "paperdecks", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "paperdecks", "preis": 89.95, "url": "https://www.paperdecks.com/products/fontaine-holo-spongebob-playing-cards", "ausverkauft": true},
+      {"shop": "deckita", "preis": 97.95, "url": "https://deckita.com/products/holo-spongebob-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-catdog", "name": "Fontaine x CatDog", "marke": "Fontaine", "seltenheit": 4, "optik": 3, "stil": ["meme", "y2k"],
+    "kurz": "Orange wie die Serie, in der Hund und Katze zusammengewachsen sind.",
+    "beschreibung": "Aus der Nickelodeon-Reihe von 2022. 2.500 Decks.",
+    "fotos": [
+      {"url": "https://playingcarddecks.com/cdn/shop/files/img810_364bc9f7-a3ff-4675-9a42-69b0d9bb92d9.jpg?v=1694406770&width=500", "shop": "pcd"}
+    ],
+    "angebote": [
+      {"shop": "pcd", "preis": 19.95, "url": "https://playingcarddecks.com/products/fontaine-catdog-playing-cards"},
+      {"shop": "52kards", "preis": 15.0, "url": "https://shop.52kards.com/products/fontaine-nickelodeon-cat-dog-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-hey-arnold", "name": "Fontaine x Hey Arnold!", "marke": "Fontaine", "seltenheit": 4, "optik": 3, "stil": ["y2k"],
+    "kurz": "Arnold auf der Schachtel, dahinter ein orange kariertes Muster.",
+    "beschreibung": "Nickelodeon-Reihe, laut Shop 3.500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/hey-arnold-fontaine-playing-cards-by-fontaine-cards-deckita-decks-1.jpg?v=1770386666&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/hey-arnold-fontaine-playing-cards-by-fontaine-cards-deckita-decks-2.jpg?v=1770386670&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 25.95, "url": "https://deckita.com/products/hey-arnold-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-rocko", "name": "Fontaine x Rockos modernes Leben", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "stil": ["y2k"],
+    "kurz": "Lila Dreiecke auf Hellblau, wie Rockos Hemd.",
+    "beschreibung": "Eines der typischsten Neunziger-Muster in der Liste. Nickelodeon-Reihe, 2.500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/rocko-s-modern-life-playing-cards-by-fontaine-cards-deckita-decks-2.jpg?v=1770386643&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/rocko-s-modern-life-playing-cards-by-fontaine-cards-deckita-decks-1.jpg?v=1770386639&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 25.95, "url": "https://deckita.com/products/rockos-modern-life-fontaine", "ausverkauft": true},
+      {"shop": "52kards", "preis": 15.0, "url": "https://shop.52kards.com/products/fontaine-nickelodeon-rockos-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-ren-stimpy", "name": "Fontaine x Ren & Stimpy", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "stil": ["meme", "y2k"],
+    "kurz": "Rot mit gelben Sternen und den zwei Verrückten vorne drauf.",
+    "beschreibung": "Nickelodeon-Reihe, 2.500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/ren-and-stimpy-playing-cards-by-fontaine-cards-deckita-decks-1.jpg?v=1770386629&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/ren-and-stimpy-playing-cards-by-fontaine-cards-deckita-decks-2.jpg?v=1770386633&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 25.95, "url": "https://deckita.com/products/ren-stimpy-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-rugrats", "name": "Fontaine x Rugrats", "marke": "Fontaine", "seltenheit": 4, "optik": 3, "stil": ["y2k"],
+    "kurz": "Die Rugrats auf der Schachtel, lila Zacken auf der Rückseite.",
+    "beschreibung": "Nickelodeon-Reihe, laut Shop 3.500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/rugrats-playing-cards-by-fontaine-cards-deckita-decks-1.jpg?v=1770386620&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/rugrats-playing-cards-by-fontaine-cards-deckita-decks-2.jpg?v=1770386624&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 25.95, "url": "https://deckita.com/products/rugrats-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-thornberrys", "name": "Fontaine x Die Thornberrys", "marke": "Fontaine", "seltenheit": 4, "optik": 4, "stil": ["y2k"],
+    "kurz": "Orange Leopardenflecken mit weißem f.",
+    "beschreibung": "Das Muster wirkt auch ohne die Serie. Nickelodeon-Reihe, laut Shop 3.500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/the-wild-thornberrys-playing-cards-by-fontaine-cards-deckita-decks-2.jpg?v=1770386652&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/the-wild-thornberrys-playing-cards-by-fontaine-cards-deckita-decks-1.jpg?v=1770386647&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 25.95, "url": "https://deckita.com/products/the-wild-thornberrys-fontaine", "ausverkauft": true},
+      {"shop": "52kards", "preis": 15.0, "url": "https://shop.52kards.com/products/fontaine-nickelodeon-thornberries-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fontaine-real-monsters", "name": "Fontaine x Aaahh!!! Monster", "marke": "Fontaine", "seltenheit": 4, "optik": 3, "stil": ["meme", "y2k"],
+    "kurz": "Giftgrüne Monsterhaut mit gelbem f.",
+    "beschreibung": "Drei kleine Monster stehen auf der Schachtel. Nickelodeon-Reihe, 2.500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/real-monsters-playing-cards-by-fontaine-cards-deckita-decks-1.jpg?v=1770386609&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/real-monsters-playing-cards-by-fontaine-cards-deckita-decks-2.jpg?v=1770386616&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 25.95, "url": "https://deckita.com/products/real-monsters-fontaine", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "awful-louisiana", "name": "Awful Louisiana", "marke": "Komorebi", "seltenheit": 4, "optik": 3, "stil": ["archiv"],
+    "kurz": "Tiefschwarz, nur eine Ecke scheint umgeknickt.",
+    "beschreibung": "Die dunkle Schwester von Louisiana. An der Ecke siehst du, wie herum die Karte liegt.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/awful-louisiana-playing-cards-by-komorebi-deckita-decks-1.jpg?v=1770386563&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/awful-louisiana-playing-cards-by-komorebi-deckita-decks-3.png?v=1770386570&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/awful-louisiana-komorebi", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "awful-frank", "name": "Awful Frank", "marke": "Komorebi", "seltenheit": 4, "optik": 4, "stil": ["meme", "archiv"],
+    "kurz": "Eine schiefe Fratze mit lila Zähnen auf Schwarz.",
+    "beschreibung": "Die gruselige Seite von Komorebi, gezeichnet wie ein Kritzelmonster.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/awful-frank-playing-cards-by-komorebi-deckita-decks-1.jpg?v=1770386353&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/awful-frank-playing-cards-by-komorebi-deckita-decks-2.jpg?v=1770386357&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/awful-frank", "ausverkauft": true},
+      {"shop": "52kards", "preis": 12.0, "url": "https://shop.52kards.com/products/awful-frank-playing-cards-by-komorebi", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "asfm", "name": "ASFM", "marke": "Komorebi", "seltenheit": 4, "optik": 4, "stil": ["archiv"],
+    "kurz": "Grob gerastertes Porträt mit einem Balken in Gelb.",
+    "beschreibung": "Wirkt wie ein kopiertes Konzertplakat. Entstanden mit dem Anti Flower Show Movement.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/asfm-playing-cards-by-komorebi-deckita-decks-1.jpg?v=1770386544&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/products/asfm-playing-cards-by-komorebi-deckita-decks-2.jpg?v=1770386547&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 30.95, "url": "https://deckita.com/products/asfm-x-komorebi", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "sonhos", "name": "Sonhos Insight", "marke": "Komorebi", "seltenheit": 4, "optik": 3, "stil": ["archiv"],
+    "kurz": "Eine rote Sonne mit einer Figur davor, eingerahmt in Weiß.",
+    "beschreibung": "Die Gestaltung erinnert an alte japanische Drucke. 500 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/products/sonhos-insight-playing-cards-by-komorebi-deckita-decks-3.jpg?v=1770386840&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/sonhos-insight-playing-cards-by-komorebi-deckita-decks-1.jpg?v=1770386832&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 24.95, "url": "https://deckita.com/products/sonhos", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "analog-missing", "name": "Analog", "marke": "Missing New York", "seltenheit": 4, "optik": 5, "visuell": ["trip"], "stil": ["y2k"],
+    "kurz": "Bildstörungen in Rot, Blau und Türkis.",
+    "beschreibung": "Die Muster wurden mit echten VHS-Kassetten erzeugt, zusammen mit COLORSHIFT. Auf dem Foto ist nur die Schachtel zu sehen. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/analog-playing-cards-by-missing-new-york-deckita-decks-1.jpg?v=1770388223&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 21.95, "url": "https://deckita.com/products/analog", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "infrared-philadelphia", "name": "Infrared Philadelphia", "marke": "Missing New York", "seltenheit": 4, "optik": 4, "stil": ["archiv", "y2k"],
+    "kurz": "Bilder aus Philadelphia, gefärbt wie von einer Wärmekamera.",
+    "beschreibung": "Glühendes Gelb, Orange und Lila. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/infrared-philadelphia-playing-cards-by-missing-new-york-deckita-decks-3.jpg?v=1770388283&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/infrared-philadelphia-playing-cards-by-missing-new-york-deckita-decks-1.jpg?v=1770388277&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 18.95, "url": "https://deckita.com/products/infrared", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "thermal-missing", "name": "Thermal", "marke": "Missing New York", "seltenheit": 4, "optik": 5, "visuell": ["trip"], "stil": ["archiv", "y2k"],
+    "kurz": "New York in Neonfarben, als hätte die Kamera Fieber.",
+    "beschreibung": "Auf jeder Seite stoßen grelle Farben aneinander. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://deckita.com/cdn/shop/files/thermal-playing-cards-by-missing-new-york-deckita-decks-3.jpg?v=1770388234&width=500", "shop": "deckita"},
+      {"url": "https://deckita.com/cdn/shop/files/thermal-playing-cards-by-missing-new-york-deckita-decks-1.jpg?v=1770388235&width=500", "shop": "deckita"}
+    ],
+    "angebote": [
+      {"shop": "deckita", "preis": 20.95, "url": "https://deckita.com/products/thermal", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "hype-v1", "name": "Hype V1", "marke": "Hype", "seltenheit": 4, "optik": 4, "stil": ["archiv", "meme"],
+    "kurz": "Bunte Streifen mit goldener Schachtel, 2016 heiß begehrt.",
+    "beschreibung": "Das erste Deck der Marke von Michael Stern. Statt normaler Zusatzkarten gibt es Sprüche wie „My turn was here“.",
+    "fotos": [
+      {"url": "https://www.spielkartenshop.com/cdn/shop/files/hype3jpg-187666.jpg?v=1767822904&width=500", "shop": "spielkartenshop"},
+      {"url": "https://www.spielkartenshop.com/cdn/shop/files/hype1jpg-187658.jpg?v=1767822904&width=500", "shop": "spielkartenshop"}
+    ],
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 29.99, "url": "https://www.spielkartenshop.com/products/hype-playing-cards-limited-edition"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "hype-v2", "name": "Hype V2", "marke": "Hype", "seltenheit": 4, "optik": 4, "stil": ["archiv", "meme"],
+    "kurz": "Vier verschiedene Rückseiten und Extrakarten mit Memes.",
+    "beschreibung": "Die Schachtel glänzt in Roségold. 2.712 Decks.",
+    "fotos": [
+      {"url": "https://rareplayingcards.com/cdn/shop/products/HypePlayingCardsVolume2_cf4e4d33-2b78-4f54-ac05-ca710478f9e0.jpg?v=1594979049&width=500", "shop": "rare", "frei": true},
+      {"url": "https://rareplayingcards.com/cdn/shop/products/HypePlayingCardsVol2_3c28cb5b-c3e5-4bf3-9c3d-575bc97e8728.jpg?v=1594979050&width=500", "shop": "rare"}
+    ],
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 19.99, "url": "https://www.spielkartenshop.com/products/hype-playing-cards-vol-2"},
+      {"shop": "rare", "preis": 25.0, "url": "https://rareplayingcards.com/products/hype-vol-2-rose-gold-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "hypebeast", "name": "Hypebeast", "marke": "Riffle Shuffle", "seltenheit": 2, "optik": 3, "stil": ["archiv", "meme"],
+    "kurz": "Tiere in Streetwear-Klamotten.",
+    "beschreibung": "Ein Augenzwinkern in Richtung Streetwear. Die Bildkarten sind das Beste daran, die Rückseite ist dunkel mit goldenen Linien.",
+    "fotos": [
+      {"url": "https://www.spielkartenshop.com/cdn/shop/files/71653-alt5png-186057.png?v=1767822471&width=500", "shop": "spielkartenshop"},
+      {"url": "https://www.spielkartenshop.com/cdn/shop/files/71653-alt4png-186061.png?v=1767822471&width=500", "shop": "spielkartenshop"}
+    ],
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/hypebeast-playing-cards-by-riffle-shuffle"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "poker-pinball", "name": "Poker Pinball", "marke": "Bocopo", "seltenheit": 2, "optik": 4, "stil": ["y2k"],
+    "kurz": "Eine Hommage an den Flipper aus Windows XP.",
+    "beschreibung": "Blau, Weiß und Orange in runden Formen. 56 eigens gestaltete Karten von der USPCC.",
+    "fotos": [
+      {"url": "https://www.spielkartenshop.com/cdn/shop/files/63918-alt4png-163702.jpg?v=1767815809&width=500", "shop": "spielkartenshop", "frei": true},
+      {"url": "https://www.spielkartenshop.com/cdn/shop/files/pinballfrontpng-163690.png?v=1767815809&width=500", "shop": "spielkartenshop", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 13.99, "url": "https://www.spielkartenshop.com/products/poker-pinball-playing-cards-by-bocopo"},
+      {"shop": "52kards", "preis": 12.5, "url": "https://shop.52kards.com/products/poker-pinball-playing-cards-by-bocopo", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fultons-arcade", "name": "Fulton’s Arcade", "marke": "Fulton’s", "seltenheit": 2, "optik": 3, "stil": ["y2k"],
+    "kurz": "Rote Neonlinien und Pixelfiguren wie in der Spielhalle.",
+    "beschreibung": "Die Bildkarten sehen aus wie Figuren aus einem Automatenspiel der Achtziger.",
+    "fotos": [
+      {"url": "https://rareplayingcards.com/cdn/shop/products/FultonsArcadePlayingCards_3a67898c-935d-4f3a-be5f-37a5e9971277.png?v=1675875366&width=500", "shop": "rare"},
+      {"url": "https://rareplayingcards.com/cdn/shop/products/FultonsArcadePlayingCards_d183882e-5c15-4ddf-8028-71d5ecd5889c.png?v=1675875372&width=500", "shop": "rare"}
+    ],
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 17.99, "url": "https://www.spielkartenshop.com/products/fultons-arcade-playing-cards"},
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/fultons-arcade-playing-cards", "ausverkauft": true},
+      {"shop": "52kards", "preis": 18.0, "url": "https://shop.52kards.com/products/fultons-arcade-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "fultons-arcade-gameboy", "name": "Fulton’s Arcade Gameboy Edition", "marke": "Fulton’s", "seltenheit": 3, "optik": 4, "stil": ["y2k"],
+    "kurz": "Grün wie das Display einer alten Taschenkonsole.",
+    "beschreibung": "Die Pixelfiguren stehen auf grellem Grün, die Schachtel ist grau wie das Gerät.",
+    "fotos": [
+      {"url": "https://shop.52kards.com/cdn/shop/files/79864-alt1.png?v=1775443999&width=500", "shop": "52kards"},
+      {"url": "https://shop.52kards.com/cdn/shop/files/79864-alt2.png?v=1775444002&width=500", "shop": "52kards"}
+    ],
+    "angebote": [
+      {"shop": "52kards", "preis": 20.0, "url": "https://shop.52kards.com/products/fultons-arcade-gameboy-edition-playing-cards"},
+      {"shop": "spielkartenshop", "preis": 21.99, "url": "https://www.spielkartenshop.com/products/fulton-s-october-playing-cards-v2-by-art-of-play"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "vaporwave-idol-1", "name": "Vaporwave Idol 1", "marke": "Fulton’s", "seltenheit": 5, "optik": 5, "visuell": ["illusion"], "stil": ["y2k"],
+    "kurz": "Mintgrün und Lila, zerschnitten wie ein Fehler im Bild.",
+    "beschreibung": "Einkaufszentren, Videospiele und Neonfarben der Achtziger. Nur 150 Decks.",
+    "fotos": [
+      {"url": "https://playingcarddecks.com/cdn/shop/files/Fultons-vaporwave-idol-1-playing-cards-back.webp?v=1733353969&width=500", "shop": "pcd"},
+      {"url": "https://playingcarddecks.com/cdn/shop/files/Fultons-vaporwave-idol-1-playing-cards-tuck-front.webp?v=1733353969&width=500", "shop": "pcd"}
+    ],
+    "angebote": [
+      {"shop": "pcd", "preis": 24.95, "url": "https://playingcarddecks.com/products/fultons-vaporwave-idol-1-mall-walking-edition", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "vaporwave-idol-2", "name": "Vaporwave Idol 2", "marke": "Fulton’s", "seltenheit": 3, "optik": 4, "stil": ["y2k"],
+    "kurz": "Der Nachfolger in Rot und Gold, ein Traum von einem Einkaufszentrum.",
+    "beschreibung": "Jede Karte ist anders gestaltet, dazu gibt es viel Goldfolie.",
+    "fotos": [
+      {"url": "https://playingcarddecks.com/cdn/shop/files/cb9ab4be848e33d28ef31f45b77f1f9086c5baf4eaa8336958b48d0d8d8e9468_1cf6cd38-41d6-42dc-b918-474c5823657e.webp?v=1783399248&width=500", "shop": "pcd"},
+      {"url": "https://playingcarddecks.com/cdn/shop/files/Screenshot_2026-07-07_005224.jpg?v=1783400069&width=500", "shop": "pcd"}
+    ],
+    "angebote": [
+      {"shop": "52kards", "preis": 25.0, "url": "https://shop.52kards.com/products/vaporwave-idol-2-mall-walking"},
+      {"shop": "pcd", "preis": 24.99, "url": "https://playingcarddecks.com/products/vaporwave-idol-2-mall-walking", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "zdv2-retro", "name": "ZDV2 Retro", "marke": "December Boys", "seltenheit": 3, "optik": 4, "stil": ["y2k"],
+    "kurz": "Chrom-Schrift und Sonnenuntergang wie auf einer Videokassette.",
+    "beschreibung": "Vier grüne Karten sind dabei. Am Computer kannst du sie durch jedes beliebige Bild ersetzen. 2.500 Decks.",
+    "fotos": [
+      {"url": "https://shop.52kards.com/cdn/shop/products/72122-full.png?v=1775342135&width=500", "shop": "52kards"},
+      {"url": "https://shop.52kards.com/cdn/shop/products/72122-alt3.png?v=1775342153&width=500", "shop": "52kards"}
+    ],
+    "angebote": [
+      {"shop": "52kards", "preis": 15.0, "url": "https://shop.52kards.com/products/zdv2-retro-playing-cards", "ausverkauft": true},
+      {"shop": "rare", "preis": 16.0, "url": "https://rareplayingcards.com/products/zdv2-playing-cards-retro", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "vhs-deck", "name": "VHS Deck", "marke": "Collectable Playing Cards", "seltenheit": 2, "optik": 4, "stil": ["y2k"],
+    "kurz": "Jede Rückseite ist eine Videokassette.",
+    "beschreibung": "Die Schachtel ist die Hülle dazu, die Karten rutschen seitlich heraus. Die Vorderseiten sind handgezeichnet in Neonfarben.",
+    "fotos": [
+      {"url": "https://www.spielkartenshop.com/cdn/shop/files/vhs1jpg-172502.jpg?v=1767818318&width=500", "shop": "spielkartenshop"},
+      {"url": "https://rareplayingcards.com/cdn/shop/products/vhs-deck-1.JPG?v=1509917444&width=500", "shop": "rare", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 14.99, "url": "https://www.spielkartenshop.com/products/vhs-playing-cards-by-collectable-playing-cards"},
+      {"shop": "rare", "preis": 20.0, "url": "https://rareplayingcards.com/products/vhs-deck", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "vhs-1982", "name": "1982 VHS", "marke": "Kings Wild Project", "seltenheit": 3, "optik": 4, "stil": ["y2k"],
+    "kurz": "Leerkassette aus dem Jahr 1982, mit Folie auf beiden Seiten.",
+    "beschreibung": "Beim schnellen Durchblättern läuft ein kleiner Trickfilm: Das Band spult zurück.",
+    "fotos": [
+      {"url": "https://rareplayingcards.com/cdn/shop/products/vv1111_4a79ad8a-e7a9-439b-b141-c29c59ab2b82.jpg?v=1594976950&width=500", "shop": "rare"},
+      {"url": "https://rareplayingcards.com/cdn/shop/products/v555_b8f237b0-ae14-4e63-a945-2d927b6a3189.jpg?v=1594976950&width=500", "shop": "rare"}
+    ],
+    "angebote": [
+      {"shop": "rare", "preis": 15.0, "url": "https://rareplayingcards.com/products/vhs-1982-playing-cards", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "bicycle-8bit-black", "name": "Bicycle 8-Bit Black", "marke": "Bicycle", "seltenheit": 4, "optik": 4, "stil": ["y2k"],
+    "kurz": "Pixel wie auf der ersten Spielkonsole.",
+    "beschreibung": "Ein Baum mit Gesicht und ein Held auf der Schachtel, bunte Pixelsymbole auf Schwarz dahinter. Von 2013, 5.000 Decks.",
+    "fotos": [
+      {"url": "https://www.spielkartenshop.com/cdn/shop/files/0178-1png-170195.png?v=1767817650&width=500", "shop": "spielkartenshop", "frei": true},
+      {"url": "https://www.spielkartenshop.com/cdn/shop/files/0178-2png-170199.png?v=1767817650&width=500", "shop": "spielkartenshop", "frei": true}
+    ],
+    "angebote": [
+      {"shop": "spielkartenshop", "preis": 19.99, "url": "https://www.spielkartenshop.com/products/bicycle-8-bit-black-deck"}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "bicycle-pixel-dog", "name": "Bicycle Pixel Dog", "marke": "TCC", "seltenheit": 4, "optik": 3, "stil": ["y2k", "meme"],
+    "kurz": "Pixelhunde als König, Dame und Bube.",
+    "beschreibung": "Jede Farbe steht für eine andere Hunde- oder Katzenart. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://rareplayingcards.com/cdn/shop/products/BicyclePixel_Dog_PlayingCards.jpeg?v=1594979502&width=500", "shop": "rare"},
+      {"url": "https://rareplayingcards.com/cdn/shop/products/BicyclePixel_Cat_CardCollection_57d2227d-f135-4a8d-a7cd-3e361e83731d.jpeg?v=1594979502&width=500", "shop": "rare"}
+    ],
+    "angebote": [
+      {"shop": "rare", "preis": 16.0, "url": "https://rareplayingcards.com/products/bicycle-pixel-dog", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "bicycle-pixel-cat", "name": "Bicycle Pixel Cat", "marke": "TCC", "seltenheit": 4, "optik": 3, "stil": ["y2k", "meme"],
+    "kurz": "Das Gegenstück mit Pixelkatzen.",
+    "beschreibung": "Die Rückseite ist hell mit kleinen schwarzen Katzen. 1.000 Decks.",
+    "fotos": [
+      {"url": "https://rareplayingcards.com/cdn/shop/products/BicyclePixel_Cat_PlayingCards.jpeg?v=1594979486&width=500", "shop": "rare"},
+      {"url": "https://rareplayingcards.com/cdn/shop/products/BicyclePixel_Cat_PlayingCardsTCC.jpeg?v=1594979486&width=500", "shop": "rare"}
+    ],
+    "angebote": [
+      {"shop": "rare", "preis": 16.0, "url": "https://rareplayingcards.com/products/bicycle-pixel-cat", "ausverkauft": true}
+    ],
+    "videos": [],
+    "geprueft": false},
+  {"id": "pixel-kingdom-blue", "name": "Pixel Kingdom Sapphire", "marke": "Murphy’s Magic", "seltenheit": 2, "optik": 3, "stil": ["y2k"],
+    "kurz": "Ein Mittelalter-Königreich, Pixel für Pixel gezeichnet.",
+    "beschreibung": "Angelehnt an Spiele mit 16-Bit-Grafik. Von Weitem ein klassisches Deck, von Nahem lauter Quadrate.",
+    "fotos": [
+      {"url": "https://shop.52kards.com/cdn/shop/files/80664-full.png?v=1793458867&width=500", "shop": "52kards"},
+      {"url": "https://shop.52kards.com/cdn/shop/files/80664-alt1.png?v=1793458870&width=500", "shop": "52kards"}
+    ],
+    "angebote": [
+      {"shop": "52kards", "preis": 16.0, "url": "https://shop.52kards.com/products/pixel-kingdom-sapphire-blue-edition"},
+      {"shop": "pcd", "preis": 19.99, "url": "https://playingcarddecks.com/products/pixel-kingdom-sapphire-blue-edition-playing-cards"}
     ],
     "videos": [],
     "geprueft": false}

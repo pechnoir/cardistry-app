@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { findeWeg } from '../js/kombos.js';
 import { videoVon } from '../js/video.js';
-import { ARTEN } from '../js/decks.js';
+import { ARTEN, STILE } from '../js/decks.js';
 import { fuerHand, istSeitenwort } from '../js/text.js';
 
 const wurzel = new URL('../', import.meta.url);
@@ -169,6 +169,8 @@ for (const d of decks) {
   for (const w of ['seltenheit', 'optik']) if (!Number.isInteger(d[w]) || d[w] < 1 || d[w] > 5) melde(d, `${w} muss eine ganze Zahl von 1 bis 5 sein`);
   if (d.visuell && (!d.visuell.length || d.optik < 4)) melde(d, '"visuell" braucht mindestens eine Art und optik ab 4');
   for (const v of d.visuell ?? []) if (!ARTEN[v]) melde(d, `unbekannte Art "${v}"`);
+  if (d.stil && !d.stil.length) melde(d, '"stil" braucht mindestens einen Eintrag, sonst weglassen');
+  for (const s of d.stil ?? []) if (!STILE[s]) melde(d, `unbekannter Stil "${s}"`);
   if (!d.marke) melde(d, 'marke fehlt');
   for (const t of [d.kurz, d.beschreibung]) pruefeText(d, t);
   if (!d.fotos?.length) hinweise.push(`${d.id}: hat noch kein Foto`);

@@ -72,6 +72,7 @@ Alles steht in `data/decks.json`.
 - `shops` nennt Land, Währung, `versand` nach Deutschland und `freiAb` (ab wann der Versand nichts kostet). Kennst du den Versand nicht, schreibe `annahme`: einen Schätzwert, der nur für die Reihenfolge zählt. `"einfuhr": true` ist für Länder außerhalb der EU. Bei anderen Währungen als Euro und Dollar gehört `kurs` dazu: So viel Euro ist eine Einheit wert.
 - Bei jedem Deck stehen unter `angebote` der Shop, der Preis und die Adresse. `"ausverkauft": true` schiebt ein Angebot nach unten. Das günstigste sucht die App selbst.
 - `seltenheit` und `optik` gehen von 1 bis 5. `visuell` ist eine Liste aus `trip`, `loch`, `illusion` und `holo` und braucht `optik` ab 4.
+- `stil` ist freiwillig und bestimmt den Filter „Meme, Y2K, Archiv“: eine Liste aus `meme`, `y2k` und `archiv` (Streetwear und Modemarken).
 - `videos` funktioniert wie `tutorials` bei den Skills. Hast du ein Deck geprüft, setze `geprueft` auf `true`.
 
 `fotos` sind die Produktfotos der Shops. Sie liegen nicht in diesem Projekt, die App zeigt sie direkt vom Shop. `shop` muss auch bei den `angebote` stehen, denn die App nennt ihn als Quelle. `"frei": true` ist für Bilder mit weißem oder durchsichtigem Rand: Sie werden ganz gezeigt, alle anderen füllen die Fläche. Löscht ein Shop ein Bild, steht dort der Name des Decks. Trage dann die neue Bildadresse ein.

@@ -188,7 +188,7 @@ h3 { margin: 20px 0 10px; color: var(--neben); font-size: 15px; font-weight: 600
 #treffer section + section, #treffer .bald + section { margin-top: 36px; }
 #treffer section > h2 { margin-bottom: 12px; }
 .wertung-text { margin-top: 16px; }
-.lohnt { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: -8px 0 24px; }
+.lohnt { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -8px 0 24px; }
 .lohnt .chip { display: inline-flex; align-items: center; gap: 8px; }
 .lohnt svg { width: 18px; height: 18px; }
 .lohnt [aria-pressed=true] svg { fill: currentColor; }
