@@ -43,7 +43,8 @@ for (const s of skills) {
   for (const g of [s.start, s.ende].filter(Boolean)) {
     if (skills.find((x) => x.id === g)?.kategorie !== 'fundamentals') melde(s, `start und ende müssen ein Griff sein, "${g}" passt nicht`);
   }
-  if (s.nurVideo && !s.tutorials?.length) melde(s, 'ein Video-Trick braucht mindestens einen Eintrag bei tutorials');
+  if (s.nurVideo && !s.tutorials?.length && !s.offen) melde(s, 'ein Video-Trick braucht mindestens einen Eintrag bei tutorials (oder "offen" mit einer Erklärung)');
+  for (const feld of ['krone', 'offen']) if (feld in s && !(typeof s[feld] === 'string' && s[feld].trim())) melde(s, `"${feld}" braucht einen kurzen Text`);
   if (!s.nurVideo && !s.schritte.length) melde(s, 'hat keine Schritte. Schreibe welche oder setze "nurVideo": true');
   for (const b of Object.values(s.schrittbilder ?? {})) {
     const hat = fs.existsSync(new URL(b.datei, wurzel)) && fs.readFileSync(new URL(b.datei, wurzel), 'utf8').includes('data-b=');
@@ -64,7 +65,7 @@ for (const s of skills) {
     if (!b.beschreibung) melde(s, `schrittbilder: Schritt ${nr} braucht eine beschreibung`);
     for (const d of [b.datei, b.dateiLinkshaender].filter(Boolean)) pruefeDatei(s, d);
   }
-  const texte = [...Object.values(s.schrittbilder ?? {}).map((b) => b.beschreibung), s.kurz, s.erklaerung, ...s.schritte, ...(s.fehler ?? []).flatMap((f) => [f.fehler, f.tipp]),
+  const texte = [s.krone ?? '', s.offen ?? '', ...Object.values(s.schrittbilder ?? {}).map((b) => b.beschreibung), s.kurz, s.erklaerung, ...s.schritte, ...(s.fehler ?? []).flatMap((f) => [f.fehler, f.tipp]),
     ...(s.medien ?? []).map((m) => m.beschreibung)];
   for (const t of texte) pruefeText(s, t);
   for (const t of [s.kurz, s.erklaerung, ...s.schritte, ...(s.fehler ?? []).map((f) => f.tipp)]) {
@@ -170,7 +171,8 @@ for (const d of decks) {
   for (const v of d.visuell ?? []) if (!ARTEN[v]) melde(d, `unbekannte Art "${v}"`);
   if (!d.marke) melde(d, 'marke fehlt');
   for (const t of [d.kurz, d.beschreibung]) pruefeText(d, t);
-  pruefeDatei(d, d.bild);
+  if (!d.fotos?.length) hinweise.push(`${d.id}: hat noch kein Foto`);
+  for (const f of d.fotos ?? []) if (!/^https:\/\//.test(f.url) || !d.angebote.some((a) => a.shop === f.shop)) melde(d, 'jedes Foto braucht eine https-Adresse und einen Shop aus den Angeboten');
   if (!d.angebote.length) melde(d, 'braucht mindestens ein Angebot');
   for (const a of d.angebote) {
     if (!shops[a.shop]) melde(d, `Shop "${a.shop}" gibt es nicht`);

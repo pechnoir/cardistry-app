@@ -50,6 +50,14 @@ Jeder Begriff wird pro Seite nur einmal verlinkt.
 
 Der Filter zeigt Skills mit Schwierigkeit bis 2 und Effekt ab 4. Er richtet sich also nach deinen Wertungen. Passt in einer Kategorie nichts, zeigt er die Vorschläge der anderen Kategorien.
 
+### Krone: Top aller Zeiten
+
+Trägt ein Skill eine Krone, steht bei ihm in `data/skills.json` das Feld `krone` mit einem Satz, warum. Der Satz erscheint auf der Skillseite. Zum Entfernen löschst du das Feld. Der Filter „Top aller Zeiten“ zeigt alle Skills mit Krone, die Suche findet sie mit „Krone“ oder „Top“.
+
+### Noch offen
+
+Fehlt zu einem Skill eine verlässliche Quelle, erklärt das Feld `offen`, was noch fehlt. Mit `offen` darf ein Video-Trick auch ohne Eintrag bei `tutorials` stehen. Hast du ein passendes Video, trage es ein und lösche `offen`.
+
 ### Übergänge
 
 Sie stehen in `data/uebergaenge.json`. `von` und `nach` sind die beiden Skills. Jeder Schritt sagt, was die linke und die rechte Hand machen (`linke`, `rechte`) und was die Karten gerade hält (`halt`). Schreibe auch hier für Rechtshänder, die App tauscht die Hände.
@@ -66,7 +74,7 @@ Alles steht in `data/decks.json`.
 - `seltenheit` und `optik` gehen von 1 bis 5. `visuell` ist eine Liste aus `trip`, `loch`, `illusion` und `holo` und braucht `optik` ab 4.
 - `videos` funktioniert wie `tutorials` bei den Skills. Hast du ein Deck geprüft, setze `geprueft` auf `true`.
 
-Die Bilder sind eigene Zeichnungen aus `tools/decks.mjs`. Hast du ein Deck selbst, fotografiere es, lade das Foto in `media/eigene/` hoch und trage es bei `bild` ein. Am besten passt das Format 5 zu 7.
+`fotos` sind die Produktfotos der Shops. Sie liegen nicht in diesem Projekt, die App zeigt sie direkt vom Shop. `shop` muss auch bei den `angebote` stehen, denn die App nennt ihn als Quelle. `"frei": true` ist für Bilder mit weißem oder durchsichtigem Rand: Sie werden ganz gezeigt, alle anderen füllen die Fläche. Löscht ein Shop ein Bild, steht dort der Name des Decks. Trage dann die neue Bildadresse ein.
 
 ### Fertige Kombos
 
@@ -152,7 +160,6 @@ Die Ränge stehen in `data/raenge.json`: `ab` ist die nötige Punktzahl. Wie vie
 - App starten: `python3 -m http.server 8000`, dann `http://localhost:8000` öffnen
 - Inhalte prüfen: `node tools/pruefen.mjs`
 - Skizzen neu zeichnen: `node tools/skizzen.mjs`
-- Deckbilder neu zeichnen: `node tools/decks.mjs`
 
 ## Bewegte Skizzen
 

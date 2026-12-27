@@ -47,10 +47,11 @@ function preis(deck, shops) {
   return lieferbar(deck) ? `<span class="preis">${betrag}</span>` : `<span class="preis weg">Ausverkauft<small>zuletzt ${betrag}</small></span>`;
 }
 
-const deckbild = (d, mehr = '') => `<img src="${sicher(d.bild)}" alt="" width="200" height="280"${mehr}>`;
+// Die Fotos liegen beim Shop und werden nur von dort angezeigt. Fehlt eins, bleibt der Name darunter stehen.
+const foto = (d, f) => `<span class="deck-foto${f?.frei ? ' frei' : ''}"><span class="deck-ersatz" aria-hidden="true">${sicher(d.name)}</span>${f ? `<img src="${sicher(f.url)}" alt="" width="400" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-foto>` : ''}</span>`;
 
 function karte(d, shops) {
-  return `<li><a class="deck" href="#/decks/${sicher(d.id)}">${deckbild(d, ' loading="lazy"')}
+  return `<li><a class="deck" href="#/decks/${sicher(d.id)}">${foto(d, d.fotos[0])}
     <span class="deck-text"><strong>${sicher(d.name)}</strong><span class="neben">${sicher(d.marke)}</span>${preis(d, shops)}</span></a></li>`;
 }
 
@@ -93,7 +94,7 @@ function uebersicht(daten) {
     <div class="lohnt">${chip('visuell', 'alle', 'Visuell anspruchsvoll', Boolean(visuell))}${chip('lieferbar', 'ja', 'Lieferbar', zustand.deckLieferbar)}</div>
     ${visuell ? `<div class="chips arten" role="group" aria-label="Art der Optik">${chip('art', 'alle', 'Alle Arten', visuell === 'alle')}${Object.entries(ARTEN).map(([id, name]) => chip('art', id, name, id === visuell)).join('')}</div>` : ''}</div>
     <div id="treffer">${deckListe(daten)}</div>
-    <p class="neben deck-fuss">Bilder: eigene, vereinfachte Zeichnungen, keine Fotos. Preise vom ${datum(stand)}, ohne Versand.</p>`;
+    <p class="neben deck-fuss">Fotos: von den Shops, sie werden direkt von dort geladen. Dafür brauchst du Internet. Preise vom ${datum(stand)}, ohne Versand.</p>`;
 }
 
 function angebot(a, shops, bestes) {
@@ -112,8 +113,8 @@ function deckSeite(d, { shops, stand }) {
   const usa = da.some((a) => shops[a.shop].waehrung === 'USD');
   return `<article class="detail">${herkunft() ?? zurueck('#/decks', 'Decks')}
     <h1 tabindex="-1">${sicher(d.name)}</h1><p class="neben">${sicher(d.marke)}</p>
-    <figure class="deck-buehne"><div class="deck-gross">${deckbild(d)}</div><div class="deck-faecher" aria-hidden="true">${Array.from({ length: 9 }, () => deckbild(d)).join('')}</div>
-      <figcaption>Einzelne Karte und Fächer. Eigene, vereinfachte Zeichnung, kein Foto. <a class="verweis" href="${sicher(angebote[0].url)}" target="_blank" rel="noopener noreferrer">Echte Fotos beim Händler</a></figcaption></figure>
+    <figure class="deck-buehne${d.fotos.length > 1 ? ' zwei' : ''}">${d.fotos.map((f) => foto(d, f)).join('')}
+      <figcaption>${d.fotos.length > 1 ? 'Fotos' : 'Foto'}: ${d.fotos.map((f) => `<a class="verweis" href="${sicher(d.angebote.find((a) => a.shop === f.shop).url)}" target="_blank" rel="noopener noreferrer">${sicher(shops[f.shop].name)}</a>`).join(' und ')}. Farbe und Auflage können beim Kauf abweichen.</figcaption></figure>
     <p class="vorspann">${textMitLinks(d.kurz)}</p><p class="deck-beschreibung">${textMitLinks(d.beschreibung)}</p>
     ${d.visuell ? `<p class="merkmale">${d.visuell.map((v) => `<span class="entwurf">${ARTEN[v]}</span>`).join(' ')}</p>` : ''}
     <section class="flaeche"><div class="wertungen">${wertung('Optik', d.optik)}${wertung('Seltenheit', d.seltenheit)}</div>

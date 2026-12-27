@@ -5,6 +5,7 @@ export const SYMBOLE = ['♠', '♥', '♦', '♣', '★', '∞'];
 const STANDARD = {
   linkshaender: false, kategorie: 'alle', sortierung: 'schwierigkeit', absteigend: false,
   lohnt: false,
+  krone: false,
   lexikonArt: 'alle',
   komboArt: 'alle', komboSortierung: 'schwierigkeit', komboAbsteigend: false,
   lernen: {}, // je Skill: { status: 'will' | 'uebe' | 'kann', stufe: 1–4, geuebt: Zeitpunkt, abstand: 0–5 (siehe plan.js) }
@@ -56,7 +57,7 @@ export function bereinige(roh) {
   const ganz = (x, von, bis) => (Number.isInteger(x) && x >= von && x <= bis ? x : undefined);
   const paare = (x, fn) => Object.fromEntries(Object.entries(objekt(x)).filter(([id]) => istId(id)).map(([id, w]) => [id, fn(objekt(w))]).filter(([, w]) => w));
   const neu = JSON.parse(JSON.stringify(STANDARD));
-  for (const k of ['linkshaender', 'absteigend', 'lohnt', 'nurFavoriten', 'komboAbsteigend', 'deckAbsteigend', 'deckLieferbar']) neu[k] = roh[k] === true;
+  for (const k of ['linkshaender', 'absteigend', 'lohnt', 'krone', 'nurFavoriten', 'komboAbsteigend', 'deckAbsteigend', 'deckLieferbar']) neu[k] = roh[k] === true;
   if (istId(roh.kategorie)) neu.kategorie = roh.kategorie;
   if (['effekt', 'lernzeit'].includes(roh.sortierung)) neu.sortierung = roh.sortierung;
   if (['effekt', 'lernzeit'].includes(roh.komboSortierung)) neu.komboSortierung = roh.komboSortierung;

@@ -280,8 +280,11 @@ document.addEventListener('click', (e) => {
     merke({ komboArt: ziel.dataset.komboart });
     aktualisiere(`[data-komboart="${ziel.dataset.komboart}"]`);
   } else if ('lohnt' in ziel.dataset) {
-    merke({ lohnt: !zustand.lohnt });
+    merke({ lohnt: !zustand.lohnt, krone: false });
     aktualisiere('[data-lohnt]');
+  } else if ('krone' in ziel.dataset) {
+    merke({ krone: !zustand.krone, lohnt: false });
+    aktualisiere('[data-krone]');
   } else if ('nurfavoriten' in ziel.dataset) {
     merke({ nurFavoriten: !zustand.nurFavoriten });
     aktualisiere('[data-nurfavoriten]');
@@ -502,3 +505,6 @@ document.addEventListener('visibilitychange', () => {
 });
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+// Lädt ein Deckfoto nicht (offline oder beim Shop gelöscht), steht dort der Name des Decks.
+inhalt.addEventListener('error', (e) => { if (e.target.matches?.('[data-foto]')) e.target.remove(); }, true);

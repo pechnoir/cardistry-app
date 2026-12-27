@@ -2248,5 +2248,229 @@
       }
     ],
     "achtung": "Halte das Z kurz still, bevor du weitergehst. Beim [[werm]] und beim [[spider-cut]] beginnt hier alles."
+  },
+  {
+    "id": "mechanics-grip-zu-duck-change",
+    "von": "mechanics-grip",
+    "nach": "duck-change",
+    "geprueft": false,
+    "kurz": "Du nimmst zwei Karten ab und hältst sie wie eine, bereit für den ersten Wechsel.",
+    "schritte": [
+      {
+        "text": "Schiebe die obersten zwei Karten zusammen ein kleines Stück zur Seite.",
+        "linke": "Hält das Deck. Der Daumen schiebt zwei Karten nach {rechts}.",
+        "rechte": "Wartet daneben und hält beide Karten bündig.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Nimm beide Karten wie eine einzige ab.",
+        "linke": "Hält das Deck ruhig.",
+        "rechte": "Fasst beide am Rand, Daumen oben und Finger darunter.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an den Karten"
+      },
+      {
+        "text": "Lege das Deck auf den Tisch und stelle die Karten auf.",
+        "linke": "Legt das Deck ab und hilft beim Ausrichten.",
+        "rechte": "Hält beide Karten oben an den Fingerspitzen: Daumen an der einen langen Kante, Mittelfinger an der anderen.",
+        "halt": "{Rechte} Hand an den Karten"
+      }
+    ],
+    "achtung": "Klopfe die Karten kurz auf den Tisch. So liegen sie wieder genau aufeinander."
+  },
+  {
+    "id": "duck-change-zu-mechanics-grip",
+    "von": "duck-change",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Beide Karten gehen gemeinsam zurück auf das Deck.",
+    "schritte": [
+      {
+        "text": "Beende den letzten Wechsel und mach beide Karten bündig.",
+        "linke": "Hebt das Deck auf und hält es waagerecht.",
+        "rechte": "Hält beide Karten wie eine.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an den Karten"
+      },
+      {
+        "text": "Lege beide Karten flach oben auf.",
+        "linke": "Der Daumen geht zur Seite und legt sich dann auf die Karten.",
+        "rechte": "Schiebt die Karten auf das Deck, bis alle Kanten passen.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Du bist wieder im [[mechanics-grip]].",
+        "linke": "Umschließt das Deck.",
+        "rechte": "Streicht über die kurzen Kanten und lässt los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Rutscht dabei die zweite Karte heraus, warst du zu schnell. Erst ausrichten, dann ablegen."
+  },
+  {
+    "id": "mechanics-grip-zu-infinity-duck-change",
+    "von": "mechanics-grip",
+    "nach": "infinity-duck-change",
+    "geprueft": false,
+    "kurz": "Du nimmst zwei Karten ab und hältst sie wie eine, bereit für die Schleife.",
+    "schritte": [
+      {
+        "text": "Schiebe die obersten zwei Karten zusammen ein kleines Stück zur Seite.",
+        "linke": "Hält das Deck. Der Daumen schiebt zwei Karten nach {rechts}.",
+        "rechte": "Wartet daneben und hält beide Karten bündig.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Nimm beide Karten wie eine einzige ab.",
+        "linke": "Hält das Deck ruhig.",
+        "rechte": "Fasst beide am Rand, Daumen oben und Finger darunter.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an den Karten"
+      },
+      {
+        "text": "Lege das Deck auf den Tisch und stelle die Karten auf.",
+        "linke": "Legt das Deck ab und hilft beim Ausrichten.",
+        "rechte": "Hält beide Karten oben an den Fingerspitzen: Daumen an der einen langen Kante, Mittelfinger an der anderen.",
+        "halt": "{Rechte} Hand an den Karten"
+      }
+    ],
+    "achtung": "Klopfe die Karten kurz auf den Tisch. So liegen sie wieder genau aufeinander."
+  },
+  {
+    "id": "infinity-duck-change-zu-mechanics-grip",
+    "von": "infinity-duck-change",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Beide Karten gehen gemeinsam zurück auf das Deck.",
+    "schritte": [
+      {
+        "text": "Beende den letzten Wechsel und mach beide Karten bündig.",
+        "linke": "Hebt das Deck auf und hält es waagerecht.",
+        "rechte": "Hält beide Karten wie eine.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an den Karten"
+      },
+      {
+        "text": "Lege beide Karten flach oben auf.",
+        "linke": "Der Daumen geht zur Seite und legt sich dann auf die Karten.",
+        "rechte": "Schiebt die Karten auf das Deck, bis alle Kanten passen.",
+        "halt": "{Linke} Hand am Deck"
+      },
+      {
+        "text": "Du bist wieder im [[mechanics-grip]].",
+        "linke": "Umschließt das Deck.",
+        "rechte": "Streicht über die kurzen Kanten und lässt los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Rutscht dabei die zweite Karte heraus, warst du zu schnell. Erst ausrichten, dann ablegen."
+  },
+  {
+    "id": "mechanics-grip-zu-padiddle",
+    "von": "mechanics-grip",
+    "nach": "padiddle",
+    "geprueft": false,
+    "kurz": "Eine leicht gewölbte Karte wandert auf die Fingerspitze.",
+    "schritte": [
+      {
+        "text": "Schiebe die oberste Karte ab und nimm sie.",
+        "linke": "Hält das Deck. Der Daumen schiebt die Karte nach {rechts}.",
+        "rechte": "Fasst die Karte am Rand.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an den Karten"
+      },
+      {
+        "text": "Lege das Deck ab und biege die Karte ganz leicht.",
+        "linke": "Legt das Deck auf den Tisch und hilft beim Biegen.",
+        "rechte": "Biegt die Karte so, dass die Mitte zum Finger zeigt.",
+        "halt": "Beide Hände an der Karte"
+      },
+      {
+        "text": "Setze die Mitte der Karte auf den Mittelfinger wie bei der [[pirouette]].",
+        "linke": "Fasst eine Ecke, bereit zum Anschubsen.",
+        "rechte": "Streckt den Mittelfinger nach oben. Die Karte liegt darauf.",
+        "halt": "{Rechter} Mittelfinger, {linke} Hand an der Ecke"
+      }
+    ],
+    "achtung": "Suche zuerst ohne Drehung den Punkt, an dem die Karte im Gleichgewicht liegt."
+  },
+  {
+    "id": "padiddle-zu-mechanics-grip",
+    "von": "padiddle",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die Drehung stoppt, die Karte geht zurück auf das Deck.",
+    "schritte": [
+      {
+        "text": "Fange die Karte am Rand.",
+        "linke": "Greift die Karte sanft an der langen Kante.",
+        "rechte": "Hält den Finger ruhig, bis die Karte steht.",
+        "halt": "{Linke} Hand an der Karte"
+      },
+      {
+        "text": "Hebe das Deck auf und lege die Karte oben auf.",
+        "linke": "Gibt die Karte ab und nimmt dafür das Deck.",
+        "rechte": "Übernimmt die Karte und legt sie flach auf das Deck.",
+        "halt": "{Linke} Hand am Deck, {rechte} Hand an den Karten"
+      },
+      {
+        "text": "Drücke die Karte flach und mach das Deck bündig.",
+        "linke": "Umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Drückt die Wölbung heraus und lässt los.",
+        "halt": "{Linke} Hand allein"
+      }
+    ],
+    "achtung": "Lass die gewölbte Karte nicht dauerhaft oben, sonst biegt sich das ganze Deck."
+  },
+  {
+    "id": "mechanics-grip-zu-table-faro",
+    "von": "mechanics-grip",
+    "nach": "table-faro",
+    "geprueft": false,
+    "kurz": "Das Deck kommt auf den Tisch und wird genau halbiert.",
+    "schritte": [
+      {
+        "text": "Lege das Deck quer vor dich auf eine weiche Unterlage.",
+        "linke": "Legt das Deck ab und stützt eine Seite.",
+        "rechte": "Stützt die andere Seite.",
+        "halt": "Der Tisch, beide Hände daneben"
+      },
+      {
+        "text": "Hebe genau die Hälfte ab.",
+        "linke": "Hält die untere Hälfte fest.",
+        "rechte": "Hebt die obere Hälfte ab und legt sie daneben.",
+        "halt": "Jede Hand an einer Hälfte"
+      },
+      {
+        "text": "Schiebe die Hälften mit den kurzen Kanten aneinander.",
+        "linke": "Daumen innen, Finger an der vorderen langen Kante.",
+        "rechte": "Daumen innen, Finger an der vorderen langen Kante.",
+        "halt": "Der Tisch, beide Hände außen"
+      }
+    ],
+    "achtung": "Zähle am Anfang nach: Mit 26 und 26 Karten klappt es viel leichter."
+  },
+  {
+    "id": "table-faro-zu-mechanics-grip",
+    "von": "table-faro",
+    "nach": "mechanics-grip",
+    "geprueft": false,
+    "kurz": "Die Hälften gehen flach zusammen, dann kommt das Deck in die Hand.",
+    "schritte": [
+      {
+        "text": "Schiebe die Hälften ganz ineinander.",
+        "linke": "Schiebt von außen zur Mitte.",
+        "rechte": "Schiebt von außen zur Mitte.",
+        "halt": "Der Tisch"
+      },
+      {
+        "text": "Mach das Deck auf dem Tisch bündig.",
+        "linke": "Richtet eine kurze und eine lange Kante aus.",
+        "rechte": "Richtet die beiden anderen Kanten aus.",
+        "halt": "Der Tisch"
+      },
+      {
+        "text": "Nimm das Deck auf.",
+        "linke": "Dreht sich auf und umschließt das Deck im [[mechanics-grip]].",
+        "rechte": "Zieht das Deck über die Tischkante und legt es in die andere Hand.",
+        "halt": "{Linke} Hand"
+      }
+    ],
+    "achtung": "Drücke beim Zusammenschieben nicht von oben. Sonst klemmen die Karten."
   }
 ]

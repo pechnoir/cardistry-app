@@ -893,6 +893,57 @@ Object.assign(schritte, {
   },
   'card-spin-2'(z) { z.hand(180, 204, 190, 30, 'Handfläche'); z.karte(180, 156, 180, 34, 0, DUNKEL); z.bogen(92, 106, 180, 166, 268, 106, WEISS, 6); z.pfeil(180, 84, 180, 98, 180, 118); z.text(180, 40, 'Karte leicht gebogen:'); z.text(180, 62, 'sie berührt nur in der Mitte'); },
   'card-spin-4'(z) { z.karte(170, 122, 88, 128, 0, DUNKEL); z.karte(170, 118, 84, 122, 38); z.finger(170, 118, 8); z.glied(336, 64, 300, 60, 246, 78, 1); z.pfeil(250, 108, 252, 140, 224, 168); z.pfeil(90, 130, 86, 90, 122, 62); z.text(344, 38, 'Ecke schnipsen', 'end'); z.text(180, 222, 'flach schubsen, nicht drücken'); },
+  // Spitzen-Skills
+  'duck-change-3'(z) { // von der Seite: zwei Karten stehen auf der Kante
+    z.karte(206, 112, 7, 124, 0, WEISS); z.karte(158, 112, 7, 124, 0, DUNKEL); z.finger(182, 40, 11);
+    z.pfeil(140, 176, 182, 214, 222, 178); z.text(72, 96, 'vorn'); z.text(72, 116, 'wird sichtbar'); z.text(286, 96, 'hinten'); z.text(286, 116, 'geht zurück'); z.text(180, 20, 'von der Seite');
+  },
+  'infinity-duck-change-2'(z) {
+    z.karte(92, 116, 62, 88, 0, WEISS); z.karte(268, 116, 62, 88, 0, DUNKEL); z.text(92, 122, '<tspan fill="#141416">A</tspan>'); z.text(268, 122, '<tspan fill="#141416">B</tspan>');
+    z.pfeil(132, 88, 180, 48, 224, 84); z.pfeil(228, 146, 180, 186, 136, 150); z.text(180, 36, 'Wechsel'); z.text(180, 206, 'und zurück'); z.text(180, 122, 'ohne Pause');
+  },
+  'laser-deal-3'(z) {
+    z.karte(86, 128, 80, 110, 0, DUNKEL); z.karte(150, 118, 58, 82, 12); z.hand(286, 118, 84, 44, 'Hand');
+    z.pfeil(190, 148, 160, 190, 112, 176); z.pfeil(218, 84, 262, 52, 306, 82); z.text(84, 58, 'Deck'); z.text(140, 212, 'Karte kehrt zurück'); z.text(270, 40, 'Hand geht weiter');
+  },
+  'spring-triangle-4'(z) {
+    [[176, 62], [161, 78], [146, 94], [131, 110], [116, 126], [101, 142]].forEach(([x, y], i) => z.karte(x, y, 50, 5, i % 2 ? -52 : -42, i % 2 ? DUNKEL : WEISS));
+    z.karte(236, 104, 118, 18, 56); z.karte(174, 168, 128, 18, 0, DUNKEL); z.pfeil(110, 72, 84, 88, 68, 116); z.text(74, 50, 'Strom'); z.text(294, 84, 'Dach'); z.text(180, 212, 'zwei Päckchen und ein Kartenstrom');
+  },
+  'trinity-4'(z) { pakete(z, [[84, 120, 0, 1], [180, 100, 0], [276, 120, 0, 1]]); z.pfeil(140, 40, 180, 8, 220, 40); z.text(84, 188, 'ruhig'); z.text(276, 188, 'ruhig'); z.text(180, 176, 'bewegt sich'); z.text(180, 220, 'drei Päckchen, überall Luft'); },
+  'hand-of-god-3'(z) { haelften(z, 'offenes Dach bleibt stehen'); z.pfeil(60, 176, 40, 120, 66, 74); z.pfeil(306, 74, 330, 120, 304, 172); },
+  'windchill-3'(z) {
+    z.karte(98, 104, 78, 108, -10); z.karte(262, 104, 78, 108, 10, DUNKEL); for (const [x, y] of [[92, 46], [54, 112], [138, 90], [268, 46], [306, 112], [222, 90]]) z.finger(x, y, 9);
+    z.text(180, 30, 'nur Fingerspitzen'); z.text(98, 194, 'eine Hälfte'); z.text(262, 194, 'andere Hälfte');
+  },
+  'above-the-horizon-4'(z) { pakete(z, [[78, 116, -24, 1], [282, 116, 24, 1]]); pakete(z, [[180, 78, 90]]); z.text(180, 30, 'waagerecht'); z.text(180, 214, 'drei Päckchen auf Augenhöhe'); z.pfeil(116, 176, 98, 184, 76, 180); z.pfeil(244, 176, 262, 184, 284, 180); },
+  'beyond-the-horizon-4'(z) { pakete(z, [[70, 116, -24, 1], [290, 116, 24, 1], [180, 62, 90], [180, 142, 90, 1]], 52, 76); z.pfeil(126, 72, 112, 106, 130, 134); z.text(180, 24, 'bekannt'); z.text(180, 194, 'neu: das vierte'); z.text(180, 218, 'Päckchen'); },
+  'mockingbird-4'(z) { kette(z, [[84, 98, -38], [276, 98, 38], [180, 122, 0, 1]], 'Mitte ruhig, außen drehen'); z.pfeil(34, 122, 26, 60, 72, 34); z.pfeil(326, 74, 334, 136, 288, 162); },
+  'trigger-3'(z) {
+    z.hand(180, 200, 170, 32, 'Handfläche'); z.karte(180, 162, 150, 22, 0, DUNKEL); z.finger(180, 122, 10); z.karte(180, 98, 130, 22, -24); z.pfeil(102, 92, 116, 36, 176, 38); z.text(284, 46, 'dreht sich'); z.text(302, 140, 'bleibt still');
+  },
+  'l-cut-2'(z) { z.hand(196, 204, 170, 30, 'Handfläche'); z.karte(204, 168, 142, 24, 0, DUNKEL); z.karte(121, 118, 24, 124, 0); z.bogen(146, 146, 156, 146, 156, 154, ORANGE, 3); z.text(66, 116, 'steht'); z.text(312, 174, 'liegt'); z.text(236, 80, 'senkrecht'); z.text(236, 100, 'zueinander'); },
+  'skater-cut-3'(z) { z.karte(66, 128, 76, 20, 0, DUNKEL); z.karte(294, 128, 76, 20, 0, DUNKEL); z.karte(180, 92, 112, 22, -28); z.pfeil(124, 66, 178, 8, 236, 52); z.pfeil(236, 128, 182, 178, 126, 138); z.text(66, 164, 'eine Hand'); z.text(294, 164, 'andere Hand'); z.text(180, 214, 'einmal um die lange Achse'); },
+  'squoze-2'(z) {
+    stapel(z, 5, 82, 134, 180, 40, 278, 134); z.hand(180, 200, 190, 30, 'Handfläche'); z.finger(68, 146); z.finger(292, 146); z.pfeil(24, 146, 34, 146, 48, 146); z.pfeil(336, 146, 326, 146, 312, 146); z.pfeil(180, 70, 180, 58, 180, 42); z.text(180, 26, 'Mitte nach außen'); z.text(180, 140, 'Luft');
+  },
+  'leno-6'(z) { [[70, WEISS, '1', 'zuletzt'], [180, '#C7C7CC', '2', 'danach'], [290, DUNKEL, '3', 'zuerst']].forEach(([x, f, n, w]) => { z.karte(x, 106, 74, 60, 0, f); z.text(x, 112, `<tspan fill="#141416">${n}</tspan>`); z.text(x, 162, w); }); z.pfeil(282, 62, 236, 26, 190, 60); z.pfeil(172, 62, 126, 26, 80, 60); z.text(180, 206, 'vom Ende her aufbauen'); },
+  'triforce-1'(z) { z.karte(138, 98, 112, 18, -60); z.karte(222, 98, 112, 18, 60); z.karte(180, 160, 118, 18, 0, DUNKEL); z.text(180, 122, 'leer'); z.text(180, 28, 'Ecke an Ecke'); z.text(180, 206, 'drei Päckchen, Blick auf die Kanten'); },
+  'one-hand-triforce-3'(z) {
+    const dreieck = (x, y) => { z.karte(x - 17, y, 44, 8, -60); z.karte(x + 17, y, 44, 8, 60); z.karte(x, y + 23, 46, 8, 0, DUNKEL); };
+    dreieck(180, 56); dreieck(146, 116); dreieck(214, 116); z.hand(180, 192, 150, 40, 'eine Hand'); z.text(60, 100, 'drei'); z.text(60, 120, 'Dreiecke'); z.text(304, 100, 'freie Hand'); z.text(304, 120, 'als Netz');
+  },
+  'padiddle-4'(z) {
+    z.bogen(84, 92, 180, 66, 276, 92, WEISS, 8); z.glied(180, 186, 180, 150, 180, 106, 1); z.pfeil(104, 58, 180, 18, 256, 56); z.pfeil(214, 116, 180, 146, 148, 118); z.text(290, 156, 'winzige Kreise'); z.text(70, 156, 'gleiche'); z.text(70, 176, 'Richtung'); z.text(180, 24, 'Karte dreht');
+  },
+  'anti-faro-2'(z) { for (let i = 0; i < 8; i++) z.karte(i % 2 ? 212 : 148, 56 + i * 14, 130, 9, 0, i % 2 ? DUNKEL : WEISS); z.pfeil(74, 108, 56, 108, 30, 108); z.pfeil(286, 108, 304, 108, 330, 108); z.text(180, 32, 'immer abwechselnd'); z.text(180, 206, 'gerade ziehen, wenig Kraft'); },
+  'table-faro-4'(z) {
+    z.bogen(20, 178, 180, 178, 340, 178, '#5C4630', 8); for (let i = 0; i < 5; i++) { z.bogen(48, 168 - i * 7, 120, 168 - i * 7, 176, 150 - i * 7, i % 2 ? DUNKEL : HELL, 4); z.bogen(312, 164 - i * 7, 240, 164 - i * 7, 184, 146 - i * 7, i % 2 ? HELL : DUNKEL, 4); }
+    z.pfeil(60, 104, 90, 96, 130, 100); z.pfeil(300, 104, 270, 96, 230, 100); z.text(180, 66, 'Ecken greifen ineinander'); z.text(180, 212, 'Tisch mit weicher Unterlage');
+  },
+  'waterbend-4'(z) {
+    for (let i = 0; i < 8; i++) z.karte(104 + i * 22, 62 + i * i * 1.7, 46, 7, 8 + i * 5, i % 2 ? DUNKEL : WEISS); z.hand(56, 92, 84, 32, 'höher'); z.hand(296, 176, 84, 32, 'tiefer'); z.pfeil(156, 34, 236, 34, 292, 104); z.text(120, 190, 'mitführen,'); z.text(120, 210, 'nicht fallen lassen');
+  },
 });
 // Bewegungen: Die Teile laufen vom Anfang in die gezeichnete Lage (oder von dort weiter).
 // Nummern sind die Stellen der Teile in der Zeichnung. Winkel und Wege gelten für Rechtshänder.
@@ -935,6 +986,14 @@ function bewegungen(teile, links) {
   return h;
 }
 const bewegt = {
+  'duck-change-3'(h) { h.gib(0, [[0, -66], [0.2, -66], [0.4, -30, 26], [0.6], [1]]); },
+  'laser-deal-3'(h) { h.gib(1, [[0, 26, -8], [0.2, 26, -8], [0.6, -64, 10, -12], [1, -64, 10, -12]]); h.von(2, [-70, 0], { t: [0.15, 0.6] }); },
+  'spring-triangle-4'(h) { h.bis(0, 5).forEach((i) => h.von(i, [186 - h.lage(i)[0], 50 - h.lage(i)[1]], { t: [0.1 + (5 - i) * 0.06, 0.4 + (5 - i) * 0.06], auf: true })); },
+  'mockingbird-4'(h) { h.nach([0, 1], [0, 0, 180], { um: [84, 98] }); h.nach([2, 3], [0, 0, 180], { um: [276, 98] }); },
+  'trigger-3'(h) { h.nach(3, [0, 0, 360], { um: [180, 98], t: [0.12, 0.7] }); },
+  'padiddle-4'(h) { h.gib(0, [[0], [0.25, 0, 0, 5], [0.5], [0.75, 0, 0, -5], [1]], [180, 80]); h.gib(1, [[0], [0.12, 4], [0.37, -4], [0.62, 4], [0.87, -4], [1]]); },
+  'anti-faro-2'(h) { h.von([0, 2, 4, 6], [32]); h.von([1, 3, 5, 7], [-32]); },
+  'table-faro-4'(h) { h.von([1, 3, 5, 7, 9], [-24]); h.von([2, 4, 6, 8, 10], [24]); },
   'anaconda-2'(h) { h.gleich(h.bis(2, 9), 1); },
   'anaconda-4'(h) { h.von(0, [0, 58]); h.von(15, [0, -58]); for (const i of h.bis(1, 14)) h.von(i, [0, (113 - h.lage(i)[1]) * 0.75]); },
   'arm-spread-catch-5'(h) {

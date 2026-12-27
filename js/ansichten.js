@@ -35,21 +35,27 @@ export function handSchalter(id) {
 }
 
 // Leicht zu lernen und trotzdem eindrucksvoll.
+export const KRONE = symbol('<path d="M4 17.5 3 7.5l5 3.8L12 5l4 6.3 5-3.8-1 10zM5 20.5h14"/>');
+const krone = (s) => (s.krone ? `<span class="krone" role="img" aria-label="Krone: Top aller Zeiten">${KRONE}</span>` : '');
 const lohntSich = (s) => s.schwierigkeit <= 2 && s.effekt >= 4;
 
 const skillKarte = (s, kategorien) => `<li><a class="karte" href="#/skill/${sicher(s.id)}">
-      <span class="karte-kopf"><strong>${sicher(s.name)}</strong>${istEntwurf(s) ? entwurf() : ''}</span>
+      <span class="karte-kopf"><strong>${sicher(s.name)}${krone(s)}</strong>${istEntwurf(s) ? entwurf() : ''}</span>
       <span class="neben">${kategorieName(s, kategorien)}${s.nurVideo ? ' · Video' : ''}${standKurz(s.id)}</span>${wertungen(s)}${zeitZeile(s.lernzeit)}</a></li>`;
 
 // Beim Suchen zählen die Filter nicht, damit man nichts übersieht.
 export function skillListe({ skills, kategorien }) {
   const reihe = (liste) => sortiere(liste, zustand.sortierung, zustand.absteigend);
   if (suchen.skills.trim()) {
-    const liste = finde(reihe(skills), suchen.skills, (s) => ({ name: s.name, auch: kategorieName(s, kategorien), sonst: text(s.kurz) }));
+    const liste = finde(reihe(skills), suchen.skills, (s) => ({ name: s.name, auch: `${kategorieName(s, kategorien)} ${(s.auch ?? []).join(' ')}${s.krone ? ' Krone Top aller Zeiten of all time' : ''}`, sonst: text(s.kurz) }));
     return liste.length ? `${anzahl(liste.length, 'Skill', 'Skills')}<ul class="karten">${liste.map((s) => skillKarte(s, kategorien)).join('')}</ul>` : nichts;
   }
   const gewaehlt = gewaehlteKategorie(kategorien);
-  const liste = reihe(skills.filter((s) => (gewaehlt === 'alle' || s.kategorie === gewaehlt) && (!zustand.lohnt || lohntSich(s)) && (!zustand.nurFavoriten || zustand.favoriten.includes(s.id))));
+  const liste = reihe(skills.filter((s) => (gewaehlt === 'alle' || s.kategorie === gewaehlt) && (!zustand.lohnt || lohntSich(s)) && (!zustand.krone || s.krone) && (!zustand.nurFavoriten || zustand.favoriten.includes(s.id))));
+  if (!liste.length && zustand.krone && !zustand.nurFavoriten) {
+    return `<p class="neben unter">In dieser Kategorie trägt noch kein Skill eine Krone. Hier sind die Kronen der anderen Kategorien:</p>
+      <ul class="karten">${reihe(skills.filter((s) => s.krone)).map((s) => skillKarte(s, kategorien)).join('')}</ul>`;
+  }
   // "Lohnt sich" endet nie leer: Passt hier nichts, kommen die Vorschläge der anderen Kategorien.
   if (!liste.length && zustand.lohnt && !zustand.nurFavoriten) {
     const { name } = kategorien.find((k) => k.id === gewaehlt) ?? { name: 'Alle' };
@@ -57,7 +63,7 @@ export function skillListe({ skills, kategorien }) {
       <ul class="karten">${reihe(skills.filter(lohntSich)).map((s) => skillKarte(s, kategorien)).join('')}</ul>`;
   }
   return `<ul class="karten">${liste.map((s) => skillKarte(s, kategorien)).join('')
-      || `<li class="leer">${zustand.nurFavoriten ? 'Hier ist noch kein Favorit. Öffne einen Skill und tippe auf das Herz.' : 'In dieser Kategorie gibt es noch keine Skills.'}</li>`}</ul>`;
+      || `<li class="leer">${zustand.nurFavoriten ? `${zustand.krone ? 'Von den Skills mit Krone ist hier noch keiner dein Favorit.' : 'Hier ist noch kein Favorit.'} Öffne einen Skill und tippe auf das Herz.` : 'In dieser Kategorie gibt es noch keine Skills.'}</li>`}</ul>`;
 }
 
 const gewaehlteKategorie = (kategorien) => (kategorien.some((k) => k.id === zustand.kategorie) ? zustand.kategorie : 'alle');
@@ -73,8 +79,8 @@ export function uebersicht(daten) {
     <div class="filter"${suchen.skills.trim() ? ' hidden' : ''}>${erinnerung(skills)}
     <div class="chips" role="group" aria-label="Kategorie">${chips}</div>
     ${sortierung('sortierung', zustand.sortierung, zustand.absteigend)}
-    <div class="lohnt"><button type="button" class="chip" data-lohnt aria-pressed="${zustand.lohnt}">${STERN}Lohnt sich</button><button type="button" class="chip" data-nurfavoriten aria-pressed="${zustand.nurFavoriten}">${HERZ}Favoriten</button>
-      ${zustand.lohnt ? '<p class="neben">Leicht und eindrucksvoll: Schwierigkeit bis 2, Effekt ab 4.</p>' : ''}</div></div>
+    <div class="lohnt"><button type="button" class="chip" data-krone aria-pressed="${zustand.krone}">${KRONE}Top aller Zeiten</button><button type="button" class="chip" data-lohnt aria-pressed="${zustand.lohnt}">${STERN}Lohnt sich</button><button type="button" class="chip" data-nurfavoriten aria-pressed="${zustand.nurFavoriten}">${HERZ}Favoriten</button>
+      ${zustand.lohnt ? '<p class="neben">Leicht und eindrucksvoll: Schwierigkeit bis 2, Effekt ab 4.</p>' : ''}${zustand.krone ? `<p class="neben">Die Spitze der Spitze: berühmt, prägend oder besonders schwer. Warum, steht beim Skill. ${entwurf('Auswahl: Entwurf, bitte prüfen')}</p>` : ''}</div></div>
     <div id="treffer">${skillListe(daten)}</div>`;
 }
 
@@ -98,9 +104,11 @@ export function detail(skill, { skills, kategorien, stufen, uebergaenge, vorlage
   const lieb = zustand.favoriten.includes(skill.id);
   return `<article class="detail">
     ${herkunft() ?? zurueck('#/skills', 'Skills')}
-    <div class="titel"><h1 tabindex="-1">${sicher(skill.name)}</h1><button type="button" class="rund herz" data-favorit="${sicher(skill.id)}" aria-pressed="${lieb}" aria-label="Favorit">${HERZ}</button></div>
-    <p class="neben">${kategorieName(skill, kategorien)}</p>
+    <div class="titel"><h1 tabindex="-1">${sicher(skill.name)}${krone(skill)}</h1><button type="button" class="rund herz" data-favorit="${sicher(skill.id)}" aria-pressed="${lieb}" aria-label="Favorit">${HERZ}</button></div>
+    <p class="neben">${kategorieName(skill, kategorien)}${(skill.auch ?? []).length ? ` · auch: ${sicher(skill.auch.join(', '))}` : ''}</p>
     <p class="vorspann">${textMitLinks(skill.kurz)}</p>
+    ${skill.krone ? `<p class="hinweis krone-text"><b>Top aller Zeiten:</b> ${textMitLinks(skill.krone)}</p>` : ''}
+    ${skill.offen ? `<p class="hinweis"><b>Noch offen:</b> ${textMitLinks(skill.offen)}</p>` : ''}
     ${vor.length ? `<section class="braucht"><h2>Das brauchst du dafür</h2><div class="verweise">${vor.map((s) => `<a class="chip" href="${sicher(ziel(`skill/${s.id}`))}">${sicher(s.name)}${PFEIL}</a>`).join('')}</div></section>` : ''}
     <section class="flaeche">${wertungen(skill)}${zeitZeile(skill.lernzeit)}${skill.lernzeit ? `<p class="neben zeit-text">Reine Übungszeit, bis es zum ersten Mal sauber klappt${vor.length ? ', wenn du die Grundlagen kannst' : ''}. ${inTagen(skill.lernzeit)}</p>` : ''}${skill.geprueft?.wertung ? '' : entwurf('Wertung und Zeit: Entwurf, bitte prüfen')}</section>
     ${standBereich(skill.id, stufen)}
@@ -110,7 +118,7 @@ export function detail(skill, { skills, kategorien, stufen, uebergaenge, vorlage
     ${skill.linkshaenderHinweis && zustand.linkshaender ? `<p class="hinweis">${text(skill.linkshaenderHinweis)}${skill.geprueft?.erklaerung ? '' : ` ${entwurf()}`}</p>` : ''}
     <section><h2>${skill.nurVideo ? 'Worum es geht' : 'So funktioniert’s'}</h2>${skill.geprueft?.erklaerung ? '' : entwurf(`Alle Texte${skill.schrittbilder ? ' und Bilder' : ''}: Entwurf, bitte prüfen`)}
       <p>${textMitLinks(skill.erklaerung)}</p></section>
-    ${skill.schritte.length ? `<section><h2>${skill.uebungsweg ? 'Übungsweg zum Video' : 'Schritte'}</h2>${skill.uebungsweg ? '<p class="hinweis weg">Diese Schritte bringen dich zur Grundform. Die genaue Fingerfolge zeigt dir das Video oben.</p>' : ''}<p><a class="knopf" href="${sicher(ziel(`schritt/${skill.id}`))}">Schritt für Schritt üben</a></p>${skill.schrittbilder ? '<p class="neben legende">In den Bildern: <b>Orange</b> arbeitet, Grau hält nur.</p>' : ''}<ol class="schritte">${skill.schritte.map((s, i) => `<li>${textMitLinks(s)}${schrittbild(skill.schrittbilder?.[i + 1])}</li>`).join('')}</ol></section>`
+    ${skill.schritte.length ? `<section><h2>${skill.offen ? 'Vorübungen' : skill.uebungsweg ? 'Übungsweg zum Video' : 'Schritte'}</h2>${skill.uebungsweg ? `<p class="hinweis weg">${skill.offen ? 'Diese Schritte sind eine Vorbereitung, noch keine genaue Anleitung.' : 'Diese Schritte bringen dich zur Grundform. Die genaue Fingerfolge zeigt dir das Video oben.'}</p>` : ''}<p><a class="knopf" href="${sicher(ziel(`schritt/${skill.id}`))}">Schritt für Schritt üben</a></p>${skill.schrittbilder ? '<p class="neben legende">In den Bildern: <b>Orange</b> arbeitet, Grau hält nur.</p>' : ''}<ol class="schritte">${skill.schritte.map((s, i) => `<li>${textMitLinks(s)}${schrittbild(skill.schrittbilder?.[i + 1])}</li>`).join('')}</ol></section>`
       : '<p class="hinweis">Diesen Trick lernst du hier mit dem Video. Eine geschriebene Anleitung fehlt noch.</p>'}
     ${skill.nurVideo ? '' : videoBereich(skill)}
     <section class="notiz"><h2 id="notiz-titel">Meine Notizen</h2><textarea id="notiz" aria-labelledby="notiz-titel" class="suche" data-notiz="${sicher(skill.id)}" rows="3" maxlength="1000" placeholder="Was hilft dir bei diesem Trick?">${sicher(zustand.notizen[skill.id] ?? '')}</textarea><p class="neben">Bleibt nur auf diesem Gerät.</p></section>
